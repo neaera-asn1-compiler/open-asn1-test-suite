@@ -1,0 +1,25 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- An extensible object set of an imported object and a local one, selecting the type of an open
+-- type.
+-- Tests X.680 clause 13.16; X.681 clauses 11, 12; X.682 10.
+
+FruitCrateUse { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) imported-objects(13) use(2) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+IMPORTS CRATE-KIND, apples, Apple-Count
+   FROM FruitCrateBase { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) imported-objects(13) base(1) };
+
+Crate-Note ::= VisibleString (SIZE (1..8))
+
+notes CRATE-KIND ::= { &code 3, &Contents Crate-Note }
+
+Crate-Kinds CRATE-KIND ::= { apples | notes, ... }
+
+Crate ::= SEQUENCE {
+   code CRATE-KIND.&code ({Crate-Kinds}),
+   contents CRATE-KIND.&Contents ({Crate-Kinds}{@code})
+}
+
+END

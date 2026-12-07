@@ -1,0 +1,60 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- OBJECT IDENTIFIER and RELATIVE-OID.  A number form given by a value reference is in
+-- oid-defined-arc.asn, and OID-IRI and RELATIVE-OID-IRI are in oid-iri.asn.
+-- Tests X.680 clauses 32 and 33; X.690 8.19 and 8.20; X.691 clauses 24 and 25; X.696 clauses 21 and 22;
+-- X.697 clauses 32 and 33.  The arcs are under joint-iso-itu-t example(999) (X.660), which is kept
+-- for examples.
+
+FruitObjectIdentifier { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) object-identifier(32) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+-- OBJECT IDENTIFIER (32.1).
+Variety-Id ::= OBJECT IDENTIFIER
+
+-- Values in the number form, the name and number form, and the name form of the top arcs (32.3, 32.7).
+orchard-root Variety-Id ::= { 2 999 1 }
+orchard-named Variety-Id ::= { joint-iso-itu-t example(999) asn1-test-suite(1) orchard(5) }
+orchard-mixed Variety-Id ::= { joint-iso-itu-t 999 1 5 }
+
+-- A value that starts with another value (32.3, 32.13).
+apples Variety-Id ::= { orchard-named apples(1) }
+apples-red Variety-Id ::= { apples red(1) }
+
+-- The letters below itu-t recommendation (X.660): x is 24.
+itu-letter-x Variety-Id ::= { itu-t recommendation x 680 }
+
+-- Values whose first two arcs share one encoded subidentifier (X.690 8.19.4).
+under-iso Variety-Id ::= { iso 3 4 }
+under-itu Variety-Id ::= { 0 39 1 }
+second-arc-large Variety-Id ::= { 2 999 }
+second-arc-larger Variety-Id ::= { 2 16383 7 }
+
+-- Arcs that need more than 64 bits.
+long-arc Variety-Id ::= { 2 999 1 18446744073709551616 }
+very-long-arc Variety-Id ::= { 2 999 1 340282366920938463463374607431768211455 }
+
+-- A component that is a RELATIVE-OID value (32.6).
+cultivar-path RELATIVE-OID ::= { 4 7 }
+cultivar Variety-Id ::= { apples cultivar-path }
+
+-- RELATIVE-OID (33.1, 33.3).
+Branch ::= RELATIVE-OID
+branch-short Branch ::= { 1 }
+branch-long Branch ::= { 12 1000 99999 }
+branch-named Branch ::= { tree(3) limb(14) }
+branch-large-arc Branch ::= { 0 18446744073709551616 }
+
+-- Constraints by single value (X.680 51.2).
+Apple-Variety ::= Variety-Id ({ 2 999 1 5 1 } | { 2 999 1 5 1 1 })
+Small-Branch ::= Branch ({ 1 } | { 2 })
+
+-- Components, with DEFAULTs of each type.
+Variety-Record ::= SEQUENCE {
+   id Variety-Id DEFAULT { 2 999 1 5 },
+   branch Branch DEFAULT { 1 2 },
+   kinds SEQUENCE OF Variety-Id
+}
+
+END

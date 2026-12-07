@@ -1,0 +1,15 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A module with no IMPORTS that refers to a type of another module by its module name.
+-- Tests X.680 clauses 13.17, 14.6 and 14.7.
+
+FruitImportsOutside { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) imports(13) outside(8) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+Pear-Order ::= SEQUENCE {
+   kind FruitImportsBase.Pear-Cultivar,
+   count INTEGER (1..9)
+}
+
+END

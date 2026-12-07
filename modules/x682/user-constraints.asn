@@ -1,0 +1,25 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- User-defined constraints, with and without a parameter, alone and after a constraint that the
+-- encodings see.  No encoding sees a user-defined constraint.
+-- Tests X.682 clauses 7.1, 9; X.691 10.3.3, 10.3.20; X.696 8.2.2.
+
+FruitUserConstraints { joint-iso-itu-t example(999) asn1-test-suite(1) x682(682) user-constraints(9) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+Apple-Count ::= INTEGER (0..63)
+
+-- INTEGER (0..255) on the wire
+Even-Count ::= INTEGER (0..255) (CONSTRAINED BY { -- an even number -- })
+
+-- A user-defined constraint with a parameter (9.3)
+Sealed-Count ::= OCTET STRING (CONSTRAINED BY { Apple-Count -- the encoding of a count -- })
+
+-- count is an unconstrained INTEGER on the wire, label a VisibleString (SIZE (1..8)).
+Basket ::= SEQUENCE {
+   count INTEGER (CONSTRAINED BY {}),
+   label VisibleString (SIZE (1..8)) (CONSTRAINED BY { -- a grower's name -- })
+}
+
+END

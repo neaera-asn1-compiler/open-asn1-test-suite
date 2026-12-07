@@ -1,0 +1,49 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- Contents constraints: strings that hold the encoding of a value, by the rules that encode the
+-- string or by the rules an object identifier names.
+-- Tests X.682 clause 11; X.691 11.1; X.696 8.5; X.693 9.3, 9.4; X.697 7.2.1, 24.4, 25.4.
+
+FruitContents { joint-iso-itu-t example(999) asn1-test-suite(1) x682(682) contents(11) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+Pallet-Count ::= INTEGER (0..7)
+
+-- A type with one value, whose PER encoding is empty (X.691 11.1.3.1, 11.1.3.2, 11.1.4)
+Full-Pallet ::= INTEGER (6..6)
+
+Pallet-Tag ::= SEQUENCE {
+   fruit VisibleString (SIZE (1..8)),
+   count Pallet-Count
+}
+
+-- The octets are a complete encoding of a Pallet-Count by the rules that encode the string (11.4;
+-- X.691 11.1.1 a; X.696 8.5.1 a).
+Packed-Count ::= OCTET STRING (CONTAINING Pallet-Count)
+
+-- In the UNALIGNED variant of PER a bit string holds the bits with no padding (X.691 11.1.3.2).
+Packed-Count-Bits ::= BIT STRING (CONTAINING Pallet-Count)
+
+Packed-Full ::= OCTET STRING (CONTAINING Full-Pallet)
+Packed-Full-Bits ::= BIT STRING (CONTAINING Full-Pallet)
+Packed-Tag ::= OCTET STRING (CONTAINING Pallet-Tag)
+
+-- The object identifiers of the basic and distinguished encoding rules (X.690 12.2, 12.4)
+basic-rules OBJECT IDENTIFIER ::= { joint-iso-itu-t asn1(1) basic-encoding(1) }
+distinguished-rules OBJECT IDENTIFIER ::= { joint-iso-itu-t asn1(1) ber-derived(2) distinguished-encoding(1) }
+
+-- The DER of a Pallet-Tag, whatever rules encode the string (11.6).  ENCODED BY makes the
+-- constraint invisible to JER (X.697 7.2.1 e), so the value is hex.
+Sealed-Tag ::= OCTET STRING (CONTAINING Pallet-Tag ENCODED BY distinguished-rules)
+
+-- Octets that BER gives, with no type (11.5)
+Sealed-Octets ::= OCTET STRING (ENCODED BY basic-rules)
+
+-- A contained encoding inside a sequence is still complete, so it is padded (X.691 11.1.1 a).
+Shipment ::= SEQUENCE {
+   count Packed-Count,
+   tag Packed-Tag OPTIONAL
+}
+
+END

@@ -1,0 +1,27 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- OID-IRI and RELATIVE-OID-IRI.
+-- Tests X.680 clauses 34 and 35; X.690 8.21 and 8.22; X.691 clauses 26 and 27; X.696 clauses 23 and 24;
+-- X.697 clauses 34 and 35.
+
+FruitOidIri { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) oid-iri(34) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+-- OID-IRI (34.1, 34.3), with integer labels and a non-integer label.
+Variety-Iri ::= OID-IRI
+iri-numbers Variety-Iri ::= "/2/999/1/5"
+iri-labels Variety-Iri ::= "/Joint-ISO-ITU-T/999/1/5"
+
+-- RELATIVE-OID-IRI (35.1, 35.3).
+Branch-Iri ::= RELATIVE-OID-IRI
+branch-iri-short Branch-Iri ::= "1"
+branch-iri-long Branch-Iri ::= "12/1000/99999"
+
+-- Components, with a DEFAULT of each type.
+Iri-Record ::= SEQUENCE {
+   iri Variety-Iri DEFAULT "/2/999/1/5",
+   relative-iri Branch-Iri DEFAULT "3/4"
+}
+
+END

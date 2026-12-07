@@ -1,0 +1,3 @@
+module	type	label	jer
+FruitParameterizedValues	Pallet	usual	{"label":"Hill"}
+FruitParameterizedValues	Pallet	two-open	{"first":{"count":2,"sealed":false},"label":"Fig"}

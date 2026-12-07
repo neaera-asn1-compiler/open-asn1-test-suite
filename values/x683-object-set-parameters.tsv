@@ -1,0 +1,7 @@
+module	type	label	jer
+FruitObjectSetParameters	Orchard-Crate	apples	{"code":1,"contents":42}
+FruitObjectSetParameters	Orchard-Crate	pears	{"code":2,"contents":200}
+FruitObjectSetParameters	Mixed-Crate	note	{"code":3,"contents":"Hill"}
+FruitObjectSetParameters	Mixed-Crate	no-apples	{"code":1,"contents":0}
+FruitObjectSetParameters	Note-Crate	fig	{"code":3,"contents":"Fig"}
+FruitObjectSetParameters	Delivery	pears-and-note	{"produce":{"code":2,"contents":200},"paperwork":{"code":3,"contents":"Hill"}}

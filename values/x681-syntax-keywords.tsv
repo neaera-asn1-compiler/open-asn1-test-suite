@@ -1,0 +1,9 @@
+module	type	label	jer
+FruitSyntaxKeywords	Label	variety	{"id":1,"text":"Gala"}
+FruitSyntaxKeywords	Label	grower	{"id":2,"text":"Bosc & Co"}
+FruitSyntaxKeywords	Label	packed	{"id":3,"text":"20261201083000Z"}
+FruitSyntaxKeywords	Label	lot	{"id":4,"text":"0042"}
+FruitSyntaxKeywords	Label	grade	{"id":5,"text":"Extra"}
+FruitSyntaxKeywords	Label	count	{"id":6,"text":42}
+FruitSyntaxKeywords	Label	picked	{"id":7,"text":"261201083000Z"}
+FruitSyntaxKeywords	Label	registry	{"id":8,"text":"2.999.1"}

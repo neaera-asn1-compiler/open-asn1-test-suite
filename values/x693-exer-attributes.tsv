@@ -1,0 +1,4 @@
+module	type	label	jer
+FruitExerAttributes	Crate-Tag	full	{"lot":12,"grower":"Ann Lee","weights":[40,52],"sealed":true,"bins":[3,7],"label":"Bosc pears","photo":"BEEF"}
+FruitExerAttributes	Crate-Tag	minimal	{"lot":0,"grower":"Jo","weights":[],"sealed":false,"bins":[1],"label":"Figs"}
+FruitExerAttributes	Shipment	renamed-inside	{"tag":{"lot":12,"grower":"Ann Lee","weights":[40,52],"sealed":true,"bins":[3,7],"label":"Bosc pears"},"grade":"extra-fancy"}

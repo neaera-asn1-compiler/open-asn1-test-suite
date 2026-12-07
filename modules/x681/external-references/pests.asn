@@ -1,0 +1,19 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A class, an object and an object set that FruitPestSightings names by this module's name.
+-- Tests X.681 clauses 9, 11, 12.
+
+FruitPestBase { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) external-references(83) base(1) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+PEST ::= CLASS {
+   &code INTEGER (0..15) UNIQUE,
+   &Report
+} WITH SYNTAX { CODE &code REPORT &Report }
+
+aphid PEST ::= { CODE 1 REPORT BOOLEAN }
+
+Pests PEST ::= { aphid | { CODE 2 REPORT IA5String (SIZE (1..8)) } }
+
+END

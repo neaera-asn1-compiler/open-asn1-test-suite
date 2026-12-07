@@ -1,0 +1,74 @@
+module	type	label	encoding	octets	jer	clause
+FruitUnnamed1988	Weigh-In	loose	uper	2180	{"ripeness":"ripe","ounces":12,"choice":{"loose":null}}	X.208 12.5, 12.6, 20; X.691 19, 14, 13.2.5, 11.5.7.2, 23; X.696 16, 11, 10.2, 20; X.690 8.9, 8.4, 8.3, 8.8, 8.14
+FruitUnnamed1988	Weigh-In	loose	aper	200C00	{"ripeness":"ripe","ounces":12,"choice":{"loose":null}}	X.208 12.5, 12.6, 20; X.691 19, 14, 13.2.5, 11.5.7.2, 23; X.696 16, 11, 10.2, 20; X.690 8.9, 8.4, 8.3, 8.8, 8.14
+FruitUnnamed1988	Weigh-In	loose	oer	00010C80	{"ripeness":"ripe","ounces":12,"choice":{"loose":null}}	X.208 12.5, 12.6, 20; X.691 19, 14, 13.2.5, 11.5.7.2, 23; X.696 16, 11, 10.2, 20; X.690 8.9, 8.4, 8.3, 8.8, 8.14
+FruitUnnamed1988	Weigh-In	loose	der	30080A010102010C8000	{"ripeness":"ripe","ounces":12,"choice":{"loose":null}}	X.208 12.5, 12.6, 20; X.691 19, 14, 13.2.5, 11.5.7.2, 23; X.696 16, 11, 10.2, 20; X.690 8.9, 8.4, 8.3, 8.8, 8.14
+FruitUnnamed1988	Weigh-In	bagged	uper	DFF030	{"ripeness":"overripe","ounces":255,"choice":{"bagged":null},"ounces2":3}	X.208 12.5, 12.6, 20; X.691 19, 14, 13.2.5, 11.5.7.2, 23; X.696 16, 11, 10.2, 20; X.690 8.9, 8.4, 8.3, 8.8, 8.14
+FruitUnnamed1988	Weigh-In	bagged	aper	C0FF8003	{"ripeness":"overripe","ounces":255,"choice":{"bagged":null},"ounces2":3}	X.208 12.5, 12.6, 20; X.691 19, 14, 13.2.5, 11.5.7.2, 23; X.696 16, 11, 10.2, 20; X.690 8.9, 8.4, 8.3, 8.8, 8.14
+FruitUnnamed1988	Weigh-In	bagged	oer	8002FF8103	{"ripeness":"overripe","ounces":255,"choice":{"bagged":null},"ounces2":3}	X.208 12.5, 12.6, 20; X.691 19, 14, 13.2.5, 11.5.7.2, 23; X.696 16, 11, 10.2, 20; X.690 8.9, 8.4, 8.3, 8.8, 8.14
+FruitUnnamed1988	Weigh-In	bagged	der	300C0A0102020200FF8100820103	{"ripeness":"overripe","ounces":255,"choice":{"bagged":null},"ounces2":3}	X.208 12.5, 12.6, 20; X.691 19, 14, 13.2.5, 11.5.7.2, 23; X.696 16, 11, 10.2, 20; X.690 8.9, 8.4, 8.3, 8.8, 8.14
+FruitUnnamed1988	Stall-Pick	ounces	uper	4A00	{"ounces":40}	X.208 12.5, 24; X.691 23, 14, 11.5.7.2, 13.2.6; X.696 20, 8.7, 11, 10.2, 10.4; X.690 8.4, 8.3, 8.14
+FruitUnnamed1988	Stall-Pick	ounces	aper	4028	{"ounces":40}	X.208 12.5, 24; X.691 23, 14, 11.5.7.2, 13.2.6; X.696 20, 8.7, 11, 10.2, 10.4; X.690 8.4, 8.3, 8.14
+FruitUnnamed1988	Stall-Pick	ounces	oer	8028	{"ounces":40}	X.208 12.5, 24; X.691 23, 14, 11.5.7.2, 13.2.6; X.696 20, 8.7, 11, 10.2, 10.4; X.690 8.4, 8.3, 8.14
+FruitUnnamed1988	Stall-Pick	ounces	der	800128	{"ounces":40}	X.208 12.5, 24; X.691 23, 14, 11.5.7.2, 13.2.6; X.696 20, 8.7, 11, 10.2, 10.4; X.690 8.4, 8.3, 8.14
+FruitUnnamed1988	Stall-Pick	ripeness	uper	00	{"ripeness":"green"}	X.208 12.5, 24; X.691 23, 14, 11.5.7.2, 13.2.6; X.696 20, 8.7, 11, 10.2, 10.4; X.690 8.4, 8.3, 8.14
+FruitUnnamed1988	Stall-Pick	ripeness	aper	00	{"ripeness":"green"}	X.208 12.5, 24; X.691 23, 14, 11.5.7.2, 13.2.6; X.696 20, 8.7, 11, 10.2, 10.4; X.690 8.4, 8.3, 8.14
+FruitUnnamed1988	Stall-Pick	ripeness	oer	0A00	{"ripeness":"green"}	X.208 12.5, 24; X.691 23, 14, 11.5.7.2, 13.2.6; X.696 20, 8.7, 11, 10.2, 10.4; X.690 8.4, 8.3, 8.14
+FruitUnnamed1988	Stall-Pick	ripeness	der	0A0100	{"ripeness":"green"}	X.208 12.5, 24; X.691 23, 14, 11.5.7.2, 13.2.6; X.696 20, 8.7, 11, 10.2, 10.4; X.690 8.4, 8.3, 8.14
+FruitUnnamed1988	Stall-Pick	count	uper	807FC0	{"count":-1}	X.208 12.5, 24; X.691 23, 14, 11.5.7.2, 13.2.6; X.696 20, 8.7, 11, 10.2, 10.4; X.690 8.4, 8.3, 8.14
+FruitUnnamed1988	Stall-Pick	count	aper	8001FF	{"count":-1}	X.208 12.5, 24; X.691 23, 14, 11.5.7.2, 13.2.6; X.696 20, 8.7, 11, 10.2, 10.4; X.690 8.4, 8.3, 8.14
+FruitUnnamed1988	Stall-Pick	count	oer	8101FF	{"count":-1}	X.208 12.5, 24; X.691 23, 14, 11.5.7.2, 13.2.6; X.696 20, 8.7, 11, 10.2, 10.4; X.690 8.4, 8.3, 8.14
+FruitUnnamed1988	Stall-Pick	count	der	8101FF	{"count":-1}	X.208 12.5, 24; X.691 23, 14, 11.5.7.2, 13.2.6; X.696 20, 8.7, 11, 10.2, 10.4; X.690 8.4, 8.3, 8.14
+FruitUnnamed1988	Shelf-Check	ripe	uper	A0	{"ripeness":"ripe","boolean":true}	X.208 12.5, 22; X.691 21, 12, 14; X.696 18, 9, 11; X.690 8.11, 10.3, 8.2, 11.1, 8.4
+FruitUnnamed1988	Shelf-Check	ripe	aper	A0	{"ripeness":"ripe","boolean":true}	X.208 12.5, 22; X.691 21, 12, 14; X.696 18, 9, 11; X.690 8.11, 10.3, 8.2, 11.1, 8.4
+FruitUnnamed1988	Shelf-Check	ripe	oer	FF01	{"ripeness":"ripe","boolean":true}	X.208 12.5, 22; X.691 21, 12, 14; X.696 18, 9, 11; X.690 8.11, 10.3, 8.2, 11.1, 8.4
+FruitUnnamed1988	Shelf-Check	ripe	der	31060101FF0A0101	{"ripeness":"ripe","boolean":true}	X.208 12.5, 22; X.691 21, 12, 14; X.696 18, 9, 11; X.690 8.11, 10.3, 8.2, 11.1, 8.4
+FruitUnnamed1988	Ripeness	sample-minimal	uper	00	"green"	confirmed by independent implementations
+FruitUnnamed1988	Ripeness	sample-minimal	aper	00	"green"	confirmed by independent implementations
+FruitUnnamed1988	Ripeness	sample-minimal	oer	00	"green"	confirmed by independent implementations
+FruitUnnamed1988	Ripeness	sample-minimal	der	0A0100	"green"	confirmed by independent implementations
+FruitUnnamed1988	Ripeness	sample-full	uper	80	"overripe"	confirmed by independent implementations
+FruitUnnamed1988	Ripeness	sample-full	aper	80	"overripe"	confirmed by independent implementations
+FruitUnnamed1988	Ripeness	sample-full	oer	02	"overripe"	confirmed by independent implementations
+FruitUnnamed1988	Ripeness	sample-full	der	0A0102	"overripe"	confirmed by independent implementations
+FruitUnnamed1988	Ripeness	sample-random-2	uper	40	"ripe"	confirmed by independent implementations
+FruitUnnamed1988	Ripeness	sample-random-2	aper	40	"ripe"	confirmed by independent implementations
+FruitUnnamed1988	Ripeness	sample-random-2	oer	01	"ripe"	confirmed by independent implementations
+FruitUnnamed1988	Ripeness	sample-random-2	der	0A0101	"ripe"	confirmed by independent implementations
+FruitUnnamed1988	Ounces	sample-minimal	uper	00	0	confirmed by independent implementations
+FruitUnnamed1988	Ounces	sample-minimal	aper	00	0	confirmed by independent implementations
+FruitUnnamed1988	Ounces	sample-minimal	oer	00	0	confirmed by independent implementations
+FruitUnnamed1988	Ounces	sample-minimal	der	020100	0	confirmed by independent implementations
+FruitUnnamed1988	Ounces	sample-full	uper	FF	255	confirmed by independent implementations
+FruitUnnamed1988	Ounces	sample-full	aper	FF	255	confirmed by independent implementations
+FruitUnnamed1988	Ounces	sample-full	oer	FF	255	confirmed by independent implementations
+FruitUnnamed1988	Ounces	sample-full	der	020200FF	255	confirmed by independent implementations
+FruitUnnamed1988	Ounces	sample-random-0	uper	8C	140	confirmed by independent implementations
+FruitUnnamed1988	Ounces	sample-random-0	aper	8C	140	confirmed by independent implementations
+FruitUnnamed1988	Ounces	sample-random-0	oer	8C	140	confirmed by independent implementations
+FruitUnnamed1988	Ounces	sample-random-0	der	0202008C	140	confirmed by independent implementations
+FruitUnnamed1988	Ounces	sample-random-1	uper	23	35	confirmed by independent implementations
+FruitUnnamed1988	Ounces	sample-random-1	aper	23	35	confirmed by independent implementations
+FruitUnnamed1988	Ounces	sample-random-1	oer	23	35	confirmed by independent implementations
+FruitUnnamed1988	Ounces	sample-random-1	der	020123	35	confirmed by independent implementations
+FruitUnnamed1988	Ounces	sample-random-2	uper	D8	216	confirmed by independent implementations
+FruitUnnamed1988	Ounces	sample-random-2	aper	D8	216	confirmed by independent implementations
+FruitUnnamed1988	Ounces	sample-random-2	oer	D8	216	confirmed by independent implementations
+FruitUnnamed1988	Ounces	sample-random-2	der	020200D8	216	confirmed by independent implementations
+FruitUnnamed1988	Ounces	sample-random-3	uper	81	129	confirmed by independent implementations
+FruitUnnamed1988	Ounces	sample-random-3	aper	81	129	confirmed by independent implementations
+FruitUnnamed1988	Ounces	sample-random-3	oer	81	129	confirmed by independent implementations
+FruitUnnamed1988	Ounces	sample-random-3	der	02020081	129	confirmed by independent implementations
+FruitUnnamed1988	Ounces	sample-random-4	uper	08	8	confirmed by independent implementations
+FruitUnnamed1988	Ounces	sample-random-4	aper	08	8	confirmed by independent implementations
+FruitUnnamed1988	Ounces	sample-random-4	oer	08	8	confirmed by independent implementations
+FruitUnnamed1988	Ounces	sample-random-4	der	020108	8	confirmed by independent implementations
+FruitUnnamed1988	Shelf-Check	*	cxer	-		X.693 names the element of a component by its identifier, and these have none
+FruitUnnamed1988	Shelf-Check	ripe	cxer	-	{"ripeness":"ripe","boolean":true}	X.208 12.5, 22; X.691 21, 12, 14; X.696 18, 9, 11; X.690 8.11, 10.3, 8.2, 11.1, 8.4
+FruitUnnamed1988	Stall-Pick	*	cxer	-		X.693 names the element of a component by its identifier, and these have none
+FruitUnnamed1988	Stall-Pick	count	cxer	-	{"count":-1}	X.208 12.5, 24; X.691 23, 14, 11.5.7.2, 13.2.6; X.696 20, 8.7, 11, 10.2, 10.4; X.690 8.4, 8.3, 8.14
+FruitUnnamed1988	Stall-Pick	ounces	cxer	-	{"ounces":40}	X.208 12.5, 24; X.691 23, 14, 11.5.7.2, 13.2.6; X.696 20, 8.7, 11, 10.2, 10.4; X.690 8.4, 8.3, 8.14
+FruitUnnamed1988	Stall-Pick	ripeness	cxer	-	{"ripeness":"green"}	X.208 12.5, 24; X.691 23, 14, 11.5.7.2, 13.2.6; X.696 20, 8.7, 11, 10.2, 10.4; X.690 8.4, 8.3, 8.14
+FruitUnnamed1988	Weigh-In	*	cxer	-		X.693 names the element of a component by its identifier, and these have none
+FruitUnnamed1988	Weigh-In	bagged	cxer	-	{"ripeness":"overripe","ounces":255,"choice":{"bagged":null},"ounces2":3}	X.208 12.5, 12.6, 20; X.691 19, 14, 13.2.5, 11.5.7.2, 23; X.696 16, 11, 10.2, 20; X.690 8.9, 8.4, 8.3, 8.8, 8.14
+FruitUnnamed1988	Weigh-In	loose	cxer	-	{"ripeness":"ripe","ounces":12,"choice":{"loose":null}}	X.208 12.5, 12.6, 20; X.691 19, 14, 13.2.5, 11.5.7.2, 23; X.696 16, 11, 10.2, 20; X.690 8.9, 8.4, 8.3, 8.8, 8.14

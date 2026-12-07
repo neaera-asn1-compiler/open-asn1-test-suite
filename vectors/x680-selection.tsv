@@ -1,0 +1,125 @@
+module	type	label	encoding	octets	jer	clause
+FruitSelection	Count-Only	upper-bound	uper	FA00	500	X.680 30.4; X.691 10.6.2, 13.2.2, 11.5.7.3; X.696 8.4.1, 10.3 b; X.697 7.4.2
+FruitSelection	Count-Only	upper-bound	aper	01F4	500	X.680 30.4; X.691 10.6.2, 13.2.2, 11.5.7.3; X.696 8.4.1, 10.3 b; X.697 7.4.2
+FruitSelection	Count-Only	upper-bound	oer	01F4	500	X.680 30.4; X.691 10.6.2, 13.2.2, 11.5.7.3; X.696 8.4.1, 10.3 b; X.697 7.4.2
+FruitSelection	Count-Only	upper-bound	cxer	<Count-Only>500</Count-Only>	500	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSelection	Count-Only	lower-bound	uper	0000	0	X.680 30.4; X.691 10.6.2, 13.2.2, 11.5.7.3; X.696 8.4.1, 10.3 b; X.697 7.4.2
+FruitSelection	Count-Only	lower-bound	aper	0000	0	X.680 30.4; X.691 10.6.2, 13.2.2, 11.5.7.3; X.696 8.4.1, 10.3 b; X.697 7.4.2
+FruitSelection	Count-Only	lower-bound	oer	0000	0	X.680 30.4; X.691 10.6.2, 13.2.2, 11.5.7.3; X.696 8.4.1, 10.3 b; X.697 7.4.2
+FruitSelection	Count-Only	lower-bound	cxer	<Count-Only>0</Count-Only>	0	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSelection	Kind-Only	berry	uper	80	{"berry":null}	X.680 30.4, 29.5; X.691 23.6, 23.7; X.696 20.1
+FruitSelection	Kind-Only	berry	aper	80	{"berry":null}	X.680 30.4, 29.5; X.691 23.6, 23.7; X.696 20.1
+FruitSelection	Kind-Only	berry	oer	81	{"berry":null}	X.680 30.4, 29.5; X.691 23.6, 23.7; X.696 20.1
+FruitSelection	Kind-Only	berry	cxer	<Kind-Only><berry/></Kind-Only>	{"berry":null}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSelection	Name-Of-Fruit-Only	kiwi	uper	044B697769	"Kiwi"	X.680 30.2, 30.4; X.691 30.6, 11.9; X.696 27
+FruitSelection	Name-Of-Fruit-Only	kiwi	aper	044B697769	"Kiwi"	X.680 30.2, 30.4; X.691 30.6, 11.9; X.696 27
+FruitSelection	Name-Of-Fruit-Only	kiwi	oer	044B697769	"Kiwi"	X.680 30.2, 30.4; X.691 30.6, 11.9; X.696 27
+FruitSelection	Name-Of-Fruit-Only	kiwi	cxer	<Name-Of-Fruit-Only>Kiwi</Name-Of-Fruit-Only>	"Kiwi"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSelection	Pit-Only	seven	uper	0107	7	X.680 30.4; X.691 13.2.4; X.696 10.4 e
+FruitSelection	Pit-Only	seven	aper	0107	7	X.680 30.4; X.691 13.2.4; X.696 10.4 e
+FruitSelection	Pit-Only	seven	oer	0107	7	X.680 30.4; X.691 13.2.4; X.696 10.4 e
+FruitSelection	Pit-Only	seven	cxer	<Pit-Only>7</Pit-Only>	7	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSelection	Market-Entry	no-contents	uper	0328BAB4B731B28300	{"label":"Quince","amount":12}	X.680 30.3; X.691 19, 13, 30; X.696 16, 10, 27; X.690 8.9, 8.14
+FruitSelection	Market-Entry	no-contents	aper	00065175696E6365000C	{"label":"Quince","amount":12}	X.680 30.3; X.691 19, 13, 30; X.696 16, 10, 27; X.690 8.9, 8.14
+FruitSelection	Market-Entry	no-contents	oer	00065175696E6365000C	{"label":"Quince","amount":12}	X.680 30.3; X.691 19, 13, 30; X.696 16, 10, 27; X.690 8.9, 8.14
+FruitSelection	Market-Entry	no-contents	der	300B80065175696E636581010C	{"label":"Quince","amount":12}	X.680 30.3; X.691 19, 13, 30; X.696 16, 10, 27; X.690 8.9, 8.14
+FruitSelection	Market-Entry	no-contents	cxer	<Market-Entry><label>Quince</label><amount>12</amount></Market-Entry>	{"label":"Quince","amount":12}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSelection	Counts	two	uper	0201FD00	[3,500]	X.680 30.4; X.691 20.6, 13.2.2; X.696 17, 10.3 b
+FruitSelection	Counts	two	aper	02000301F4	[3,500]	X.680 30.4; X.691 20.6, 13.2.2; X.696 17, 10.3 b
+FruitSelection	Counts	two	oer	0102000301F4	[3,500]	X.680 30.4; X.691 20.6, 13.2.2; X.696 17, 10.3 b
+FruitSelection	Counts	two	cxer	<Counts><INTEGER>3</INTEGER><INTEGER>500</INTEGER></Counts>	[3,500]	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSelection	Produce	sample-minimal	uper	0000	{"fruit":""}	confirmed by independent implementations
+FruitSelection	Produce	sample-minimal	aper	0000	{"fruit":""}	confirmed by independent implementations
+FruitSelection	Produce	sample-minimal	oer	8000	{"fruit":""}	confirmed by independent implementations
+FruitSelection	Produce	sample-minimal	der	8000	{"fruit":""}	confirmed by independent implementations
+FruitSelection	Produce	sample-minimal	cxer	<Produce><fruit/></Produce>	{"fruit":""}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSelection	Produce	sample-full	uper	02185898D9195999DA00	{"fruit":"abcdefgh"}	confirmed by independent implementations
+FruitSelection	Produce	sample-full	aper	00086162636465666768	{"fruit":"abcdefgh"}	confirmed by independent implementations
+FruitSelection	Produce	sample-full	oer	80086162636465666768	{"fruit":"abcdefgh"}	confirmed by independent implementations
+FruitSelection	Produce	sample-full	der	80086162636465666768	{"fruit":"abcdefgh"}	confirmed by independent implementations
+FruitSelection	Produce	sample-full	cxer	<Produce><fruit>abcdefgh</fruit></Produce>	{"fruit":"abcdefgh"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSelection	Produce	sample-random-0	uper	C0	{"kind":{"citrus":null}}	confirmed by independent implementations
+FruitSelection	Produce	sample-random-0	aper	C0	{"kind":{"citrus":null}}	confirmed by independent implementations
+FruitSelection	Produce	sample-random-0	oer	8380	{"kind":{"citrus":null}}	confirmed by independent implementations
+FruitSelection	Produce	sample-random-0	der	A3028000	{"kind":{"citrus":null}}	confirmed by independent implementations
+FruitSelection	Produce	sample-random-0	cxer	<Produce><kind><citrus/></kind></Produce>	{"kind":{"citrus":null}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSelection	Produce	sample-random-1	uper	80BF6180BFAEC0	{"basket":{"apples":-634,"pears":-325}}	confirmed by independent implementations
+FruitSelection	Produce	sample-random-1	aper	8002FD8602FEBB	{"basket":{"apples":-634,"pears":-325}}	confirmed by independent implementations
+FruitSelection	Produce	sample-random-1	oer	8202FD8602FEBB	{"basket":{"apples":-634,"pears":-325}}	confirmed by independent implementations
+FruitSelection	Produce	sample-random-1	der	A2088002FD868102FEBB	{"basket":{"apples":-634,"pears":-325}}	confirmed by independent implementations
+FruitSelection	Produce	sample-random-1	cxer	<Produce><basket><apples>-634</apples><pears>-325</pears></basket></Produce>	{"basket":{"apples":-634,"pears":-325}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSelection	Produce	sample-random-2	uper	80BF3240BFCC40	{"basket":{"apples":-823,"pears":-207}}	confirmed by independent implementations
+FruitSelection	Produce	sample-random-2	aper	8002FCC902FF31	{"basket":{"apples":-823,"pears":-207}}	confirmed by independent implementations
+FruitSelection	Produce	sample-random-2	oer	8202FCC902FF31	{"basket":{"apples":-823,"pears":-207}}	confirmed by independent implementations
+FruitSelection	Produce	sample-random-2	der	A2088002FCC98102FF31	{"basket":{"apples":-823,"pears":-207}}	confirmed by independent implementations
+FruitSelection	Produce	sample-random-2	cxer	<Produce><basket><apples>-823</apples><pears>-207</pears></basket></Produce>	{"basket":{"apples":-823,"pears":-207}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSelection	Produce	sample-random-4	uper	80803440803C40	{"basket":{"apples":209,"pears":241}}	confirmed by independent implementations
+FruitSelection	Produce	sample-random-4	aper	800200D10200F1	{"basket":{"apples":209,"pears":241}}	confirmed by independent implementations
+FruitSelection	Produce	sample-random-4	oer	820200D10200F1	{"basket":{"apples":209,"pears":241}}	confirmed by independent implementations
+FruitSelection	Produce	sample-random-4	der	A208800200D1810200F1	{"basket":{"apples":209,"pears":241}}	confirmed by independent implementations
+FruitSelection	Produce	sample-random-4	cxer	<Produce><basket><apples>209</apples><pears>241</pears></basket></Produce>	{"basket":{"apples":209,"pears":241}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSelection	Market-Entry	sample-minimal	der	30058000810100	{"label":"","amount":0}	confirmed by independent implementations
+FruitSelection	Market-Entry	sample-minimal	cxer	<Market-Entry><label/><amount>0</amount></Market-Entry>	{"label":"","amount":0}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSelection	Market-Entry	sample-full	der	301680086162636465666768810201F4A20680012A81012A	{"label":"abcdefgh","amount":500,"contents":{"apples":42,"pears":42}}	confirmed by independent implementations
+FruitSelection	Market-Entry	sample-full	cxer	<Market-Entry><label>abcdefgh</label><amount>500</amount><contents><apples>42</apples><pears>42</pears></contents></Market-Entry>	{"label":"abcdefgh","amount":500,"contents":{"apples":42,"pears":42}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSelection	Market-Entry	sample-random-0	der	30098003746A61810201A2	{"label":"tja","amount":418}	confirmed by independent implementations
+FruitSelection	Market-Entry	sample-random-0	cxer	<Market-Entry><label>tja</label><amount>418</amount></Market-Entry>	{"label":"tja","amount":418}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSelection	Market-Entry	sample-random-1	der	300A80047767766E810200EE	{"label":"wgvn","amount":238}	confirmed by independent implementations
+FruitSelection	Market-Entry	sample-random-1	cxer	<Market-Entry><label>wgvn</label><amount>238</amount></Market-Entry>	{"label":"wgvn","amount":238}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSelection	Market-Entry	sample-random-2	der	300680008102009C	{"label":"","amount":156}	confirmed by independent implementations
+FruitSelection	Market-Entry	sample-random-2	cxer	<Market-Entry><label/><amount>156</amount></Market-Entry>	{"label":"","amount":156}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSelection	Market-Entry	sample-random-3	der	301580066A677362646C810201EBA207800202CA8101BF	{"label":"jgsbdl","amount":491,"contents":{"apples":714,"pears":-65}}	confirmed by independent implementations
+FruitSelection	Market-Entry	sample-random-3	cxer	<Market-Entry><label>jgsbdl</label><amount>491</amount><contents><apples>714</apples><pears>-65</pears></contents></Market-Entry>	{"label":"jgsbdl","amount":491,"contents":{"apples":714,"pears":-65}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSelection	Market-Entry	sample-random-4	der	300880027670810201B0	{"label":"vp","amount":432}	confirmed by independent implementations
+FruitSelection	Market-Entry	sample-random-4	cxer	<Market-Entry><label>vp</label><amount>432</amount></Market-Entry>	{"label":"vp","amount":432}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSelection	Fruit-Only	sample-minimal	uper	0000	{"fruit":""}	confirmed by independent implementations
+FruitSelection	Fruit-Only	sample-minimal	aper	0000	{"fruit":""}	confirmed by independent implementations
+FruitSelection	Fruit-Only	sample-minimal	oer	8000	{"fruit":""}	confirmed by independent implementations
+FruitSelection	Fruit-Only	sample-minimal	der	8000	{"fruit":""}	confirmed by independent implementations
+FruitSelection	Fruit-Only	sample-minimal	cxer	<Fruit-Only><fruit/></Fruit-Only>	{"fruit":""}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSelection	Fruit-Only	sample-full	uper	02185898D9195999DA00	{"fruit":"abcdefgh"}	confirmed by independent implementations
+FruitSelection	Fruit-Only	sample-full	aper	00086162636465666768	{"fruit":"abcdefgh"}	confirmed by independent implementations
+FruitSelection	Fruit-Only	sample-full	oer	80086162636465666768	{"fruit":"abcdefgh"}	confirmed by independent implementations
+FruitSelection	Fruit-Only	sample-full	der	80086162636465666768	{"fruit":"abcdefgh"}	confirmed by independent implementations
+FruitSelection	Fruit-Only	sample-full	cxer	<Fruit-Only><fruit>abcdefgh</fruit></Fruit-Only>	{"fruit":"abcdefgh"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSelection	Fruit-Only	sample-random-0	uper	00DD1A9840	{"fruit":"tja"}	confirmed by independent implementations
+FruitSelection	Fruit-Only	sample-random-0	aper	0003746A61	{"fruit":"tja"}	confirmed by independent implementations
+FruitSelection	Fruit-Only	sample-random-0	oer	8003746A61	{"fruit":"tja"}	confirmed by independent implementations
+FruitSelection	Fruit-Only	sample-random-0	der	8003746A61	{"fruit":"tja"}	confirmed by independent implementations
+FruitSelection	Fruit-Only	sample-random-0	cxer	<Fruit-Only><fruit>tja</fruit></Fruit-Only>	{"fruit":"tja"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSelection	Fruit-Only	sample-random-1	uper	011DD9DD9B80	{"fruit":"wgvn"}	confirmed by independent implementations
+FruitSelection	Fruit-Only	sample-random-1	aper	00047767766E	{"fruit":"wgvn"}	confirmed by independent implementations
+FruitSelection	Fruit-Only	sample-random-1	oer	80047767766E	{"fruit":"wgvn"}	confirmed by independent implementations
+FruitSelection	Fruit-Only	sample-random-1	der	80047767766E	{"fruit":"wgvn"}	confirmed by independent implementations
+FruitSelection	Fruit-Only	sample-random-1	cxer	<Fruit-Only><fruit>wgvn</fruit></Fruit-Only>	{"fruit":"wgvn"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSelection	Fruit-Only	sample-random-3	uper	019A99DCD8991B00	{"fruit":"jgsbdl"}	confirmed by independent implementations
+FruitSelection	Fruit-Only	sample-random-3	aper	00066A677362646C	{"fruit":"jgsbdl"}	confirmed by independent implementations
+FruitSelection	Fruit-Only	sample-random-3	oer	80066A677362646C	{"fruit":"jgsbdl"}	confirmed by independent implementations
+FruitSelection	Fruit-Only	sample-random-3	der	80066A677362646C	{"fruit":"jgsbdl"}	confirmed by independent implementations
+FruitSelection	Fruit-Only	sample-random-3	cxer	<Fruit-Only><fruit>jgsbdl</fruit></Fruit-Only>	{"fruit":"jgsbdl"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSelection	Fruit-Only	sample-random-4	uper	009D9C00	{"fruit":"vp"}	confirmed by independent implementations
+FruitSelection	Fruit-Only	sample-random-4	aper	00027670	{"fruit":"vp"}	confirmed by independent implementations
+FruitSelection	Fruit-Only	sample-random-4	oer	80027670	{"fruit":"vp"}	confirmed by independent implementations
+FruitSelection	Fruit-Only	sample-random-4	der	80027670	{"fruit":"vp"}	confirmed by independent implementations
+FruitSelection	Fruit-Only	sample-random-4	cxer	<Fruit-Only><fruit>vp</fruit></Fruit-Only>	{"fruit":"vp"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSelection	Inner-Choice	sample-minimal	uper	00	{"outer":{"citrus":null}}	confirmed by independent implementations
+FruitSelection	Inner-Choice	sample-minimal	aper	00	{"outer":{"citrus":null}}	confirmed by independent implementations
+FruitSelection	Inner-Choice	sample-minimal	oer	8080	{"outer":{"citrus":null}}	confirmed by independent implementations
+FruitSelection	Inner-Choice	sample-minimal	der	A0028000	{"outer":{"citrus":null}}	confirmed by independent implementations
+FruitSelection	Inner-Choice	sample-minimal	cxer	<Inner-Choice><outer><citrus/></outer></Inner-Choice>	{"outer":{"citrus":null}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSelection	Inner-Choice	sample-random-1	uper	817F3480	{"outer":{"pit":-407}}	confirmed by independent implementations
+FruitSelection	Inner-Choice	sample-random-1	aper	8002FE69	{"outer":{"pit":-407}}	confirmed by independent implementations
+FruitSelection	Inner-Choice	sample-random-1	oer	808102FE69	{"outer":{"pit":-407}}	confirmed by independent implementations
+FruitSelection	Inner-Choice	sample-random-1	der	A0048102FE69	{"outer":{"pit":-407}}	confirmed by independent implementations
+FruitSelection	Inner-Choice	sample-random-1	cxer	<Inner-Choice><outer><pit>-407</pit></outer></Inner-Choice>	{"outer":{"pit":-407}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSelection	Inner-Choice	sample-random-4	uper	817F6280	{"outer":{"pit":-315}}	confirmed by independent implementations
+FruitSelection	Inner-Choice	sample-random-4	aper	8002FEC5	{"outer":{"pit":-315}}	confirmed by independent implementations
+FruitSelection	Inner-Choice	sample-random-4	oer	808102FEC5	{"outer":{"pit":-315}}	confirmed by independent implementations
+FruitSelection	Inner-Choice	sample-random-4	der	A0048102FEC5	{"outer":{"pit":-315}}	confirmed by independent implementations
+FruitSelection	Inner-Choice	sample-random-4	cxer	<Inner-Choice><outer><pit>-315</pit></outer></Inner-Choice>	{"outer":{"pit":-315}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSelection	Counts	sample-minimal	cxer	<Counts/>	[]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSelection	Counts	sample-full	cxer	<Counts><INTEGER>500</INTEGER><INTEGER>500</INTEGER><INTEGER>500</INTEGER></Counts>	[500,500,500]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSelection	Counts	sample-random-0	cxer	<Counts><INTEGER>202</INTEGER><INTEGER>289</INTEGER></Counts>	[202,289]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSelection	Counts	sample-random-2	cxer	<Counts><INTEGER>429</INTEGER><INTEGER>435</INTEGER><INTEGER>220</INTEGER></Counts>	[429,435,220]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSelection	Counts	sample-random-3	cxer	<Counts><INTEGER>455</INTEGER><INTEGER>166</INTEGER></Counts>	[455,166]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSelection	Counts	*	der	-		X.680 29.5 tags the type of an alternative and 30.4 makes a selection type that of the alternative, so the tag of an item is open

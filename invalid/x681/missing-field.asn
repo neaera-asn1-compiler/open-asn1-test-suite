@@ -1,0 +1,18 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- An object of the default syntax that leaves out a field that is neither OPTIONAL nor DEFAULT.
+-- A compiler must reject it.
+-- Breaks X.681 clause 11.5.
+
+FruitInvalidMissingField { joint-iso-itu-t example(999) asn1-test-suite(1) invalid(2) x681(681) missing-field(1) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+FRUIT-KIND ::= CLASS {
+   &code INTEGER UNIQUE,
+   &Size
+}
+
+plum FRUIT-KIND ::= { &code 1 }
+
+END

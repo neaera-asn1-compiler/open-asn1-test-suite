@@ -1,0 +1,37 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- Table constraints on the columns that a link field adds to the associated table of an object set.
+-- Tests X.681 clauses 13.1 to 13.4, 14.1; X.682 10.
+
+FruitAssociatedTables { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) associated-tables(134) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+PEST ::= CLASS {
+   &code INTEGER (0..15) UNIQUE,
+   &Report
+}
+
+-- A link field: the columns of CROP are &crop, &pest, &pest.&code and &pest.&Report (13.2 b).
+CROP ::= CLASS {
+   &crop INTEGER (0..7) UNIQUE,
+   &pest PEST
+}
+
+aphid PEST ::= { &code 1, &Report BOOLEAN }
+mite PEST ::= { &code 2, &Report IA5String (SIZE (1..8)) }
+
+-- Each row takes the cells of the object in its link field (13.4 b); two rows share aphid.
+Crops CROP ::= {
+   { &crop 3, &pest aphid } |
+   { &crop 4, &pest mite } |
+   { &crop 5, &pest aphid }
+}
+
+Sighting ::= SEQUENCE {
+   crop   CROP.&crop ({Crops}),
+   code   CROP.&pest.&code ({Crops}{@crop}),
+   report CROP.&pest.&Report ({Crops}{@crop})
+}
+
+END

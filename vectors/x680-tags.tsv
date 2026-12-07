@@ -1,0 +1,718 @@
+module	type	label	encoding	octets	jer	clause
+FruitTagsExplicit	Crate-Id	explicit	uper	0107	7	X.680 31.2; X.690 8.1.2, 8.14; X.680 31.2.7 b; X.691 13.2.4; X.696 10.4 e
+FruitTagsExplicit	Crate-Id	explicit	aper	0107	7	X.680 31.2; X.690 8.1.2, 8.14; X.680 31.2.7 b; X.691 13.2.4; X.696 10.4 e
+FruitTagsExplicit	Crate-Id	explicit	oer	0107	7	X.680 31.2; X.690 8.1.2, 8.14; X.680 31.2.7 b; X.691 13.2.4; X.696 10.4 e
+FruitTagsExplicit	Crate-Id	explicit	der	6103020107	7	X.680 31.2; X.690 8.1.2, 8.14; X.680 31.2.7 b; X.691 13.2.4; X.696 10.4 e
+FruitTagsExplicit	Crate-Id	explicit	cxer	<Crate-Id>7</Crate-Id>	7	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExplicit	Lot-Id	implicit	uper	0107	7	X.680 31.2; X.690 8.1.2, 8.14; X.691 13.2.4; X.696 10.4 e
+FruitTagsExplicit	Lot-Id	implicit	aper	0107	7	X.680 31.2; X.690 8.1.2, 8.14; X.691 13.2.4; X.696 10.4 e
+FruitTagsExplicit	Lot-Id	implicit	oer	0107	7	X.680 31.2; X.690 8.1.2, 8.14; X.691 13.2.4; X.696 10.4 e
+FruitTagsExplicit	Lot-Id	implicit	der	420107	7	X.680 31.2; X.690 8.1.2, 8.14; X.691 13.2.4; X.696 10.4 e
+FruitTagsExplicit	Lot-Id	implicit	cxer	<Lot-Id>7</Lot-Id>	7	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExplicit	Tag-Classes	each-class	uper	01010102010380	{"context":1,"application":2,"private":3,"implicit-context":true,"explicit-context":false}	X.680 31.2; X.690 8.1.2, 8.14; X.690 8.1.2.2; X.691 19; X.696 16
+FruitTagsExplicit	Tag-Classes	each-class	aper	01010102010380	{"context":1,"application":2,"private":3,"implicit-context":true,"explicit-context":false}	X.680 31.2; X.690 8.1.2, 8.14; X.690 8.1.2.2; X.691 19; X.696 16
+FruitTagsExplicit	Tag-Classes	each-class	oer	010101020103FF00	{"context":1,"application":2,"private":3,"implicit-context":true,"explicit-context":false}	X.680 31.2; X.690 8.1.2, 8.14; X.690 8.1.2.2; X.691 19; X.696 16
+FruitTagsExplicit	Tag-Classes	each-class	der	3017A0030201016303020102E4030201038101FFA203010100	{"context":1,"application":2,"private":3,"implicit-context":true,"explicit-context":false}	X.680 31.2; X.690 8.1.2, 8.14; X.690 8.1.2.2; X.691 19; X.696 16
+FruitTagsExplicit	Tag-Classes	each-class	cxer	<Tag-Classes><context>1</context><application>2</application><private>3</private><implicit-context><true/></implicit-context><explicit-context><false/></explicit-context></Tag-Classes>	{"context":1,"application":2,"private":3,"implicit-context":true,"explicit-context":false}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExplicit	Big-Tags	long-tag-numbers	uper	0101010201030104010501060107	{"t30":1,"t31":2,"t127":3,"t128":4,"t16383":5,"t16384":6,"app-large":7}	X.680 31.2; X.690 8.1.2, 8.14; X.690 8.1.2.4
+FruitTagsExplicit	Big-Tags	long-tag-numbers	aper	0101010201030104010501060107	{"t30":1,"t31":2,"t127":3,"t128":4,"t16383":5,"t16384":6,"app-large":7}	X.680 31.2; X.690 8.1.2, 8.14; X.690 8.1.2.4
+FruitTagsExplicit	Big-Tags	long-tag-numbers	oer	0101010201030104010501060107	{"t30":1,"t31":2,"t127":3,"t128":4,"t16383":5,"t16384":6,"app-large":7}	X.680 31.2; X.690 8.1.2, 8.14; X.690 8.1.2.4
+FruitTagsExplicit	Big-Tags	long-tag-numbers	der	302FBE03020101BF1F03020102BF7F03020103BF810003020104BFFF7F03020105BF818000030201067FBD844003020107	{"t30":1,"t31":2,"t127":3,"t128":4,"t16383":5,"t16384":6,"app-large":7}	X.680 31.2; X.690 8.1.2, 8.14; X.690 8.1.2.4
+FruitTagsExplicit	Big-Tags	long-tag-numbers	cxer	<Big-Tags><t30>1</t30><t31>2</t31><t127>3</t127><t128>4</t128><t16383>5</t16383><t16384>6</t16384><app-large>7</app-large></Big-Tags>	{"t30":1,"t31":2,"t127":3,"t128":4,"t16383":5,"t16384":6,"app-large":7}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExplicit	Double-Tagged	two-tags	uper	0105	5	X.680 31.2; X.690 8.1.2, 8.14; X.691 13.2.4; X.696 10.4 e
+FruitTagsExplicit	Double-Tagged	two-tags	aper	0105	5	X.680 31.2; X.690 8.1.2, 8.14; X.691 13.2.4; X.696 10.4 e
+FruitTagsExplicit	Double-Tagged	two-tags	oer	0105	5	X.680 31.2; X.690 8.1.2, 8.14; X.691 13.2.4; X.696 10.4 e
+FruitTagsExplicit	Double-Tagged	two-tags	der	A105A203020105	5	X.680 31.2; X.690 8.1.2, 8.14; X.691 13.2.4; X.696 10.4 e
+FruitTagsExplicit	Double-Tagged	two-tags	cxer	<Double-Tagged>5</Double-Tagged>	5	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExplicit	Wrapped-Crate	tag-on-tagged-type	uper	0107	7	X.680 31.2; X.690 8.1.2, 8.14; X.691 13.2.4; X.696 10.4 e
+FruitTagsExplicit	Wrapped-Crate	tag-on-tagged-type	aper	0107	7	X.680 31.2; X.690 8.1.2, 8.14; X.691 13.2.4; X.696 10.4 e
+FruitTagsExplicit	Wrapped-Crate	tag-on-tagged-type	oer	0107	7	X.680 31.2; X.690 8.1.2, 8.14; X.691 13.2.4; X.696 10.4 e
+FruitTagsExplicit	Wrapped-Crate	tag-on-tagged-type	der	A3056103020107	7	X.680 31.2; X.690 8.1.2, 8.14; X.691 13.2.4; X.696 10.4 e
+FruitTagsExplicit	Wrapped-Crate	tag-on-tagged-type	cxer	<Wrapped-Crate>7</Wrapped-Crate>	7	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsImplicit	Bin-Id	implicit-by-default	uper	0107	7	X.680 31.2; X.690 8.1.2, 8.14; X.680 31.2.6
+FruitTagsImplicit	Bin-Id	implicit-by-default	aper	0107	7	X.680 31.2; X.690 8.1.2, 8.14; X.680 31.2.6
+FruitTagsImplicit	Bin-Id	implicit-by-default	oer	0107	7	X.680 31.2; X.690 8.1.2, 8.14; X.680 31.2.6
+FruitTagsImplicit	Bin-Id	implicit-by-default	der	450107	7	X.680 31.2; X.690 8.1.2, 8.14; X.680 31.2.6
+FruitTagsImplicit	Bin-Id	implicit-by-default	cxer	<Bin-Id>7</Bin-Id>	7	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsImplicit	Box-Id	explicit-keyword	uper	0107	7	X.680 31.2; X.690 8.1.2, 8.14
+FruitTagsImplicit	Box-Id	explicit-keyword	aper	0107	7	X.680 31.2; X.690 8.1.2, 8.14
+FruitTagsImplicit	Box-Id	explicit-keyword	oer	0107	7	X.680 31.2; X.690 8.1.2, 8.14
+FruitTagsImplicit	Box-Id	explicit-keyword	der	6603020107	7	X.680 31.2; X.690 8.1.2, 8.14
+FruitTagsImplicit	Box-Id	explicit-keyword	cxer	<Box-Id>7</Box-Id>	7	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsImplicit	Shipment	implicit-on-tagged-types	uper	0083808380	{"packing":{"crate":null},"tagged-crate":7,"bin":7}	X.680 31.2; X.690 8.1.2, 8.14; X.680 31.2.7 c; X.696 20.1
+FruitTagsImplicit	Shipment	implicit-on-tagged-types	aper	0001070107	{"packing":{"crate":null},"tagged-crate":7,"bin":7}	X.680 31.2; X.690 8.1.2, 8.14; X.680 31.2.7 c; X.696 20.1
+FruitTagsImplicit	Shipment	implicit-on-tagged-types	oer	8001070107	{"packing":{"crate":null},"tagged-crate":7,"bin":7}	X.680 31.2; X.690 8.1.2, 8.14; X.680 31.2.7 c; X.696 20.1
+FruitTagsImplicit	Shipment	implicit-on-tagged-types	der	300CA0028000A103020107820107	{"packing":{"crate":null},"tagged-crate":7,"bin":7}	X.680 31.2; X.690 8.1.2, 8.14; X.680 31.2.7 c; X.696 20.1
+FruitTagsImplicit	Shipment	implicit-on-tagged-types	cxer	<Shipment><packing><crate/></packing><tagged-crate>7</tagged-crate><bin>7</bin></Shipment>	{"packing":{"crate":null},"tagged-crate":7,"bin":7}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsImplicit	Order	implicit-on-tagged-choice	uper	80	{"packing":{"bag":null}}	X.680 31.2; X.690 8.1.2, 8.14; X.680 31.2.7
+FruitTagsImplicit	Order	implicit-on-tagged-choice	aper	80	{"packing":{"bag":null}}	X.680 31.2; X.690 8.1.2, 8.14; X.680 31.2.7
+FruitTagsImplicit	Order	implicit-on-tagged-choice	oer	81	{"packing":{"bag":null}}	X.680 31.2; X.690 8.1.2, 8.14; X.680 31.2.7
+FruitTagsImplicit	Order	implicit-on-tagged-choice	der	3004A3028100	{"packing":{"bag":null}}	X.680 31.2; X.690 8.1.2, 8.14; X.680 31.2.7
+FruitTagsImplicit	Order	implicit-on-tagged-choice	cxer	<Order><packing><bag/></packing></Order>	{"packing":{"bag":null}}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsImplicit	Loose-Fields	untagged-optionals	uper	A020A0523480	{"count":5,"note":"Hi"}	X.680 31.2; X.690 8.1.2, 8.14; X.680 25.6; X.691 19, 30.5
+FruitTagsImplicit	Loose-Fields	untagged-optionals	aper	A00105024869	{"count":5,"note":"Hi"}	X.680 31.2; X.690 8.1.2, 8.14; X.680 25.6; X.691 19, 30.5
+FruitTagsImplicit	Loose-Fields	untagged-optionals	oer	A00105024869	{"count":5,"note":"Hi"}	X.680 31.2; X.690 8.1.2, 8.14; X.680 25.6; X.691 19, 30.5
+FruitTagsImplicit	Loose-Fields	untagged-optionals	der	300702010516024869	{"count":5,"note":"Hi"}	X.680 31.2; X.690 8.1.2, 8.14; X.680 25.6; X.691 19, 30.5
+FruitTagsImplicit	Loose-Fields	untagged-optionals	cxer	<Loose-Fields><count>5</count><note>Hi</note></Loose-Fields>	{"count":5,"note":"Hi"}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsAutomatic	Basket	automatic	uper	0103808380	{"count":3,"kind":{"pear":null},"crate":7}	X.680 31.2; X.690 8.1.2, 8.14; X.680 25.10, 31.2.7 c
+FruitTagsAutomatic	Basket	automatic	aper	0103800107	{"count":3,"kind":{"pear":null},"crate":7}	X.680 31.2; X.690 8.1.2, 8.14; X.680 25.10, 31.2.7 c
+FruitTagsAutomatic	Basket	automatic	oer	0103810107	{"count":3,"kind":{"pear":null},"crate":7}	X.680 31.2; X.690 8.1.2, 8.14; X.680 25.10, 31.2.7 c
+FruitTagsAutomatic	Basket	automatic	der	300C800103A1028100A203020107	{"count":3,"kind":{"pear":null},"crate":7}	X.680 31.2; X.690 8.1.2, 8.14; X.680 25.10, 31.2.7 c
+FruitTagsAutomatic	Basket	automatic	cxer	<Basket><count>3</count><kind><pear/></kind><crate>7</crate></Basket>	{"count":3,"kind":{"pear":null},"crate":7}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsAutomatic	Hand-Tagged	automatic-off	uper	0101814FD6	{"first":1,"second":true,"third":"Ok"}	X.680 31.2; X.690 8.1.2, 8.14; X.680 25.3
+FruitTagsAutomatic	Hand-Tagged	automatic-off	aper	010180024F6B	{"first":1,"second":true,"third":"Ok"}	X.680 31.2; X.690 8.1.2, 8.14; X.680 25.3
+FruitTagsAutomatic	Hand-Tagged	automatic-off	oer	0101FF024F6B	{"first":1,"second":true,"third":"Ok"}	X.680 31.2; X.690 8.1.2, 8.14; X.680 25.3
+FruitTagsAutomatic	Hand-Tagged	automatic-off	der	300A0201018501FF16024F6B	{"first":1,"second":true,"third":"Ok"}	X.680 31.2; X.690 8.1.2, 8.14; X.680 25.3
+FruitTagsAutomatic	Hand-Tagged	automatic-off	cxer	<Hand-Tagged><first>1</first><second><true/></second><third>Ok</third></Hand-Tagged>	{"first":1,"second":true,"third":"Ok"}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsAutomatic	Timed-Basket	useful-types-tagged	uper	0F64C193660DD83462D59B060C2D0120B1008080	{"picked":"20260704153000Z","label":"4162","count":1}	X.680 31.2; X.690 8.1.2, 8.14; X.680 25.2
+FruitTagsAutomatic	Timed-Basket	useful-types-tagged	aper	0F32303236303730343135333030305A0241620101	{"picked":"20260704153000Z","label":"4162","count":1}	X.680 31.2; X.690 8.1.2, 8.14; X.680 25.2
+FruitTagsAutomatic	Timed-Basket	useful-types-tagged	oer	0F32303236303730343135333030305A0241620101	{"picked":"20260704153000Z","label":"4162","count":1}	X.680 31.2; X.690 8.1.2, 8.14; X.680 25.2
+FruitTagsAutomatic	Timed-Basket	useful-types-tagged	der	3018800F32303236303730343135333030305A81024162820101	{"picked":"20260704153000Z","label":"4162","count":1}	X.680 31.2; X.690 8.1.2, 8.14; X.680 25.2
+FruitTagsAutomatic	Timed-Basket	useful-types-tagged	cxer	<Timed-Basket><picked>20260704153000Z</picked><label>Ab</label><count>1</count></Timed-Basket>	{"picked":"20260704153000Z","label":"4162","count":1}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsAutomatic	Container	third	uper	80	{"bin":null}	X.680 31.2; X.690 8.1.2, 8.14; X.680 29.5; X.691 23; X.696 20
+FruitTagsAutomatic	Container	third	aper	80	{"bin":null}	X.680 31.2; X.690 8.1.2, 8.14; X.680 29.5; X.691 23; X.696 20
+FruitTagsAutomatic	Container	third	oer	82	{"bin":null}	X.680 31.2; X.690 8.1.2, 8.14; X.680 29.5; X.691 23; X.696 20
+FruitTagsAutomatic	Container	third	der	8200	{"bin":null}	X.680 31.2; X.690 8.1.2, 8.14; X.680 29.5; X.691 23; X.696 20
+FruitTagsAutomatic	Container	third	cxer	<Container><bin/></Container>	{"bin":null}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsAutomatic	Container	second	uper	40	{"sack":false}	X.680 31.2; X.690 8.1.2, 8.14; X.680 29.5; X.691 23; X.696 20
+FruitTagsAutomatic	Container	second	aper	40	{"sack":false}	X.680 31.2; X.690 8.1.2, 8.14; X.680 29.5; X.691 23; X.696 20
+FruitTagsAutomatic	Container	second	oer	8100	{"sack":false}	X.680 31.2; X.690 8.1.2, 8.14; X.680 29.5; X.691 23; X.696 20
+FruitTagsAutomatic	Container	second	der	810100	{"sack":false}	X.680 31.2; X.690 8.1.2, 8.14; X.680 29.5; X.691 23; X.696 20
+FruitTagsAutomatic	Container	second	cxer	<Container><sack><false/></sack></Container>	{"sack":false}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsAutomatic	Growing-Basket	root	uper	008080	{"apples":1}	X.680 31.2; X.690 8.1.2, 8.14; X.691 19.1; X.696 16.2
+FruitTagsAutomatic	Growing-Basket	root	aper	000101	{"apples":1}	X.680 31.2; X.690 8.1.2, 8.14; X.691 19.1; X.696 16.2
+FruitTagsAutomatic	Growing-Basket	root	oer	000101	{"apples":1}	X.680 31.2; X.690 8.1.2, 8.14; X.691 19.1; X.696 16.2
+FruitTagsAutomatic	Growing-Basket	root	der	3003800101	{"apples":1}	X.680 31.2; X.690 8.1.2, 8.14; X.691 19.1; X.696 16.2
+FruitTagsAutomatic	Growing-Basket	root	cxer	<Growing-Basket><apples>1</apples></Growing-Basket>	{"apples":1}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsAutomatic	Growing-Basket	additions	uper	808081C08040808040C0	{"apples":1,"pears":2,"plums":3}	X.680 31.2; X.690 8.1.2, 8.14; X.680 25.10 d; X.691 19.7 to 19.9; X.696 16.4, 16.5
+FruitTagsAutomatic	Growing-Basket	additions	aper	8001010380020102020103	{"apples":1,"pears":2,"plums":3}	X.680 31.2; X.690 8.1.2, 8.14; X.680 25.10 d; X.691 19.7 to 19.9; X.696 16.4, 16.5
+FruitTagsAutomatic	Growing-Basket	additions	oer	8001010206C0020102020103	{"apples":1,"pears":2,"plums":3}	X.680 31.2; X.690 8.1.2, 8.14; X.680 25.10 d; X.691 19.7 to 19.9; X.696 16.4, 16.5
+FruitTagsAutomatic	Growing-Basket	additions	der	3009800101810102820103	{"apples":1,"pears":2,"plums":3}	X.680 31.2; X.690 8.1.2, 8.14; X.680 25.10 d; X.691 19.7 to 19.9; X.696 16.4, 16.5
+FruitTagsAutomatic	Growing-Basket	additions	cxer	<Growing-Basket><apples>1</apples><pears>2</pears><plums>3</plums></Growing-Basket>	{"apples":1,"pears":2,"plums":3}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsDefault	Seed-Id	explicit-by-default	uper	0104	4	X.680 31.2; X.690 8.1.2, 8.14; X.680 13.2
+FruitTagsDefault	Seed-Id	explicit-by-default	aper	0104	4	X.680 31.2; X.690 8.1.2, 8.14; X.680 13.2
+FruitTagsDefault	Seed-Id	explicit-by-default	oer	0104	4	X.680 31.2; X.690 8.1.2, 8.14; X.680 13.2
+FruitTagsDefault	Seed-Id	explicit-by-default	der	A003020104	4	X.680 31.2; X.690 8.1.2, 8.14; X.680 13.2
+FruitTagsDefault	Seed-Id	explicit-by-default	cxer	<Seed-Id>4</Seed-Id>	4	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsDefault	Seed-Pair	tags-on-tags	uper	01040105	{"left":4,"right":5}	X.680 31.2; X.690 8.1.2, 8.14; X.680 13.2
+FruitTagsDefault	Seed-Pair	tags-on-tags	aper	01040105	{"left":4,"right":5}	X.680 31.2; X.690 8.1.2, 8.14; X.680 13.2
+FruitTagsDefault	Seed-Pair	tags-on-tags	oer	01040105	{"left":4,"right":5}	X.680 31.2; X.690 8.1.2, 8.14; X.680 13.2
+FruitTagsDefault	Seed-Pair	tags-on-tags	der	300EA005A003020104A105A003020105	{"left":4,"right":5}	X.680 31.2; X.690 8.1.2, 8.14; X.680 13.2
+FruitTagsDefault	Seed-Pair	tags-on-tags	cxer	<Seed-Pair><left>4</left><right>5</right></Seed-Pair>	{"left":4,"right":5}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExtensible	Jar	implied-marker	uper	01A334B3C0	{"jam":"Fig","sealed":true}	X.680 13.4; X.691 19.1; X.696 16.2; X.690 8.9
+FruitTagsExtensible	Jar	implied-marker	aper	000346696780	{"jam":"Fig","sealed":true}	X.680 13.4; X.691 19.1; X.696 16.2; X.690 8.9
+FruitTagsExtensible	Jar	implied-marker	oer	0003466967FF	{"jam":"Fig","sealed":true}	X.680 13.4; X.691 19.1; X.696 16.2; X.690 8.9
+FruitTagsExtensible	Jar	implied-marker	der	300880034669678101FF	{"jam":"Fig","sealed":true}	X.680 13.4; X.691 19.1; X.696 16.2; X.690 8.9
+FruitTagsExtensible	Jar	implied-marker	cxer	<Jar><jam>Fig</jam><sealed><true/></sealed></Jar>	{"jam":"Fig","sealed":true}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExtensible	Lid	implied-marker	uper	40	{"snap":null}	X.680 13.4; X.691 23.5; X.696 20
+FruitTagsExtensible	Lid	implied-marker	aper	40	{"snap":null}	X.680 13.4; X.691 23.5; X.696 20
+FruitTagsExtensible	Lid	implied-marker	oer	81	{"snap":null}	X.680 13.4; X.691 23.5; X.696 20
+FruitTagsExtensible	Lid	implied-marker	der	8100	{"snap":null}	X.680 13.4; X.691 23.5; X.696 20
+FruitTagsExtensible	Lid	implied-marker	cxer	<Lid><snap/></Lid>	{"snap":null}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExtensible	Glass	implied-marker	uper	40	"amber"	X.680 13.4; X.691 14.3; X.696 11
+FruitTagsExtensible	Glass	implied-marker	aper	40	"amber"	X.680 13.4; X.691 14.3; X.696 11
+FruitTagsExtensible	Glass	implied-marker	oer	01	"amber"	X.680 13.4; X.691 14.3; X.696 11
+FruitTagsExtensible	Glass	implied-marker	der	0A0101	"amber"	X.680 13.4; X.691 14.3; X.696 11
+FruitTagsExtensible	Glass	implied-marker	cxer	<Glass><amber/></Glass>	"amber"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExplicit	Crate-Id	sample-minimal	uper	0100	0	confirmed by independent implementations
+FruitTagsExplicit	Crate-Id	sample-minimal	aper	0100	0	confirmed by independent implementations
+FruitTagsExplicit	Crate-Id	sample-minimal	oer	0100	0	confirmed by independent implementations
+FruitTagsExplicit	Crate-Id	sample-minimal	der	6103020100	0	confirmed by independent implementations
+FruitTagsExplicit	Crate-Id	sample-minimal	cxer	<Crate-Id>0</Crate-Id>	0	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExplicit	Crate-Id	sample-full	uper	012A	42	confirmed by independent implementations
+FruitTagsExplicit	Crate-Id	sample-full	aper	012A	42	confirmed by independent implementations
+FruitTagsExplicit	Crate-Id	sample-full	oer	012A	42	confirmed by independent implementations
+FruitTagsExplicit	Crate-Id	sample-full	der	610302012A	42	confirmed by independent implementations
+FruitTagsExplicit	Crate-Id	sample-full	cxer	<Crate-Id>42</Crate-Id>	42	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExplicit	Crate-Id	sample-random-0	uper	0200F2	242	confirmed by independent implementations
+FruitTagsExplicit	Crate-Id	sample-random-0	aper	0200F2	242	confirmed by independent implementations
+FruitTagsExplicit	Crate-Id	sample-random-0	oer	0200F2	242	confirmed by independent implementations
+FruitTagsExplicit	Crate-Id	sample-random-0	der	6104020200F2	242	confirmed by independent implementations
+FruitTagsExplicit	Crate-Id	sample-random-0	cxer	<Crate-Id>242</Crate-Id>	242	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExplicit	Crate-Id	sample-random-1	uper	0201E3	483	confirmed by independent implementations
+FruitTagsExplicit	Crate-Id	sample-random-1	aper	0201E3	483	confirmed by independent implementations
+FruitTagsExplicit	Crate-Id	sample-random-1	oer	0201E3	483	confirmed by independent implementations
+FruitTagsExplicit	Crate-Id	sample-random-1	der	6104020201E3	483	confirmed by independent implementations
+FruitTagsExplicit	Crate-Id	sample-random-1	cxer	<Crate-Id>483</Crate-Id>	483	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExplicit	Crate-Id	sample-random-2	uper	02FF27	-217	confirmed by independent implementations
+FruitTagsExplicit	Crate-Id	sample-random-2	aper	02FF27	-217	confirmed by independent implementations
+FruitTagsExplicit	Crate-Id	sample-random-2	oer	02FF27	-217	confirmed by independent implementations
+FruitTagsExplicit	Crate-Id	sample-random-2	der	61040202FF27	-217	confirmed by independent implementations
+FruitTagsExplicit	Crate-Id	sample-random-2	cxer	<Crate-Id>-217</Crate-Id>	-217	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExplicit	Crate-Id	sample-random-3	uper	02FDD4	-556	confirmed by independent implementations
+FruitTagsExplicit	Crate-Id	sample-random-3	aper	02FDD4	-556	confirmed by independent implementations
+FruitTagsExplicit	Crate-Id	sample-random-3	oer	02FDD4	-556	confirmed by independent implementations
+FruitTagsExplicit	Crate-Id	sample-random-3	der	61040202FDD4	-556	confirmed by independent implementations
+FruitTagsExplicit	Crate-Id	sample-random-3	cxer	<Crate-Id>-556</Crate-Id>	-556	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExplicit	Crate-Id	sample-random-4	uper	0161	97	confirmed by independent implementations
+FruitTagsExplicit	Crate-Id	sample-random-4	aper	0161	97	confirmed by independent implementations
+FruitTagsExplicit	Crate-Id	sample-random-4	oer	0161	97	confirmed by independent implementations
+FruitTagsExplicit	Crate-Id	sample-random-4	der	6103020161	97	confirmed by independent implementations
+FruitTagsExplicit	Crate-Id	sample-random-4	cxer	<Crate-Id>97</Crate-Id>	97	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExplicit	Lot-Id	sample-minimal	uper	0100	0	confirmed by independent implementations
+FruitTagsExplicit	Lot-Id	sample-minimal	aper	0100	0	confirmed by independent implementations
+FruitTagsExplicit	Lot-Id	sample-minimal	oer	0100	0	confirmed by independent implementations
+FruitTagsExplicit	Lot-Id	sample-minimal	der	420100	0	confirmed by independent implementations
+FruitTagsExplicit	Lot-Id	sample-minimal	cxer	<Lot-Id>0</Lot-Id>	0	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExplicit	Lot-Id	sample-full	uper	012A	42	confirmed by independent implementations
+FruitTagsExplicit	Lot-Id	sample-full	aper	012A	42	confirmed by independent implementations
+FruitTagsExplicit	Lot-Id	sample-full	oer	012A	42	confirmed by independent implementations
+FruitTagsExplicit	Lot-Id	sample-full	der	42012A	42	confirmed by independent implementations
+FruitTagsExplicit	Lot-Id	sample-full	cxer	<Lot-Id>42</Lot-Id>	42	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExplicit	Lot-Id	sample-random-0	uper	0200F2	242	confirmed by independent implementations
+FruitTagsExplicit	Lot-Id	sample-random-0	aper	0200F2	242	confirmed by independent implementations
+FruitTagsExplicit	Lot-Id	sample-random-0	oer	0200F2	242	confirmed by independent implementations
+FruitTagsExplicit	Lot-Id	sample-random-0	der	420200F2	242	confirmed by independent implementations
+FruitTagsExplicit	Lot-Id	sample-random-0	cxer	<Lot-Id>242</Lot-Id>	242	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExplicit	Lot-Id	sample-random-1	uper	0201E3	483	confirmed by independent implementations
+FruitTagsExplicit	Lot-Id	sample-random-1	aper	0201E3	483	confirmed by independent implementations
+FruitTagsExplicit	Lot-Id	sample-random-1	oer	0201E3	483	confirmed by independent implementations
+FruitTagsExplicit	Lot-Id	sample-random-1	der	420201E3	483	confirmed by independent implementations
+FruitTagsExplicit	Lot-Id	sample-random-1	cxer	<Lot-Id>483</Lot-Id>	483	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExplicit	Lot-Id	sample-random-2	uper	02FF27	-217	confirmed by independent implementations
+FruitTagsExplicit	Lot-Id	sample-random-2	aper	02FF27	-217	confirmed by independent implementations
+FruitTagsExplicit	Lot-Id	sample-random-2	oer	02FF27	-217	confirmed by independent implementations
+FruitTagsExplicit	Lot-Id	sample-random-2	der	4202FF27	-217	confirmed by independent implementations
+FruitTagsExplicit	Lot-Id	sample-random-2	cxer	<Lot-Id>-217</Lot-Id>	-217	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExplicit	Lot-Id	sample-random-3	uper	02FDD4	-556	confirmed by independent implementations
+FruitTagsExplicit	Lot-Id	sample-random-3	aper	02FDD4	-556	confirmed by independent implementations
+FruitTagsExplicit	Lot-Id	sample-random-3	oer	02FDD4	-556	confirmed by independent implementations
+FruitTagsExplicit	Lot-Id	sample-random-3	der	4202FDD4	-556	confirmed by independent implementations
+FruitTagsExplicit	Lot-Id	sample-random-3	cxer	<Lot-Id>-556</Lot-Id>	-556	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExplicit	Lot-Id	sample-random-4	uper	0161	97	confirmed by independent implementations
+FruitTagsExplicit	Lot-Id	sample-random-4	aper	0161	97	confirmed by independent implementations
+FruitTagsExplicit	Lot-Id	sample-random-4	oer	0161	97	confirmed by independent implementations
+FruitTagsExplicit	Lot-Id	sample-random-4	der	420161	97	confirmed by independent implementations
+FruitTagsExplicit	Lot-Id	sample-random-4	cxer	<Lot-Id>97</Lot-Id>	97	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExplicit	Tag-Classes	sample-minimal	uper	01000100010000	{"context":0,"application":0,"private":0,"implicit-context":false,"explicit-context":false}	confirmed by independent implementations
+FruitTagsExplicit	Tag-Classes	sample-minimal	aper	01000100010000	{"context":0,"application":0,"private":0,"implicit-context":false,"explicit-context":false}	confirmed by independent implementations
+FruitTagsExplicit	Tag-Classes	sample-minimal	oer	0100010001000000	{"context":0,"application":0,"private":0,"implicit-context":false,"explicit-context":false}	confirmed by independent implementations
+FruitTagsExplicit	Tag-Classes	sample-minimal	der	3017A0030201006303020100E403020100810100A203010100	{"context":0,"application":0,"private":0,"implicit-context":false,"explicit-context":false}	confirmed by independent implementations
+FruitTagsExplicit	Tag-Classes	sample-minimal	cxer	<Tag-Classes><context>0</context><application>0</application><private>0</private><implicit-context><false/></implicit-context><explicit-context><false/></explicit-context></Tag-Classes>	{"context":0,"application":0,"private":0,"implicit-context":false,"explicit-context":false}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExplicit	Tag-Classes	sample-full	uper	012A012A012AC0	{"context":42,"application":42,"private":42,"implicit-context":true,"explicit-context":true}	confirmed by independent implementations
+FruitTagsExplicit	Tag-Classes	sample-full	aper	012A012A012AC0	{"context":42,"application":42,"private":42,"implicit-context":true,"explicit-context":true}	confirmed by independent implementations
+FruitTagsExplicit	Tag-Classes	sample-full	oer	012A012A012AFFFF	{"context":42,"application":42,"private":42,"implicit-context":true,"explicit-context":true}	confirmed by independent implementations
+FruitTagsExplicit	Tag-Classes	sample-full	der	3017A00302012A630302012AE40302012A8101FFA2030101FF	{"context":42,"application":42,"private":42,"implicit-context":true,"explicit-context":true}	confirmed by independent implementations
+FruitTagsExplicit	Tag-Classes	sample-full	cxer	<Tag-Classes><context>42</context><application>42</application><private>42</private><implicit-context><true/></implicit-context><explicit-context><true/></explicit-context></Tag-Classes>	{"context":42,"application":42,"private":42,"implicit-context":true,"explicit-context":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExplicit	Tag-Classes	sample-random-0	uper	0200F20202DB02027400	{"context":242,"application":731,"private":628,"implicit-context":false,"explicit-context":false}	confirmed by independent implementations
+FruitTagsExplicit	Tag-Classes	sample-random-0	aper	0200F20202DB02027400	{"context":242,"application":731,"private":628,"implicit-context":false,"explicit-context":false}	confirmed by independent implementations
+FruitTagsExplicit	Tag-Classes	sample-random-0	oer	0200F20202DB0202740000	{"context":242,"application":731,"private":628,"implicit-context":false,"explicit-context":false}	confirmed by independent implementations
+FruitTagsExplicit	Tag-Classes	sample-random-0	der	301AA004020200F26304020202DBE40402020274810100A203010100	{"context":242,"application":731,"private":628,"implicit-context":false,"explicit-context":false}	confirmed by independent implementations
+FruitTagsExplicit	Tag-Classes	sample-random-0	cxer	<Tag-Classes><context>242</context><application>731</application><private>628</private><implicit-context><false/></implicit-context><explicit-context><false/></explicit-context></Tag-Classes>	{"context":242,"application":731,"private":628,"implicit-context":false,"explicit-context":false}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExplicit	Tag-Classes	sample-random-1	uper	0201E302FE1102037FC0	{"context":483,"application":-495,"private":895,"implicit-context":true,"explicit-context":true}	confirmed by independent implementations
+FruitTagsExplicit	Tag-Classes	sample-random-1	aper	0201E302FE1102037FC0	{"context":483,"application":-495,"private":895,"implicit-context":true,"explicit-context":true}	confirmed by independent implementations
+FruitTagsExplicit	Tag-Classes	sample-random-1	oer	0201E302FE1102037FFFFF	{"context":483,"application":-495,"private":895,"implicit-context":true,"explicit-context":true}	confirmed by independent implementations
+FruitTagsExplicit	Tag-Classes	sample-random-1	der	301AA004020201E363040202FE11E4040202037F8101FFA2030101FF	{"context":483,"application":-495,"private":895,"implicit-context":true,"explicit-context":true}	confirmed by independent implementations
+FruitTagsExplicit	Tag-Classes	sample-random-1	cxer	<Tag-Classes><context>483</context><application>-495</application><private>895</private><implicit-context><true/></implicit-context><explicit-context><true/></explicit-context></Tag-Classes>	{"context":483,"application":-495,"private":895,"implicit-context":true,"explicit-context":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExplicit	Tag-Classes	sample-random-2	uper	02FF2702FD2602FDDE00	{"context":-217,"application":-730,"private":-546,"implicit-context":false,"explicit-context":false}	confirmed by independent implementations
+FruitTagsExplicit	Tag-Classes	sample-random-2	aper	02FF2702FD2602FDDE00	{"context":-217,"application":-730,"private":-546,"implicit-context":false,"explicit-context":false}	confirmed by independent implementations
+FruitTagsExplicit	Tag-Classes	sample-random-2	oer	02FF2702FD2602FDDE0000	{"context":-217,"application":-730,"private":-546,"implicit-context":false,"explicit-context":false}	confirmed by independent implementations
+FruitTagsExplicit	Tag-Classes	sample-random-2	der	301AA0040202FF2763040202FD26E4040202FDDE810100A203010100	{"context":-217,"application":-730,"private":-546,"implicit-context":false,"explicit-context":false}	confirmed by independent implementations
+FruitTagsExplicit	Tag-Classes	sample-random-2	cxer	<Tag-Classes><context>-217</context><application>-730</application><private>-546</private><implicit-context><false/></implicit-context><explicit-context><false/></explicit-context></Tag-Classes>	{"context":-217,"application":-730,"private":-546,"implicit-context":false,"explicit-context":false}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExplicit	Tag-Classes	sample-random-3	uper	02FDD40203CC01E6C0	{"context":-556,"application":972,"private":-26,"implicit-context":true,"explicit-context":true}	confirmed by independent implementations
+FruitTagsExplicit	Tag-Classes	sample-random-3	aper	02FDD40203CC01E6C0	{"context":-556,"application":972,"private":-26,"implicit-context":true,"explicit-context":true}	confirmed by independent implementations
+FruitTagsExplicit	Tag-Classes	sample-random-3	oer	02FDD40203CC01E6FFFF	{"context":-556,"application":972,"private":-26,"implicit-context":true,"explicit-context":true}	confirmed by independent implementations
+FruitTagsExplicit	Tag-Classes	sample-random-3	der	3019A0040202FDD46304020203CCE4030201E68101FFA2030101FF	{"context":-556,"application":972,"private":-26,"implicit-context":true,"explicit-context":true}	confirmed by independent implementations
+FruitTagsExplicit	Tag-Classes	sample-random-3	cxer	<Tag-Classes><context>-556</context><application>972</application><private>-26</private><implicit-context><true/></implicit-context><explicit-context><true/></explicit-context></Tag-Classes>	{"context":-556,"application":972,"private":-26,"implicit-context":true,"explicit-context":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExplicit	Tag-Classes	sample-random-4	uper	016102FF3002FEAF00	{"context":97,"application":-208,"private":-337,"implicit-context":false,"explicit-context":false}	confirmed by independent implementations
+FruitTagsExplicit	Tag-Classes	sample-random-4	aper	016102FF3002FEAF00	{"context":97,"application":-208,"private":-337,"implicit-context":false,"explicit-context":false}	confirmed by independent implementations
+FruitTagsExplicit	Tag-Classes	sample-random-4	oer	016102FF3002FEAF0000	{"context":97,"application":-208,"private":-337,"implicit-context":false,"explicit-context":false}	confirmed by independent implementations
+FruitTagsExplicit	Tag-Classes	sample-random-4	der	3019A00302016163040202FF30E4040202FEAF810100A203010100	{"context":97,"application":-208,"private":-337,"implicit-context":false,"explicit-context":false}	confirmed by independent implementations
+FruitTagsExplicit	Tag-Classes	sample-random-4	cxer	<Tag-Classes><context>97</context><application>-208</application><private>-337</private><implicit-context><false/></implicit-context><explicit-context><false/></explicit-context></Tag-Classes>	{"context":97,"application":-208,"private":-337,"implicit-context":false,"explicit-context":false}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExplicit	Big-Tags	sample-minimal	uper	0100010001000100010001000100	{"t30":0,"t31":0,"t127":0,"t128":0,"t16383":0,"t16384":0,"app-large":0}	confirmed by independent implementations
+FruitTagsExplicit	Big-Tags	sample-minimal	aper	0100010001000100010001000100	{"t30":0,"t31":0,"t127":0,"t128":0,"t16383":0,"t16384":0,"app-large":0}	confirmed by independent implementations
+FruitTagsExplicit	Big-Tags	sample-minimal	oer	0100010001000100010001000100	{"t30":0,"t31":0,"t127":0,"t128":0,"t16383":0,"t16384":0,"app-large":0}	confirmed by independent implementations
+FruitTagsExplicit	Big-Tags	sample-minimal	der	302FBE03020100BF1F03020100BF7F03020100BF810003020100BFFF7F03020100BF818000030201007FBD844003020100	{"t30":0,"t31":0,"t127":0,"t128":0,"t16383":0,"t16384":0,"app-large":0}	confirmed by independent implementations
+FruitTagsExplicit	Big-Tags	sample-minimal	cxer	<Big-Tags><t30>0</t30><t31>0</t31><t127>0</t127><t128>0</t128><t16383>0</t16383><t16384>0</t16384><app-large>0</app-large></Big-Tags>	{"t30":0,"t31":0,"t127":0,"t128":0,"t16383":0,"t16384":0,"app-large":0}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExplicit	Big-Tags	sample-full	uper	012A012A012A012A012A012A012A	{"t30":42,"t31":42,"t127":42,"t128":42,"t16383":42,"t16384":42,"app-large":42}	confirmed by independent implementations
+FruitTagsExplicit	Big-Tags	sample-full	aper	012A012A012A012A012A012A012A	{"t30":42,"t31":42,"t127":42,"t128":42,"t16383":42,"t16384":42,"app-large":42}	confirmed by independent implementations
+FruitTagsExplicit	Big-Tags	sample-full	oer	012A012A012A012A012A012A012A	{"t30":42,"t31":42,"t127":42,"t128":42,"t16383":42,"t16384":42,"app-large":42}	confirmed by independent implementations
+FruitTagsExplicit	Big-Tags	sample-full	der	302FBE0302012ABF1F0302012ABF7F0302012ABF81000302012ABFFF7F0302012ABF8180000302012A7FBD84400302012A	{"t30":42,"t31":42,"t127":42,"t128":42,"t16383":42,"t16384":42,"app-large":42}	confirmed by independent implementations
+FruitTagsExplicit	Big-Tags	sample-full	cxer	<Big-Tags><t30>42</t30><t31>42</t31><t127>42</t127><t128>42</t128><t16383>42</t16383><t16384>42</t16384><app-large>42</app-large></Big-Tags>	{"t30":42,"t31":42,"t127":42,"t128":42,"t16383":42,"t16384":42,"app-large":42}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExplicit	Big-Tags	sample-random-0	uper	0200F20202DB02027402FDA402035902FE020201AE	{"t30":242,"t31":731,"t127":628,"t128":-604,"t16383":857,"t16384":-510,"app-large":430}	confirmed by independent implementations
+FruitTagsExplicit	Big-Tags	sample-random-0	aper	0200F20202DB02027402FDA402035902FE020201AE	{"t30":242,"t31":731,"t127":628,"t128":-604,"t16383":857,"t16384":-510,"app-large":430}	confirmed by independent implementations
+FruitTagsExplicit	Big-Tags	sample-random-0	oer	0200F20202DB02027402FDA402035902FE020201AE	{"t30":242,"t31":731,"t127":628,"t128":-604,"t16383":857,"t16384":-510,"app-large":430}	confirmed by independent implementations
+FruitTagsExplicit	Big-Tags	sample-random-0	der	3036BE04020200F2BF1F04020202DBBF7F0402020274BF8100040202FDA4BFFF7F0402020359BF818000040202FE027FBD844004020201AE	{"t30":242,"t31":731,"t127":628,"t128":-604,"t16383":857,"t16384":-510,"app-large":430}	confirmed by independent implementations
+FruitTagsExplicit	Big-Tags	sample-random-0	cxer	<Big-Tags><t30>242</t30><t31>731</t31><t127>628</t127><t128>-604</t128><t16383>857</t16383><t16384>-510</t16384><app-large>430</app-large></Big-Tags>	{"t30":242,"t31":731,"t127":628,"t128":-604,"t16383":857,"t16384":-510,"app-large":430}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExplicit	Big-Tags	sample-random-1	uper	0201E302FE1102037F0200B402FD9D0201370200AC	{"t30":483,"t31":-495,"t127":895,"t128":180,"t16383":-611,"t16384":311,"app-large":172}	confirmed by independent implementations
+FruitTagsExplicit	Big-Tags	sample-random-1	aper	0201E302FE1102037F0200B402FD9D0201370200AC	{"t30":483,"t31":-495,"t127":895,"t128":180,"t16383":-611,"t16384":311,"app-large":172}	confirmed by independent implementations
+FruitTagsExplicit	Big-Tags	sample-random-1	oer	0201E302FE1102037F0200B402FD9D0201370200AC	{"t30":483,"t31":-495,"t127":895,"t128":180,"t16383":-611,"t16384":311,"app-large":172}	confirmed by independent implementations
+FruitTagsExplicit	Big-Tags	sample-random-1	der	3036BE04020201E3BF1F040202FE11BF7F040202037FBF810004020200B4BFFF7F040202FD9DBF81800004020201377FBD844004020200AC	{"t30":483,"t31":-495,"t127":895,"t128":180,"t16383":-611,"t16384":311,"app-large":172}	confirmed by independent implementations
+FruitTagsExplicit	Big-Tags	sample-random-1	cxer	<Big-Tags><t30>483</t30><t31>-495</t31><t127>895</t127><t128>180</t128><t16383>-611</t16383><t16384>311</t16384><app-large>172</app-large></Big-Tags>	{"t30":483,"t31":-495,"t127":895,"t128":180,"t16383":-611,"t16384":311,"app-large":172}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExplicit	Big-Tags	sample-random-2	uper	02FF2702FD2602FDDE01DC02018202FE3B0201E3	{"t30":-217,"t31":-730,"t127":-546,"t128":-36,"t16383":386,"t16384":-453,"app-large":483}	confirmed by independent implementations
+FruitTagsExplicit	Big-Tags	sample-random-2	aper	02FF2702FD2602FDDE01DC02018202FE3B0201E3	{"t30":-217,"t31":-730,"t127":-546,"t128":-36,"t16383":386,"t16384":-453,"app-large":483}	confirmed by independent implementations
+FruitTagsExplicit	Big-Tags	sample-random-2	oer	02FF2702FD2602FDDE01DC02018202FE3B0201E3	{"t30":-217,"t31":-730,"t127":-546,"t128":-36,"t16383":386,"t16384":-453,"app-large":483}	confirmed by independent implementations
+FruitTagsExplicit	Big-Tags	sample-random-2	der	3035BE040202FF27BF1F040202FD26BF7F040202FDDEBF8100030201DCBFFF7F0402020182BF818000040202FE3B7FBD844004020201E3	{"t30":-217,"t31":-730,"t127":-546,"t128":-36,"t16383":386,"t16384":-453,"app-large":483}	confirmed by independent implementations
+FruitTagsExplicit	Big-Tags	sample-random-2	cxer	<Big-Tags><t30>-217</t30><t31>-730</t31><t127>-546</t127><t128>-36</t128><t16383>386</t16383><t16384>-453</t16384><app-large>483</app-large></Big-Tags>	{"t30":-217,"t31":-730,"t127":-546,"t128":-36,"t16383":386,"t16384":-453,"app-large":483}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExplicit	Big-Tags	sample-random-3	uper	02FDD40203CC01E602FCB202009D01A20202B3	{"t30":-556,"t31":972,"t127":-26,"t128":-846,"t16383":157,"t16384":-94,"app-large":691}	confirmed by independent implementations
+FruitTagsExplicit	Big-Tags	sample-random-3	aper	02FDD40203CC01E602FCB202009D01A20202B3	{"t30":-556,"t31":972,"t127":-26,"t128":-846,"t16383":157,"t16384":-94,"app-large":691}	confirmed by independent implementations
+FruitTagsExplicit	Big-Tags	sample-random-3	oer	02FDD40203CC01E602FCB202009D01A20202B3	{"t30":-556,"t31":972,"t127":-26,"t128":-846,"t16383":157,"t16384":-94,"app-large":691}	confirmed by independent implementations
+FruitTagsExplicit	Big-Tags	sample-random-3	der	3034BE040202FDD4BF1F04020203CCBF7F030201E6BF8100040202FCB2BFFF7F040202009DBF818000030201A27FBD844004020202B3	{"t30":-556,"t31":972,"t127":-26,"t128":-846,"t16383":157,"t16384":-94,"app-large":691}	confirmed by independent implementations
+FruitTagsExplicit	Big-Tags	sample-random-3	cxer	<Big-Tags><t30>-556</t30><t31>972</t31><t127>-26</t127><t128>-846</t128><t16383>157</t16383><t16384>-94</t16384><app-large>691</app-large></Big-Tags>	{"t30":-556,"t31":972,"t127":-26,"t128":-846,"t16383":157,"t16384":-94,"app-large":691}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExplicit	Big-Tags	sample-random-4	uper	016102FF3002FEAF01810201C202FE8F0202A2	{"t30":97,"t31":-208,"t127":-337,"t128":-127,"t16383":450,"t16384":-369,"app-large":674}	confirmed by independent implementations
+FruitTagsExplicit	Big-Tags	sample-random-4	aper	016102FF3002FEAF01810201C202FE8F0202A2	{"t30":97,"t31":-208,"t127":-337,"t128":-127,"t16383":450,"t16384":-369,"app-large":674}	confirmed by independent implementations
+FruitTagsExplicit	Big-Tags	sample-random-4	oer	016102FF3002FEAF01810201C202FE8F0202A2	{"t30":97,"t31":-208,"t127":-337,"t128":-127,"t16383":450,"t16384":-369,"app-large":674}	confirmed by independent implementations
+FruitTagsExplicit	Big-Tags	sample-random-4	der	3034BE03020161BF1F040202FF30BF7F040202FEAFBF810003020181BFFF7F04020201C2BF818000040202FE8F7FBD844004020202A2	{"t30":97,"t31":-208,"t127":-337,"t128":-127,"t16383":450,"t16384":-369,"app-large":674}	confirmed by independent implementations
+FruitTagsExplicit	Big-Tags	sample-random-4	cxer	<Big-Tags><t30>97</t30><t31>-208</t31><t127>-337</t127><t128>-127</t128><t16383>450</t16383><t16384>-369</t16384><app-large>674</app-large></Big-Tags>	{"t30":97,"t31":-208,"t127":-337,"t128":-127,"t16383":450,"t16384":-369,"app-large":674}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExplicit	Wrapped-Crate	sample-minimal	uper	0100	0	confirmed by independent implementations
+FruitTagsExplicit	Wrapped-Crate	sample-minimal	aper	0100	0	confirmed by independent implementations
+FruitTagsExplicit	Wrapped-Crate	sample-minimal	oer	0100	0	confirmed by independent implementations
+FruitTagsExplicit	Wrapped-Crate	sample-minimal	der	A3056103020100	0	confirmed by independent implementations
+FruitTagsExplicit	Wrapped-Crate	sample-minimal	cxer	<Wrapped-Crate>0</Wrapped-Crate>	0	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExplicit	Wrapped-Crate	sample-full	uper	012A	42	confirmed by independent implementations
+FruitTagsExplicit	Wrapped-Crate	sample-full	aper	012A	42	confirmed by independent implementations
+FruitTagsExplicit	Wrapped-Crate	sample-full	oer	012A	42	confirmed by independent implementations
+FruitTagsExplicit	Wrapped-Crate	sample-full	der	A305610302012A	42	confirmed by independent implementations
+FruitTagsExplicit	Wrapped-Crate	sample-full	cxer	<Wrapped-Crate>42</Wrapped-Crate>	42	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExplicit	Wrapped-Crate	sample-random-0	uper	0200F2	242	confirmed by independent implementations
+FruitTagsExplicit	Wrapped-Crate	sample-random-0	aper	0200F2	242	confirmed by independent implementations
+FruitTagsExplicit	Wrapped-Crate	sample-random-0	oer	0200F2	242	confirmed by independent implementations
+FruitTagsExplicit	Wrapped-Crate	sample-random-0	der	A3066104020200F2	242	confirmed by independent implementations
+FruitTagsExplicit	Wrapped-Crate	sample-random-0	cxer	<Wrapped-Crate>242</Wrapped-Crate>	242	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExplicit	Wrapped-Crate	sample-random-1	uper	0201E3	483	confirmed by independent implementations
+FruitTagsExplicit	Wrapped-Crate	sample-random-1	aper	0201E3	483	confirmed by independent implementations
+FruitTagsExplicit	Wrapped-Crate	sample-random-1	oer	0201E3	483	confirmed by independent implementations
+FruitTagsExplicit	Wrapped-Crate	sample-random-1	der	A3066104020201E3	483	confirmed by independent implementations
+FruitTagsExplicit	Wrapped-Crate	sample-random-1	cxer	<Wrapped-Crate>483</Wrapped-Crate>	483	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExplicit	Wrapped-Crate	sample-random-2	uper	02FF27	-217	confirmed by independent implementations
+FruitTagsExplicit	Wrapped-Crate	sample-random-2	aper	02FF27	-217	confirmed by independent implementations
+FruitTagsExplicit	Wrapped-Crate	sample-random-2	oer	02FF27	-217	confirmed by independent implementations
+FruitTagsExplicit	Wrapped-Crate	sample-random-2	der	A30661040202FF27	-217	confirmed by independent implementations
+FruitTagsExplicit	Wrapped-Crate	sample-random-2	cxer	<Wrapped-Crate>-217</Wrapped-Crate>	-217	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExplicit	Wrapped-Crate	sample-random-3	uper	02FDD4	-556	confirmed by independent implementations
+FruitTagsExplicit	Wrapped-Crate	sample-random-3	aper	02FDD4	-556	confirmed by independent implementations
+FruitTagsExplicit	Wrapped-Crate	sample-random-3	oer	02FDD4	-556	confirmed by independent implementations
+FruitTagsExplicit	Wrapped-Crate	sample-random-3	der	A30661040202FDD4	-556	confirmed by independent implementations
+FruitTagsExplicit	Wrapped-Crate	sample-random-3	cxer	<Wrapped-Crate>-556</Wrapped-Crate>	-556	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExplicit	Wrapped-Crate	sample-random-4	uper	0161	97	confirmed by independent implementations
+FruitTagsExplicit	Wrapped-Crate	sample-random-4	aper	0161	97	confirmed by independent implementations
+FruitTagsExplicit	Wrapped-Crate	sample-random-4	oer	0161	97	confirmed by independent implementations
+FruitTagsExplicit	Wrapped-Crate	sample-random-4	der	A3056103020161	97	confirmed by independent implementations
+FruitTagsExplicit	Wrapped-Crate	sample-random-4	cxer	<Wrapped-Crate>97</Wrapped-Crate>	97	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsImplicit	Bin-Id	sample-minimal	uper	0100	0	confirmed by independent implementations
+FruitTagsImplicit	Bin-Id	sample-minimal	aper	0100	0	confirmed by independent implementations
+FruitTagsImplicit	Bin-Id	sample-minimal	oer	0100	0	confirmed by independent implementations
+FruitTagsImplicit	Bin-Id	sample-minimal	der	450100	0	confirmed by independent implementations
+FruitTagsImplicit	Bin-Id	sample-minimal	cxer	<Bin-Id>0</Bin-Id>	0	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsImplicit	Bin-Id	sample-full	uper	012A	42	confirmed by independent implementations
+FruitTagsImplicit	Bin-Id	sample-full	aper	012A	42	confirmed by independent implementations
+FruitTagsImplicit	Bin-Id	sample-full	oer	012A	42	confirmed by independent implementations
+FruitTagsImplicit	Bin-Id	sample-full	der	45012A	42	confirmed by independent implementations
+FruitTagsImplicit	Bin-Id	sample-full	cxer	<Bin-Id>42</Bin-Id>	42	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsImplicit	Bin-Id	sample-random-0	uper	0200F2	242	confirmed by independent implementations
+FruitTagsImplicit	Bin-Id	sample-random-0	aper	0200F2	242	confirmed by independent implementations
+FruitTagsImplicit	Bin-Id	sample-random-0	oer	0200F2	242	confirmed by independent implementations
+FruitTagsImplicit	Bin-Id	sample-random-0	der	450200F2	242	confirmed by independent implementations
+FruitTagsImplicit	Bin-Id	sample-random-0	cxer	<Bin-Id>242</Bin-Id>	242	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsImplicit	Bin-Id	sample-random-1	uper	0201E3	483	confirmed by independent implementations
+FruitTagsImplicit	Bin-Id	sample-random-1	aper	0201E3	483	confirmed by independent implementations
+FruitTagsImplicit	Bin-Id	sample-random-1	oer	0201E3	483	confirmed by independent implementations
+FruitTagsImplicit	Bin-Id	sample-random-1	der	450201E3	483	confirmed by independent implementations
+FruitTagsImplicit	Bin-Id	sample-random-1	cxer	<Bin-Id>483</Bin-Id>	483	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsImplicit	Bin-Id	sample-random-2	uper	02FF27	-217	confirmed by independent implementations
+FruitTagsImplicit	Bin-Id	sample-random-2	aper	02FF27	-217	confirmed by independent implementations
+FruitTagsImplicit	Bin-Id	sample-random-2	oer	02FF27	-217	confirmed by independent implementations
+FruitTagsImplicit	Bin-Id	sample-random-2	der	4502FF27	-217	confirmed by independent implementations
+FruitTagsImplicit	Bin-Id	sample-random-2	cxer	<Bin-Id>-217</Bin-Id>	-217	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsImplicit	Bin-Id	sample-random-3	uper	02FDD4	-556	confirmed by independent implementations
+FruitTagsImplicit	Bin-Id	sample-random-3	aper	02FDD4	-556	confirmed by independent implementations
+FruitTagsImplicit	Bin-Id	sample-random-3	oer	02FDD4	-556	confirmed by independent implementations
+FruitTagsImplicit	Bin-Id	sample-random-3	der	4502FDD4	-556	confirmed by independent implementations
+FruitTagsImplicit	Bin-Id	sample-random-3	cxer	<Bin-Id>-556</Bin-Id>	-556	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsImplicit	Bin-Id	sample-random-4	uper	0161	97	confirmed by independent implementations
+FruitTagsImplicit	Bin-Id	sample-random-4	aper	0161	97	confirmed by independent implementations
+FruitTagsImplicit	Bin-Id	sample-random-4	oer	0161	97	confirmed by independent implementations
+FruitTagsImplicit	Bin-Id	sample-random-4	der	450161	97	confirmed by independent implementations
+FruitTagsImplicit	Bin-Id	sample-random-4	cxer	<Bin-Id>97</Bin-Id>	97	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsImplicit	Box-Id	sample-minimal	uper	0100	0	confirmed by independent implementations
+FruitTagsImplicit	Box-Id	sample-minimal	aper	0100	0	confirmed by independent implementations
+FruitTagsImplicit	Box-Id	sample-minimal	oer	0100	0	confirmed by independent implementations
+FruitTagsImplicit	Box-Id	sample-minimal	der	6603020100	0	confirmed by independent implementations
+FruitTagsImplicit	Box-Id	sample-minimal	cxer	<Box-Id>0</Box-Id>	0	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsImplicit	Box-Id	sample-full	uper	012A	42	confirmed by independent implementations
+FruitTagsImplicit	Box-Id	sample-full	aper	012A	42	confirmed by independent implementations
+FruitTagsImplicit	Box-Id	sample-full	oer	012A	42	confirmed by independent implementations
+FruitTagsImplicit	Box-Id	sample-full	der	660302012A	42	confirmed by independent implementations
+FruitTagsImplicit	Box-Id	sample-full	cxer	<Box-Id>42</Box-Id>	42	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsImplicit	Box-Id	sample-random-0	uper	0200F2	242	confirmed by independent implementations
+FruitTagsImplicit	Box-Id	sample-random-0	aper	0200F2	242	confirmed by independent implementations
+FruitTagsImplicit	Box-Id	sample-random-0	oer	0200F2	242	confirmed by independent implementations
+FruitTagsImplicit	Box-Id	sample-random-0	der	6604020200F2	242	confirmed by independent implementations
+FruitTagsImplicit	Box-Id	sample-random-0	cxer	<Box-Id>242</Box-Id>	242	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsImplicit	Box-Id	sample-random-1	uper	0201E3	483	confirmed by independent implementations
+FruitTagsImplicit	Box-Id	sample-random-1	aper	0201E3	483	confirmed by independent implementations
+FruitTagsImplicit	Box-Id	sample-random-1	oer	0201E3	483	confirmed by independent implementations
+FruitTagsImplicit	Box-Id	sample-random-1	der	6604020201E3	483	confirmed by independent implementations
+FruitTagsImplicit	Box-Id	sample-random-1	cxer	<Box-Id>483</Box-Id>	483	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsImplicit	Box-Id	sample-random-2	uper	02FF27	-217	confirmed by independent implementations
+FruitTagsImplicit	Box-Id	sample-random-2	aper	02FF27	-217	confirmed by independent implementations
+FruitTagsImplicit	Box-Id	sample-random-2	oer	02FF27	-217	confirmed by independent implementations
+FruitTagsImplicit	Box-Id	sample-random-2	der	66040202FF27	-217	confirmed by independent implementations
+FruitTagsImplicit	Box-Id	sample-random-2	cxer	<Box-Id>-217</Box-Id>	-217	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsImplicit	Box-Id	sample-random-3	uper	02FDD4	-556	confirmed by independent implementations
+FruitTagsImplicit	Box-Id	sample-random-3	aper	02FDD4	-556	confirmed by independent implementations
+FruitTagsImplicit	Box-Id	sample-random-3	oer	02FDD4	-556	confirmed by independent implementations
+FruitTagsImplicit	Box-Id	sample-random-3	der	66040202FDD4	-556	confirmed by independent implementations
+FruitTagsImplicit	Box-Id	sample-random-3	cxer	<Box-Id>-556</Box-Id>	-556	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsImplicit	Box-Id	sample-random-4	uper	0161	97	confirmed by independent implementations
+FruitTagsImplicit	Box-Id	sample-random-4	aper	0161	97	confirmed by independent implementations
+FruitTagsImplicit	Box-Id	sample-random-4	oer	0161	97	confirmed by independent implementations
+FruitTagsImplicit	Box-Id	sample-random-4	der	6603020161	97	confirmed by independent implementations
+FruitTagsImplicit	Box-Id	sample-random-4	cxer	<Box-Id>97</Box-Id>	97	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsImplicit	Packing	sample-minimal	uper	00	{"crate":null}	confirmed by independent implementations
+FruitTagsImplicit	Packing	sample-minimal	aper	00	{"crate":null}	confirmed by independent implementations
+FruitTagsImplicit	Packing	sample-minimal	oer	80	{"crate":null}	confirmed by independent implementations
+FruitTagsImplicit	Packing	sample-minimal	der	8000	{"crate":null}	confirmed by independent implementations
+FruitTagsImplicit	Packing	sample-minimal	cxer	<Packing><crate/></Packing>	{"crate":null}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsImplicit	Packing	sample-random-1	uper	80	{"sack":null}	confirmed by independent implementations
+FruitTagsImplicit	Packing	sample-random-1	aper	80	{"sack":null}	confirmed by independent implementations
+FruitTagsImplicit	Packing	sample-random-1	oer	81	{"sack":null}	confirmed by independent implementations
+FruitTagsImplicit	Packing	sample-random-1	der	8100	{"sack":null}	confirmed by independent implementations
+FruitTagsImplicit	Packing	sample-random-1	cxer	<Packing><sack/></Packing>	{"sack":null}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsImplicit	Shipment	sample-minimal	uper	0080008000	{"packing":{"crate":null},"tagged-crate":0,"bin":0}	confirmed by independent implementations
+FruitTagsImplicit	Shipment	sample-minimal	aper	0001000100	{"packing":{"crate":null},"tagged-crate":0,"bin":0}	confirmed by independent implementations
+FruitTagsImplicit	Shipment	sample-minimal	oer	8001000100	{"packing":{"crate":null},"tagged-crate":0,"bin":0}	confirmed by independent implementations
+FruitTagsImplicit	Shipment	sample-minimal	der	300CA0028000A103020100820100	{"packing":{"crate":null},"tagged-crate":0,"bin":0}	confirmed by independent implementations
+FruitTagsImplicit	Shipment	sample-minimal	cxer	<Shipment><packing><crate/></packing><tagged-crate>0</tagged-crate><bin>0</bin></Shipment>	{"packing":{"crate":null},"tagged-crate":0,"bin":0}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsImplicit	Shipment	sample-full	uper	0095009500	{"packing":{"crate":null},"tagged-crate":42,"bin":42}	confirmed by independent implementations
+FruitTagsImplicit	Shipment	sample-full	aper	00012A012A	{"packing":{"crate":null},"tagged-crate":42,"bin":42}	confirmed by independent implementations
+FruitTagsImplicit	Shipment	sample-full	oer	80012A012A	{"packing":{"crate":null},"tagged-crate":42,"bin":42}	confirmed by independent implementations
+FruitTagsImplicit	Shipment	sample-full	der	300CA0028000A10302012A82012A	{"packing":{"crate":null},"tagged-crate":42,"bin":42}	confirmed by independent implementations
+FruitTagsImplicit	Shipment	sample-full	cxer	<Shipment><packing><crate/></packing><tagged-crate>42</tagged-crate><bin>42</bin></Shipment>	{"packing":{"crate":null},"tagged-crate":42,"bin":42}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsImplicit	Shipment	sample-random-0	uper	0100CA817EDE80	{"packing":{"crate":null},"tagged-crate":405,"bin":-579}	confirmed by independent implementations
+FruitTagsImplicit	Shipment	sample-random-0	aper	0002019502FDBD	{"packing":{"crate":null},"tagged-crate":405,"bin":-579}	confirmed by independent implementations
+FruitTagsImplicit	Shipment	sample-random-0	oer	8002019502FDBD	{"packing":{"crate":null},"tagged-crate":405,"bin":-579}	confirmed by independent implementations
+FruitTagsImplicit	Shipment	sample-random-0	der	300EA0028000A104020201958202FDBD	{"packing":{"crate":null},"tagged-crate":405,"bin":-579}	confirmed by independent implementations
+FruitTagsImplicit	Shipment	sample-random-0	cxer	<Shipment><packing><crate/></packing><tagged-crate>405</tagged-crate><bin>-579</bin></Shipment>	{"packing":{"crate":null},"tagged-crate":405,"bin":-579}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsImplicit	Shipment	sample-random-1	uper	817F34817EC300	{"packing":{"sack":null},"tagged-crate":-407,"bin":-634}	confirmed by independent implementations
+FruitTagsImplicit	Shipment	sample-random-1	aper	8002FE6902FD86	{"packing":{"sack":null},"tagged-crate":-407,"bin":-634}	confirmed by independent implementations
+FruitTagsImplicit	Shipment	sample-random-1	oer	8102FE6902FD86	{"packing":{"sack":null},"tagged-crate":-407,"bin":-634}	confirmed by independent implementations
+FruitTagsImplicit	Shipment	sample-random-1	der	300EA0028100A1040202FE698202FD86	{"packing":{"sack":null},"tagged-crate":-407,"bin":-634}	confirmed by independent implementations
+FruitTagsImplicit	Shipment	sample-random-1	cxer	<Shipment><packing><sack/></packing><tagged-crate>-407</tagged-crate><bin>-634</bin></Shipment>	{"packing":{"sack":null},"tagged-crate":-407,"bin":-634}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsImplicit	Shipment	sample-random-2	uper	0100A9017E6480	{"packing":{"crate":null},"tagged-crate":338,"bin":-823}	confirmed by independent implementations
+FruitTagsImplicit	Shipment	sample-random-2	aper	0002015202FCC9	{"packing":{"crate":null},"tagged-crate":338,"bin":-823}	confirmed by independent implementations
+FruitTagsImplicit	Shipment	sample-random-2	oer	8002015202FCC9	{"packing":{"crate":null},"tagged-crate":338,"bin":-823}	confirmed by independent implementations
+FruitTagsImplicit	Shipment	sample-random-2	der	300EA0028000A104020201528202FCC9	{"packing":{"crate":null},"tagged-crate":338,"bin":-823}	confirmed by independent implementations
+FruitTagsImplicit	Shipment	sample-random-2	cxer	<Shipment><packing><crate/></packing><tagged-crate>338</tagged-crate><bin>-823</bin></Shipment>	{"packing":{"crate":null},"tagged-crate":338,"bin":-823}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsImplicit	Shipment	sample-random-3	uper	017F7C81009780	{"packing":{"crate":null},"tagged-crate":-263,"bin":303}	confirmed by independent implementations
+FruitTagsImplicit	Shipment	sample-random-3	aper	0002FEF902012F	{"packing":{"crate":null},"tagged-crate":-263,"bin":303}	confirmed by independent implementations
+FruitTagsImplicit	Shipment	sample-random-3	oer	8002FEF902012F	{"packing":{"crate":null},"tagged-crate":-263,"bin":303}	confirmed by independent implementations
+FruitTagsImplicit	Shipment	sample-random-3	der	300EA0028000A1040202FEF98202012F	{"packing":{"crate":null},"tagged-crate":-263,"bin":303}	confirmed by independent implementations
+FruitTagsImplicit	Shipment	sample-random-3	cxer	<Shipment><packing><crate/></packing><tagged-crate>-263</tagged-crate><bin>303</bin></Shipment>	{"packing":{"crate":null},"tagged-crate":-263,"bin":303}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsImplicit	Shipment	sample-random-4	uper	817F6281006880	{"packing":{"sack":null},"tagged-crate":-315,"bin":209}	confirmed by independent implementations
+FruitTagsImplicit	Shipment	sample-random-4	aper	8002FEC50200D1	{"packing":{"sack":null},"tagged-crate":-315,"bin":209}	confirmed by independent implementations
+FruitTagsImplicit	Shipment	sample-random-4	oer	8102FEC50200D1	{"packing":{"sack":null},"tagged-crate":-315,"bin":209}	confirmed by independent implementations
+FruitTagsImplicit	Shipment	sample-random-4	der	300EA0028100A1040202FEC5820200D1	{"packing":{"sack":null},"tagged-crate":-315,"bin":209}	confirmed by independent implementations
+FruitTagsImplicit	Shipment	sample-random-4	cxer	<Shipment><packing><sack/></packing><tagged-crate>-315</tagged-crate><bin>209</bin></Shipment>	{"packing":{"sack":null},"tagged-crate":-315,"bin":209}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsImplicit	Tagged-Packing	sample-minimal	uper	00	{"box":null}	confirmed by independent implementations
+FruitTagsImplicit	Tagged-Packing	sample-minimal	aper	00	{"box":null}	confirmed by independent implementations
+FruitTagsImplicit	Tagged-Packing	sample-minimal	oer	80	{"box":null}	confirmed by independent implementations
+FruitTagsImplicit	Tagged-Packing	sample-minimal	der	67028000	{"box":null}	confirmed by independent implementations
+FruitTagsImplicit	Tagged-Packing	sample-minimal	cxer	<Tagged-Packing><box/></Tagged-Packing>	{"box":null}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsImplicit	Tagged-Packing	sample-random-1	uper	80	{"bag":null}	confirmed by independent implementations
+FruitTagsImplicit	Tagged-Packing	sample-random-1	aper	80	{"bag":null}	confirmed by independent implementations
+FruitTagsImplicit	Tagged-Packing	sample-random-1	oer	81	{"bag":null}	confirmed by independent implementations
+FruitTagsImplicit	Tagged-Packing	sample-random-1	der	67028100	{"bag":null}	confirmed by independent implementations
+FruitTagsImplicit	Tagged-Packing	sample-random-1	cxer	<Tagged-Packing><bag/></Tagged-Packing>	{"bag":null}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsImplicit	Order	sample-minimal	uper	00	{"packing":{"box":null}}	confirmed by independent implementations
+FruitTagsImplicit	Order	sample-minimal	aper	00	{"packing":{"box":null}}	confirmed by independent implementations
+FruitTagsImplicit	Order	sample-minimal	oer	80	{"packing":{"box":null}}	confirmed by independent implementations
+FruitTagsImplicit	Order	sample-minimal	der	3004A3028000	{"packing":{"box":null}}	confirmed by independent implementations
+FruitTagsImplicit	Order	sample-minimal	cxer	<Order><packing><box/></packing></Order>	{"packing":{"box":null}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsImplicit	Order	sample-random-1	uper	80	{"packing":{"bag":null}}	confirmed by independent implementations
+FruitTagsImplicit	Order	sample-random-1	aper	80	{"packing":{"bag":null}}	confirmed by independent implementations
+FruitTagsImplicit	Order	sample-random-1	oer	81	{"packing":{"bag":null}}	confirmed by independent implementations
+FruitTagsImplicit	Order	sample-random-1	der	3004A3028100	{"packing":{"bag":null}}	confirmed by independent implementations
+FruitTagsImplicit	Order	sample-random-1	cxer	<Order><packing><bag/></packing></Order>	{"packing":{"bag":null}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsImplicit	Loose-Fields	sample-minimal	uper	00	{}	confirmed by independent implementations
+FruitTagsImplicit	Loose-Fields	sample-minimal	aper	00	{}	confirmed by independent implementations
+FruitTagsImplicit	Loose-Fields	sample-minimal	oer	00	{}	confirmed by independent implementations
+FruitTagsImplicit	Loose-Fields	sample-minimal	der	3000	{}	confirmed by independent implementations
+FruitTagsImplicit	Loose-Fields	sample-minimal	cxer	<Loose-Fields/>	{}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsImplicit	Loose-Fields	sample-full	uper	E02550860C593368D5B370	{"count":42,"ripe":true,"note":"01234567"}	confirmed by independent implementations
+FruitTagsImplicit	Loose-Fields	sample-full	aper	E0012A80083031323334353637	{"count":42,"ripe":true,"note":"01234567"}	confirmed by independent implementations
+FruitTagsImplicit	Loose-Fields	sample-full	oer	E0012AFF083031323334353637	{"count":42,"ripe":true,"note":"01234567"}	confirmed by independent implementations
+FruitTagsImplicit	Loose-Fields	sample-full	der	301002012A0101FF16083031323334353637	{"count":42,"ripe":true,"note":"01234567"}	confirmed by independent implementations
+FruitTagsImplicit	Loose-Fields	sample-full	cxer	<Loose-Fields><count>42</count><ripe><true/></ripe><note>01234567</note></Loose-Fields>	{"count":42,"ripe":true,"note":"01234567"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsImplicit	Loose-Fields	sample-random-0	uper	C04032B0	{"count":405,"ripe":true}	confirmed by independent implementations
+FruitTagsImplicit	Loose-Fields	sample-random-0	aper	C002019580	{"count":405,"ripe":true}	confirmed by independent implementations
+FruitTagsImplicit	Loose-Fields	sample-random-0	oer	C0020195FF	{"count":405,"ripe":true}	confirmed by independent implementations
+FruitTagsImplicit	Loose-Fields	sample-random-0	der	3007020201950101FF	{"count":405,"ripe":true}	confirmed by independent implementations
+FruitTagsImplicit	Loose-Fields	sample-random-0	cxer	<Loose-Fields><count>405</count><ripe><true/></ripe></Loose-Fields>	{"count":405,"ripe":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsImplicit	Loose-Fields	sample-random-1	uper	705D1D3AB5A8	{"ripe":true,"note":"htu5T"}	confirmed by independent implementations
+FruitTagsImplicit	Loose-Fields	sample-random-1	aper	70056874753554	{"ripe":true,"note":"htu5T"}	confirmed by independent implementations
+FruitTagsImplicit	Loose-Fields	sample-random-1	oer	60FF056874753554	{"ripe":true,"note":"htu5T"}	confirmed by independent implementations
+FruitTagsImplicit	Loose-Fields	sample-random-1	der	300A0101FF16056874753554	{"ripe":true,"note":"htu5T"}	confirmed by independent implementations
+FruitTagsImplicit	Loose-Fields	sample-random-1	cxer	<Loose-Fields><ripe><true/></ripe><note>htu5T</note></Loose-Fields>	{"ripe":true,"note":"htu5T"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsImplicit	Loose-Fields	sample-random-2	uper	80402A40	{"count":338}	confirmed by independent implementations
+FruitTagsImplicit	Loose-Fields	sample-random-2	aper	80020152	{"count":338}	confirmed by independent implementations
+FruitTagsImplicit	Loose-Fields	sample-random-2	oer	80020152	{"count":338}	confirmed by independent implementations
+FruitTagsImplicit	Loose-Fields	sample-random-2	der	300402020152	{"count":338}	confirmed by independent implementations
+FruitTagsImplicit	Loose-Fields	sample-random-2	cxer	<Loose-Fields><count>338</count></Loose-Fields>	{"count":338}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsImplicit	Loose-Fields	sample-random-3	uper	E05FDF20473A2878	{"count":-263,"ripe":false,"note":"9hPx"}	confirmed by independent implementations
+FruitTagsImplicit	Loose-Fields	sample-random-3	aper	E002FEF9000439685078	{"count":-263,"ripe":false,"note":"9hPx"}	confirmed by independent implementations
+FruitTagsImplicit	Loose-Fields	sample-random-3	oer	E002FEF9000439685078	{"count":-263,"ripe":false,"note":"9hPx"}	confirmed by independent implementations
+FruitTagsImplicit	Loose-Fields	sample-random-3	der	300D0202FEF9010100160439685078	{"count":-263,"ripe":false,"note":"9hPx"}	confirmed by independent implementations
+FruitTagsImplicit	Loose-Fields	sample-random-3	cxer	<Loose-Fields><count>-263</count><ripe><false/></ripe><note>9hPx</note></Loose-Fields>	{"count":-263,"ripe":false,"note":"9hPx"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsImplicit	Loose-Fields	sample-random-4	uper	20DB69B4F539C0	{"note":"mS4zN8"}	confirmed by independent implementations
+FruitTagsImplicit	Loose-Fields	sample-random-4	aper	20066D53347A4E38	{"note":"mS4zN8"}	confirmed by independent implementations
+FruitTagsImplicit	Loose-Fields	sample-random-4	oer	20066D53347A4E38	{"note":"mS4zN8"}	confirmed by independent implementations
+FruitTagsImplicit	Loose-Fields	sample-random-4	der	300816066D53347A4E38	{"note":"mS4zN8"}	confirmed by independent implementations
+FruitTagsImplicit	Loose-Fields	sample-random-4	cxer	<Loose-Fields><note>mS4zN8</note></Loose-Fields>	{"note":"mS4zN8"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsAutomatic	Basket	sample-minimal	uper	0100008000	{"count":0,"kind":{"apple":null},"crate":0}	confirmed by independent implementations
+FruitTagsAutomatic	Basket	sample-minimal	aper	0100000100	{"count":0,"kind":{"apple":null},"crate":0}	confirmed by independent implementations
+FruitTagsAutomatic	Basket	sample-minimal	oer	0100800100	{"count":0,"kind":{"apple":null},"crate":0}	confirmed by independent implementations
+FruitTagsAutomatic	Basket	sample-minimal	der	300C800100A1028000A203020100	{"count":0,"kind":{"apple":null},"crate":0}	confirmed by independent implementations
+FruitTagsAutomatic	Basket	sample-minimal	cxer	<Basket><count>0</count><kind><apple/></kind><crate>0</crate></Basket>	{"count":0,"kind":{"apple":null},"crate":0}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsAutomatic	Basket	sample-full	uper	012A009500	{"count":42,"kind":{"apple":null},"crate":42}	confirmed by independent implementations
+FruitTagsAutomatic	Basket	sample-full	aper	012A00012A	{"count":42,"kind":{"apple":null},"crate":42}	confirmed by independent implementations
+FruitTagsAutomatic	Basket	sample-full	oer	012A80012A	{"count":42,"kind":{"apple":null},"crate":42}	confirmed by independent implementations
+FruitTagsAutomatic	Basket	sample-full	der	300C80012AA1028000A20302012A	{"count":42,"kind":{"apple":null},"crate":42}	confirmed by independent implementations
+FruitTagsAutomatic	Basket	sample-full	cxer	<Basket><count>42</count><kind><apple/></kind><crate>42</crate></Basket>	{"count":42,"kind":{"apple":null},"crate":42}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsAutomatic	Basket	sample-random-0	uper	0200F2017EDE80	{"count":242,"kind":{"apple":null},"crate":-579}	confirmed by independent implementations
+FruitTagsAutomatic	Basket	sample-random-0	aper	0200F20002FDBD	{"count":242,"kind":{"apple":null},"crate":-579}	confirmed by independent implementations
+FruitTagsAutomatic	Basket	sample-random-0	oer	0200F28002FDBD	{"count":242,"kind":{"apple":null},"crate":-579}	confirmed by independent implementations
+FruitTagsAutomatic	Basket	sample-random-0	der	300E800200F2A1028000A2040202FDBD	{"count":242,"kind":{"apple":null},"crate":-579}	confirmed by independent implementations
+FruitTagsAutomatic	Basket	sample-random-0	cxer	<Basket><count>242</count><kind><apple/></kind><crate>-579</crate></Basket>	{"count":242,"kind":{"apple":null},"crate":-579}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsAutomatic	Basket	sample-random-1	uper	0201E3017EC300	{"count":483,"kind":{"apple":null},"crate":-634}	confirmed by independent implementations
+FruitTagsAutomatic	Basket	sample-random-1	aper	0201E30002FD86	{"count":483,"kind":{"apple":null},"crate":-634}	confirmed by independent implementations
+FruitTagsAutomatic	Basket	sample-random-1	oer	0201E38002FD86	{"count":483,"kind":{"apple":null},"crate":-634}	confirmed by independent implementations
+FruitTagsAutomatic	Basket	sample-random-1	der	300E800201E3A1028000A2040202FD86	{"count":483,"kind":{"apple":null},"crate":-634}	confirmed by independent implementations
+FruitTagsAutomatic	Basket	sample-random-1	cxer	<Basket><count>483</count><kind><apple/></kind><crate>-634</crate></Basket>	{"count":483,"kind":{"apple":null},"crate":-634}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsAutomatic	Basket	sample-random-2	uper	02FF27017E6480	{"count":-217,"kind":{"apple":null},"crate":-823}	confirmed by independent implementations
+FruitTagsAutomatic	Basket	sample-random-2	aper	02FF270002FCC9	{"count":-217,"kind":{"apple":null},"crate":-823}	confirmed by independent implementations
+FruitTagsAutomatic	Basket	sample-random-2	oer	02FF278002FCC9	{"count":-217,"kind":{"apple":null},"crate":-823}	confirmed by independent implementations
+FruitTagsAutomatic	Basket	sample-random-2	der	300E8002FF27A1028000A2040202FCC9	{"count":-217,"kind":{"apple":null},"crate":-823}	confirmed by independent implementations
+FruitTagsAutomatic	Basket	sample-random-2	cxer	<Basket><count>-217</count><kind><apple/></kind><crate>-823</crate></Basket>	{"count":-217,"kind":{"apple":null},"crate":-823}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsAutomatic	Basket	sample-random-3	uper	02FDD401009780	{"count":-556,"kind":{"apple":null},"crate":303}	confirmed by independent implementations
+FruitTagsAutomatic	Basket	sample-random-3	aper	02FDD40002012F	{"count":-556,"kind":{"apple":null},"crate":303}	confirmed by independent implementations
+FruitTagsAutomatic	Basket	sample-random-3	oer	02FDD48002012F	{"count":-556,"kind":{"apple":null},"crate":303}	confirmed by independent implementations
+FruitTagsAutomatic	Basket	sample-random-3	der	300E8002FDD4A1028000A2040202012F	{"count":-556,"kind":{"apple":null},"crate":303}	confirmed by independent implementations
+FruitTagsAutomatic	Basket	sample-random-3	cxer	<Basket><count>-556</count><kind><apple/></kind><crate>303</crate></Basket>	{"count":-556,"kind":{"apple":null},"crate":303}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsAutomatic	Basket	sample-random-4	uper	016101006880	{"count":97,"kind":{"apple":null},"crate":209}	confirmed by independent implementations
+FruitTagsAutomatic	Basket	sample-random-4	aper	0161000200D1	{"count":97,"kind":{"apple":null},"crate":209}	confirmed by independent implementations
+FruitTagsAutomatic	Basket	sample-random-4	oer	0161800200D1	{"count":97,"kind":{"apple":null},"crate":209}	confirmed by independent implementations
+FruitTagsAutomatic	Basket	sample-random-4	der	300D800161A1028000A204020200D1	{"count":97,"kind":{"apple":null},"crate":209}	confirmed by independent implementations
+FruitTagsAutomatic	Basket	sample-random-4	cxer	<Basket><count>97</count><kind><apple/></kind><crate>209</crate></Basket>	{"count":97,"kind":{"apple":null},"crate":209}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsAutomatic	Hand-Tagged	sample-minimal	uper	01000000	{"first":0,"second":false,"third":""}	confirmed by independent implementations
+FruitTagsAutomatic	Hand-Tagged	sample-minimal	aper	01000000	{"first":0,"second":false,"third":""}	confirmed by independent implementations
+FruitTagsAutomatic	Hand-Tagged	sample-minimal	oer	01000000	{"first":0,"second":false,"third":""}	confirmed by independent implementations
+FruitTagsAutomatic	Hand-Tagged	sample-minimal	der	30080201008501001600	{"first":0,"second":false,"third":""}	confirmed by independent implementations
+FruitTagsAutomatic	Hand-Tagged	sample-minimal	cxer	<Hand-Tagged><first>0</first><second><false/></second><third/></Hand-Tagged>	{"first":0,"second":false,"third":""}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsAutomatic	Hand-Tagged	sample-full	uper	012A843062C99B46AD9B80	{"first":42,"second":true,"third":"01234567"}	confirmed by independent implementations
+FruitTagsAutomatic	Hand-Tagged	sample-full	aper	012A80083031323334353637	{"first":42,"second":true,"third":"01234567"}	confirmed by independent implementations
+FruitTagsAutomatic	Hand-Tagged	sample-full	oer	012AFF083031323334353637	{"first":42,"second":true,"third":"01234567"}	confirmed by independent implementations
+FruitTagsAutomatic	Hand-Tagged	sample-full	der	301002012A8501FF16083031323334353637	{"first":42,"second":true,"third":"01234567"}	confirmed by independent implementations
+FruitTagsAutomatic	Hand-Tagged	sample-full	cxer	<Hand-Tagged><first>42</first><second><true/></second><third>01234567</third></Hand-Tagged>	{"first":42,"second":true,"third":"01234567"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsAutomatic	Hand-Tagged	sample-random-0	uper	0200F28239DD9228	{"first":242,"second":true,"third":"9ndE"}	confirmed by independent implementations
+FruitTagsAutomatic	Hand-Tagged	sample-random-0	aper	0200F28004396E6445	{"first":242,"second":true,"third":"9ndE"}	confirmed by independent implementations
+FruitTagsAutomatic	Hand-Tagged	sample-random-0	oer	0200F2FF04396E6445	{"first":242,"second":true,"third":"9ndE"}	confirmed by independent implementations
+FruitTagsAutomatic	Hand-Tagged	sample-random-0	der	300D020200F28501FF1604396E6445	{"first":242,"second":true,"third":"9ndE"}	confirmed by independent implementations
+FruitTagsAutomatic	Hand-Tagged	sample-random-0	cxer	<Hand-Tagged><first>242</first><second><true/></second><third>9ndE</third></Hand-Tagged>	{"first":242,"second":true,"third":"9ndE"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsAutomatic	Hand-Tagged	sample-random-1	uper	0201E38370D1D3AB5A80	{"first":483,"second":true,"third":"phtu5T"}	confirmed by independent implementations
+FruitTagsAutomatic	Hand-Tagged	sample-random-1	aper	0201E38006706874753554	{"first":483,"second":true,"third":"phtu5T"}	confirmed by independent implementations
+FruitTagsAutomatic	Hand-Tagged	sample-random-1	oer	0201E3FF06706874753554	{"first":483,"second":true,"third":"phtu5T"}	confirmed by independent implementations
+FruitTagsAutomatic	Hand-Tagged	sample-random-1	der	300F020201E38501FF1606706874753554	{"first":483,"second":true,"third":"phtu5T"}	confirmed by independent implementations
+FruitTagsAutomatic	Hand-Tagged	sample-random-1	cxer	<Hand-Tagged><first>483</first><second><true/></second><third>phtu5T</third></Hand-Tagged>	{"first":483,"second":true,"third":"phtu5T"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsAutomatic	Hand-Tagged	sample-random-2	uper	02FF2781B1D928	{"first":-217,"second":true,"third":"1lJ"}	confirmed by independent implementations
+FruitTagsAutomatic	Hand-Tagged	sample-random-2	aper	02FF278003316C4A	{"first":-217,"second":true,"third":"1lJ"}	confirmed by independent implementations
+FruitTagsAutomatic	Hand-Tagged	sample-random-2	oer	02FF27FF03316C4A	{"first":-217,"second":true,"third":"1lJ"}	confirmed by independent implementations
+FruitTagsAutomatic	Hand-Tagged	sample-random-2	der	300C0202FF278501FF1603316C4A	{"first":-217,"second":true,"third":"1lJ"}	confirmed by independent implementations
+FruitTagsAutomatic	Hand-Tagged	sample-random-2	cxer	<Hand-Tagged><first>-217</first><second><true/></second><third>1lJ</third></Hand-Tagged>	{"first":-217,"second":true,"third":"1lJ"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsAutomatic	Hand-Tagged	sample-random-3	uper	02FDD480DA	{"first":-556,"second":true,"third":"Z"}	confirmed by independent implementations
+FruitTagsAutomatic	Hand-Tagged	sample-random-3	aper	02FDD480015A	{"first":-556,"second":true,"third":"Z"}	confirmed by independent implementations
+FruitTagsAutomatic	Hand-Tagged	sample-random-3	oer	02FDD4FF015A	{"first":-556,"second":true,"third":"Z"}	confirmed by independent implementations
+FruitTagsAutomatic	Hand-Tagged	sample-random-3	der	300A0202FDD48501FF16015A	{"first":-556,"second":true,"third":"Z"}	confirmed by independent implementations
+FruitTagsAutomatic	Hand-Tagged	sample-random-3	cxer	<Hand-Tagged><first>-556</first><second><true/></second><third>Z</third></Hand-Tagged>	{"first":-556,"second":true,"third":"Z"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsAutomatic	Hand-Tagged	sample-random-4	uper	0161836DA6D3D4E700	{"first":97,"second":true,"third":"mS4zN8"}	confirmed by independent implementations
+FruitTagsAutomatic	Hand-Tagged	sample-random-4	aper	016180066D53347A4E38	{"first":97,"second":true,"third":"mS4zN8"}	confirmed by independent implementations
+FruitTagsAutomatic	Hand-Tagged	sample-random-4	oer	0161FF066D53347A4E38	{"first":97,"second":true,"third":"mS4zN8"}	confirmed by independent implementations
+FruitTagsAutomatic	Hand-Tagged	sample-random-4	der	300E0201618501FF16066D53347A4E38	{"first":97,"second":true,"third":"mS4zN8"}	confirmed by independent implementations
+FruitTagsAutomatic	Hand-Tagged	sample-random-4	cxer	<Hand-Tagged><first>97</first><second><true/></second><third>mS4zN8</third></Hand-Tagged>	{"first":97,"second":true,"third":"mS4zN8"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsAutomatic	Timed-Basket	sample-minimal	cxer	<Timed-Basket><picked>19700101000000Z</picked><label/><count>0</count></Timed-Basket>	{"picked":"19700101000000Z","label":"","count":0}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsAutomatic	Timed-Basket	sample-full	cxer	<Timed-Basket><picked>20491231235959.5Z</picked><label>abcdefgh</label><count>42</count></Timed-Basket>	{"picked":"20491231235959.5Z","label":"6162636465666768","count":42}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsAutomatic	Timed-Basket	sample-random-0	cxer	<Timed-Basket><picked>19640122154247Z</picked><label>wbogyo</label><count>154</count></Timed-Basket>	{"picked":"19640122154247Z","label":"77626F67796F","count":154}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsAutomatic	Timed-Basket	sample-random-1	cxer	<Timed-Basket><picked>20150125060947Z</picked><label>etvrsrg</label><count>-361</count></Timed-Basket>	{"picked":"20150125060947Z","label":"65747672737267","count":-361}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsAutomatic	Timed-Basket	sample-random-2	cxer	<Timed-Basket><picked>19790423111159Z</picked><label>rpcmleo</label><count>-593</count></Timed-Basket>	{"picked":"19790423111159Z","label":"7270636D6C656F","count":-593}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsAutomatic	Timed-Basket	sample-random-3	cxer	<Timed-Basket><picked>19500408181019Z</picked><label>fpdl</label><count>691</count></Timed-Basket>	{"picked":"19500408181019Z","label":"6670646C","count":691}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsAutomatic	Timed-Basket	sample-random-4	cxer	<Timed-Basket><picked>20460722151524Z</picked><label>nrq</label><count>701</count></Timed-Basket>	{"picked":"20460722151524Z","label":"6E7271","count":701}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsAutomatic	Container	sample-minimal	uper	004000	{"crate":0}	confirmed by independent implementations
+FruitTagsAutomatic	Container	sample-minimal	aper	000100	{"crate":0}	confirmed by independent implementations
+FruitTagsAutomatic	Container	sample-minimal	oer	800100	{"crate":0}	confirmed by independent implementations
+FruitTagsAutomatic	Container	sample-minimal	der	800100	{"crate":0}	confirmed by independent implementations
+FruitTagsAutomatic	Container	sample-minimal	cxer	<Container><crate>0</crate></Container>	{"crate":0}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsAutomatic	Container	sample-full	uper	004A80	{"crate":42}	confirmed by independent implementations
+FruitTagsAutomatic	Container	sample-full	aper	00012A	{"crate":42}	confirmed by independent implementations
+FruitTagsAutomatic	Container	sample-full	oer	80012A	{"crate":42}	confirmed by independent implementations
+FruitTagsAutomatic	Container	sample-full	der	80012A	{"crate":42}	confirmed by independent implementations
+FruitTagsAutomatic	Container	sample-full	cxer	<Container><crate>42</crate></Container>	{"crate":42}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsAutomatic	Container	sample-random-0	uper	60	{"sack":true}	confirmed by independent implementations
+FruitTagsAutomatic	Container	sample-random-0	aper	60	{"sack":true}	confirmed by independent implementations
+FruitTagsAutomatic	Container	sample-random-0	oer	81FF	{"sack":true}	confirmed by independent implementations
+FruitTagsAutomatic	Container	sample-random-0	der	8101FF	{"sack":true}	confirmed by independent implementations
+FruitTagsAutomatic	Container	sample-random-0	cxer	<Container><sack><true/></sack></Container>	{"sack":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsAutomatic	Container	sample-random-1	uper	80	{"bin":null}	confirmed by independent implementations
+FruitTagsAutomatic	Container	sample-random-1	aper	80	{"bin":null}	confirmed by independent implementations
+FruitTagsAutomatic	Container	sample-random-1	oer	82	{"bin":null}	confirmed by independent implementations
+FruitTagsAutomatic	Container	sample-random-1	der	8200	{"bin":null}	confirmed by independent implementations
+FruitTagsAutomatic	Container	sample-random-1	cxer	<Container><bin/></Container>	{"bin":null}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsAutomatic	Growing-Basket	sample-minimal	uper	008000	{"apples":0}	confirmed by independent implementations
+FruitTagsAutomatic	Growing-Basket	sample-minimal	aper	000100	{"apples":0}	confirmed by independent implementations
+FruitTagsAutomatic	Growing-Basket	sample-minimal	oer	000100	{"apples":0}	confirmed by independent implementations
+FruitTagsAutomatic	Growing-Basket	sample-minimal	der	3003800100	{"apples":0}	confirmed by independent implementations
+FruitTagsAutomatic	Growing-Basket	sample-minimal	cxer	<Growing-Basket><apples>0</apples></Growing-Basket>	{"apples":0}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsAutomatic	Growing-Basket	sample-full	uper	809501C0804A80804A80	{"apples":42,"pears":42,"plums":42}	confirmed by independent implementations
+FruitTagsAutomatic	Growing-Basket	sample-full	aper	80012A038002012A02012A	{"apples":42,"pears":42,"plums":42}	confirmed by independent implementations
+FruitTagsAutomatic	Growing-Basket	sample-full	oer	80012A0206C002012A02012A	{"apples":42,"pears":42,"plums":42}	confirmed by independent implementations
+FruitTagsAutomatic	Growing-Basket	sample-full	der	300980012A81012A82012A	{"apples":42,"pears":42,"plums":42}	confirmed by independent implementations
+FruitTagsAutomatic	Growing-Basket	sample-full	cxer	<Growing-Basket><apples>42</apples><pears>42</pears><plums>42</plums></Growing-Basket>	{"apples":42,"pears":42,"plums":42}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsAutomatic	Growing-Basket	sample-random-0	uper	8100790180C0BF6F40	{"apples":242,"pears":-579}	confirmed by independent implementations
+FruitTagsAutomatic	Growing-Basket	sample-random-0	aper	800200F203000302FDBD	{"apples":242,"pears":-579}	confirmed by independent implementations
+FruitTagsAutomatic	Growing-Basket	sample-random-0	oer	800200F20206800302FDBD	{"apples":242,"pears":-579}	confirmed by independent implementations
+FruitTagsAutomatic	Growing-Basket	sample-random-0	der	3008800200F28102FDBD	{"apples":242,"pears":-579}	confirmed by independent implementations
+FruitTagsAutomatic	Growing-Basket	sample-random-0	cxer	<Growing-Basket><apples>242</apples><pears>-579</pears></Growing-Basket>	{"apples":242,"pears":-579}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsAutomatic	Growing-Basket	sample-random-1	uper	8100F18180C0BF6180	{"apples":483,"pears":-634}	confirmed by independent implementations
+FruitTagsAutomatic	Growing-Basket	sample-random-1	aper	800201E303000302FD86	{"apples":483,"pears":-634}	confirmed by independent implementations
+FruitTagsAutomatic	Growing-Basket	sample-random-1	oer	800201E30206800302FD86	{"apples":483,"pears":-634}	confirmed by independent implementations
+FruitTagsAutomatic	Growing-Basket	sample-random-1	der	3008800201E38102FD86	{"apples":483,"pears":-634}	confirmed by independent implementations
+FruitTagsAutomatic	Growing-Basket	sample-random-1	cxer	<Growing-Basket><apples>483</apples><pears>-634</pears></Growing-Basket>	{"apples":483,"pears":-634}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsAutomatic	Growing-Basket	sample-random-2	uper	817F9381C0C0BF3240807700	{"apples":-217,"pears":-823,"plums":-36}	confirmed by independent implementations
+FruitTagsAutomatic	Growing-Basket	sample-random-2	aper	8002FF2703800302FCC90201DC	{"apples":-217,"pears":-823,"plums":-36}	confirmed by independent implementations
+FruitTagsAutomatic	Growing-Basket	sample-random-2	oer	8002FF270206C00302FCC90201DC	{"apples":-217,"pears":-823,"plums":-36}	confirmed by independent implementations
+FruitTagsAutomatic	Growing-Basket	sample-random-2	der	300B8002FF278102FCC98201DC	{"apples":-217,"pears":-823,"plums":-36}	confirmed by independent implementations
+FruitTagsAutomatic	Growing-Basket	sample-random-2	cxer	<Growing-Basket><apples>-217</apples><pears>-823</pears><plums>-36</plums></Growing-Basket>	{"apples":-217,"pears":-823,"plums":-36}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsAutomatic	Growing-Basket	sample-random-3	uper	817EEA01C0C0804BC0C0BF2C80	{"apples":-556,"pears":303,"plums":-846}	confirmed by independent implementations
+FruitTagsAutomatic	Growing-Basket	sample-random-3	aper	8002FDD403800302012F0302FCB2	{"apples":-556,"pears":303,"plums":-846}	confirmed by independent implementations
+FruitTagsAutomatic	Growing-Basket	sample-random-3	oer	8002FDD40206C00302012F0302FCB2	{"apples":-556,"pears":303,"plums":-846}	confirmed by independent implementations
+FruitTagsAutomatic	Growing-Basket	sample-random-3	der	300C8002FDD48102012F8202FCB2	{"apples":-556,"pears":303,"plums":-846}	confirmed by independent implementations
+FruitTagsAutomatic	Growing-Basket	sample-random-3	cxer	<Growing-Basket><apples>-556</apples><pears>303</pears><plums>-846</plums></Growing-Basket>	{"apples":-556,"pears":303,"plums":-846}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsAutomatic	Growing-Basket	sample-random-4	uper	80B08180C0803440	{"apples":97,"pears":209}	confirmed by independent implementations
+FruitTagsAutomatic	Growing-Basket	sample-random-4	aper	8001610300030200D1	{"apples":97,"pears":209}	confirmed by independent implementations
+FruitTagsAutomatic	Growing-Basket	sample-random-4	oer	800161020680030200D1	{"apples":97,"pears":209}	confirmed by independent implementations
+FruitTagsAutomatic	Growing-Basket	sample-random-4	der	3007800161810200D1	{"apples":97,"pears":209}	confirmed by independent implementations
+FruitTagsAutomatic	Growing-Basket	sample-random-4	cxer	<Growing-Basket><apples>97</apples><pears>209</pears></Growing-Basket>	{"apples":97,"pears":209}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsDefault	Seed-Id	sample-minimal	uper	0100	0	confirmed by independent implementations
+FruitTagsDefault	Seed-Id	sample-minimal	aper	0100	0	confirmed by independent implementations
+FruitTagsDefault	Seed-Id	sample-minimal	oer	0100	0	confirmed by independent implementations
+FruitTagsDefault	Seed-Id	sample-minimal	der	A003020100	0	confirmed by independent implementations
+FruitTagsDefault	Seed-Id	sample-minimal	cxer	<Seed-Id>0</Seed-Id>	0	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsDefault	Seed-Id	sample-full	uper	012A	42	confirmed by independent implementations
+FruitTagsDefault	Seed-Id	sample-full	aper	012A	42	confirmed by independent implementations
+FruitTagsDefault	Seed-Id	sample-full	oer	012A	42	confirmed by independent implementations
+FruitTagsDefault	Seed-Id	sample-full	der	A00302012A	42	confirmed by independent implementations
+FruitTagsDefault	Seed-Id	sample-full	cxer	<Seed-Id>42</Seed-Id>	42	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsDefault	Seed-Id	sample-random-0	uper	0200F2	242	confirmed by independent implementations
+FruitTagsDefault	Seed-Id	sample-random-0	aper	0200F2	242	confirmed by independent implementations
+FruitTagsDefault	Seed-Id	sample-random-0	oer	0200F2	242	confirmed by independent implementations
+FruitTagsDefault	Seed-Id	sample-random-0	der	A004020200F2	242	confirmed by independent implementations
+FruitTagsDefault	Seed-Id	sample-random-0	cxer	<Seed-Id>242</Seed-Id>	242	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsDefault	Seed-Id	sample-random-1	uper	0201E3	483	confirmed by independent implementations
+FruitTagsDefault	Seed-Id	sample-random-1	aper	0201E3	483	confirmed by independent implementations
+FruitTagsDefault	Seed-Id	sample-random-1	oer	0201E3	483	confirmed by independent implementations
+FruitTagsDefault	Seed-Id	sample-random-1	der	A004020201E3	483	confirmed by independent implementations
+FruitTagsDefault	Seed-Id	sample-random-1	cxer	<Seed-Id>483</Seed-Id>	483	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsDefault	Seed-Id	sample-random-2	uper	02FF27	-217	confirmed by independent implementations
+FruitTagsDefault	Seed-Id	sample-random-2	aper	02FF27	-217	confirmed by independent implementations
+FruitTagsDefault	Seed-Id	sample-random-2	oer	02FF27	-217	confirmed by independent implementations
+FruitTagsDefault	Seed-Id	sample-random-2	der	A0040202FF27	-217	confirmed by independent implementations
+FruitTagsDefault	Seed-Id	sample-random-2	cxer	<Seed-Id>-217</Seed-Id>	-217	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsDefault	Seed-Id	sample-random-3	uper	02FDD4	-556	confirmed by independent implementations
+FruitTagsDefault	Seed-Id	sample-random-3	aper	02FDD4	-556	confirmed by independent implementations
+FruitTagsDefault	Seed-Id	sample-random-3	oer	02FDD4	-556	confirmed by independent implementations
+FruitTagsDefault	Seed-Id	sample-random-3	der	A0040202FDD4	-556	confirmed by independent implementations
+FruitTagsDefault	Seed-Id	sample-random-3	cxer	<Seed-Id>-556</Seed-Id>	-556	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsDefault	Seed-Id	sample-random-4	uper	0161	97	confirmed by independent implementations
+FruitTagsDefault	Seed-Id	sample-random-4	aper	0161	97	confirmed by independent implementations
+FruitTagsDefault	Seed-Id	sample-random-4	oer	0161	97	confirmed by independent implementations
+FruitTagsDefault	Seed-Id	sample-random-4	der	A003020161	97	confirmed by independent implementations
+FruitTagsDefault	Seed-Id	sample-random-4	cxer	<Seed-Id>97</Seed-Id>	97	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsDefault	Seed-Pair	sample-minimal	uper	01000100	{"left":0,"right":0}	confirmed by independent implementations
+FruitTagsDefault	Seed-Pair	sample-minimal	aper	01000100	{"left":0,"right":0}	confirmed by independent implementations
+FruitTagsDefault	Seed-Pair	sample-minimal	oer	01000100	{"left":0,"right":0}	confirmed by independent implementations
+FruitTagsDefault	Seed-Pair	sample-minimal	der	300EA005A003020100A105A003020100	{"left":0,"right":0}	confirmed by independent implementations
+FruitTagsDefault	Seed-Pair	sample-minimal	cxer	<Seed-Pair><left>0</left><right>0</right></Seed-Pair>	{"left":0,"right":0}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsDefault	Seed-Pair	sample-full	uper	012A012A	{"left":42,"right":42}	confirmed by independent implementations
+FruitTagsDefault	Seed-Pair	sample-full	aper	012A012A	{"left":42,"right":42}	confirmed by independent implementations
+FruitTagsDefault	Seed-Pair	sample-full	oer	012A012A	{"left":42,"right":42}	confirmed by independent implementations
+FruitTagsDefault	Seed-Pair	sample-full	der	300EA005A00302012AA105A00302012A	{"left":42,"right":42}	confirmed by independent implementations
+FruitTagsDefault	Seed-Pair	sample-full	cxer	<Seed-Pair><left>42</left><right>42</right></Seed-Pair>	{"left":42,"right":42}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsDefault	Seed-Pair	sample-random-0	uper	0200F20202DB	{"left":242,"right":731}	confirmed by independent implementations
+FruitTagsDefault	Seed-Pair	sample-random-0	aper	0200F20202DB	{"left":242,"right":731}	confirmed by independent implementations
+FruitTagsDefault	Seed-Pair	sample-random-0	oer	0200F20202DB	{"left":242,"right":731}	confirmed by independent implementations
+FruitTagsDefault	Seed-Pair	sample-random-0	der	3010A006A004020200F2A106A004020202DB	{"left":242,"right":731}	confirmed by independent implementations
+FruitTagsDefault	Seed-Pair	sample-random-0	cxer	<Seed-Pair><left>242</left><right>731</right></Seed-Pair>	{"left":242,"right":731}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsDefault	Seed-Pair	sample-random-1	uper	0201E302FE11	{"left":483,"right":-495}	confirmed by independent implementations
+FruitTagsDefault	Seed-Pair	sample-random-1	aper	0201E302FE11	{"left":483,"right":-495}	confirmed by independent implementations
+FruitTagsDefault	Seed-Pair	sample-random-1	oer	0201E302FE11	{"left":483,"right":-495}	confirmed by independent implementations
+FruitTagsDefault	Seed-Pair	sample-random-1	der	3010A006A004020201E3A106A0040202FE11	{"left":483,"right":-495}	confirmed by independent implementations
+FruitTagsDefault	Seed-Pair	sample-random-1	cxer	<Seed-Pair><left>483</left><right>-495</right></Seed-Pair>	{"left":483,"right":-495}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsDefault	Seed-Pair	sample-random-2	uper	02FF2702FD26	{"left":-217,"right":-730}	confirmed by independent implementations
+FruitTagsDefault	Seed-Pair	sample-random-2	aper	02FF2702FD26	{"left":-217,"right":-730}	confirmed by independent implementations
+FruitTagsDefault	Seed-Pair	sample-random-2	oer	02FF2702FD26	{"left":-217,"right":-730}	confirmed by independent implementations
+FruitTagsDefault	Seed-Pair	sample-random-2	der	3010A006A0040202FF27A106A0040202FD26	{"left":-217,"right":-730}	confirmed by independent implementations
+FruitTagsDefault	Seed-Pair	sample-random-2	cxer	<Seed-Pair><left>-217</left><right>-730</right></Seed-Pair>	{"left":-217,"right":-730}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsDefault	Seed-Pair	sample-random-3	uper	02FDD40203CC	{"left":-556,"right":972}	confirmed by independent implementations
+FruitTagsDefault	Seed-Pair	sample-random-3	aper	02FDD40203CC	{"left":-556,"right":972}	confirmed by independent implementations
+FruitTagsDefault	Seed-Pair	sample-random-3	oer	02FDD40203CC	{"left":-556,"right":972}	confirmed by independent implementations
+FruitTagsDefault	Seed-Pair	sample-random-3	der	3010A006A0040202FDD4A106A004020203CC	{"left":-556,"right":972}	confirmed by independent implementations
+FruitTagsDefault	Seed-Pair	sample-random-3	cxer	<Seed-Pair><left>-556</left><right>972</right></Seed-Pair>	{"left":-556,"right":972}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsDefault	Seed-Pair	sample-random-4	uper	016102FF30	{"left":97,"right":-208}	confirmed by independent implementations
+FruitTagsDefault	Seed-Pair	sample-random-4	aper	016102FF30	{"left":97,"right":-208}	confirmed by independent implementations
+FruitTagsDefault	Seed-Pair	sample-random-4	oer	016102FF30	{"left":97,"right":-208}	confirmed by independent implementations
+FruitTagsDefault	Seed-Pair	sample-random-4	der	300FA005A003020161A106A0040202FF30	{"left":97,"right":-208}	confirmed by independent implementations
+FruitTagsDefault	Seed-Pair	sample-random-4	cxer	<Seed-Pair><left>97</left><right>-208</right></Seed-Pair>	{"left":97,"right":-208}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExtensible	Jar	sample-minimal	uper	0000	{"jam":"","sealed":false}	confirmed by independent implementations
+FruitTagsExtensible	Jar	sample-minimal	aper	000000	{"jam":"","sealed":false}	confirmed by independent implementations
+FruitTagsExtensible	Jar	sample-minimal	oer	000000	{"jam":"","sealed":false}	confirmed by independent implementations
+FruitTagsExtensible	Jar	sample-minimal	der	30058000810100	{"jam":"","sealed":false}	confirmed by independent implementations
+FruitTagsExtensible	Jar	sample-minimal	cxer	<Jar><jam/><sealed><false/></sealed></Jar>	{"jam":"","sealed":false}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExtensible	Jar	sample-full	uper	0430B131B232B333B440	{"jam":"abcdefgh","sealed":true}	confirmed by independent implementations
+FruitTagsExtensible	Jar	sample-full	aper	0008616263646566676880	{"jam":"abcdefgh","sealed":true}	confirmed by independent implementations
+FruitTagsExtensible	Jar	sample-full	oer	00086162636465666768FF	{"jam":"abcdefgh","sealed":true}	confirmed by independent implementations
+FruitTagsExtensible	Jar	sample-full	der	300D800861626364656667688101FF	{"jam":"abcdefgh","sealed":true}	confirmed by independent implementations
+FruitTagsExtensible	Jar	sample-full	cxer	<Jar><jam>abcdefgh</jam><sealed><true/></sealed></Jar>	{"jam":"abcdefgh","sealed":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExtensible	Jar	sample-random-0	uper	01BA353080	{"jam":"tja","sealed":false}	confirmed by independent implementations
+FruitTagsExtensible	Jar	sample-random-0	aper	0003746A6100	{"jam":"tja","sealed":false}	confirmed by independent implementations
+FruitTagsExtensible	Jar	sample-random-0	oer	0003746A6100	{"jam":"tja","sealed":false}	confirmed by independent implementations
+FruitTagsExtensible	Jar	sample-random-0	der	30088003746A61810100	{"jam":"tja","sealed":false}	confirmed by independent implementations
+FruitTagsExtensible	Jar	sample-random-0	cxer	<Jar><jam>tja</jam><sealed><false/></sealed></Jar>	{"jam":"tja","sealed":false}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExtensible	Jar	sample-random-1	uper	023BB3BB3740	{"jam":"wgvn","sealed":true}	confirmed by independent implementations
+FruitTagsExtensible	Jar	sample-random-1	aper	00047767766E80	{"jam":"wgvn","sealed":true}	confirmed by independent implementations
+FruitTagsExtensible	Jar	sample-random-1	oer	00047767766EFF	{"jam":"wgvn","sealed":true}	confirmed by independent implementations
+FruitTagsExtensible	Jar	sample-random-1	der	300980047767766E8101FF	{"jam":"wgvn","sealed":true}	confirmed by independent implementations
+FruitTagsExtensible	Jar	sample-random-1	cxer	<Jar><jam>wgvn</jam><sealed><true/></sealed></Jar>	{"jam":"wgvn","sealed":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExtensible	Jar	sample-random-2	uper	0040	{"jam":"","sealed":true}	confirmed by independent implementations
+FruitTagsExtensible	Jar	sample-random-2	aper	000080	{"jam":"","sealed":true}	confirmed by independent implementations
+FruitTagsExtensible	Jar	sample-random-2	oer	0000FF	{"jam":"","sealed":true}	confirmed by independent implementations
+FruitTagsExtensible	Jar	sample-random-2	der	300580008101FF	{"jam":"","sealed":true}	confirmed by independent implementations
+FruitTagsExtensible	Jar	sample-random-2	cxer	<Jar><jam/><sealed><true/></sealed></Jar>	{"jam":"","sealed":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExtensible	Jar	sample-random-3	uper	033533B9B1323640	{"jam":"jgsbdl","sealed":true}	confirmed by independent implementations
+FruitTagsExtensible	Jar	sample-random-3	aper	00066A677362646C80	{"jam":"jgsbdl","sealed":true}	confirmed by independent implementations
+FruitTagsExtensible	Jar	sample-random-3	oer	00066A677362646CFF	{"jam":"jgsbdl","sealed":true}	confirmed by independent implementations
+FruitTagsExtensible	Jar	sample-random-3	der	300B80066A677362646C8101FF	{"jam":"jgsbdl","sealed":true}	confirmed by independent implementations
+FruitTagsExtensible	Jar	sample-random-3	cxer	<Jar><jam>jgsbdl</jam><sealed><true/></sealed></Jar>	{"jam":"jgsbdl","sealed":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExtensible	Jar	sample-random-4	uper	013B3840	{"jam":"vp","sealed":true}	confirmed by independent implementations
+FruitTagsExtensible	Jar	sample-random-4	aper	0002767080	{"jam":"vp","sealed":true}	confirmed by independent implementations
+FruitTagsExtensible	Jar	sample-random-4	oer	00027670FF	{"jam":"vp","sealed":true}	confirmed by independent implementations
+FruitTagsExtensible	Jar	sample-random-4	der	3007800276708101FF	{"jam":"vp","sealed":true}	confirmed by independent implementations
+FruitTagsExtensible	Jar	sample-random-4	cxer	<Jar><jam>vp</jam><sealed><true/></sealed></Jar>	{"jam":"vp","sealed":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExtensible	Lid	sample-minimal	uper	00	{"screw":null}	confirmed by independent implementations
+FruitTagsExtensible	Lid	sample-minimal	aper	00	{"screw":null}	confirmed by independent implementations
+FruitTagsExtensible	Lid	sample-minimal	oer	80	{"screw":null}	confirmed by independent implementations
+FruitTagsExtensible	Lid	sample-minimal	der	8000	{"screw":null}	confirmed by independent implementations
+FruitTagsExtensible	Lid	sample-minimal	cxer	<Lid><screw/></Lid>	{"screw":null}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExtensible	Lid	sample-random-1	uper	40	{"snap":null}	confirmed by independent implementations
+FruitTagsExtensible	Lid	sample-random-1	aper	40	{"snap":null}	confirmed by independent implementations
+FruitTagsExtensible	Lid	sample-random-1	oer	81	{"snap":null}	confirmed by independent implementations
+FruitTagsExtensible	Lid	sample-random-1	der	8100	{"snap":null}	confirmed by independent implementations
+FruitTagsExtensible	Lid	sample-random-1	cxer	<Lid><snap/></Lid>	{"snap":null}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExtensible	Glass	sample-minimal	uper	00	"clear"	confirmed by independent implementations
+FruitTagsExtensible	Glass	sample-minimal	aper	00	"clear"	confirmed by independent implementations
+FruitTagsExtensible	Glass	sample-minimal	oer	00	"clear"	confirmed by independent implementations
+FruitTagsExtensible	Glass	sample-minimal	der	0A0100	"clear"	confirmed by independent implementations
+FruitTagsExtensible	Glass	sample-minimal	cxer	<Glass><clear/></Glass>	"clear"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTagsExtensible	Glass	sample-full	uper	40	"amber"	confirmed by independent implementations
+FruitTagsExtensible	Glass	sample-full	aper	40	"amber"	confirmed by independent implementations
+FruitTagsExtensible	Glass	sample-full	oer	01	"amber"	confirmed by independent implementations
+FruitTagsExtensible	Glass	sample-full	der	0A0101	"amber"	confirmed by independent implementations
+FruitTagsExtensible	Glass	sample-full	cxer	<Glass><amber/></Glass>	"amber"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type

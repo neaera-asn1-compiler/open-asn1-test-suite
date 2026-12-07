@@ -1,0 +1,5 @@
+module	type	label	encoding	octets	jer	clause
+FruitComponentPaths	Box	mark-of-other-kind	uper	-	{"header":{"kind":1,"lot":7},"mark":"FR"}	X.682 10.7, 10.20
+FruitComponentPaths	Box	mark-of-other-kind	aper	-	{"header":{"kind":1,"lot":7},"mark":"FR"}	X.682 10.7, 10.20
+FruitComponentPaths	Box	mark-of-other-kind	oer	-	{"header":{"kind":1,"lot":7},"mark":"FR"}	X.682 10.7, 10.20
+FruitComponentPaths	Box	mark-of-other-kind	der	-	{"header":{"kind":1,"lot":7},"mark":"FR"}	X.682 10.7, 10.20

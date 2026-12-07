@@ -1,0 +1,37 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- Encoding prefixes of XER, and tags written with the encoding reference TAG.
+-- Tests X.680 9, 25.2, 25.3, 31.1.4, 31.1.6, 31.2.2 and 31.3; X.690 8.1.1.5; X.691 10.6.4;
+-- X.693 6.1; X.696 8.4.3; X.697 7.5.5.
+-- Only EXTENDED-XER reads an XER prefix, so every other encoding is that of the type without it.
+
+FruitEncodingPrefixes { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) encoding-instructions(9) prefixes(1) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+-- An XER prefix on the type of a type assignment (31.3).  It goes wherever the type reference is used (9.7).
+Crate-Photo ::= [XER:BASE64] OCTET STRING (SIZE (1..8))
+
+-- XER prefixes on components.  A prefix is not a tag, so automatic tagging still applies (25.2, 25.3).
+Crate-Label ::= SEQUENCE {
+   lot [XER:ATTRIBUTE] INTEGER (0..999),
+   grower [XER:NAME AS "Grower"] VisibleString (SIZE (1..12)),
+   weights [XER:LIST] SEQUENCE (SIZE (0..4)) OF INTEGER (0..255),
+   photo Crate-Photo OPTIONAL
+}
+
+-- A tag that names the encoding reference TAG (31.2.2), under an XER prefix.  The component is
+-- textually tagged (25.2 b), so the list gets no automatic tags (25.3).
+Bin-Tag ::= SEQUENCE {
+   bin [XER:ATTRIBUTE] [TAG: 7] INTEGER (0..99),
+   row [TAG: APPLICATION 2] BOOLEAN
+}
+
+-- Two prefixes of one encoding reference on one type (9.5).
+Seed-Line ::= [XER:LIST] [XER:NAME AS "Seeds"] SEQUENCE (SIZE (1..3)) OF INTEGER (0..9)
+
+-- The value notation of a prefixed type is that of the type it prefixes (31.1.6).
+first-label Crate-Label ::= { lot 12, grower "Ann", weights { 3, 4 } }
+blank-photo Crate-Photo ::= '00'H
+
+END

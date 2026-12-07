@@ -1,0 +1,19 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- The module that exports a parameterized type, which the other module of the unit imports.
+-- Tests X.683 clause 9.1; X.680 13.
+
+FruitTrayBase { joint-iso-itu-t example(999) asn1-test-suite(1) x683(683) imports(9) base(1) }
+DEFINITIONS ::= BEGIN
+
+EXPORTS Tray{}, Apple-Count;
+
+Tray{Item} ::= SEQUENCE {
+   slot INTEGER (0..15),
+   item Item
+}
+
+Apple-Count ::= INTEGER (0..63)
+
+END

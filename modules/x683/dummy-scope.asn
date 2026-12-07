@@ -1,0 +1,41 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- Dummy references named like a type, a value and a named number outside their assignments.
+-- Tests X.683 8.4, 9.7; X.680 19.12, 31.2.7 c.
+
+FruitDummyScope { joint-iso-itu-t example(999) asn1-test-suite(1) x683(683) dummy-scope(804) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+-- Inside Label, Grade is the dummy reference, which hides the type Grade (8.4).  The component's
+-- automatic tag is explicit, since its type is a dummy reference (X.680 31.2.7 c).
+Grade ::= INTEGER (1..5)
+
+Label {Grade} ::= SEQUENCE {
+   grade Grade,
+   stars INTEGER (1..5)
+}
+
+Word-Label ::= Label {VisibleString (SIZE (1..8))}
+
+-- Inside Tray, small is the dummy reference, which hides the value small (8.4): the default of a
+-- Tiny-Tray is 3.
+small INTEGER ::= 40
+
+Tray {INTEGER:small} ::= SEQUENCE {
+   size INTEGER (1..99) DEFAULT small
+}
+
+Tiny-Tray ::= Tray {3}
+
+-- A dummy reference hides no identifier of a list of named numbers (8.4).  In the value notation
+-- of the type of size, large is the named number 9 (X.680 19.12); in the bound of limit, which
+-- has no named numbers, it is the dummy reference.
+Box {INTEGER:large} ::= SEQUENCE {
+   size INTEGER { small-box(1), large(9) } DEFAULT large,
+   limit INTEGER (0..large)
+}
+
+Wide-Box ::= Box {50}
+
+END

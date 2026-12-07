@@ -1,0 +1,4 @@
+module	type	label	jer
+FruitInstanceOf	Reading	firm	{"type-id":"2.999.1.681.3.1","value":"firm"}
+FruitInstanceOf	Reading	sugar	{"type-id":"2.999.1.681.3.2","value":12}
+FruitInstanceOf	Logged-Reading	sugar-at-seven	{"reading":{"type-id":"2.999.1.681.3.2","value":30},"hour":7}

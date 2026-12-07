@@ -1,0 +1,13 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A TEXT instruction in a type prefix, where it can have no qualifying information.
+-- A compiler must reject it.
+-- Breaks X.693 clause 31.2.8, 13.12.
+
+FruitInvalidTextWithoutQualifier { joint-iso-itu-t example(999) asn1-test-suite(1) invalid(2) x693(693) text-without-qualifier(4) }
+DEFINITIONS XER INSTRUCTIONS AUTOMATIC TAGS ::= BEGIN
+
+Ripe-Flag ::= [TEXT] BOOLEAN
+
+END

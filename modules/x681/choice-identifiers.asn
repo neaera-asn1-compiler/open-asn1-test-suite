@@ -1,0 +1,35 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- An identifier field whose type is a CHOICE of a local number and an object identifier, and a
+-- component relation that selects an object by it.
+-- Tests X.681 clauses 9.6, 11; X.682 10; X.680 29.
+
+FruitChoiceIdentifiers { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) choice-identifiers(96) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+Task-Code ::= CHOICE {
+   local INTEGER (0..127),
+   global OBJECT IDENTIFIER
+}
+
+TASK ::= CLASS {
+   &code Task-Code UNIQUE,
+   &Argument
+}
+
+Apple-Count ::= INTEGER (0..63)
+Crate-Note ::= VisibleString (SIZE (1..8))
+
+weigh TASK ::= { &code local : 1, &Argument Apple-Count }
+label TASK ::= { &code global : { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) choice-identifiers(96) label(1) },
+   &Argument Crate-Note }
+
+Tasks TASK ::= { weigh | label }
+
+Task-Request ::= SEQUENCE {
+   code TASK.&code ({Tasks}),
+   argument TASK.&Argument ({Tasks}{@code})
+}
+
+END

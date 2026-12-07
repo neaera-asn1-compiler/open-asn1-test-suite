@@ -1,0 +1,16 @@
+module	type	label	encoding	octets	jer	clause
+FruitValueSetFromObjects	Crate-Code	apples	uper	10	1	X.681 15.8; X.681 14.3; X.682 10.3; X.691 10.3.4, 13.2.5, 11.5.7.1; X.696 8.2.2 d, 10.3 a; X.690 8.3
+FruitValueSetFromObjects	Crate-Code	apples	aper	10	1	X.681 15.8; X.681 14.3; X.682 10.3; X.691 10.3.4, 13.2.5, 11.5.7.1; X.696 8.2.2 d, 10.3 a; X.690 8.3
+FruitValueSetFromObjects	Crate-Code	apples	oer	01	1	X.681 15.8; X.681 14.3; X.682 10.3; X.691 10.3.4, 13.2.5, 11.5.7.1; X.696 8.2.2 d, 10.3 a; X.690 8.3
+FruitValueSetFromObjects	Crate-Code	apples	der	020101	1	X.681 15.8; X.681 14.3; X.682 10.3; X.691 10.3.4, 13.2.5, 11.5.7.1; X.696 8.2.2 d, 10.3 a; X.690 8.3
+FruitValueSetFromObjects	Crate-Code	apples	cxer	<Crate-Code>1</Crate-Code>	1	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitValueSetFromObjects	Crate-Code	notes	uper	30	3	X.681 15.8; X.681 14.3; X.682 10.3; X.691 10.3.4, 13.2.5, 11.5.7.1; X.696 8.2.2 d, 10.3 a; X.690 8.3
+FruitValueSetFromObjects	Crate-Code	notes	aper	30	3	X.681 15.8; X.681 14.3; X.682 10.3; X.691 10.3.4, 13.2.5, 11.5.7.1; X.696 8.2.2 d, 10.3 a; X.690 8.3
+FruitValueSetFromObjects	Crate-Code	notes	oer	03	3	X.681 15.8; X.681 14.3; X.682 10.3; X.691 10.3.4, 13.2.5, 11.5.7.1; X.696 8.2.2 d, 10.3 a; X.690 8.3
+FruitValueSetFromObjects	Crate-Code	notes	der	020103	3	X.681 15.8; X.681 14.3; X.682 10.3; X.691 10.3.4, 13.2.5, 11.5.7.1; X.696 8.2.2 d, 10.3 a; X.690 8.3
+FruitValueSetFromObjects	Crate-Code	notes	cxer	<Crate-Code>3</Crate-Code>	3	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitValueSetFromObjects	Crate-Label	notes	uper	38	{"code":3,"ripe":true}	X.681 15.8; X.681 14.3; X.682 10.3; X.691 10.3.4, 13.2.5, 11.5.7.1; X.696 8.2.2 d, 10.3 a; X.690 8.3; X.691 19, 12; X.696 16, 9; X.690 8.9, 8.2
+FruitValueSetFromObjects	Crate-Label	notes	aper	38	{"code":3,"ripe":true}	X.681 15.8; X.681 14.3; X.682 10.3; X.691 10.3.4, 13.2.5, 11.5.7.1; X.696 8.2.2 d, 10.3 a; X.690 8.3; X.691 19, 12; X.696 16, 9; X.690 8.9, 8.2
+FruitValueSetFromObjects	Crate-Label	notes	oer	03FF	{"code":3,"ripe":true}	X.681 15.8; X.681 14.3; X.682 10.3; X.691 10.3.4, 13.2.5, 11.5.7.1; X.696 8.2.2 d, 10.3 a; X.690 8.3; X.691 19, 12; X.696 16, 9; X.690 8.9, 8.2
+FruitValueSetFromObjects	Crate-Label	notes	der	30068001038101FF	{"code":3,"ripe":true}	X.681 15.8; X.681 14.3; X.682 10.3; X.691 10.3.4, 13.2.5, 11.5.7.1; X.696 8.2.2 d, 10.3 a; X.690 8.3; X.691 19, 12; X.696 16, 9; X.690 8.9, 8.2
+FruitValueSetFromObjects	Crate-Label	notes	cxer	<Crate-Label><code>3</code><ripe><true/></ripe></Crate-Label>	{"code":3,"ripe":true}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type

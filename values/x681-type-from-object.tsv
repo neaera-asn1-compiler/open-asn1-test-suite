@@ -1,0 +1,4 @@
+module	type	label	jer
+FruitTypeFromObject	Apple-Contents	five	5
+FruitTypeFromObject	Apple-Contents	top	63
+FruitTypeFromObject	Crate-Order	hill	{"count":63,"note":"Hill"}

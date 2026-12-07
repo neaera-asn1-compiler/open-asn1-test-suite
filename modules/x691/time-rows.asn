@@ -1,0 +1,85 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- Subtypes of TIME by property settings, one for each row of the time table of PER, and TIME values
+-- of each kind in the CHOICE of mixed settings.
+-- Tests X.691 clause 32; X.696 clause 29; X.680 38 and 51.10; X.690 8.26.1.
+
+FruitTimeRows { joint-iso-itu-t example(999) asn1-test-suite(1) x691(691) time-rows(32) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+-- Dates (32.2).  A row of its own for each Date setting, and another for each one with a year that
+-- isn't Basic, which PER writes as an INTEGER with no bounds (32.2.2, 32.2.4).
+Grove-Century ::= TIME (SETTINGS "Basic=Date Date=C Year=Basic")
+Ancient-Century ::= TIME (SETTINGS "Basic=Date Date=C Year=Negative")
+Vintage-Year ::= TIME (SETTINGS "Basic=Date Date=Y Year=Basic")
+Distant-Year ::= TIME (SETTINGS "Basic=Date Date=Y Year=L5")
+Old-Harvest-Month ::= TIME (SETTINGS "Basic=Date Date=YM Year=Proleptic")
+Old-Harvest-Day ::= TIME (SETTINGS "Basic=Date Date=YD Year=Negative")
+Pruning-Week ::= TIME (SETTINGS "Basic=Date Date=YW Year=Basic")
+Distant-Week ::= TIME (SETTINGS "Basic=Date Date=YW Year=L5")
+Old-Market-Day ::= TIME (SETTINGS "Basic=Date Date=YWD Year=Proleptic")
+
+-- Times of day (32.3): hours, minutes and seconds, local, UTC and with a difference, and each with a
+-- fraction of the last of them.  OER has rows for H, HM, HMS and HMSFn only (29.1.3).
+Picking-Hour ::= TIME (SETTINGS "Basic=Time Time=H Local-or-UTC=L")
+Utc-Hour ::= TIME (SETTINGS "Basic=Time Time=H Local-or-UTC=Z")
+Offset-Hour ::= TIME (SETTINGS "Basic=Time Time=H Local-or-UTC=LD")
+Market-Minute ::= TIME (SETTINGS "Basic=Time Time=HM Local-or-UTC=L")
+Offset-Minute ::= TIME (SETTINGS "Basic=Time Time=HM Local-or-UTC=LD")
+Utc-Second ::= TIME (SETTINGS "Basic=Time Time=HMS Local-or-UTC=Z")
+Offset-Second ::= TIME (SETTINGS "Basic=Time Time=HMS Local-or-UTC=LD")
+Tenth-Hour ::= TIME (SETTINGS "Basic=Time Time=HF1 Local-or-UTC=L")
+Utc-Hundredth-Hour ::= TIME (SETTINGS "Basic=Time Time=HF2 Local-or-UTC=Z")
+Offset-Tenth-Hour ::= TIME (SETTINGS "Basic=Time Time=HF1 Local-or-UTC=LD")
+Fine-Minute ::= TIME (SETTINGS "Basic=Time Time=HMF3 Local-or-UTC=L")
+Utc-Tenth-Minute ::= TIME (SETTINGS "Basic=Time Time=HMF1 Local-or-UTC=Z")
+Offset-Fine-Minute ::= TIME (SETTINGS "Basic=Time Time=HMF2 Local-or-UTC=LD")
+Fine-Second ::= TIME (SETTINGS "Basic=Time Time=HMSF3 Local-or-UTC=L")
+Utc-Fine-Second ::= TIME (SETTINGS "Basic=Time Time=HMSF2 Local-or-UTC=Z")
+Offset-Fine-Second ::= TIME (SETTINGS "Basic=Time Time=HMSF1 Local-or-UTC=LD")
+-- Four digits of a fraction are past the root of its INTEGER (32.3.16).
+Finest-Second ::= TIME (SETTINGS "Basic=Time Time=HMSF4 Local-or-UTC=L")
+
+-- Dates with times (32.4).
+Shipping-Minute ::= TIME (SETTINGS "Basic=Date-Time Date=YMD Year=Basic Time=HM Local-or-UTC=Z")
+Weighing-Instant ::= TIME (SETTINGS "Basic=Date-Time Date=YD Year=Basic Time=HMSF2 Local-or-UTC=LD")
+
+-- Intervals (32.5 to 32.7).
+Picking-Shift ::= TIME (SETTINGS "Basic=Interval Interval-type=SE SE-point=Time Time=HM Local-or-UTC=L")
+Delivery-Window ::= TIME (SETTINGS
+   "Basic=Interval Interval-type=SE SE-point=Date-Time Date=YMD Year=Basic Time=HM Local-or-UTC=L")
+Soaking-Time ::= TIME (SETTINGS "Basic=Interval Interval-type=D")
+Ripening-From ::= TIME (SETTINGS "Basic=Interval Interval-type=SD SE-point=Date Date=YMD Year=Basic")
+Steeping-From ::= TIME (SETTINGS "Basic=Interval Interval-type=SD SE-point=Time Time=HM Local-or-UTC=L")
+Cooling-From ::= TIME (SETTINGS
+   "Basic=Interval Interval-type=SD SE-point=Date-Time Date=YMD Year=Basic Time=HMS Local-or-UTC=Z")
+Curing-Until ::= TIME (SETTINGS "Basic=Interval Interval-type=DE SE-point=Date Date=YMD Year=Basic")
+Proving-Until ::= TIME (SETTINGS "Basic=Interval Interval-type=DE SE-point=Time Time=HM Local-or-UTC=L")
+Drying-Until ::= TIME (SETTINGS
+   "Basic=Interval Interval-type=DE SE-point=Date-Time Date=YMD Year=Basic Time=HM Local-or-UTC=L")
+
+-- Recurring intervals (32.8 to 32.10).  An absent recurrence means no limit.
+Market-Season ::= TIME (SETTINGS "Basic=Rec-Interval Interval-type=SE SE-point=Date Date=YMD Year=Basic")
+Market-Hours ::= TIME (SETTINGS "Basic=Rec-Interval Interval-type=SE SE-point=Time Time=HM Local-or-UTC=L")
+Stall-Booking ::= TIME (SETTINGS
+   "Basic=Rec-Interval Interval-type=SE SE-point=Date-Time Date=YMD Year=Basic Time=HM Local-or-UTC=L")
+Feeding-Cycle ::= TIME (SETTINGS "Basic=Rec-Interval Interval-type=D")
+Thinning-Rounds ::= TIME (SETTINGS "Basic=Rec-Interval Interval-type=SD SE-point=Date Date=YMD Year=Basic")
+Misting-Rounds ::= TIME (SETTINGS "Basic=Rec-Interval Interval-type=SD SE-point=Time Time=HM Local-or-UTC=L")
+Cold-Store-Checks ::= TIME (SETTINGS
+   "Basic=Rec-Interval Interval-type=SD SE-point=Date-Time Date=YMD Year=Basic Time=HM Local-or-UTC=Z")
+Restock-Rounds ::= TIME (SETTINGS "Basic=Rec-Interval Interval-type=DE SE-point=Date Date=YMD Year=Basic")
+Bell-Rounds ::= TIME (SETTINGS "Basic=Rec-Interval Interval-type=DE SE-point=Time Time=HM Local-or-UTC=L")
+Auction-Rounds ::= TIME (SETTINGS
+   "Basic=Rec-Interval Interval-type=DE SE-point=Date-Time Date=YMD Year=Basic Time=HM Local-or-UTC=L")
+
+-- Times of more than one accuracy match no single row, so PER writes the CHOICE of 32.11 and OER the
+-- contents of DER (29.1.6).
+Utc-Any-Accuracy ::= TIME (SETTINGS "Basic=Time Local-or-UTC=Z")
+
+-- TIME with no constraint: each value is the alternative of its own row (32.11.4), and a date or a
+-- time inside it is the alternative of its date or time row (32.11.7, 32.11.8).
+Any-Moment ::= TIME
+
+END

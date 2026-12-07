@@ -1,0 +1,5 @@
+module	type	label	jer
+FruitSetsInPlace	Orchard-Code	apples	1
+FruitSetsInPlace	Orchard-Code	pears	2
+FruitSetsInPlace	Wider-Code	in-place	9
+FruitSetsInPlace	Wider-Code	apples	1

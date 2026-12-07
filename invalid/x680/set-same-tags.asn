@@ -1,0 +1,16 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A set whose two components have the tag of INTEGER, in a module of EXPLICIT TAGS.
+-- A compiler must reject it.
+-- Breaks X.680 clause 27.3.
+
+FruitInvalidSetSameTags { joint-iso-itu-t example(999) asn1-test-suite(1) invalid(2) x680(680) set-same-tags(13) }
+DEFINITIONS EXPLICIT TAGS ::= BEGIN
+
+Fruit-Tally ::= SET {
+   apples INTEGER,
+   pears INTEGER
+}
+
+END

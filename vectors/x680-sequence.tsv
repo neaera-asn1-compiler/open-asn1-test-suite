@@ -1,0 +1,386 @@
+module	type	label	encoding	octets	jer	clause
+FruitSequence	Nothing-Inside	empty	uper	00	{}	X.691 19, 11.1.3.1; X.696 16; X.690 8.9
+FruitSequence	Nothing-Inside	empty	aper	00	{}	X.691 19, 11.1.3.1; X.696 16; X.690 8.9
+FruitSequence	Nothing-Inside	empty	oer		{}	X.691 19, 11.1.3.1; X.696 16; X.690 8.9
+FruitSequence	Nothing-Inside	empty	der	3000	{}	X.691 19, 11.1.3.1; X.696 16; X.690 8.9
+FruitSequence	Nothing-Inside	empty	cxer	<Nothing-Inside/>	{}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Lone-Pit	upper-bound	uper	C8	{"weight":100}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+FruitSequence	Lone-Pit	upper-bound	aper	C8	{"weight":100}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+FruitSequence	Lone-Pit	upper-bound	oer	64	{"weight":100}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+FruitSequence	Lone-Pit	upper-bound	der	3003800164	{"weight":100}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+FruitSequence	Lone-Pit	upper-bound	cxer	<Lone-Pit><weight>100</weight></Lone-Pit>	{"weight":100}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Mixed-Bowl	first-and-last	uper	A32840	{"apples":3,"bananas":5,"dates":1}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+FruitSequence	Mixed-Bowl	first-and-last	aper	A32840	{"apples":3,"bananas":5,"dates":1}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+FruitSequence	Mixed-Bowl	first-and-last	oer	A0030501	{"apples":3,"bananas":5,"dates":1}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+FruitSequence	Mixed-Bowl	first-and-last	der	3009800103810105830101	{"apples":3,"bananas":5,"dates":1}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+FruitSequence	Mixed-Bowl	first-and-last	cxer	<Mixed-Bowl><apples>3</apples><bananas>5</bananas><dates>1</dates></Mixed-Bowl>	{"apples":3,"bananas":5,"dates":1}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Mixed-Bowl	middle	uper	54C8	{"bananas":20,"cherries":200}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9; X.691 11.5.7.2
+FruitSequence	Mixed-Bowl	middle	aper	54C8	{"bananas":20,"cherries":200}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9; X.691 11.5.7.2
+FruitSequence	Mixed-Bowl	middle	oer	4014C8	{"bananas":20,"cherries":200}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9; X.691 11.5.7.2
+FruitSequence	Mixed-Bowl	middle	der	3007810114820200C8	{"bananas":20,"cherries":200}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9; X.691 11.5.7.2
+FruitSequence	Mixed-Bowl	middle	cxer	<Mixed-Bowl><bananas>20</bananas><cherries>200</cherries></Mixed-Bowl>	{"bananas":20,"cherries":200}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Eight-Optional	all-present	uper	FFFF	{"o1":true,"o2":true,"o3":true,"o4":true,"o5":true,"o6":true,"o7":true,"o8":true}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+FruitSequence	Eight-Optional	all-present	aper	FFFF	{"o1":true,"o2":true,"o3":true,"o4":true,"o5":true,"o6":true,"o7":true,"o8":true}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+FruitSequence	Eight-Optional	all-present	oer	FFFFFFFFFFFFFFFFFF	{"o1":true,"o2":true,"o3":true,"o4":true,"o5":true,"o6":true,"o7":true,"o8":true}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+FruitSequence	Eight-Optional	all-present	der	30188001FF8101FF8201FF8301FF8401FF8501FF8601FF8701FF	{"o1":true,"o2":true,"o3":true,"o4":true,"o5":true,"o6":true,"o7":true,"o8":true}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+FruitSequence	Eight-Optional	all-present	cxer	<Eight-Optional><o1><true/></o1><o2><true/></o2><o3><true/></o3><o4><true/></o4><o5><true/></o5><o6><true/></o6><o7><true/></o7><o8><true/></o8></Eight-Optional>	{"o1":true,"o2":true,"o3":true,"o4":true,"o5":true,"o6":true,"o7":true,"o8":true}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Eight-Optional	last-only	uper	0100	{"o8":false}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+FruitSequence	Eight-Optional	last-only	aper	0100	{"o8":false}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+FruitSequence	Eight-Optional	last-only	oer	0100	{"o8":false}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+FruitSequence	Eight-Optional	last-only	der	3003870100	{"o8":false}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+FruitSequence	Eight-Optional	last-only	cxer	<Eight-Optional><o8><false/></o8></Eight-Optional>	{"o8":false}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Nine-Optional	ninth-only	uper	00C0	{"o9":true}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+FruitSequence	Nine-Optional	ninth-only	aper	00C0	{"o9":true}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+FruitSequence	Nine-Optional	ninth-only	oer	0080FF	{"o9":true}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+FruitSequence	Nine-Optional	ninth-only	der	30038801FF	{"o9":true}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+FruitSequence	Nine-Optional	ninth-only	cxer	<Nine-Optional><o9><true/></o9></Nine-Optional>	{"o9":true}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Nine-Optional	all-present	uper	FFFFC0	{"o1":true,"o2":true,"o3":true,"o4":true,"o5":true,"o6":true,"o7":true,"o8":true,"o9":true}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+FruitSequence	Nine-Optional	all-present	aper	FFFFC0	{"o1":true,"o2":true,"o3":true,"o4":true,"o5":true,"o6":true,"o7":true,"o8":true,"o9":true}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+FruitSequence	Nine-Optional	all-present	oer	FF80FFFFFFFFFFFFFFFFFF	{"o1":true,"o2":true,"o3":true,"o4":true,"o5":true,"o6":true,"o7":true,"o8":true,"o9":true}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+FruitSequence	Nine-Optional	all-present	der	301B8001FF8101FF8201FF8301FF8401FF8501FF8601FF8701FF8801FF	{"o1":true,"o2":true,"o3":true,"o4":true,"o5":true,"o6":true,"o7":true,"o8":true,"o9":true}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+FruitSequence	Nine-Optional	all-present	cxer	<Nine-Optional><o1><true/></o1><o2><true/></o2><o3><true/></o3><o4><true/></o4><o5><true/></o5><o6><true/></o6><o7><true/></o7><o8><true/></o8><o9><true/></o9></Nine-Optional>	{"o1":true,"o2":true,"o3":true,"o4":true,"o5":true,"o6":true,"o7":true,"o8":true,"o9":true}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Smoothie	empty	uper	00	{}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+FruitSequence	Smoothie	empty	aper	00	{}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+FruitSequence	Smoothie	empty	oer	00	{}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+FruitSequence	Smoothie	empty	der	3000	{}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+FruitSequence	Smoothie	empty	cxer	<Smoothie><size>2</size><chilled><true/></chilled><name>House blend</name><color><orange/></color><extras/><cup><lid><true/></lid><straw><false/></straw></cup></Smoothie>	{}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Smoothie	simple-defaults-given	uper	00	{"size":2,"chilled":true,"name":"House blend","color":"orange"}	X.691 19.5; X.696 31.9; X.690 11.5
+FruitSequence	Smoothie	simple-defaults-given	aper	00	{"size":2,"chilled":true,"name":"House blend","color":"orange"}	X.691 19.5; X.696 31.9; X.690 11.5
+FruitSequence	Smoothie	simple-defaults-given	oer	00	{"size":2,"chilled":true,"name":"House blend","color":"orange"}	X.691 19.5; X.696 31.9; X.690 11.5
+FruitSequence	Smoothie	simple-defaults-given	der	3000	{"size":2,"chilled":true,"name":"House blend","color":"orange"}	X.691 19.5; X.696 31.9; X.690 11.5
+FruitSequence	Smoothie	simple-defaults-given	cxer	<Smoothie><size>2</size><chilled><true/></chilled><name>House blend</name><color><orange/></color><extras/><cup><lid><true/></lid><straw><false/></straw></cup></Smoothie>	{"size":2,"chilled":true,"name":"House blend","color":"orange"}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Smoothie	all-defaults-given	uper	00	{"size":2,"chilled":true,"name":"House blend","color":"orange","extras":[],"cup":{"lid":true,"straw":false}}	X.691 19.5; X.696 31.9; X.690 11.5
+FruitSequence	Smoothie	all-defaults-given	aper	00	{"size":2,"chilled":true,"name":"House blend","color":"orange","extras":[],"cup":{"lid":true,"straw":false}}	X.691 19.5; X.696 31.9; X.690 11.5
+FruitSequence	Smoothie	all-defaults-given	oer	00	{"size":2,"chilled":true,"name":"House blend","color":"orange","extras":[],"cup":{"lid":true,"straw":false}}	X.691 19.5; X.696 31.9; X.690 11.5
+FruitSequence	Smoothie	all-defaults-given	der	3000	{"size":2,"chilled":true,"name":"House blend","color":"orange","extras":[],"cup":{"lid":true,"straw":false}}	X.691 19.5; X.696 31.9; X.690 11.5
+FruitSequence	Smoothie	all-defaults-given	cxer	<Smoothie><size>2</size><chilled><true/></chilled><name>House blend</name><color><orange/></color><extras/><cup><lid><true/></lid><straw><false/></straw></cup></Smoothie>	{"size":2,"chilled":true,"name":"House blend","color":"orange","extras":[],"cup":{"lid":true,"straw":false}}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Smoothie	all-given	uper	FE04A5B4BBB49035B4B1B580408DAD2DCE80CCED2DCCECAE48	{"size":3,"chilled":false,"name":"Kiwi kick","color":"green","extras":["mint","ginger"],"cup":{"lid":false,"straw":true}}	X.691 19, 20, 30.6; X.696 16, 17, 27; X.690 8.9, 8.10
+FruitSequence	Smoothie	all-given	aper	FE00094B697769206B69636B0002046D696E740667696E67657240	{"size":3,"chilled":false,"name":"Kiwi kick","color":"green","extras":["mint","ginger"],"cup":{"lid":false,"straw":true}}	X.691 19, 20, 30.6; X.696 16, 17, 27; X.690 8.9, 8.10
+FruitSequence	Smoothie	all-given	oer	FC0300094B697769206B69636B000102046D696E740667696E67657200FF	{"size":3,"chilled":false,"name":"Kiwi kick","color":"green","extras":["mint","ginger"],"cup":{"lid":false,"straw":true}}	X.691 19, 20, 30.6; X.696 16, 17, 27; X.690 8.9, 8.10
+FruitSequence	Smoothie	all-given	der	302C80010381010082094B697769206B69636B830100A40E0C046D696E740C0667696E676572A5068001008101FF	{"size":3,"chilled":false,"name":"Kiwi kick","color":"green","extras":["mint","ginger"],"cup":{"lid":false,"straw":true}}	X.691 19, 20, 30.6; X.696 16, 17, 27; X.690 8.9, 8.10
+FruitSequence	Smoothie	all-given	cxer	<Smoothie><size>3</size><chilled><false/></chilled><name>Kiwi kick</name><color><green/></color><extras><UTF8String>mint</UTF8String><UTF8String>ginger</UTF8String></extras><cup><lid><false/></lid><straw><true/></straw></cup></Smoothie>	{"size":3,"chilled":false,"name":"Kiwi kick","color":"green","extras":["mint","ginger"],"cup":{"lid":false,"straw":true}}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Market-Stall	stall-number	uper	03416E6E8A408CFC	{"owner":{"name":"Ann","contact":{"stall-number":42}},"produce":[{"kind":"pear","crates":12}],"open-days":"FC"}	X.691 19, 20, 23, 16.9, 11.5.7.3; X.696 16, 17, 20, 13.2; X.690 8.9, 8.10, 11.2.2
+FruitSequence	Market-Stall	stall-number	aper	03416E6E8000290233F0	{"owner":{"name":"Ann","contact":{"stall-number":42}},"produce":[{"kind":"pear","crates":12}],"open-days":"FC"}	X.691 19, 20, 23, 16.9, 11.5.7.3; X.696 16, 17, 20, 13.2; X.690 8.9, 8.10, 11.2.2
+FruitSequence	Market-Stall	stall-number	oer	03416E6E81002A010100010CFC	{"owner":{"name":"Ann","contact":{"stall-number":42}},"produce":[{"kind":"pear","crates":12}],"open-days":"FC"}	X.691 19, 20, 23, 16.9, 11.5.7.3; X.696 16, 17, 20, 13.2; X.690 8.9, 8.10, 11.2.2
+FruitSequence	Market-Stall	stall-number	der	301AA00A8003416E6EA10381012AA108300680010181010C820202FC	{"owner":{"name":"Ann","contact":{"stall-number":42}},"produce":[{"kind":"pear","crates":12}],"open-days":"FC"}	X.691 19, 20, 23, 16.9, 11.5.7.3; X.696 16, 17, 20, 13.2; X.690 8.9, 8.10, 11.2.2
+FruitSequence	Market-Stall	stall-number	cxer	<Market-Stall><owner><name>Ann</name><contact><stall-number>42</stall-number></contact></owner><produce><SEQUENCE><kind><pear/></kind><crates>12</crates></SEQUENCE></produce><open-days>111111</open-days></Market-Stall>	{"owner":{"name":"Ann","contact":{"stall-number":42}},"produce":[{"kind":"pear","crates":12}],"open-days":"FC"}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Market-Stall	phone	uper	02426F033311A28C012C6000	{"owner":{"name":"Bo","contact":{"phone":"5551234"}},"produce":[{"kind":"apple","crates":0,"grade":{"color":true,"size":false}},{"kind":"quince","crates":99}],"open-days":"00"}	X.691 19, 20, 21, 23, 30.5; X.696 16, 17, 18, 20, 27; X.690 8.9, 8.10, 8.11, 11.2.2
+FruitSequence	Market-Stall	phone	aper	02426F006662345180258C00	{"owner":{"name":"Bo","contact":{"phone":"5551234"}},"produce":[{"kind":"apple","crates":0,"grade":{"color":true,"size":false}},{"kind":"quince","crates":99}],"open-days":"00"}	X.691 19, 20, 21, 23, 30.5; X.696 16, 17, 18, 20, 27; X.690 8.9, 8.10, 8.11, 11.2.2
+FruitSequence	Market-Stall	phone	oer	02426F8007353535313233340102800000FF0000026300	{"owner":{"name":"Bo","contact":{"phone":"5551234"}},"produce":[{"kind":"apple","crates":0,"grade":{"color":true,"size":false}},{"kind":"quince","crates":99}],"open-days":"00"}	X.691 19, 20, 21, 23, 30.5; X.696 16, 17, 18, 20, 27; X.690 8.9, 8.10, 8.11, 11.2.2
+FruitSequence	Market-Stall	phone	der	302EA00F8002426FA109800735353531323334A118300E800100810100A2068001FF8101003006800102810163820100	{"owner":{"name":"Bo","contact":{"phone":"5551234"}},"produce":[{"kind":"apple","crates":0,"grade":{"color":true,"size":false}},{"kind":"quince","crates":99}],"open-days":"00"}	X.691 19, 20, 21, 23, 30.5; X.696 16, 17, 18, 20, 27; X.690 8.9, 8.10, 8.11, 11.2.2
+FruitSequence	Market-Stall	phone	cxer	<Market-Stall><owner><name>Bo</name><contact><phone>5551234</phone></contact></owner><produce><SEQUENCE><kind><apple/></kind><crates>0</crates><grade><color><true/></color><size><false/></size></grade></SEQUENCE><SEQUENCE><kind><quince/></kind><crates>99</crates></SEQUENCE></produce><open-days/></Market-Stall>	{"owner":{"name":"Bo","contact":{"phone":"5551234"}},"produce":[{"kind":"apple","crates":0,"grade":{"color":true,"size":false}},{"kind":"quince","crates":99}],"open-days":"00"}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Pear-Box	required-only	uper	48	{"pear":9}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+FruitSequence	Pear-Box	required-only	aper	48	{"pear":9}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+FruitSequence	Pear-Box	required-only	oer	0009	{"pear":9}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+FruitSequence	Pear-Box	required-only	der	3003800109	{"pear":9}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+FruitSequence	Pear-Box	required-only	cxer	<Pear-Box><pear>9</pear></Pear-Box>	{"pear":9}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Pear-Box	both	uper	8480	{"pear":0,"pear-two":9}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+FruitSequence	Pear-Box	both	aper	8480	{"pear":0,"pear-two":9}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+FruitSequence	Pear-Box	both	oer	800009	{"pear":0,"pear-two":9}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+FruitSequence	Pear-Box	both	der	3006800100810109	{"pear":0,"pear-two":9}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9
+FruitSequence	Pear-Box	both	cxer	<Pear-Box><pear>0</pear><pear-two>9</pear-two></Pear-Box>	{"pear":0,"pear-two":9}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	All-Optional	empty	uper	00	{}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9; X.680 25.19
+FruitSequence	All-Optional	empty	aper	00	{}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9; X.680 25.19
+FruitSequence	All-Optional	empty	oer	00	{}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9; X.680 25.19
+FruitSequence	All-Optional	empty	der	3000	{}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9; X.680 25.19
+FruitSequence	All-Optional	empty	cxer	<All-Optional><leaf>0</leaf></All-Optional>	{}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	All-Optional	default-given	uper	00	{"leaf":0}	X.691 19.5; X.696 31.9; X.690 11.5
+FruitSequence	All-Optional	default-given	aper	00	{"leaf":0}	X.691 19.5; X.696 31.9; X.690 11.5
+FruitSequence	All-Optional	default-given	oer	00	{"leaf":0}	X.691 19.5; X.696 31.9; X.690 11.5
+FruitSequence	All-Optional	default-given	der	3000	{"leaf":0}	X.691 19.5; X.696 31.9; X.690 11.5
+FruitSequence	All-Optional	default-given	cxer	<All-Optional><leaf>0</leaf></All-Optional>	{"leaf":0}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	All-Optional	negative-leaf	uper	407FC0	{"leaf":-1}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9; X.691 13.2.4, 11.9.3.5
+FruitSequence	All-Optional	negative-leaf	aper	4001FF	{"leaf":-1}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9; X.691 13.2.4, 11.9.3.5
+FruitSequence	All-Optional	negative-leaf	oer	4001FF	{"leaf":-1}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9; X.691 13.2.4, 11.9.3.5
+FruitSequence	All-Optional	negative-leaf	der	30038101FF	{"leaf":-1}	X.691 19.2, 19.3; X.696 16.2, 16.3; X.690 8.9; X.691 13.2.4, 11.9.3.5
+FruitSequence	All-Optional	negative-leaf	cxer	<All-Optional><leaf>-1</leaf></All-Optional>	{"leaf":-1}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Nothing-Inside	sample-minimal	uper	00	{}	confirmed by independent implementations
+FruitSequence	Nothing-Inside	sample-minimal	aper	00	{}	confirmed by independent implementations
+FruitSequence	Nothing-Inside	sample-minimal	oer		{}	confirmed by independent implementations
+FruitSequence	Nothing-Inside	sample-minimal	der	3000	{}	confirmed by independent implementations
+FruitSequence	Nothing-Inside	sample-minimal	cxer	<Nothing-Inside/>	{}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Lone-Pit	sample-minimal	uper	00	{"weight":0}	confirmed by independent implementations
+FruitSequence	Lone-Pit	sample-minimal	aper	00	{"weight":0}	confirmed by independent implementations
+FruitSequence	Lone-Pit	sample-minimal	oer	00	{"weight":0}	confirmed by independent implementations
+FruitSequence	Lone-Pit	sample-minimal	der	3003800100	{"weight":0}	confirmed by independent implementations
+FruitSequence	Lone-Pit	sample-minimal	cxer	<Lone-Pit><weight>0</weight></Lone-Pit>	{"weight":0}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Lone-Pit	sample-full	uper	C8	{"weight":100}	confirmed by independent implementations
+FruitSequence	Lone-Pit	sample-full	aper	C8	{"weight":100}	confirmed by independent implementations
+FruitSequence	Lone-Pit	sample-full	oer	64	{"weight":100}	confirmed by independent implementations
+FruitSequence	Lone-Pit	sample-full	der	3003800164	{"weight":100}	confirmed by independent implementations
+FruitSequence	Lone-Pit	sample-full	cxer	<Lone-Pit><weight>100</weight></Lone-Pit>	{"weight":100}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Lone-Pit	sample-random-0	uper	56	{"weight":43}	confirmed by independent implementations
+FruitSequence	Lone-Pit	sample-random-0	aper	56	{"weight":43}	confirmed by independent implementations
+FruitSequence	Lone-Pit	sample-random-0	oer	2B	{"weight":43}	confirmed by independent implementations
+FruitSequence	Lone-Pit	sample-random-0	der	300380012B	{"weight":43}	confirmed by independent implementations
+FruitSequence	Lone-Pit	sample-random-0	cxer	<Lone-Pit><weight>43</weight></Lone-Pit>	{"weight":43}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Lone-Pit	sample-random-1	uper	0E	{"weight":7}	confirmed by independent implementations
+FruitSequence	Lone-Pit	sample-random-1	aper	0E	{"weight":7}	confirmed by independent implementations
+FruitSequence	Lone-Pit	sample-random-1	oer	07	{"weight":7}	confirmed by independent implementations
+FruitSequence	Lone-Pit	sample-random-1	der	3003800107	{"weight":7}	confirmed by independent implementations
+FruitSequence	Lone-Pit	sample-random-1	cxer	<Lone-Pit><weight>7</weight></Lone-Pit>	{"weight":7}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Lone-Pit	sample-random-2	uper	9E	{"weight":79}	confirmed by independent implementations
+FruitSequence	Lone-Pit	sample-random-2	aper	9E	{"weight":79}	confirmed by independent implementations
+FruitSequence	Lone-Pit	sample-random-2	oer	4F	{"weight":79}	confirmed by independent implementations
+FruitSequence	Lone-Pit	sample-random-2	der	300380014F	{"weight":79}	confirmed by independent implementations
+FruitSequence	Lone-Pit	sample-random-2	cxer	<Lone-Pit><weight>79</weight></Lone-Pit>	{"weight":79}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Lone-Pit	sample-random-3	uper	80	{"weight":64}	confirmed by independent implementations
+FruitSequence	Lone-Pit	sample-random-3	aper	80	{"weight":64}	confirmed by independent implementations
+FruitSequence	Lone-Pit	sample-random-3	oer	40	{"weight":64}	confirmed by independent implementations
+FruitSequence	Lone-Pit	sample-random-3	der	3003800140	{"weight":64}	confirmed by independent implementations
+FruitSequence	Lone-Pit	sample-random-3	cxer	<Lone-Pit><weight>64</weight></Lone-Pit>	{"weight":64}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Lone-Pit	sample-random-4	uper	B2	{"weight":89}	confirmed by independent implementations
+FruitSequence	Lone-Pit	sample-random-4	aper	B2	{"weight":89}	confirmed by independent implementations
+FruitSequence	Lone-Pit	sample-random-4	oer	59	{"weight":89}	confirmed by independent implementations
+FruitSequence	Lone-Pit	sample-random-4	der	3003800159	{"weight":89}	confirmed by independent implementations
+FruitSequence	Lone-Pit	sample-random-4	cxer	<Lone-Pit><weight>89</weight></Lone-Pit>	{"weight":89}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Mixed-Bowl	sample-minimal	uper	00	{"bananas":0}	confirmed by independent implementations
+FruitSequence	Mixed-Bowl	sample-minimal	aper	00	{"bananas":0}	confirmed by independent implementations
+FruitSequence	Mixed-Bowl	sample-minimal	oer	0000	{"bananas":0}	confirmed by independent implementations
+FruitSequence	Mixed-Bowl	sample-minimal	der	3003810100	{"bananas":0}	confirmed by independent implementations
+FruitSequence	Mixed-Bowl	sample-minimal	cxer	<Mixed-Bowl><bananas>0</bananas></Mixed-Bowl>	{"bananas":0}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Mixed-Bowl	sample-full	uper	F4A64500	{"apples":20,"bananas":20,"cherries":200,"dates":20}	confirmed by independent implementations
+FruitSequence	Mixed-Bowl	sample-full	aper	F4A64500	{"apples":20,"bananas":20,"cherries":200,"dates":20}	confirmed by independent implementations
+FruitSequence	Mixed-Bowl	sample-full	oer	E01414C814	{"apples":20,"bananas":20,"cherries":200,"dates":20}	confirmed by independent implementations
+FruitSequence	Mixed-Bowl	sample-full	der	300D800114810114820200C8830114	{"apples":20,"bananas":20,"cherries":200,"dates":20}	confirmed by independent implementations
+FruitSequence	Mixed-Bowl	sample-full	cxer	<Mixed-Bowl><apples>20</apples><bananas>20</bananas><cherries>200</cherries><dates>20</dates></Mixed-Bowl>	{"apples":20,"bananas":20,"cherries":200,"dates":20}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Mixed-Bowl	sample-random-0	uper	9098	{"apples":16,"bananas":19}	confirmed by independent implementations
+FruitSequence	Mixed-Bowl	sample-random-0	aper	9098	{"apples":16,"bananas":19}	confirmed by independent implementations
+FruitSequence	Mixed-Bowl	sample-random-0	oer	801013	{"apples":16,"bananas":19}	confirmed by independent implementations
+FruitSequence	Mixed-Bowl	sample-random-0	der	3006800110810113	{"apples":16,"bananas":19}	confirmed by independent implementations
+FruitSequence	Mixed-Bowl	sample-random-0	cxer	<Mixed-Bowl><apples>16</apples><bananas>19</bananas></Mixed-Bowl>	{"apples":16,"bananas":19}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Mixed-Bowl	sample-random-1	uper	68A758	{"bananas":8,"cherries":167,"dates":11}	confirmed by independent implementations
+FruitSequence	Mixed-Bowl	sample-random-1	aper	68A758	{"bananas":8,"cherries":167,"dates":11}	confirmed by independent implementations
+FruitSequence	Mixed-Bowl	sample-random-1	oer	6008A70B	{"bananas":8,"cherries":167,"dates":11}	confirmed by independent implementations
+FruitSequence	Mixed-Bowl	sample-random-1	der	300A810108820200A783010B	{"bananas":8,"cherries":167,"dates":11}	confirmed by independent implementations
+FruitSequence	Mixed-Bowl	sample-random-1	cxer	<Mixed-Bowl><bananas>8</bananas><cherries>167</cherries><dates>11</dates></Mixed-Bowl>	{"bananas":8,"cherries":167,"dates":11}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Mixed-Bowl	sample-random-2	uper	E6032280	{"apples":6,"bananas":0,"cherries":100,"dates":10}	confirmed by independent implementations
+FruitSequence	Mixed-Bowl	sample-random-2	aper	E6032280	{"apples":6,"bananas":0,"cherries":100,"dates":10}	confirmed by independent implementations
+FruitSequence	Mixed-Bowl	sample-random-2	oer	E00600640A	{"apples":6,"bananas":0,"cherries":100,"dates":10}	confirmed by independent implementations
+FruitSequence	Mixed-Bowl	sample-random-2	der	300C80010681010082016483010A	{"apples":6,"bananas":0,"cherries":100,"dates":10}	confirmed by independent implementations
+FruitSequence	Mixed-Bowl	sample-random-2	cxer	<Mixed-Bowl><apples>6</apples><bananas>0</bananas><cherries>100</cherries><dates>10</dates></Mixed-Bowl>	{"apples":6,"bananas":0,"cherries":100,"dates":10}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Mixed-Bowl	sample-random-3	uper	F13C8CC0	{"apples":17,"bananas":7,"cherries":145,"dates":19}	confirmed by independent implementations
+FruitSequence	Mixed-Bowl	sample-random-3	aper	F13C8CC0	{"apples":17,"bananas":7,"cherries":145,"dates":19}	confirmed by independent implementations
+FruitSequence	Mixed-Bowl	sample-random-3	oer	E011079113	{"apples":17,"bananas":7,"cherries":145,"dates":19}	confirmed by independent implementations
+FruitSequence	Mixed-Bowl	sample-random-3	der	300D80011181010782020091830113	{"apples":17,"bananas":7,"cherries":145,"dates":19}	confirmed by independent implementations
+FruitSequence	Mixed-Bowl	sample-random-3	cxer	<Mixed-Bowl><apples>17</apples><bananas>7</bananas><cherries>145</cherries><dates>19</dates></Mixed-Bowl>	{"apples":17,"bananas":7,"cherries":145,"dates":19}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Mixed-Bowl	sample-random-4	uper	2DA0	{"bananas":13,"dates":20}	confirmed by independent implementations
+FruitSequence	Mixed-Bowl	sample-random-4	aper	2DA0	{"bananas":13,"dates":20}	confirmed by independent implementations
+FruitSequence	Mixed-Bowl	sample-random-4	oer	200D14	{"bananas":13,"dates":20}	confirmed by independent implementations
+FruitSequence	Mixed-Bowl	sample-random-4	der	300681010D830114	{"bananas":13,"dates":20}	confirmed by independent implementations
+FruitSequence	Mixed-Bowl	sample-random-4	cxer	<Mixed-Bowl><bananas>13</bananas><dates>20</dates></Mixed-Bowl>	{"bananas":13,"dates":20}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Eight-Optional	sample-minimal	uper	00	{}	confirmed by independent implementations
+FruitSequence	Eight-Optional	sample-minimal	aper	00	{}	confirmed by independent implementations
+FruitSequence	Eight-Optional	sample-minimal	oer	00	{}	confirmed by independent implementations
+FruitSequence	Eight-Optional	sample-minimal	der	3000	{}	confirmed by independent implementations
+FruitSequence	Eight-Optional	sample-minimal	cxer	<Eight-Optional/>	{}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Eight-Optional	sample-full	uper	FFFF	{"o1":true,"o2":true,"o3":true,"o4":true,"o5":true,"o6":true,"o7":true,"o8":true}	confirmed by independent implementations
+FruitSequence	Eight-Optional	sample-full	aper	FFFF	{"o1":true,"o2":true,"o3":true,"o4":true,"o5":true,"o6":true,"o7":true,"o8":true}	confirmed by independent implementations
+FruitSequence	Eight-Optional	sample-full	oer	FFFFFFFFFFFFFFFFFF	{"o1":true,"o2":true,"o3":true,"o4":true,"o5":true,"o6":true,"o7":true,"o8":true}	confirmed by independent implementations
+FruitSequence	Eight-Optional	sample-full	der	30188001FF8101FF8201FF8301FF8401FF8501FF8601FF8701FF	{"o1":true,"o2":true,"o3":true,"o4":true,"o5":true,"o6":true,"o7":true,"o8":true}	confirmed by independent implementations
+FruitSequence	Eight-Optional	sample-full	cxer	<Eight-Optional><o1><true/></o1><o2><true/></o2><o3><true/></o3><o4><true/></o4><o5><true/></o5><o6><true/></o6><o7><true/></o7><o8><true/></o8></Eight-Optional>	{"o1":true,"o2":true,"o3":true,"o4":true,"o5":true,"o6":true,"o7":true,"o8":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Eight-Optional	sample-random-0	uper	E240	{"o1":false,"o2":true,"o3":false,"o7":false}	confirmed by independent implementations
+FruitSequence	Eight-Optional	sample-random-0	aper	E240	{"o1":false,"o2":true,"o3":false,"o7":false}	confirmed by independent implementations
+FruitSequence	Eight-Optional	sample-random-0	oer	E200FF0000	{"o1":false,"o2":true,"o3":false,"o7":false}	confirmed by independent implementations
+FruitSequence	Eight-Optional	sample-random-0	der	300C8001008101FF820100860100	{"o1":false,"o2":true,"o3":false,"o7":false}	confirmed by independent implementations
+FruitSequence	Eight-Optional	sample-random-0	cxer	<Eight-Optional><o1><false/></o1><o2><true/></o2><o3><false/></o3><o7><false/></o7></Eight-Optional>	{"o1":false,"o2":true,"o3":false,"o7":false}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Eight-Optional	sample-random-1	uper	68E0	{"o2":true,"o3":true,"o5":true}	confirmed by independent implementations
+FruitSequence	Eight-Optional	sample-random-1	aper	68E0	{"o2":true,"o3":true,"o5":true}	confirmed by independent implementations
+FruitSequence	Eight-Optional	sample-random-1	oer	68FFFFFF	{"o2":true,"o3":true,"o5":true}	confirmed by independent implementations
+FruitSequence	Eight-Optional	sample-random-1	der	30098101FF8201FF8401FF	{"o2":true,"o3":true,"o5":true}	confirmed by independent implementations
+FruitSequence	Eight-Optional	sample-random-1	cxer	<Eight-Optional><o2><true/></o2><o3><true/></o3><o5><true/></o5></Eight-Optional>	{"o2":true,"o3":true,"o5":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Eight-Optional	sample-random-2	uper	D610	{"o1":false,"o2":false,"o4":false,"o6":true,"o7":false}	confirmed by independent implementations
+FruitSequence	Eight-Optional	sample-random-2	aper	D610	{"o1":false,"o2":false,"o4":false,"o6":true,"o7":false}	confirmed by independent implementations
+FruitSequence	Eight-Optional	sample-random-2	oer	D6000000FF00	{"o1":false,"o2":false,"o4":false,"o6":true,"o7":false}	confirmed by independent implementations
+FruitSequence	Eight-Optional	sample-random-2	der	300F8001008101008301008501FF860100	{"o1":false,"o2":false,"o4":false,"o6":true,"o7":false}	confirmed by independent implementations
+FruitSequence	Eight-Optional	sample-random-2	cxer	<Eight-Optional><o1><false/></o1><o2><false/></o2><o4><false/></o4><o6><true/></o6><o7><false/></o7></Eight-Optional>	{"o1":false,"o2":false,"o4":false,"o6":true,"o7":false}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Eight-Optional	sample-random-3	uper	DAF8	{"o1":true,"o2":true,"o4":true,"o5":true,"o7":true}	confirmed by independent implementations
+FruitSequence	Eight-Optional	sample-random-3	aper	DAF8	{"o1":true,"o2":true,"o4":true,"o5":true,"o7":true}	confirmed by independent implementations
+FruitSequence	Eight-Optional	sample-random-3	oer	DAFFFFFFFFFF	{"o1":true,"o2":true,"o4":true,"o5":true,"o7":true}	confirmed by independent implementations
+FruitSequence	Eight-Optional	sample-random-3	der	300F8001FF8101FF8301FF8401FF8601FF	{"o1":true,"o2":true,"o4":true,"o5":true,"o7":true}	confirmed by independent implementations
+FruitSequence	Eight-Optional	sample-random-3	cxer	<Eight-Optional><o1><true/></o1><o2><true/></o2><o4><true/></o4><o5><true/></o5><o7><true/></o7></Eight-Optional>	{"o1":true,"o2":true,"o4":true,"o5":true,"o7":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Eight-Optional	sample-random-4	uper	3310	{"o3":false,"o4":false,"o7":false,"o8":true}	confirmed by independent implementations
+FruitSequence	Eight-Optional	sample-random-4	aper	3310	{"o3":false,"o4":false,"o7":false,"o8":true}	confirmed by independent implementations
+FruitSequence	Eight-Optional	sample-random-4	oer	33000000FF	{"o3":false,"o4":false,"o7":false,"o8":true}	confirmed by independent implementations
+FruitSequence	Eight-Optional	sample-random-4	der	300C8201008301008601008701FF	{"o3":false,"o4":false,"o7":false,"o8":true}	confirmed by independent implementations
+FruitSequence	Eight-Optional	sample-random-4	cxer	<Eight-Optional><o3><false/></o3><o4><false/></o4><o7><false/></o7><o8><true/></o8></Eight-Optional>	{"o3":false,"o4":false,"o7":false,"o8":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Nine-Optional	sample-minimal	uper	0000	{}	confirmed by independent implementations
+FruitSequence	Nine-Optional	sample-minimal	aper	0000	{}	confirmed by independent implementations
+FruitSequence	Nine-Optional	sample-minimal	oer	0000	{}	confirmed by independent implementations
+FruitSequence	Nine-Optional	sample-minimal	der	3000	{}	confirmed by independent implementations
+FruitSequence	Nine-Optional	sample-minimal	cxer	<Nine-Optional/>	{}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Nine-Optional	sample-full	uper	FFFFC0	{"o1":true,"o2":true,"o3":true,"o4":true,"o5":true,"o6":true,"o7":true,"o8":true,"o9":true}	confirmed by independent implementations
+FruitSequence	Nine-Optional	sample-full	aper	FFFFC0	{"o1":true,"o2":true,"o3":true,"o4":true,"o5":true,"o6":true,"o7":true,"o8":true,"o9":true}	confirmed by independent implementations
+FruitSequence	Nine-Optional	sample-full	oer	FF80FFFFFFFFFFFFFFFFFF	{"o1":true,"o2":true,"o3":true,"o4":true,"o5":true,"o6":true,"o7":true,"o8":true,"o9":true}	confirmed by independent implementations
+FruitSequence	Nine-Optional	sample-full	der	301B8001FF8101FF8201FF8301FF8401FF8501FF8601FF8701FF8801FF	{"o1":true,"o2":true,"o3":true,"o4":true,"o5":true,"o6":true,"o7":true,"o8":true,"o9":true}	confirmed by independent implementations
+FruitSequence	Nine-Optional	sample-full	cxer	<Nine-Optional><o1><true/></o1><o2><true/></o2><o3><true/></o3><o4><true/></o4><o5><true/></o5><o6><true/></o6><o7><true/></o7><o8><true/></o8><o9><true/></o9></Nine-Optional>	{"o1":true,"o2":true,"o3":true,"o4":true,"o5":true,"o6":true,"o7":true,"o8":true,"o9":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Nine-Optional	sample-random-0	uper	E2A0	{"o1":false,"o2":true,"o3":false,"o7":false,"o9":false}	confirmed by independent implementations
+FruitSequence	Nine-Optional	sample-random-0	aper	E2A0	{"o1":false,"o2":true,"o3":false,"o7":false,"o9":false}	confirmed by independent implementations
+FruitSequence	Nine-Optional	sample-random-0	oer	E28000FF000000	{"o1":false,"o2":true,"o3":false,"o7":false,"o9":false}	confirmed by independent implementations
+FruitSequence	Nine-Optional	sample-random-0	der	300F8001008101FF820100860100880100	{"o1":false,"o2":true,"o3":false,"o7":false,"o9":false}	confirmed by independent implementations
+FruitSequence	Nine-Optional	sample-random-0	cxer	<Nine-Optional><o1><false/></o1><o2><true/></o2><o3><false/></o3><o7><false/></o7><o9><false/></o9></Nine-Optional>	{"o1":false,"o2":true,"o3":false,"o7":false,"o9":false}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Nine-Optional	sample-random-1	uper	68F8	{"o2":true,"o3":true,"o5":true,"o9":true}	confirmed by independent implementations
+FruitSequence	Nine-Optional	sample-random-1	aper	68F8	{"o2":true,"o3":true,"o5":true,"o9":true}	confirmed by independent implementations
+FruitSequence	Nine-Optional	sample-random-1	oer	6880FFFFFFFF	{"o2":true,"o3":true,"o5":true,"o9":true}	confirmed by independent implementations
+FruitSequence	Nine-Optional	sample-random-1	der	300C8101FF8201FF8401FF8801FF	{"o2":true,"o3":true,"o5":true,"o9":true}	confirmed by independent implementations
+FruitSequence	Nine-Optional	sample-random-1	cxer	<Nine-Optional><o2><true/></o2><o3><true/></o3><o5><true/></o5><o9><true/></o9></Nine-Optional>	{"o2":true,"o3":true,"o5":true,"o9":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Nine-Optional	sample-random-2	uper	D608	{"o1":false,"o2":false,"o4":false,"o6":true,"o7":false}	confirmed by independent implementations
+FruitSequence	Nine-Optional	sample-random-2	aper	D608	{"o1":false,"o2":false,"o4":false,"o6":true,"o7":false}	confirmed by independent implementations
+FruitSequence	Nine-Optional	sample-random-2	oer	D600000000FF00	{"o1":false,"o2":false,"o4":false,"o6":true,"o7":false}	confirmed by independent implementations
+FruitSequence	Nine-Optional	sample-random-2	der	300F8001008101008301008501FF860100	{"o1":false,"o2":false,"o4":false,"o6":true,"o7":false}	confirmed by independent implementations
+FruitSequence	Nine-Optional	sample-random-2	cxer	<Nine-Optional><o1><false/></o1><o2><false/></o2><o4><false/></o4><o6><true/></o6><o7><false/></o7></Nine-Optional>	{"o1":false,"o2":false,"o4":false,"o6":true,"o7":false}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Nine-Optional	sample-random-3	uper	DA7C	{"o1":true,"o2":true,"o4":true,"o5":true,"o7":true}	confirmed by independent implementations
+FruitSequence	Nine-Optional	sample-random-3	aper	DA7C	{"o1":true,"o2":true,"o4":true,"o5":true,"o7":true}	confirmed by independent implementations
+FruitSequence	Nine-Optional	sample-random-3	oer	DA00FFFFFFFFFF	{"o1":true,"o2":true,"o4":true,"o5":true,"o7":true}	confirmed by independent implementations
+FruitSequence	Nine-Optional	sample-random-3	der	300F8001FF8101FF8301FF8401FF8601FF	{"o1":true,"o2":true,"o4":true,"o5":true,"o7":true}	confirmed by independent implementations
+FruitSequence	Nine-Optional	sample-random-3	cxer	<Nine-Optional><o1><true/></o1><o2><true/></o2><o4><true/></o4><o5><true/></o5><o7><true/></o7></Nine-Optional>	{"o1":true,"o2":true,"o4":true,"o5":true,"o7":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Nine-Optional	sample-random-4	uper	3308	{"o3":false,"o4":false,"o7":false,"o8":true}	confirmed by independent implementations
+FruitSequence	Nine-Optional	sample-random-4	aper	3308	{"o3":false,"o4":false,"o7":false,"o8":true}	confirmed by independent implementations
+FruitSequence	Nine-Optional	sample-random-4	oer	3300000000FF	{"o3":false,"o4":false,"o7":false,"o8":true}	confirmed by independent implementations
+FruitSequence	Nine-Optional	sample-random-4	der	300C8201008301008601008701FF	{"o3":false,"o4":false,"o7":false,"o8":true}	confirmed by independent implementations
+FruitSequence	Nine-Optional	sample-random-4	cxer	<Nine-Optional><o3><false/></o3><o4><false/></o4><o7><false/></o7><o8><true/></o8></Nine-Optional>	{"o3":false,"o4":false,"o7":false,"o8":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Smoothie	sample-minimal	uper	00	{}	confirmed by independent implementations
+FruitSequence	Smoothie	sample-minimal	aper	00	{}	confirmed by independent implementations
+FruitSequence	Smoothie	sample-minimal	der	3000	{}	confirmed by independent implementations
+FruitSequence	Smoothie	sample-minimal	cxer	<Smoothie><size>2</size><chilled><true/></chilled><name>House blend</name><color><orange/></color><extras/><cup><lid><true/></lid><straw><false/></straw></cup></Smoothie>	{}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Smoothie	sample-full	uper	BE08616263646566676880C2185898D9195999DA02185898D9195999DA02185898D9195999DA30	{"size":3,"chilled":true,"name":"abcdefgh","color":"purple","extras":["abcdefgh","abcdefgh","abcdefgh"],"cup":{"lid":true,"straw":true}}	confirmed by independent implementations
+FruitSequence	Smoothie	sample-full	aper	BE0861626364656667688003086162636465666768086162636465666768086162636465666768C0	{"size":3,"chilled":true,"name":"abcdefgh","color":"purple","extras":["abcdefgh","abcdefgh","abcdefgh"],"cup":{"lid":true,"straw":true}}	confirmed by independent implementations
+FruitSequence	Smoothie	sample-full	oer	BC03086162636465666768020103086162636465666768086162636465666768086162636465666768FFFF	{"size":3,"chilled":true,"name":"abcdefgh","color":"purple","extras":["abcdefgh","abcdefgh","abcdefgh"],"cup":{"lid":true,"straw":true}}	confirmed by independent implementations
+FruitSequence	Smoothie	sample-full	der	303880010382086162636465666768830102A41E0C0861626364656667680C0861626364656667680C086162636465666768A5068001FF8101FF	{"size":3,"chilled":true,"name":"abcdefgh","color":"purple","extras":["abcdefgh","abcdefgh","abcdefgh"],"cup":{"lid":true,"straw":true}}	confirmed by independent implementations
+FruitSequence	Smoothie	sample-full	cxer	<Smoothie><size>3</size><chilled><true/></chilled><name>abcdefgh</name><color><purple/></color><extras><UTF8String>abcdefgh</UTF8String><UTF8String>abcdefgh</UTF8String><UTF8String>abcdefgh</UTF8String></extras><cup><lid><true/></lid><straw><true/></straw></cup></Smoothie>	{"size":3,"chilled":true,"name":"abcdefgh","color":"purple","extras":["abcdefgh","abcdefgh","abcdefgh"],"cup":{"lid":true,"straw":true}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Smoothie	sample-random-0	uper	00	{"size":2,"chilled":true}	confirmed by independent implementations
+FruitSequence	Smoothie	sample-random-0	aper	00	{"size":2,"chilled":true}	confirmed by independent implementations
+FruitSequence	Smoothie	sample-random-0	der	3000	{"size":2,"chilled":true}	confirmed by independent implementations
+FruitSequence	Smoothie	sample-random-0	cxer	<Smoothie><size>2</size><chilled><true/></chilled><name>House blend</name><color><orange/></color><extras/><cup><lid><true/></lid><straw><false/></straw></cup></Smoothie>	{"size":2,"chilled":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Smoothie	sample-random-1	uper	3015C9A995D1D8	{"chilled":true,"name":"rjetv","color":"green","cup":{"lid":true,"straw":false}}	confirmed by independent implementations
+FruitSequence	Smoothie	sample-random-1	aper	3005726A65747600	{"chilled":true,"name":"rjetv","color":"green","cup":{"lid":true,"straw":false}}	confirmed by independent implementations
+FruitSequence	Smoothie	sample-random-1	der	300A8205726A657476830100	{"chilled":true,"name":"rjetv","color":"green","cup":{"lid":true,"straw":false}}	confirmed by independent implementations
+FruitSequence	Smoothie	sample-random-1	cxer	<Smoothie><size>2</size><chilled><true/></chilled><name>rjetv</name><color><green/></color><extras/><cup><lid><true/></lid><straw><false/></straw></cup></Smoothie>	{"chilled":true,"name":"rjetv","color":"green","cup":{"lid":true,"straw":false}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Smoothie	sample-random-2	uper	9430	{"size":1,"color":"green","cup":{"lid":true,"straw":true}}	confirmed by independent implementations
+FruitSequence	Smoothie	sample-random-2	aper	9430	{"size":1,"color":"green","cup":{"lid":true,"straw":true}}	confirmed by independent implementations
+FruitSequence	Smoothie	sample-random-2	der	300E800101830100A5068001FF8101FF	{"size":1,"color":"green","cup":{"lid":true,"straw":true}}	confirmed by independent implementations
+FruitSequence	Smoothie	sample-random-2	cxer	<Smoothie><size>1</size><chilled><true/></chilled><name>House blend</name><color><green/></color><extras/><cup><lid><true/></lid><straw><true/></straw></cup></Smoothie>	{"size":1,"color":"green","cup":{"lid":true,"straw":true}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Smoothie	sample-random-3	uper	E6023338323660	{"size":3,"chilled":false,"name":"fpdl","cup":{"lid":true,"straw":true}}	confirmed by independent implementations
+FruitSequence	Smoothie	sample-random-3	aper	E600046670646CC0	{"size":3,"chilled":false,"name":"fpdl","cup":{"lid":true,"straw":true}}	confirmed by independent implementations
+FruitSequence	Smoothie	sample-random-3	der	301480010381010082046670646CA5068001FF8101FF	{"size":3,"chilled":false,"name":"fpdl","cup":{"lid":true,"straw":true}}	confirmed by independent implementations
+FruitSequence	Smoothie	sample-random-3	cxer	<Smoothie><size>3</size><chilled><false/></chilled><name>fpdl</name><color><orange/></color><extras/><cup><lid><true/></lid><straw><true/></straw></cup></Smoothie>	{"size":3,"chilled":false,"name":"fpdl","cup":{"lid":true,"straw":true}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Smoothie	sample-random-4	uper	301995958DB9C9C4	{"name":"eecnrq","color":"green","extras":[]}	confirmed by independent implementations
+FruitSequence	Smoothie	sample-random-4	aper	30066565636E727100	{"name":"eecnrq","color":"green","extras":[]}	confirmed by independent implementations
+FruitSequence	Smoothie	sample-random-4	der	300B82066565636E7271830100	{"name":"eecnrq","color":"green","extras":[]}	confirmed by independent implementations
+FruitSequence	Smoothie	sample-random-4	cxer	<Smoothie><size>2</size><chilled><true/></chilled><name>eecnrq</name><color><green/></color><extras/><cup><lid><true/></lid><straw><false/></straw></cup></Smoothie>	{"name":"eecnrq","color":"green","extras":[]}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Market-Stall	sample-minimal	uper	01610091A2B3800000	{"owner":{"name":"a","contact":{"phone":"0123456"}},"produce":[{"kind":"apple","crates":0}],"open-days":"00"}	confirmed by independent implementations
+FruitSequence	Market-Stall	sample-minimal	aper	01610012345670000000	{"owner":{"name":"a","contact":{"phone":"0123456"}},"produce":[{"kind":"apple","crates":0}],"open-days":"00"}	confirmed by independent implementations
+FruitSequence	Market-Stall	sample-minimal	cxer	<Market-Stall><owner><name>a</name><contact><phone>0123456</phone></contact></owner><produce><SEQUENCE><kind><apple/></kind><crates>0</crates></SEQUENCE></produce><open-days/></Market-Stall>	{"owner":{"name":"a","contact":{"phone":"0123456"}},"produce":[{"kind":"apple","crates":0}],"open-days":"00"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Market-Stall	sample-full	uper	0861626364656667680891A2B3C16C7EC7EC7FF0	{"owner":{"name":"abcdefgh","contact":{"phone":"01234567"}},"produce":[{"kind":"quince","crates":99,"grade":{"color":true,"size":true}},{"kind":"quince","crates":99,"grade":{"color":true,"size":true}},{"kind":"quince","crates":99,"grade":{"color":true,"size":true}}],"open-days":"FE"}	confirmed by independent implementations
+FruitSequence	Market-Stall	sample-full	aper	08616263646566676808123456782D8FD8FD8FFE	{"owner":{"name":"abcdefgh","contact":{"phone":"01234567"}},"produce":[{"kind":"quince","crates":99,"grade":{"color":true,"size":true}},{"kind":"quince","crates":99,"grade":{"color":true,"size":true}},{"kind":"quince","crates":99,"grade":{"color":true,"size":true}}],"open-days":"FE"}	confirmed by independent implementations
+FruitSequence	Market-Stall	sample-full	cxer	<Market-Stall><owner><name>abcdefgh</name><contact><phone>01234567</phone></contact></owner><produce><SEQUENCE><kind><quince/></kind><crates>99</crates><grade><color><true/></color><size><true/></size></grade></SEQUENCE><SEQUENCE><kind><quince/></kind><crates>99</crates><grade><color><true/></color><size><true/></size></grade></SEQUENCE><SEQUENCE><kind><quince/></kind><crates>99</crates><grade><color><true/></color><size><true/></size></grade></SEQUENCE></produce><open-days>1111111</open-days></Market-Stall>	{"owner":{"name":"abcdefgh","contact":{"phone":"01234567"}},"produce":[{"kind":"quince","crates":99,"grade":{"color":true,"size":true}},{"kind":"quince","crates":99,"grade":{"color":true,"size":true}},{"kind":"quince","crates":99,"grade":{"color":true,"size":true}}],"open-days":"FE"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Market-Stall	sample-random-0	uper	0565746A6178A6871E71C8A8	{"owner":{"name":"etjax","contact":{"stall-number":155}},"produce":[{"kind":"quince","crates":30,"grade":{"color":false,"size":true}},{"kind":"quince","crates":28,"grade":{"color":true,"size":false}}],"open-days":"2A"}	confirmed by independent implementations
+FruitSequence	Market-Stall	sample-random-0	aper	0565746A617880009A1C79C722A0	{"owner":{"name":"etjax","contact":{"stall-number":155}},"produce":[{"kind":"quince","crates":30,"grade":{"color":false,"size":true}},{"kind":"quince","crates":28,"grade":{"color":true,"size":false}}],"open-days":"2A"}	confirmed by independent implementations
+FruitSequence	Market-Stall	sample-random-0	cxer	<Market-Stall><owner><name>etjax</name><contact><stall-number>155</stall-number></contact></owner><produce><SEQUENCE><kind><quince/></kind><crates>30</crates><grade><color><false/></color><size><true/></size></grade></SEQUENCE><SEQUENCE><kind><quince/></kind><crates>28</crates><grade><color><true/></color><size><false/></size></grade></SEQUENCE></produce><open-days>0010101</open-days></Market-Stall>	{"owner":{"name":"etjax","contact":{"stall-number":155}},"produce":[{"kind":"quince","crates":30,"grade":{"color":false,"size":true}},{"kind":"quince","crates":28,"grade":{"color":true,"size":false}}],"open-days":"2A"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Market-Stall	sample-random-1	uper	0271770C140931288ACA4530	{"owner":{"name":"qw","contact":{"phone":"71701514"}},"produce":[{"kind":"apple","crates":86},{"kind":"quince","crates":72}],"open-days":"A6"}	confirmed by independent implementations
+FruitSequence	Market-Stall	sample-random-1	aper	0271770882812625115948A6	{"owner":{"name":"qw","contact":{"phone":"71701514"}},"produce":[{"kind":"apple","crates":86},{"kind":"quince","crates":72}],"open-days":"A6"}	confirmed by independent implementations
+FruitSequence	Market-Stall	sample-random-1	cxer	<Market-Stall><owner><name>qw</name><contact><phone>71701514</phone></contact></owner><produce><SEQUENCE><kind><apple/></kind><crates>86</crates></SEQUENCE><SEQUENCE><kind><quince/></kind><crates>72</crates></SEQUENCE></produce><open-days>1010011</open-days></Market-Stall>	{"owner":{"name":"qw","contact":{"phone":"71701514"}},"produce":[{"kind":"apple","crates":86},{"kind":"quince","crates":72}],"open-days":"A6"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Market-Stall	sample-random-2	uper	07706D706A6A687009BA2B925080848D20	{"owner":{"name":"pmpjjhp","contact":{"phone":"26346139"}},"produce":[{"kind":"apple","crates":4},{"kind":"pear","crates":17}],"open-days":"A4"}	confirmed by independent implementations
+FruitSequence	Market-Stall	sample-random-2	aper	07706D706A6A6870083745724A101091A4	{"owner":{"name":"pmpjjhp","contact":{"phone":"26346139"}},"produce":[{"kind":"apple","crates":4},{"kind":"pear","crates":17}],"open-days":"A4"}	confirmed by independent implementations
+FruitSequence	Market-Stall	sample-random-2	cxer	<Market-Stall><owner><name>pmpjjhp</name><contact><phone>26346139</phone></contact></owner><produce><SEQUENCE><kind><apple/></kind><crates>4</crates></SEQUENCE><SEQUENCE><kind><pear/></kind><crates>17</crates></SEQUENCE></produce><open-days>101001</open-days></Market-Stall>	{"owner":{"name":"pmpjjhp","contact":{"phone":"26346139"}},"produce":[{"kind":"apple","crates":4},{"kind":"pear","crates":17}],"open-days":"A4"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Market-Stall	sample-random-3	uper	056C6A6773620C1243311867DF60	{"owner":{"name":"ljgsb","contact":{"phone":"71375512"}},"produce":[{"kind":"quince","crates":62,"grade":{"color":true,"size":true}}],"open-days":"EC"}	confirmed by independent implementations
+FruitSequence	Market-Stall	sample-random-3	aper	056C6A67736208824866230CFBEC	{"owner":{"name":"ljgsb","contact":{"phone":"71375512"}},"produce":[{"kind":"quince","crates":62,"grade":{"color":true,"size":true}}],"open-days":"EC"}	confirmed by independent implementations
+FruitSequence	Market-Stall	sample-random-3	cxer	<Market-Stall><owner><name>ljgsb</name><contact><phone>71375512</phone></contact></owner><produce><SEQUENCE><kind><quince/></kind><crates>62</crates><grade><color><true/></color><size><true/></size></grade></SEQUENCE></produce><open-days>111011</open-days></Market-Stall>	{"owner":{"name":"ljgsb","contact":{"phone":"71375512"}},"produce":[{"kind":"quince","crates":62,"grade":{"color":true,"size":true}}],"open-days":"EC"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Market-Stall	sample-random-4	uper	01750328AD22800410	{"owner":{"name":"u","contact":{"phone":"5404934"}},"produce":[{"kind":"apple","crates":2}],"open-days":"08"}	confirmed by independent implementations
+FruitSequence	Market-Stall	sample-random-4	aper	0175006515A450008200	{"owner":{"name":"u","contact":{"phone":"5404934"}},"produce":[{"kind":"apple","crates":2}],"open-days":"08"}	confirmed by independent implementations
+FruitSequence	Market-Stall	sample-random-4	cxer	<Market-Stall><owner><name>u</name><contact><phone>5404934</phone></contact></owner><produce><SEQUENCE><kind><apple/></kind><crates>2</crates></SEQUENCE></produce><open-days>00001</open-days></Market-Stall>	{"owner":{"name":"u","contact":{"phone":"5404934"}},"produce":[{"kind":"apple","crates":2}],"open-days":"08"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Pear	sample-minimal	uper	00	0	confirmed by independent implementations
+FruitSequence	Pear	sample-minimal	aper	00	0	confirmed by independent implementations
+FruitSequence	Pear	sample-minimal	oer	00	0	confirmed by independent implementations
+FruitSequence	Pear	sample-minimal	der	020100	0	confirmed by independent implementations
+FruitSequence	Pear	sample-minimal	cxer	<Pear>0</Pear>	0	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Pear	sample-full	uper	90	9	confirmed by independent implementations
+FruitSequence	Pear	sample-full	aper	90	9	confirmed by independent implementations
+FruitSequence	Pear	sample-full	oer	09	9	confirmed by independent implementations
+FruitSequence	Pear	sample-full	der	020109	9	confirmed by independent implementations
+FruitSequence	Pear	sample-full	cxer	<Pear>9</Pear>	9	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Pear	sample-random-0	uper	20	2	confirmed by independent implementations
+FruitSequence	Pear	sample-random-0	aper	20	2	confirmed by independent implementations
+FruitSequence	Pear	sample-random-0	oer	02	2	confirmed by independent implementations
+FruitSequence	Pear	sample-random-0	der	020102	2	confirmed by independent implementations
+FruitSequence	Pear	sample-random-0	cxer	<Pear>2</Pear>	2	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Pear	sample-random-1	uper	80	8	confirmed by independent implementations
+FruitSequence	Pear	sample-random-1	aper	80	8	confirmed by independent implementations
+FruitSequence	Pear	sample-random-1	oer	08	8	confirmed by independent implementations
+FruitSequence	Pear	sample-random-1	der	020108	8	confirmed by independent implementations
+FruitSequence	Pear	sample-random-1	cxer	<Pear>8</Pear>	8	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Pear	sample-random-2	uper	10	1	confirmed by independent implementations
+FruitSequence	Pear	sample-random-2	aper	10	1	confirmed by independent implementations
+FruitSequence	Pear	sample-random-2	oer	01	1	confirmed by independent implementations
+FruitSequence	Pear	sample-random-2	der	020101	1	confirmed by independent implementations
+FruitSequence	Pear	sample-random-2	cxer	<Pear>1</Pear>	1	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Pear	sample-random-3	uper	50	5	confirmed by independent implementations
+FruitSequence	Pear	sample-random-3	aper	50	5	confirmed by independent implementations
+FruitSequence	Pear	sample-random-3	oer	05	5	confirmed by independent implementations
+FruitSequence	Pear	sample-random-3	der	020105	5	confirmed by independent implementations
+FruitSequence	Pear	sample-random-3	cxer	<Pear>5</Pear>	5	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Pear-Box	sample-minimal	uper	00	{"pear":0}	confirmed by independent implementations
+FruitSequence	Pear-Box	sample-minimal	aper	00	{"pear":0}	confirmed by independent implementations
+FruitSequence	Pear-Box	sample-minimal	oer	0000	{"pear":0}	confirmed by independent implementations
+FruitSequence	Pear-Box	sample-minimal	der	3003800100	{"pear":0}	confirmed by independent implementations
+FruitSequence	Pear-Box	sample-minimal	cxer	<Pear-Box><pear>0</pear></Pear-Box>	{"pear":0}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Pear-Box	sample-full	uper	CC80	{"pear":9,"pear-two":9}	confirmed by independent implementations
+FruitSequence	Pear-Box	sample-full	aper	CC80	{"pear":9,"pear-two":9}	confirmed by independent implementations
+FruitSequence	Pear-Box	sample-full	oer	800909	{"pear":9,"pear-two":9}	confirmed by independent implementations
+FruitSequence	Pear-Box	sample-full	der	3006800109810109	{"pear":9,"pear-two":9}	confirmed by independent implementations
+FruitSequence	Pear-Box	sample-full	cxer	<Pear-Box><pear>9</pear><pear-two>9</pear-two></Pear-Box>	{"pear":9,"pear-two":9}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Pear-Box	sample-random-0	uper	9300	{"pear":2,"pear-two":6}	confirmed by independent implementations
+FruitSequence	Pear-Box	sample-random-0	aper	9300	{"pear":2,"pear-two":6}	confirmed by independent implementations
+FruitSequence	Pear-Box	sample-random-0	oer	800206	{"pear":2,"pear-two":6}	confirmed by independent implementations
+FruitSequence	Pear-Box	sample-random-0	der	3006800102810106	{"pear":2,"pear-two":6}	confirmed by independent implementations
+FruitSequence	Pear-Box	sample-random-0	cxer	<Pear-Box><pear>2</pear><pear-two>6</pear-two></Pear-Box>	{"pear":2,"pear-two":6}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Pear-Box	sample-random-1	uper	C380	{"pear":8,"pear-two":7}	confirmed by independent implementations
+FruitSequence	Pear-Box	sample-random-1	aper	C380	{"pear":8,"pear-two":7}	confirmed by independent implementations
+FruitSequence	Pear-Box	sample-random-1	oer	800807	{"pear":8,"pear-two":7}	confirmed by independent implementations
+FruitSequence	Pear-Box	sample-random-1	der	3006800108810107	{"pear":8,"pear-two":7}	confirmed by independent implementations
+FruitSequence	Pear-Box	sample-random-1	cxer	<Pear-Box><pear>8</pear><pear-two>7</pear-two></Pear-Box>	{"pear":8,"pear-two":7}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Pear-Box	sample-random-2	uper	8880	{"pear":1,"pear-two":1}	confirmed by independent implementations
+FruitSequence	Pear-Box	sample-random-2	aper	8880	{"pear":1,"pear-two":1}	confirmed by independent implementations
+FruitSequence	Pear-Box	sample-random-2	oer	800101	{"pear":1,"pear-two":1}	confirmed by independent implementations
+FruitSequence	Pear-Box	sample-random-2	der	3006800101810101	{"pear":1,"pear-two":1}	confirmed by independent implementations
+FruitSequence	Pear-Box	sample-random-2	cxer	<Pear-Box><pear>1</pear><pear-two>1</pear-two></Pear-Box>	{"pear":1,"pear-two":1}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Pear-Box	sample-random-3	uper	AB00	{"pear":5,"pear-two":6}	confirmed by independent implementations
+FruitSequence	Pear-Box	sample-random-3	aper	AB00	{"pear":5,"pear-two":6}	confirmed by independent implementations
+FruitSequence	Pear-Box	sample-random-3	oer	800506	{"pear":5,"pear-two":6}	confirmed by independent implementations
+FruitSequence	Pear-Box	sample-random-3	der	3006800105810106	{"pear":5,"pear-two":6}	confirmed by independent implementations
+FruitSequence	Pear-Box	sample-random-3	cxer	<Pear-Box><pear>5</pear><pear-two>6</pear-two></Pear-Box>	{"pear":5,"pear-two":6}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	Pear-Box	sample-random-4	uper	9280	{"pear":2,"pear-two":5}	confirmed by independent implementations
+FruitSequence	Pear-Box	sample-random-4	aper	9280	{"pear":2,"pear-two":5}	confirmed by independent implementations
+FruitSequence	Pear-Box	sample-random-4	oer	800205	{"pear":2,"pear-two":5}	confirmed by independent implementations
+FruitSequence	Pear-Box	sample-random-4	der	3006800102810105	{"pear":2,"pear-two":5}	confirmed by independent implementations
+FruitSequence	Pear-Box	sample-random-4	cxer	<Pear-Box><pear>2</pear><pear-two>5</pear-two></Pear-Box>	{"pear":2,"pear-two":5}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	All-Optional	sample-minimal	uper	00	{}	confirmed by independent implementations
+FruitSequence	All-Optional	sample-minimal	aper	00	{}	confirmed by independent implementations
+FruitSequence	All-Optional	sample-minimal	oer	00	{}	confirmed by independent implementations
+FruitSequence	All-Optional	sample-minimal	der	3000	{}	confirmed by independent implementations
+FruitSequence	All-Optional	sample-minimal	cxer	<All-Optional><leaf>0</leaf></All-Optional>	{}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	All-Optional	sample-full	uper	E02540	{"stem":true,"leaf":42}	confirmed by independent implementations
+FruitSequence	All-Optional	sample-full	aper	E0012A	{"stem":true,"leaf":42}	confirmed by independent implementations
+FruitSequence	All-Optional	sample-full	oer	C0FF012A	{"stem":true,"leaf":42}	confirmed by independent implementations
+FruitSequence	All-Optional	sample-full	der	30068001FF81012A	{"stem":true,"leaf":42}	confirmed by independent implementations
+FruitSequence	All-Optional	sample-full	cxer	<All-Optional><stem><true/></stem><leaf>42</leaf></All-Optional>	{"stem":true,"leaf":42}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	All-Optional	sample-random-0	uper	C05FB7A0	{"stem":false,"leaf":-579}	confirmed by independent implementations
+FruitSequence	All-Optional	sample-random-0	aper	C002FDBD	{"stem":false,"leaf":-579}	confirmed by independent implementations
+FruitSequence	All-Optional	sample-random-0	oer	C00002FDBD	{"stem":false,"leaf":-579}	confirmed by independent implementations
+FruitSequence	All-Optional	sample-random-0	der	30078001008102FDBD	{"stem":false,"leaf":-579}	confirmed by independent implementations
+FruitSequence	All-Optional	sample-random-0	cxer	<All-Optional><stem><false/></stem><leaf>-579</leaf></All-Optional>	{"stem":false,"leaf":-579}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	All-Optional	sample-random-1	uper	40BF8440	{"leaf":-495}	confirmed by independent implementations
+FruitSequence	All-Optional	sample-random-1	aper	4002FE11	{"leaf":-495}	confirmed by independent implementations
+FruitSequence	All-Optional	sample-random-1	oer	4002FE11	{"leaf":-495}	confirmed by independent implementations
+FruitSequence	All-Optional	sample-random-1	der	30048102FE11	{"leaf":-495}	confirmed by independent implementations
+FruitSequence	All-Optional	sample-random-1	cxer	<All-Optional><leaf>-495</leaf></All-Optional>	{"leaf":-495}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	All-Optional	sample-random-2	uper	C05F9920	{"stem":false,"leaf":-823}	confirmed by independent implementations
+FruitSequence	All-Optional	sample-random-2	aper	C002FCC9	{"stem":false,"leaf":-823}	confirmed by independent implementations
+FruitSequence	All-Optional	sample-random-2	oer	C00002FCC9	{"stem":false,"leaf":-823}	confirmed by independent implementations
+FruitSequence	All-Optional	sample-random-2	der	30078001008102FCC9	{"stem":false,"leaf":-823}	confirmed by independent implementations
+FruitSequence	All-Optional	sample-random-2	cxer	<All-Optional><stem><false/></stem><leaf>-823</leaf></All-Optional>	{"stem":false,"leaf":-823}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSequence	All-Optional	sample-random-3	uper	E04025E0	{"stem":true,"leaf":303}	confirmed by independent implementations
+FruitSequence	All-Optional	sample-random-3	aper	E002012F	{"stem":true,"leaf":303}	confirmed by independent implementations
+FruitSequence	All-Optional	sample-random-3	oer	C0FF02012F	{"stem":true,"leaf":303}	confirmed by independent implementations
+FruitSequence	All-Optional	sample-random-3	der	30078001FF8102012F	{"stem":true,"leaf":303}	confirmed by independent implementations
+FruitSequence	All-Optional	sample-random-3	cxer	<All-Optional><stem><true/></stem><leaf>303</leaf></All-Optional>	{"stem":true,"leaf":303}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type

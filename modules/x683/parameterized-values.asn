@@ -1,0 +1,23 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A parameterized value, given as the default of a component.
+-- Tests X.683 clauses 8.2, 9.2, 9.5 to 9.7; X.680 25.12.
+
+FruitParameterizedValues { joint-iso-itu-t example(999) asn1-test-suite(1) x683(683) parameterized-values(82) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+Pack ::= SEQUENCE {
+   count INTEGER (0..15),
+   sealed BOOLEAN
+}
+
+packed{INTEGER:n} Pack ::= { count n, sealed TRUE }
+
+-- first is { count 4, sealed TRUE } where it is absent.
+Pallet ::= SEQUENCE {
+   first Pack DEFAULT packed{4},
+   label VisibleString (SIZE (1..8))
+}
+
+END

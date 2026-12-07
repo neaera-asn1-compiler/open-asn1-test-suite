@@ -1,0 +1,5 @@
+module	type	label	jer
+FruitNestedInstances	Tray-Row	two	[{"slot":1,"item":4},{"slot":2,"item":255}]
+FruitNestedInstances	Tray-Row	one	[{"slot":0,"item":0}]
+FruitNestedInstances	Stack	two-rows	{"rows":[[true],[false,true]],"top":{"slot":1,"item":{"slot":2,"item":false}}}
+FruitNestedInstances	Stack	three-rows	{"rows":[[false],[true],[true,true,false]],"top":{"slot":15,"item":{"slot":0,"item":true}}}

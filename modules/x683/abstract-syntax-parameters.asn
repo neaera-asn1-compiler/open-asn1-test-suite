@@ -1,0 +1,31 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- Parameterized abstract syntaxes whose parameters bound the types they hold.
+-- Tests X.683 10.1 to 10.4; X.681 8.4; X.680 53.4.
+
+FruitAbstractSyntaxParameters { joint-iso-itu-t example(999) asn1-test-suite(1) x683(683) abstract-syntax-parameters(10) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+Crate-Pdu {INTEGER:capacity} ::= SEQUENCE {
+   count INTEGER (0..capacity),
+   labels SEQUENCE (SIZE (1..capacity)) OF VisibleString
+}
+
+-- The actual parameter of Crate-Pdu is left as a parameter of the abstract syntax (10.2), so the
+-- constraints of count and labels are variable constraints (10.3).  ABSTRACT-SYNTAX is a class
+-- that every module may name (X.681 8.4).
+crate-syntax {INTEGER:capacity} ABSTRACT-SYNTAX ::= {
+   Crate-Pdu {capacity}
+   IDENTIFIED BY { joint-iso-itu-t example(999) asn1-test-suite(1) x683(683) abstract-syntax-parameters(10) crate(1) }
+}
+
+-- A variable constraint with an exception specification, as 10.4 recommends (X.680 53.4).
+Shelf-Pdu {INTEGER:height} ::= INTEGER (1..height ! 1)
+
+shelf-syntax {INTEGER:height} ABSTRACT-SYNTAX ::= {
+   Shelf-Pdu {height}
+   IDENTIFIED BY { joint-iso-itu-t example(999) asn1-test-suite(1) x683(683) abstract-syntax-parameters(10) shelf(2) }
+}
+
+END

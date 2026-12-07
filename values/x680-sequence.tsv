@@ -1,0 +1,20 @@
+module	type	label	jer
+FruitSequence	Nothing-Inside	empty	{}
+FruitSequence	Lone-Pit	upper-bound	{"weight":100}
+FruitSequence	Mixed-Bowl	first-and-last	{"apples":3,"bananas":5,"dates":1}
+FruitSequence	Mixed-Bowl	middle	{"bananas":20,"cherries":200}
+FruitSequence	Eight-Optional	all-present	{"o1":true,"o2":true,"o3":true,"o4":true,"o5":true,"o6":true,"o7":true,"o8":true}
+FruitSequence	Eight-Optional	last-only	{"o8":false}
+FruitSequence	Nine-Optional	ninth-only	{"o9":true}
+FruitSequence	Nine-Optional	all-present	{"o1":true,"o2":true,"o3":true,"o4":true,"o5":true,"o6":true,"o7":true,"o8":true,"o9":true}
+FruitSequence	Smoothie	empty	{}
+FruitSequence	Smoothie	simple-defaults-given	{"size":2,"chilled":true,"name":"House blend","color":"orange"}
+FruitSequence	Smoothie	all-defaults-given	{"size":2,"chilled":true,"name":"House blend","color":"orange","extras":[],"cup":{"lid":true,"straw":false}}
+FruitSequence	Smoothie	all-given	{"size":3,"chilled":false,"name":"Kiwi kick","color":"green","extras":["mint","ginger"],"cup":{"lid":false,"straw":true}}
+FruitSequence	Market-Stall	stall-number	{"owner":{"name":"Ann","contact":{"stall-number":42}},"produce":[{"kind":"pear","crates":12}],"open-days":"FC"}
+FruitSequence	Market-Stall	phone	{"owner":{"name":"Bo","contact":{"phone":"5551234"}},"produce":[{"kind":"apple","crates":0,"grade":{"color":true,"size":false}},{"kind":"quince","crates":99}],"open-days":"00"}
+FruitSequence	Pear-Box	required-only	{"pear":9}
+FruitSequence	Pear-Box	both	{"pear":0,"pear-two":9}
+FruitSequence	All-Optional	empty	{}
+FruitSequence	All-Optional	default-given	{"leaf":0}
+FruitSequence	All-Optional	negative-leaf	{"leaf":-1}

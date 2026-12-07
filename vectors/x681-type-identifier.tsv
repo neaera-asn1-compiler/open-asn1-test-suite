@@ -1,0 +1,73 @@
+module	type	label	encoding	octets	jer	clause
+FruitTypeIdentifier	Measure	ripe	uper	07883701852901010140	{"id":"2.999.1.681.1.1","value":"ripe"}	X.681 A.2, B.2; X.682 10.19; X.691 19, 24, 11.2; X.696 16, 21, 30; X.690 8.9, 8.19, 8.15, 8.14; X.691 14; X.696 11; X.690 8.4
+FruitTypeIdentifier	Measure	ripe	aper	07883701852901010140	{"id":"2.999.1.681.1.1","value":"ripe"}	X.681 A.2, B.2; X.682 10.19; X.691 19, 24, 11.2; X.696 16, 21, 30; X.690 8.9, 8.19, 8.15, 8.14; X.691 14; X.696 11; X.690 8.4
+FruitTypeIdentifier	Measure	ripe	oer	07883701852901010101	{"id":"2.999.1.681.1.1","value":"ripe"}	X.681 A.2, B.2; X.682 10.19; X.691 19, 24, 11.2; X.696 16, 21, 30; X.690 8.9, 8.19, 8.15, 8.14; X.691 14; X.696 11; X.690 8.4
+FruitTypeIdentifier	Measure	ripe	der	300E800788370185290101A1030A0101	{"id":"2.999.1.681.1.1","value":"ripe"}	X.681 A.2, B.2; X.682 10.19; X.691 19, 24, 11.2; X.696 16, 21, 30; X.690 8.9, 8.19, 8.15, 8.14; X.691 14; X.696 11; X.690 8.4
+FruitTypeIdentifier	Measure	ripe	cxer	<Measure><id>2.999.1.681.1.1</id><value><Ripeness><ripe/></Ripeness></value></Measure>	{"id":"2.999.1.681.1.1","value":"ripe"}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeIdentifier	Measure	weight	uper	0788370185290102023E80	{"id":"2.999.1.681.1.2","value":250}	X.681 A.2, B.2; X.682 10.19; X.691 19, 24, 11.2; X.696 16, 21, 30; X.690 8.9, 8.19, 8.15, 8.14; X.691 13.2.5, 11.5.7.3; X.696 10.3 b; X.690 8.3
+FruitTypeIdentifier	Measure	weight	aper	07883701852901020200FA	{"id":"2.999.1.681.1.2","value":250}	X.681 A.2, B.2; X.682 10.19; X.691 19, 24, 11.2; X.696 16, 21, 30; X.690 8.9, 8.19, 8.15, 8.14; X.691 13.2.5, 11.5.7.3; X.696 10.3 b; X.690 8.3
+FruitTypeIdentifier	Measure	weight	oer	07883701852901020200FA	{"id":"2.999.1.681.1.2","value":250}	X.681 A.2, B.2; X.682 10.19; X.691 19, 24, 11.2; X.696 16, 21, 30; X.690 8.9, 8.19, 8.15, 8.14; X.691 13.2.5, 11.5.7.3; X.696 10.3 b; X.690 8.3
+FruitTypeIdentifier	Measure	weight	der	300F800788370185290102A104020200FA	{"id":"2.999.1.681.1.2","value":250}	X.681 A.2, B.2; X.682 10.19; X.691 19, 24, 11.2; X.696 16, 21, 30; X.690 8.9, 8.19, 8.15, 8.14; X.691 13.2.5, 11.5.7.3; X.696 10.3 b; X.690 8.3
+FruitTypeIdentifier	Measure	weight	cxer	<Measure><id>2.999.1.681.1.2</id><value><Weight>250</Weight></value></Measure>	{"id":"2.999.1.681.1.2","value":250}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeIdentifier	Syntax-Use	measure	uper	07883701852901030A07883701852901010100	{"syntax":"2.999.1.681.1.3","data":{"id":"2.999.1.681.1.1","value":"green"}}	X.681 A.2, B.2; X.682 10.19; X.691 19, 24, 11.2; X.696 16, 21, 30; X.690 8.9, 8.19, 8.15, 8.14; X.691 11.1.1 c, 14; X.696 8.5.1 b, 11; X.690 8.4
+FruitTypeIdentifier	Syntax-Use	measure	aper	07883701852901030A07883701852901010100	{"syntax":"2.999.1.681.1.3","data":{"id":"2.999.1.681.1.1","value":"green"}}	X.681 A.2, B.2; X.682 10.19; X.691 19, 24, 11.2; X.696 16, 21, 30; X.690 8.9, 8.19, 8.15, 8.14; X.691 11.1.1 c, 14; X.696 8.5.1 b, 11; X.690 8.4
+FruitTypeIdentifier	Syntax-Use	measure	oer	07883701852901030A07883701852901010100	{"syntax":"2.999.1.681.1.3","data":{"id":"2.999.1.681.1.1","value":"green"}}	X.681 A.2, B.2; X.682 10.19; X.691 19, 24, 11.2; X.696 16, 21, 30; X.690 8.9, 8.19, 8.15, 8.14; X.691 11.1.1 c, 14; X.696 8.5.1 b, 11; X.690 8.4
+FruitTypeIdentifier	Syntax-Use	measure	der	301B800788370185290103A110300E800788370185290101A1030A0100	{"syntax":"2.999.1.681.1.3","data":{"id":"2.999.1.681.1.1","value":"green"}}	X.681 A.2, B.2; X.682 10.19; X.691 19, 24, 11.2; X.696 16, 21, 30; X.690 8.9, 8.19, 8.15, 8.14; X.691 11.1.1 c, 14; X.696 8.5.1 b, 11; X.690 8.4
+FruitTypeIdentifier	Syntax-Use	measure	cxer	<Syntax-Use><syntax>2.999.1.681.1.3</syntax><data><Measure><id>2.999.1.681.1.1</id><value><Ripeness><green/></Ripeness></value></Measure></data></Syntax-Use>	{"syntax":"2.999.1.681.1.3","data":{"id":"2.999.1.681.1.1","value":"green"}}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeIdentifier	Syntax-Use	weight	uper	078837018529010402FA00	{"syntax":"2.999.1.681.1.4","data":1000}	X.681 A.2, B.2; X.682 10.19; X.691 19, 24, 11.2; X.696 16, 21, 30; X.690 8.9, 8.19, 8.15, 8.14; X.691 13.2.5, 11.5.7.3; X.696 10.3 b; X.690 8.3
+FruitTypeIdentifier	Syntax-Use	weight	aper	07883701852901040203E8	{"syntax":"2.999.1.681.1.4","data":1000}	X.681 A.2, B.2; X.682 10.19; X.691 19, 24, 11.2; X.696 16, 21, 30; X.690 8.9, 8.19, 8.15, 8.14; X.691 13.2.5, 11.5.7.3; X.696 10.3 b; X.690 8.3
+FruitTypeIdentifier	Syntax-Use	weight	oer	07883701852901040203E8	{"syntax":"2.999.1.681.1.4","data":1000}	X.681 A.2, B.2; X.682 10.19; X.691 19, 24, 11.2; X.696 16, 21, 30; X.690 8.9, 8.19, 8.15, 8.14; X.691 13.2.5, 11.5.7.3; X.696 10.3 b; X.690 8.3
+FruitTypeIdentifier	Syntax-Use	weight	der	300F800788370185290104A104020203E8	{"syntax":"2.999.1.681.1.4","data":1000}	X.681 A.2, B.2; X.682 10.19; X.691 19, 24, 11.2; X.696 16, 21, 30; X.690 8.9, 8.19, 8.15, 8.14; X.691 13.2.5, 11.5.7.3; X.696 10.3 b; X.690 8.3
+FruitTypeIdentifier	Syntax-Use	weight	cxer	<Syntax-Use><syntax>2.999.1.681.1.4</syntax><data><Weight>1000</Weight></data></Syntax-Use>	{"syntax":"2.999.1.681.1.4","data":1000}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeIdentifier	Ripeness	sample-minimal	uper	00	"green"	confirmed by independent implementations
+FruitTypeIdentifier	Ripeness	sample-minimal	aper	00	"green"	confirmed by independent implementations
+FruitTypeIdentifier	Ripeness	sample-minimal	oer	00	"green"	confirmed by independent implementations
+FruitTypeIdentifier	Ripeness	sample-minimal	der	0A0100	"green"	confirmed by independent implementations
+FruitTypeIdentifier	Ripeness	sample-minimal	cxer	<Ripeness><green/></Ripeness>	"green"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeIdentifier	Ripeness	sample-full	uper	80	"overripe"	confirmed by independent implementations
+FruitTypeIdentifier	Ripeness	sample-full	aper	80	"overripe"	confirmed by independent implementations
+FruitTypeIdentifier	Ripeness	sample-full	oer	02	"overripe"	confirmed by independent implementations
+FruitTypeIdentifier	Ripeness	sample-full	der	0A0102	"overripe"	confirmed by independent implementations
+FruitTypeIdentifier	Ripeness	sample-full	cxer	<Ripeness><overripe/></Ripeness>	"overripe"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeIdentifier	Ripeness	sample-random-2	uper	40	"ripe"	confirmed by independent implementations
+FruitTypeIdentifier	Ripeness	sample-random-2	aper	40	"ripe"	confirmed by independent implementations
+FruitTypeIdentifier	Ripeness	sample-random-2	oer	01	"ripe"	confirmed by independent implementations
+FruitTypeIdentifier	Ripeness	sample-random-2	der	0A0101	"ripe"	confirmed by independent implementations
+FruitTypeIdentifier	Ripeness	sample-random-2	cxer	<Ripeness><ripe/></Ripeness>	"ripe"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeIdentifier	Weight	sample-minimal	uper	0000	0	confirmed by independent implementations
+FruitTypeIdentifier	Weight	sample-minimal	aper	0000	0	confirmed by independent implementations
+FruitTypeIdentifier	Weight	sample-minimal	oer	0000	0	confirmed by independent implementations
+FruitTypeIdentifier	Weight	sample-minimal	der	020100	0	confirmed by independent implementations
+FruitTypeIdentifier	Weight	sample-minimal	cxer	<Weight>0</Weight>	0	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeIdentifier	Weight	sample-full	uper	FA00	1000	confirmed by independent implementations
+FruitTypeIdentifier	Weight	sample-full	aper	03E8	1000	confirmed by independent implementations
+FruitTypeIdentifier	Weight	sample-full	oer	03E8	1000	confirmed by independent implementations
+FruitTypeIdentifier	Weight	sample-full	der	020203E8	1000	confirmed by independent implementations
+FruitTypeIdentifier	Weight	sample-full	cxer	<Weight>1000</Weight>	1000	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeIdentifier	Weight	sample-random-0	uper	3500	212	confirmed by independent implementations
+FruitTypeIdentifier	Weight	sample-random-0	aper	00D4	212	confirmed by independent implementations
+FruitTypeIdentifier	Weight	sample-random-0	oer	00D4	212	confirmed by independent implementations
+FruitTypeIdentifier	Weight	sample-random-0	der	020200D4	212	confirmed by independent implementations
+FruitTypeIdentifier	Weight	sample-random-0	cxer	<Weight>212</Weight>	212	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeIdentifier	Weight	sample-random-1	uper	A240	649	confirmed by independent implementations
+FruitTypeIdentifier	Weight	sample-random-1	aper	0289	649	confirmed by independent implementations
+FruitTypeIdentifier	Weight	sample-random-1	oer	0289	649	confirmed by independent implementations
+FruitTypeIdentifier	Weight	sample-random-1	der	02020289	649	confirmed by independent implementations
+FruitTypeIdentifier	Weight	sample-random-1	cxer	<Weight>649</Weight>	649	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeIdentifier	Weight	sample-random-2	uper	CDC0	823	confirmed by independent implementations
+FruitTypeIdentifier	Weight	sample-random-2	aper	0337	823	confirmed by independent implementations
+FruitTypeIdentifier	Weight	sample-random-2	oer	0337	823	confirmed by independent implementations
+FruitTypeIdentifier	Weight	sample-random-2	der	02020337	823	confirmed by independent implementations
+FruitTypeIdentifier	Weight	sample-random-2	cxer	<Weight>823</Weight>	823	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeIdentifier	Weight	sample-random-3	uper	ED40	949	confirmed by independent implementations
+FruitTypeIdentifier	Weight	sample-random-3	aper	03B5	949	confirmed by independent implementations
+FruitTypeIdentifier	Weight	sample-random-3	oer	03B5	949	confirmed by independent implementations
+FruitTypeIdentifier	Weight	sample-random-3	der	020203B5	949	confirmed by independent implementations
+FruitTypeIdentifier	Weight	sample-random-3	cxer	<Weight>949</Weight>	949	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeIdentifier	Weight	sample-random-4	uper	84C0	531	confirmed by independent implementations
+FruitTypeIdentifier	Weight	sample-random-4	aper	0213	531	confirmed by independent implementations
+FruitTypeIdentifier	Weight	sample-random-4	oer	0213	531	confirmed by independent implementations
+FruitTypeIdentifier	Weight	sample-random-4	der	02020213	531	confirmed by independent implementations
+FruitTypeIdentifier	Weight	sample-random-4	cxer	<Weight>531</Weight>	531	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeIdentifier	Measure	sample-minimal	cxer	<Measure><id>2.999.1.681.1.1</id><value><Ripeness><green/></Ripeness></value></Measure>	{"id":"2.999.1.681.1.1","value":"green"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeIdentifier	Measure	sample-full	cxer	<Measure><id>2.999.1.681.1.1</id><value><Ripeness><overripe/></Ripeness></value></Measure>	{"id":"2.999.1.681.1.1","value":"overripe"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type

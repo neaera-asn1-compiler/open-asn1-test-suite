@@ -1,0 +1,11 @@
+module	type	label	jer
+FruitXmlEscapes	Recipe-Line	ampersand	"salt & pepper"
+FruitXmlEscapes	Recipe-Line	angle-brackets	"<chop> then <stir>"
+FruitXmlEscapes	Recipe-Line	bell	"ring\u0007"
+FruitXmlEscapes	Recipe-Line	every-control	"\u0000\u0001\u0002\u0003\u0004\u0005\u0006\u0007\b\u000b\f\u000e\u000f\u0010\u0011\u0012\u0013\u0014\u0015\u0016\u0017\u0018\u0019\u001a\u001b\u001c\u001d\u001e\u001f"
+FruitXmlEscapes	Recipe-Line	tab-and-line-feed	"peel\tcore\nslice"
+FruitXmlEscapes	Recipe-Line	delete	"mash"
+FruitXmlEscapes	Label-Text	two-hyphens	"plum--pear"
+FruitXmlEscapes	Label-Text	comment-marks	"fig/*date*/"
+FruitXmlEscapes	Label-Text	past-ffff	"red 🍎"
+FruitXmlEscapes	Recipe-Card	escapes-inside	{"title": "Plum & Pear", "step": "<bake>\u001b"}

@@ -1,0 +1,46 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- Selection types: the type of one alternative of a CHOICE, named with "<".
+-- Tests X.680 clause 30; X.691 10.6.2; X.696 8.4.1; X.697 7.4.2.
+
+FruitSelection { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) selection(30) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+Produce ::= CHOICE {
+   fruit UTF8String,
+   count INTEGER (0..500),
+   basket SEQUENCE { apples INTEGER, pears INTEGER },
+   kind CHOICE { citrus NULL, berry NULL }
+}
+
+-- A selection type as a type assignment (30.4).  Count-Only is INTEGER (0..500).
+Count-Only ::= count < Produce
+
+-- Selection types as components (30.3).  The component takes the name given, not the name of
+-- the alternative.
+Market-Entry ::= SEQUENCE {
+   label fruit < Produce,
+   amount count < Produce,
+   contents basket < Produce OPTIONAL
+}
+
+-- A selection of a CHOICE written in place in an alternative.
+Kind-Only ::= kind < Produce
+
+-- A selection from a constrained CHOICE uses the CHOICE without its constraint (30.2).
+Fruit-Only ::= Produce (WITH COMPONENTS { fruit PRESENT })
+Name-Of-Fruit-Only ::= fruit < Fruit-Only
+
+-- A selection from a selection.
+Inner-Choice ::= CHOICE { outer CHOICE { citrus NULL, pit INTEGER } }
+Pit-Only ::= pit < outer < Inner-Choice
+
+-- A selection type as the element of a list.
+Counts ::= SEQUENCE OF count < Produce
+
+-- Values: a value of a selection type is a value of the selected type (30.5).
+forty-two Count-Only ::= 42
+entry Market-Entry ::= { label "Quince", amount 12 }
+
+END

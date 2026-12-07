@@ -1,0 +1,35 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- INSTANCE OF a class of TYPE-IDENTIFIER, constrained by an object set, alone and as a component.
+-- Tests X.681 Annex C; X.682 Annex A; X.690 8.16.
+
+FruitInstanceOf { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) instance-of(3) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+Firmness ::= ENUMERATED { soft, firm }
+
+Sugar-Level ::= INTEGER (0..40)
+
+firmness-id OBJECT IDENTIFIER ::=
+   { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) instance-of(3) firmness(1) }
+sugar-id OBJECT IDENTIFIER ::=
+   { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) instance-of(3) sugar(2) }
+
+firmness-reading TYPE-IDENTIFIER ::= { Firmness IDENTIFIED BY firmness-id }
+sugar-reading TYPE-IDENTIFIER ::= { Sugar-Level IDENTIFIED BY sugar-id }
+
+Readings TYPE-IDENTIFIER ::= { firmness-reading | sugar-reading }
+
+-- The associated sequence of C.7, with the constraints of X.682 A.2: type-id from the set, and
+-- value of the type of the object that type-id selects.  The tag is [UNIVERSAL 8] (C.4), and the
+-- value is in an explicit [0] (C.6; X.690 8.16.1).
+Reading ::= INSTANCE OF TYPE-IDENTIFIER ({Readings})
+
+-- An automatic tag replaces [UNIVERSAL 8] (X.680 25.3, 31.2.7).
+Logged-Reading ::= SEQUENCE {
+   reading INSTANCE OF TYPE-IDENTIFIER ({Readings}),
+   hour INTEGER (0..23)
+}
+
+END

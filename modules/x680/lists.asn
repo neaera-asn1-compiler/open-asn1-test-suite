@@ -1,0 +1,60 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- SEQUENCE OF and SET OF types, their sizes and their values.
+-- Tests X.680 clauses 26 and 28, and 51.5 and 51.8; X.690 8.10, 8.12 and 11.6; X.691 clauses 20
+-- and 22; X.696 clauses 17, 19, 31.7 and 31.8; X.697 clauses 28 and 30.
+
+FruitLists { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) lists(26) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+-- No size constraint (26.1, 28.1).
+Weights ::= SEQUENCE OF INTEGER
+Labels ::= SET OF UTF8String
+
+-- Two notations for a size: inside the type, and as a constraint after SEQUENCE (26.1, 51.5).
+Small-Basket ::= SEQUENCE SIZE (1..4) OF INTEGER (0..99)
+Small-Basket-Too ::= SEQUENCE (SIZE (1..4)) OF INTEGER (0..99)
+Small-Bag ::= SET SIZE (0..3) OF BOOLEAN
+
+-- A constraint after the element type applies to the element, not to the list.
+Ripe-Scores ::= SEQUENCE OF INTEGER (1..5)
+
+-- A fixed size (X.691 20.5), a size of zero, and an extensible size (X.691 20.4).
+Dozen ::= SEQUENCE (SIZE (12)) OF BOOLEAN
+No-Fruit ::= SEQUENCE (SIZE (0)) OF INTEGER
+Flexible-Tray ::= SEQUENCE (SIZE (1..6, ...)) OF INTEGER (0..9)
+At-Least-Two ::= SEQUENCE (SIZE (2..MAX)) OF INTEGER
+
+-- A named element (26.1, 28.1).
+Orchard-Rows ::= SEQUENCE OF row INTEGER
+Fruit-Names ::= SET OF name UTF8String
+
+-- Lists of lists, of CHOICE and of SEQUENCE written in place.
+Crate-Grid ::= SEQUENCE OF SEQUENCE OF INTEGER (0..9)
+Mixed-Bag ::= SEQUENCE OF CHOICE { apple INTEGER, pear BOOLEAN }
+Price-List ::= SEQUENCE OF SEQUENCE { item UTF8String, cents INTEGER (0..10000) }
+
+-- A constraint on every element (51.8).
+Non-Negative-Weights ::= Weights (WITH COMPONENT (0..MAX))
+
+-- DER sorts the elements of a SET OF by their encodings (X.690 11.6); Canonical OER does too
+-- (X.696 31.8).
+Seed-Codes ::= SET OF OCTET STRING
+seed-codes Seed-Codes ::= { '0302'H, '01'H, '0201'H, ''H }
+
+-- Values (26.3, 26.11, 26.12, 28.3 to 28.5).
+weights Weights ::= { 3, 1, 4, 1, 5 }
+weights-empty Weights ::= {}
+rows Orchard-Rows ::= { row 1, row 2, row 3 }
+grid Crate-Grid ::= { { 1, 2 }, {}, { 3 } }
+bag Mixed-Bag ::= { apple : 3, pear : TRUE }
+
+-- Components, with DEFAULTs.
+Packing-Slip ::= SEQUENCE {
+   weights Weights DEFAULT { 1, 2 },
+   names Fruit-Names DEFAULT {},
+   tray Flexible-Tray OPTIONAL
+}
+
+END

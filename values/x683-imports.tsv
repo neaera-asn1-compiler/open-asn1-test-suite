@@ -1,0 +1,4 @@
+module	type	label	jer
+FruitTrayUse	Count-Tray	full	{"slot":2,"item":63}
+FruitTrayUse	Grower-Tray	hill	{"slot":1,"item":"Hill"}
+FruitTrayOutside	Pit-Tray	by-module-name	{"slot":15,"item":7}

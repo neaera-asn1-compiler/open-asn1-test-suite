@@ -1,0 +1,21 @@
+module	type	label	encoding	octets	jer	clause
+FruitConstrainedParameter	Short-Label	fig	uper	A369CE80	{"label":"Fig","count":2}	X.683 9.7; X.691 19, 30.5, 11.9.3.3, 13.2.5, 11.5.7.1; X.696 16, 27, 10.3 a; X.690 8.9, 8.23, 8.3
+FruitConstrainedParameter	Short-Label	fig	aper	8046696740	{"label":"Fig","count":2}	X.683 9.7; X.691 19, 30.5, 11.9.3.3, 13.2.5, 11.5.7.1; X.696 16, 27, 10.3 a; X.690 8.9, 8.23, 8.3
+FruitConstrainedParameter	Short-Label	fig	oer	0346696702	{"label":"Fig","count":2}	X.683 9.7; X.691 19, 30.5, 11.9.3.3, 13.2.5, 11.5.7.1; X.696 16, 27, 10.3 a; X.690 8.9, 8.23, 8.3
+FruitConstrainedParameter	Short-Label	fig	der	30081A03466967020102	{"label":"Fig","count":2}	X.683 9.7; X.691 19, 30.5, 11.9.3.3, 13.2.5, 11.5.7.1; X.696 16, 27, 10.3 a; X.690 8.9, 8.23, 8.3
+FruitConstrainedParameter	Short-Label	fig	cxer	<Short-Label><label>Fig</label><count>2</count></Short-Label>	{"label":"Fig","count":2}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstrainedParameter	Short-Label	four	uper	E86CEBB780	{"label":"Plum","count":7}	X.683 9.7; X.691 19, 30.5, 11.9.3.3, 13.2.5, 11.5.7.1; X.696 16, 27, 10.3 a; X.690 8.9, 8.23, 8.3
+FruitConstrainedParameter	Short-Label	four	aper	C0506C756DE0	{"label":"Plum","count":7}	X.683 9.7; X.691 19, 30.5, 11.9.3.3, 13.2.5, 11.5.7.1; X.696 16, 27, 10.3 a; X.690 8.9, 8.23, 8.3
+FruitConstrainedParameter	Short-Label	four	oer	04506C756D07	{"label":"Plum","count":7}	X.683 9.7; X.691 19, 30.5, 11.9.3.3, 13.2.5, 11.5.7.1; X.696 16, 27, 10.3 a; X.690 8.9, 8.23, 8.3
+FruitConstrainedParameter	Short-Label	four	der	30091A04506C756D020107	{"label":"Plum","count":7}	X.683 9.7; X.691 19, 30.5, 11.9.3.3, 13.2.5, 11.5.7.1; X.696 16, 27, 10.3 a; X.690 8.9, 8.23, 8.3
+FruitConstrainedParameter	Short-Label	four	cxer	<Short-Label><label>Plum</label><count>7</count></Short-Label>	{"label":"Plum","count":7}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstrainedParameter	Weight-Measure	top	uper	C8	{"reading":100}	X.683 9.7; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.3
+FruitConstrainedParameter	Weight-Measure	top	aper	C8	{"reading":100}	X.683 9.7; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.3
+FruitConstrainedParameter	Weight-Measure	top	oer	64	{"reading":100}	X.683 9.7; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.3
+FruitConstrainedParameter	Weight-Measure	top	der	3003020164	{"reading":100}	X.683 9.7; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.3
+FruitConstrainedParameter	Weight-Measure	top	cxer	<Weight-Measure><reading>100</reading></Weight-Measure>	{"reading":100}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstrainedParameter	Weight-Measure	zero	uper	00	{"reading":0}	X.683 9.7; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.3
+FruitConstrainedParameter	Weight-Measure	zero	aper	00	{"reading":0}	X.683 9.7; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.3
+FruitConstrainedParameter	Weight-Measure	zero	oer	00	{"reading":0}	X.683 9.7; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.3
+FruitConstrainedParameter	Weight-Measure	zero	der	3003020100	{"reading":0}	X.683 9.7; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.3
+FruitConstrainedParameter	Weight-Measure	zero	cxer	<Weight-Measure><reading>0</reading></Weight-Measure>	{"reading":0}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type

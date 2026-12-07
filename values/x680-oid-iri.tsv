@@ -1,0 +1,6 @@
+module	type	label	jer
+FruitOidIri	Variety-Iri	numbers	"/2/999/1/5"
+FruitOidIri	Branch-Iri	one-arc	"1"
+FruitOidIri	Branch-Iri	three-arcs	"12/1000/99999"
+FruitOidIri	Iri-Record	defaults-given	{"iri":"/2/999/1/5","relative-iri":"3/4"}
+FruitOidIri	Iri-Record	iri-given	{"iri":"/2/999/1/6"}

@@ -1,0 +1,4 @@
+module	type	label	jer
+FruitExtensibleSets	Open-Crate	apples	{"code":1,"contents":42}
+FruitExtensibleSets	Late-Crate	apples	{"code":1,"contents":0}
+FruitExtensibleSets	Late-Crate	added	{"code":3,"contents":"Hill"}

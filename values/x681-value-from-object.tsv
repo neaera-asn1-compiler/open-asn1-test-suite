@@ -1,0 +1,5 @@
+module	type	label	jer
+FruitValueFromObject	Apple-Tally	top	60
+FruitValueFromObject	Apple-Tally	zero	0
+FruitValueFromObject	Crate-Order	usual	{"ripe":true}
+FruitValueFromObject	Crate-Order	large	{"limit":200,"ripe":false}

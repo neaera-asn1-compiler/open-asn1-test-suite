@@ -1,0 +1,32 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- CHARACTER STRING: the general case, the two predefined cases, and in a list.
+-- Tests X.680 clause 44; X.690 8.24; X.691 clause 31; X.696 clause 28; X.693 8.3; X.697 clause 39.
+
+FruitUnrestrictedString { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) unrestricted-string(44) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+-- A made-up character abstract syntax of stall notes, and its character transfer syntax.
+note-abstract OBJECT IDENTIFIER ::= { joint-iso-itu-t example(999) asn1-test-suite(1) syntaxes(7) note(3) }
+note-transfer OBJECT IDENTIFIER ::= { joint-iso-itu-t example(999) asn1-test-suite(1) syntaxes(7) note-octets(4) }
+
+-- No constraint: PER and OER write the identification and the string value, and no presence bit
+-- for the data-value-descriptor, which 44.5 rules out (X.691 31.3; X.696 28.3).
+Stall-Note ::= CHARACTER STRING
+
+-- The identification limited to fixed: PER and OER write only the string value, as an OCTET STRING
+-- (X.691 31.1 a, 31.2; X.696 28.2).  BER has no such case (X.690 8.24.1).
+Fixed-Note ::= CHARACTER STRING (WITH COMPONENTS { ..., identification (WITH COMPONENTS { fixed PRESENT }) })
+
+-- The syntaxes limited to one value: the other predefined case (X.691 10.3.15).
+Agreed-Note ::= CHARACTER STRING (WITH COMPONENTS { ...,
+   identification (WITH COMPONENTS { syntaxes ({ abstract note-abstract, transfer note-transfer }) }) })
+
+-- In a list, each item with the universal tag 29 (44.2).
+Stall-Notes ::= SEQUENCE OF Stall-Note
+
+-- A value in the notation of the associated type (44.7).
+note-kiwi Stall-Note ::= { identification syntax : note-abstract, string-value '4B697769'H }
+
+END

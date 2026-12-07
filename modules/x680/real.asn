@@ -1,0 +1,63 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- REAL types, their special values, and constraints on the base, mantissa and exponent.
+-- Tests X.680 clause 21; X.690 8.5 and 11.3; X.691 clause 15; X.696 clause 12; X.697 clause 23.
+
+FruitReal { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) real(21) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+-- No constraint (21.1).
+Sugar-Content ::= REAL
+
+-- Values written as real numbers, as the associated type, and as special values (21.5, 21.6).
+sugar-zero Sugar-Content ::= 0
+sugar-minus-zero Sugar-Content ::= -0
+sugar-tenth Sugar-Content ::= 0.1
+sugar-negative Sugar-Content ::= -12.75
+sugar-exponent Sugar-Content ::= 6.02E23
+sugar-base-10 Sugar-Content ::= { mantissa 314159, base 10, exponent -5 }
+sugar-base-2 Sugar-Content ::= { mantissa 5, base 2, exponent -1 }
+sugar-base-2-large Sugar-Content ::= { mantissa 1, base 2, exponent 1000 }
+sugar-plus-infinity Sugar-Content ::= PLUS-INFINITY
+sugar-minus-infinity Sugar-Content ::= MINUS-INFINITY
+sugar-not-a-number Sugar-Content ::= NOT-A-NUMBER
+
+-- Base 2 values only (21.5 NOTE 2).
+Binary-Weight ::= REAL (WITH COMPONENTS { ..., base (2) })
+
+-- Base 10 values only.
+Decimal-Price ::= REAL (WITH COMPONENTS { ..., base (10) })
+
+-- A mantissa and exponent that fit binary32 floating point: OER writes 4 octets (X.696 12.2).
+Single-Precision ::= REAL (WITH COMPONENTS {
+   mantissa (-16777215..16777215), base (2), exponent (-149..104) })
+
+-- A mantissa and exponent that fit binary64 floating point: OER writes 8 octets (X.696 12.3).
+Double-Precision ::= REAL (WITH COMPONENTS {
+   mantissa (-9007199254740991..9007199254740991), base (2), exponent (-1074..971) })
+
+-- Binary32 with zero and the special values added by a union (21.5 NOTE 2; X.680 50).
+Float-With-Specials ::= REAL (0 | -0 | PLUS-INFINITY | MINUS-INFINITY | NOT-A-NUMBER |
+   WITH COMPONENTS { mantissa (-65535..65535), base (2), exponent (-64..64) })
+
+-- A range of real values (X.680 51.4).  PER ignores it (X.691 10.3.14).
+Ripeness-Index ::= REAL (0..1)
+
+-- A range that leaves out its lower end, with a bound in base 10.
+Acidity ::= REAL ({ mantissa 15, base 10, exponent -1 } <.. 14)
+
+-- Special values only.
+Unbounded-Limit ::= REAL (PLUS-INFINITY | MINUS-INFINITY)
+
+-- Components, with DEFAULTs of each notation.
+Juice-Profile ::= SEQUENCE {
+   sugar Sugar-Content,
+   acid Acidity DEFAULT 3.5,
+   ratio Binary-Weight DEFAULT { mantissa 3, base 2, exponent 1 },
+   limit Unbounded-Limit DEFAULT PLUS-INFINITY,
+   weight Single-Precision OPTIONAL,
+   price Decimal-Price OPTIONAL
+}
+
+END

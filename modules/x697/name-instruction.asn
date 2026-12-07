@@ -1,0 +1,35 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- The NAME instruction: new names for the members of components and alternatives.
+-- Tests X.697 9.9, 10, 16, 27.3.2, 31.3.2; X.680 31.3; X.691 10.6.4, 19, 23; X.696 8.4.3, 16, 20;
+-- X.690 8.9, 8.13.
+
+FruitJerName { joint-iso-itu-t example(999) asn1-test-suite(1) x697(697) name-instruction(16) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+-- A new name, and each change of case (16.1.4, 16.1.5).  pickedBy has an upper-case letter for
+-- LOWERCASED to change.
+Orchard-Row ::= SEQUENCE {
+   row-number [JER:NAME AS "row"] INTEGER (1..200),
+   tree-kind [JER:NAME AS UPPERCAMELCASED] VisibleString (SIZE (1..20)),
+   last-picked [JER:NAME AS LOWERCAMELCASED] INTEGER (0..365),
+   grower-id [JER:NAME AS UPPERCASED] INTEGER (0..9999),
+   pickedBy [JER:NAME AS LOWERCASED] VisibleString (SIZE (1..20)),
+   note [JER:NAME AS CAPITALIZED] VisibleString (SIZE (0..30)) OPTIONAL
+}
+
+-- The name of the member of a chosen alternative (31.3.2 a).
+Harvest-Mark ::= CHOICE {
+   by-hand [JER:NAME AS "hand"] NULL,
+   by-machine [JER:NAME AS "machine"] INTEGER (1..40)
+}
+
+-- A NAME on the type of a type assignment is not inherited (9.9), so the component keeps its name.
+Row-Count ::= [JER:NAME AS "rows"] INTEGER (0..50)
+
+Block ::= SEQUENCE {
+   block-count Row-Count
+}
+
+END

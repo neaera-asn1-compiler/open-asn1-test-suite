@@ -1,0 +1,13 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A number that starts with a zero and has more than one digit.
+-- A compiler must reject it.
+-- Breaks X.680 clause 12.8.
+
+FruitInvalidLeadingZero { joint-iso-itu-t example(999) asn1-test-suite(1) invalid(2) x680(680) leading-zero(1) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+Crate-Size ::= INTEGER (0..012)
+
+END

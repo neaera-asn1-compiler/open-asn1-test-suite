@@ -1,0 +1,15 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- An export of a type that the module neither defines nor imports.
+-- A compiler must reject it.
+-- Breaks X.680 clause 13.13 a.
+
+FruitInvalidExportUndefined { joint-iso-itu-t example(999) asn1-test-suite(1) invalid(2) x680(680) export-undefined(8) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+EXPORTS Apple-Count, Plum-Count;
+
+Apple-Count ::= INTEGER (0..99)
+
+END

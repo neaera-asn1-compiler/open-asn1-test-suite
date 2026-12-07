@@ -1,0 +1,21 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A class and an object exported for FruitCrateUse.
+-- Tests X.680 clause 13.13; X.681 clause 11.
+
+FruitCrateBase { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) imported-objects(13) base(1) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+EXPORTS CRATE-KIND, apples, Apple-Count;
+
+CRATE-KIND ::= CLASS {
+   &code INTEGER (0..15) UNIQUE,
+   &Contents
+}
+
+Apple-Count ::= INTEGER (0..63)
+
+apples CRATE-KIND ::= { &code 1, &Contents Apple-Count }
+
+END

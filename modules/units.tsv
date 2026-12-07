@@ -1,0 +1,129 @@
+unit	clauses	summary
+x680/lexical.asn	X.680 12	Comments, names, numbers and string literals; component names and items that collide in programming languages
+x680/case-names.asn	X.680 12.2	Type names that differ only in case
+x680/predefined-names.asn	X.680 12.2	Type names that programming languages reserve or predefine
+x680/library-names.asn	X.680 12.2	Type names that the standard libraries of programming languages and the headers of their platforms define
+x680/imports	X.680 13, 14	EXPORTS and IMPORTS, re-exported and doubly imported symbols, external references, WITH SUCCESSORS and WITH DESCENDANTS, a module with no identifier
+x680/imports-by-reference	X.680 13.9 to 13.11	An import whose module identifier is a value reference
+x680/module-iri.asn	X.680 13.1, 13.8	A module identifier with an IRI
+x680/boolean-null.asn	X.680 18, 24; X.697 20, 26	BOOLEAN and NULL
+x680/integer.asn	X.680 19, 51.2, 51.4; X.691 13; X.696 10; X.697 21	INTEGER ranges at every size edge of PER and OER, unbounded and semi-constrained, extensible
+x680/enumerated.asn	X.680 20; X.691 14; X.696 11; X.697 22	ENUMERATED numbering, additions, more than 64 additions
+x680/real.asn	X.680 21; X.691 15; X.696 12; X.697 23	REAL values, special values, base constraints, the binary32 and binary64 forms of OER
+x680/bit-string.asn	X.680 22; X.691 16; X.696 13; X.697 24	BIT STRING named bits, sizes and values
+x680/octet-string.asn	X.680 23; X.691 17; X.696 14; X.697 25	OCTET STRING sizes and values
+x680/object-identifier.asn	X.680 32, 33; X.690 8.19, 8.20; X.697 32, 33	OBJECT IDENTIFIER and RELATIVE-OID; arcs past 64 bits
+x680/oid-defined-arc.asn	X.680 32.3, 32.4	A number form of an OBJECT IDENTIFIER given by a value reference
+x680/oid-iri.asn	X.680 34, 35; X.690 8.21, 8.22; X.697 34, 35	OID-IRI and RELATIVE-OID-IRI
+x680/character-strings.asn	X.680 40, 41, 51.5, 51.7; X.691 30; X.697 38	Each restricted character string type; sizes and alphabets
+x680/canonical-order.asn	X.680 43.4 to 43.8, 51.7; X.691 30.5.2 to 30.5.4	Ranges of characters in permitted alphabets, in the canonical order of NumericString, PrintableString, VisibleString and IA5String
+x680/named-characters.asn	X.680 42.1.1, 42.1.2, 42.1.3, 42.1.8, 41.8, C.5	Characters and collections imported from the built-in character module
+x680/constraints.asn	X.680 49 to 52; X.691 10.3; X.696 8.2	Set arithmetic, contained subtypes, open endpoints, sizes, inner subtyping, PATTERN, serial application
+x680/useful-types.asn	X.680 45 to 48; X.697 7.4.5, 38	GeneralizedTime, UTCTime, ObjectDescriptor
+x680/time-types.asn	X.680 38, 51.10 to 51.12; X.697 40	TIME, DATE, TIME-OF-DAY, DATE-TIME, DURATION and property settings
+x680/sequence.asn	X.680 25; X.691 19; X.696 16; X.697 27	SEQUENCE with OPTIONAL, DEFAULT and types written in place
+x680/set.asn	X.680 27, 8.6; X.690 10.3; X.691 21; X.696 18; X.697 29	SET and the canonical order of its components
+x680/lists.asn	X.680 26, 28, 51.8; X.690 11.6; X.697 28, 30	SEQUENCE OF and SET OF: sizes, named elements, nesting, DER order
+x680/choice.asn	X.680 29; X.691 23; X.696 20; X.697 31	CHOICE: nesting, additions, more than 64 alternatives, index by tag order
+x680/recursion.asn	X.680 16	Recursive types, direct and through cycles
+x680/tags.asn	X.680 8, 13.2 to 13.4, 25.3, 31.2	Tag defaults, tag classes, implicit and explicit tags, large tag numbers
+x680/extensions.asn	X.680 25, 27, 29, 52, 53	Extension additions, groups, version numbers, a second marker, exception identifiers
+x680/components-of.asn	X.680 25.5, 25.8, 27.2	COMPONENTS OF
+x680/selection.asn	X.680 30	Selection types
+x680/embedded-pdv.asn	X.680 36; X.690 8.17; X.691 28; X.696 25; X.697 36	EMBEDDED PDV: the general and the predefined cases
+x680/external.asn	X.680 37; X.690 8.18; X.691 29; X.696 26; X.693 8.4; X.697 37	EXTERNAL: each identification, a data-value-descriptor, octet-aligned and arbitrary data
+x680/unrestricted-string.asn	X.680 44; X.690 8.24; X.691 31; X.696 28; X.697 39	CHARACTER STRING: the general and the predefined cases
+x680/values.asn	X.680 16, 17	Value notation of constructed types, value references, value sets
+x680/encoding-prefixes.asn	X.680 9, 25.2, 25.3, 31.1.4, 31.1.6, 31.2.2, 31.3; X.690 8.1.1.5; X.691 10.6.4; X.696 8.4.3	XER encoding prefixes, which change no encoding but EXTENDED-XER, and tags that name TAG
+x680/encoding-default.asn	X.680 13.5, 25.2, 25.3, 31.2.2, 31.3.3; X.690 8.1.1.5; X.691 10.6.4; X.696 8.4.3	A module whose default encoding reference is XER, so that its tags name TAG
+x680/encoding-control.asn	X.680 9.3, 54; X.690 8.1.1.5; X.691 10.6.4; X.696 8.4.3; X.697 11, 12.3, 13.2	Encoding control sections of XER and JER
+x681/defined-syntax.asn	X.681 10, 11.6	Objects in the syntax of their class: literals, a comma, optional groups one inside the other
+x681/instance-of.asn	X.681 Annex C; X.682 Annex A	INSTANCE OF constrained by an object set, alone and as a component
+x681/open-types.asn	X.681 9, 11, 12, 14; X.682 10; X.697 41	A class, objects in the default syntax, an object set, and an open type selected by a component relation
+x681/type-fields.asn	X.681 9.5, 11.7, 14.12	Objects with two type fields set to built-in and character string types
+x681/type-identifier.asn	X.681 Annex A, Annex B	TYPE-IDENTIFIER and ABSTRACT-SYNTAX, and an open type that holds another
+x682/component-relations.asn	X.682 10.7 to 10.20	References from the outermost and the innermost sequence, out of a CHOICE, an absent referencing component
+x682/several-references.asn	X.682 10.7, 10.19, 10.21	Two referenced components that together select one object
+x682/contents.asn	X.682 11; X.691 11.1; X.696 8.5	CONTAINING and ENCODED BY on OCTET STRING and BIT STRING; contained encodings that are empty or not whole octets
+x683/type-parameters.asn	X.683 8.2, 8.3, 9.2, 9.5 to 9.7	Type parameters: one as a component, two, a list of one, and instances as components
+x683/nested-instances.asn	X.683 9.5 to 9.7	Actual parameters that are themselves instances of parameterized types
+x683/constrained-parameter.asn	X.683 8.3 a, 9.7; X.680 49	A constraint after a type parameter, on a string type and an integer type
+x683/dummy-tags.asn	X.680 25.3, 31.2.7 c; X.683 8.3, 9.7	The explicit automatic tag of a component whose type is a dummy reference, and a tag written before one
+x683/value-parameters.asn	X.683 8.3 b, 8.13, 9.5 to 9.7	Value parameters: a size bound, a range bound, passed on to other instances, a value reference, a default
+x683/value-set-parameters.asn	X.683 8.3 b, 9.5 to 9.7; X.680 51.3	A value set parameter as a constraint: a union of ranges, a value set reference, one value
+x683/value-set-types.asn	X.683 8.3 b, 9.5 to 9.7; X.680 16.7	A value set parameter used as the type of a component
+x683/object-set-parameters.asn	X.683 8.3 c, 9.5 to 9.7; X.681 12, 14; X.682 10	An object set parameter of the table constraints of an open type, with several actual sets
+x683/parameterized-choice.asn	X.683 8.2, 9.2, 9.5 to 9.7; X.680 29	A parameterized CHOICE of an empty alternative and the type parameter
+x683/parameterized-selection.asn	X.680 30; X.683 9.2, 9.7	Selection types of instances of a parameterized CHOICE
+x683/parameterized-values.asn	X.683 8.2, 9.2, 9.7; X.680 25.12	A parameterized value as the default of a component
+x683/parameterized-value-sets.asn	X.683 8.2, 9.2, 9.7; X.680 16.7	A parameterized value set, its instances as a type and as a component
+x683/parameterized-classes.asn	X.683 8.2, 9.2, 9.7; X.681 9, 14	A parameterized class, with objects, an object set and the fields of an instance
+x683/object-parameters.asn	X.683 8.3 c, 9.7; X.681 15	An object parameter whose fields give a component's type and another's default
+x683/parameterized-object-sets.asn	X.683 8.2, 8.3 c, 9.2, 9.7; X.682 10	A parameterized object set with an object parameter, named by the set of a component relation
+x683/object-set-instances.asn	X.683 9.2, 9.7; X.682 10.3	An instance of a parameterized object set as a simple table constraint
+x683/tagged-instances.asn	X.683 9.2, 9.7; X.680 31.2	Explicit and implicit tags written before instances of a parameterized type
+x683/imports	X.683 9.1, 9.4, 9.7; X.680 13	A parameterized type exported and imported with its braces, and named by its module's name
+x681/objects-in-place.asn	X.681 11, 12.10; X.682 10	An object written in place in an object set
+x681/sets-in-place.asn	X.681 11, 12.10; X.682 10.3	Object sets written in place as simple table constraints
+x681/class-alias.asn	X.681 9.2, 11, 14, Annex A	A class defined as another class, and as TYPE-IDENTIFIER
+x681/extensible-sets.asn	X.681 12; X.682 10	Extensible object sets, with and without an object after the marker
+x681/type-from-object.asn	X.681 15	Types from objects, as a type assignment and as components
+x681/value-from-object.asn	X.681 15; X.680 25.12, 51.4	Values from objects, as the bound of a range and as a default
+x681/value-set-from-objects.asn	X.681 15.8	A value set from an object set, as a type assignment and as a component
+x682/user-constraints.asn	X.682 9; X.691 10.3.3; X.696 8.2.2	User-defined constraints, with and without a parameter
+x681/field-defaults.asn	X.681 9.5, 9.6, 11.6; X.682 10	Defaults of a type field and a value field, taken by an object that leaves them out
+x681/choice-identifiers.asn	X.681 9.6, 11; X.682 10; X.680 29	An identifier field whose type is a CHOICE of a local number and an object identifier
+x681/object-references.asn	X.681 11.1, 12.1, 12.10; X.682 10	An object defined as another object, and an object set made of another set
+x681/open-type-values.asn	X.681 14.6, 14.8; X.680 25.12	The value notation of an open type in a value assignment and in defaults
+x681/field-chains.asn	X.681 9.11, 9.14, 14.1	A chain of field names through an object field
+x683/dummy-governors.asn	X.683 8.3, 9.7; X.682 10	A class parameter that governs a later object set parameter
+x683/two-object-sets.asn	X.683 8.3, 9.7; X.682 10	Two object set parameters, each selecting the type of its own open type
+x683/contained-parameter.asn	X.683 9.7; X.682 11	A contents constraint whose contained type is a type parameter
+x683/dummy-scope.asn	X.683 8.4, 9.7; X.680 19.12, 31.2.7 c	Dummy references named like a type, a value and a named number outside their assignments
+x683/recursive-instances.asn	X.683 8.7, 8.8, 9.7	Parameterized types that refer to themselves, through an OPTIONAL component and through a CHOICE
+x683/abstract-syntax-parameters.asn	X.683 10.2 to 10.4; X.681 8.4; X.680 53.4	Parameterized abstract syntaxes whose parameters are variable constraints
+x682/contained-open-type.asn	X.682 10, 11.4; X.681 14	A contents constraint whose contained type is an open type
+x681/objects-without-types.asn	X.681 9.5, 11.6; X.682 10.17	An object that gives no type, and an optional open type absent where it is selected
+x681/open-type-lists.asn	X.681 14.1; X.682 10.10, 10.13; X.697 41	A list of open types as a component
+x681/open-type-alternatives.asn	X.681 14.1; X.682 10.10, 10.14; X.697 41	An open type as an alternative of a CHOICE
+x681/open-type-additions.asn	X.681 14.1; X.682 10.10; X.680 25; X.697 41	An open type as an extension addition
+x681/unconstrained-open-types.asn	X.681 14.1, 14.2; X.697 41	Open types with no table constraint, as a type and as a component
+x681/imported-objects	X.680 13; X.681 11, 12	An extensible object set of an imported object and a local one
+x681/object-set-fields.asn	X.681 9.12, 12.10, 15; X.682 10	Object sets taken from the object set fields of an object
+x681/associated-tables.asn	X.681 13.2, 13.4, 14.1; X.682 10	Table constraints on the columns a link field adds to the associated table
+x681/external-references	X.681 8.1, 8.3; X.680 13.17; X.682 10	A class, an object and an object set of another module named by its module name, with no IMPORTS
+x681/value-set-fields.asn	X.681 9.8 to 9.10, 11.7, 15	Value set fields of a fixed and of a variable type, and a value field typed by a type field
+x691/fragments.asn	X.691 11.9.3.8, 11.9.4.2, 11.2.2; X.696 8.6, 13.3, 14.2, 17.2	Lengths of 16K bits, octets, components and characters and more, in fragments; an upper bound below and at 64K; an extensible size; an open type in fragments
+x691/wide-preambles.asn	X.691 19.2, 19.3, 19.8, 11.9.3.4; X.696 16.2, 16.4	Seventy OPTIONAL components in the root; 64 and 65 extension additions
+x691/padding.asn	X.691 11.1.3, 11.1.4, 11.2.1, 11.9.3.3, 13.2.6, 30.5.6, 30.5.7; X.696 20	Where APER pads to an octet and where it does not; a 64-bit range; empty encodings as open types
+x691/wide-alphabets.asn	X.691 30.5.2, 30.5.4, 30.5.5; X.680 43.3; X.696 27.3, 27.4; X.690 8.23.7, 8.23.8	Permitted alphabets of 4096, 4097 and 5000 characters, past FFFF hex, and after a bit
+x691/root-additions.asn	X.691 10.4.3, 13.1, 30.4, 30.5.7	Values and sizes listed as extension additions that the root already holds
+x691/time-rows.asn	X.691 32; X.696 29; X.680 38, 51.10; X.690 8.26.1; X.693 9.13; X.697 40	A subtype of TIME for each row of the time table of PER, recurring intervals, and TIME values of each kind
+x696/choice-tags.asn	X.696 8.7, 20.1; X.680 8.6; X.691 23.2, 23.6; X.690 8.1.2, 8.14	The OER tags of CHOICE alternatives: each class, numbers past 62, past 127 and past 16383, an explicit tag
+x690/lengths.asn	X.690 8.1.3, 10.1; X.691 11.9.3.6, 11.9.3.7; X.696 8.6	Lengths on each side of the points where DER, PER and OER change their form
+x690/cer.asn	X.690 9.1, 9.2, 9.3, 11.1, 11.2, 11.5, 11.6, 10.1, 10.2, 10.3	The canonical encoding rules beside DER: indefinite lengths, strings in fragments of 1000 octets, the order of a SET
+x697/visible-constraints.asn	X.697 7.2, 23.1, 24.1 to 24.3; X.691 15, 16; X.696 12, 13	The constraints that JER sees, and the forms of BIT STRING and REAL values they choose
+x697/array-instruction.asn	X.697 10, 14, 27.2; X.680 31.3; X.690 8.1.1.5; X.691 10.6.4; X.696 8.4.3	The ARRAY instruction: a sequence as a JSON array
+x697/base64-instruction.asn	X.697 9.9, 10, 15, 25.2; X.680 31.3; X.690 8.1.1.5; X.691 10.6.4; X.696 8.4.3	The BASE64 instruction: an octet string in Base64
+x697/name-instruction.asn	X.697 9.9, 10, 16, 27.3.2, 27.3.4, 31.3.2; X.680 31.3; X.690 8.1.1.5; X.691 10.6.4; X.696 8.4.3	The NAME instruction: new member names, and the changes of case
+x697/object-instruction.asn	X.697 10, 17, 30.3; X.680 31.3; X.690 8.1.1.5; X.691 10.6.4; X.696 8.4.3	The OBJECT instruction: a set-of of pairs as a JSON object
+x697/text-instruction.asn	X.697 10, 18, 22.2; X.680 31.3; X.690 8.1.1.5; X.691 10.6.4; X.696 8.4.3	The TEXT instruction: new strings for enumeration items
+x697/unwrapped-instruction.asn	X.697 10, 19, 31.2; X.680 31.3; X.690 8.1.1.5; X.691 10.6.4; X.696 8.4.3	The UNWRAPPED instruction: a choice as the value of its alternative
+x697/instruction-targets.asn	X.697 7.5, 9.9, 11, 12.2, 12.3, 13; X.680 54; X.690 8.1.1.5; X.691 10.6.4; X.696 8.4.3	JER instructions of an encoding control section, and how instructions replace and remove each other
+x697/instruction-default.asn	X.697 10, 14, 16; X.680 13.5, 25.2, 25.3, 31.2.2, 31.3.3; X.690 8.1.1.5; X.691 10.6.4; X.696 8.4.3	A module whose default encoding reference is JER
+x693/cxer-escapes.asn	X.693 9.1.3; X.680 12.15	Characters that CXER escapes and characters it writes as they are
+x693/exer-attributes.asn	X.693 10, 13, 14, 17, 20, 21, 27, 28, 31	EXTENDED-XER: attributes, lists, new names, Base64 and text, as prefixes and in a control section
+x693/exer-modified.asn	X.693 10.2.7, 17, 22, 23, 26, 32, 33, 34	EXTENDED-XER under MODIFIED-ENCODINGS: untagged components, decimal reals, a value for an empty element, nil and numbers for enumerations
+x693/exer-basic.asn	X.693 8.2, 10.1.3, 10.2.2, 10.2.5, 10.2.6, 10.2.9, 10.2.10, 10.3.5	EXTENDED-XER of a module with no XER instructions, with the encoder's options a decoder accepts
+x208/any.asn	X.208 26.7 c, 27	ANY and ANY DEFINED BY, and a tag on an ANY
+x208/bare-collections.asn	X.208 21.2, 23.2	SEQUENCE and SET with no element type, for SEQUENCE OF ANY and SET OF ANY
+x208/macro.asn	X.208 annex A	A macro and a type defined with it
+x208/redefined-exports.asn	X.208 9, 26.3	A module that defines a string type of later ASN.1 as an OCTET STRING, and exports it
+x208/redefined-import-last	X.208 9, 26.3	An import of only a string type that a module of X.208 defines
+x208/redefined-imports	X.208 9, 26.3	An import of a string type that a module of X.208 defines, before another symbol
+x208/redefined-strings.asn	X.208 18, 26.3	String types of later ASN.1 that a module of X.208 defines as an OCTET STRING with a universal tag
+x208/unnamed-components.asn	X.208 12.5, 12.6	Components and alternatives with no name
+x681/syntax-keywords.asn	X.681 7.9, 7.10, 9.8, 9.9, 9.11, 9.12, 10.6 to 10.12, 11.7; X.682 10	A defined syntax with reserved words as literals, built-in types, objects and object sets as settings, optional value set fields
+x681/empty-object-sets.asn	X.681 12.3, 12.7, 12.9; X.682 10; X.683 9.5, 9.7	Object sets that begin with the extension marker, and object sets in place as actual parameters
+x683/object-arguments.asn	X.683 8.3, 9.5, 9.7; X.681 12.8, 12.10; X.682 10	An object parameter as the object set of a table constraint, and an object in place as an actual parameter
+x682/component-paths.asn	X.682 10.7 to 10.10, 10.20	Component relations whose referenced component is named by a path through nested sequences

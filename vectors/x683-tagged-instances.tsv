@@ -1,0 +1,161 @@
+module	type	label	encoding	octets	jer	clause
+FruitTaggedInstances	Wrapped-Tray	one-two	uper	1080	{"slot":1,"item":2}	X.683 9.7; X.680 31.2.7; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.14, 8.1.2, 8.3
+FruitTaggedInstances	Wrapped-Tray	one-two	aper	1080	{"slot":1,"item":2}	X.683 9.7; X.680 31.2.7; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.14, 8.1.2, 8.3
+FruitTaggedInstances	Wrapped-Tray	one-two	oer	0102	{"slot":1,"item":2}	X.683 9.7; X.680 31.2.7; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.14, 8.1.2, 8.3
+FruitTaggedInstances	Wrapped-Tray	one-two	der	63083006020101020102	{"slot":1,"item":2}	X.683 9.7; X.680 31.2.7; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.14, 8.1.2, 8.3
+FruitTaggedInstances	Wrapped-Tray	one-two	cxer	<Wrapped-Tray><slot>1</slot><item>2</item></Wrapped-Tray>	{"slot":1,"item":2}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTaggedInstances	Plain-Tray	one-two	uper	1080	{"slot":1,"item":2}	X.683 9.7; X.680 31.2.7; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.14, 8.1.2, 8.3
+FruitTaggedInstances	Plain-Tray	one-two	aper	1080	{"slot":1,"item":2}	X.683 9.7; X.680 31.2.7; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.14, 8.1.2, 8.3
+FruitTaggedInstances	Plain-Tray	one-two	oer	0102	{"slot":1,"item":2}	X.683 9.7; X.680 31.2.7; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.14, 8.1.2, 8.3
+FruitTaggedInstances	Plain-Tray	one-two	der	6406020101020102	{"slot":1,"item":2}	X.683 9.7; X.680 31.2.7; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.14, 8.1.2, 8.3
+FruitTaggedInstances	Plain-Tray	one-two	cxer	<Plain-Tray><slot>1</slot><item>2</item></Plain-Tray>	{"slot":1,"item":2}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTaggedInstances	Plain-Tray	full	uper	FFC0	{"slot":15,"item":63}	X.683 9.7; X.680 31.2.7; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.14, 8.1.2, 8.3
+FruitTaggedInstances	Plain-Tray	full	aper	FFC0	{"slot":15,"item":63}	X.683 9.7; X.680 31.2.7; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.14, 8.1.2, 8.3
+FruitTaggedInstances	Plain-Tray	full	oer	0F3F	{"slot":15,"item":63}	X.683 9.7; X.680 31.2.7; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.14, 8.1.2, 8.3
+FruitTaggedInstances	Plain-Tray	full	der	640602010F02013F	{"slot":15,"item":63}	X.683 9.7; X.680 31.2.7; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.14, 8.1.2, 8.3
+FruitTaggedInstances	Plain-Tray	full	cxer	<Plain-Tray><slot>15</slot><item>63</item></Plain-Tray>	{"slot":15,"item":63}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTaggedInstances	Order	two-trays	uper	108E	{"first":{"slot":1,"item":2},"second":{"slot":3,"item":true}}	X.683 9.7; X.680 31.2.7; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.14, 8.1.2, 8.3; X.691 12; X.696 9; X.690 8.2
+FruitTaggedInstances	Order	two-trays	aper	108E	{"first":{"slot":1,"item":2},"second":{"slot":3,"item":true}}	X.683 9.7; X.680 31.2.7; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.14, 8.1.2, 8.3; X.691 12; X.696 9; X.690 8.2
+FruitTaggedInstances	Order	two-trays	oer	010203FF	{"first":{"slot":1,"item":2},"second":{"slot":3,"item":true}}	X.683 9.7; X.680 31.2.7; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.14, 8.1.2, 8.3; X.691 12; X.696 9; X.690 8.2
+FruitTaggedInstances	Order	two-trays	der	3012A0083006020101020102A1060201030101FF	{"first":{"slot":1,"item":2},"second":{"slot":3,"item":true}}	X.683 9.7; X.680 31.2.7; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.14, 8.1.2, 8.3; X.691 12; X.696 9; X.690 8.2
+FruitTaggedInstances	Order	two-trays	cxer	<Order><first><slot>1</slot><item>2</item></first><second><slot>3</slot><item><true/></item></second></Order>	{"first":{"slot":1,"item":2},"second":{"slot":3,"item":true}}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTaggedInstances	Apple-Count	sample-minimal	uper	00	0	confirmed by independent implementations
+FruitTaggedInstances	Apple-Count	sample-minimal	aper	00	0	confirmed by independent implementations
+FruitTaggedInstances	Apple-Count	sample-minimal	oer	00	0	confirmed by independent implementations
+FruitTaggedInstances	Apple-Count	sample-minimal	der	020100	0	confirmed by independent implementations
+FruitTaggedInstances	Apple-Count	sample-minimal	cxer	<Apple-Count>0</Apple-Count>	0	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTaggedInstances	Apple-Count	sample-full	uper	FC	63	confirmed by independent implementations
+FruitTaggedInstances	Apple-Count	sample-full	aper	FC	63	confirmed by independent implementations
+FruitTaggedInstances	Apple-Count	sample-full	oer	3F	63	confirmed by independent implementations
+FruitTaggedInstances	Apple-Count	sample-full	der	02013F	63	confirmed by independent implementations
+FruitTaggedInstances	Apple-Count	sample-full	cxer	<Apple-Count>63</Apple-Count>	63	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTaggedInstances	Apple-Count	sample-random-0	uper	8C	35	confirmed by independent implementations
+FruitTaggedInstances	Apple-Count	sample-random-0	aper	8C	35	confirmed by independent implementations
+FruitTaggedInstances	Apple-Count	sample-random-0	oer	23	35	confirmed by independent implementations
+FruitTaggedInstances	Apple-Count	sample-random-0	der	020123	35	confirmed by independent implementations
+FruitTaggedInstances	Apple-Count	sample-random-0	cxer	<Apple-Count>35</Apple-Count>	35	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTaggedInstances	Apple-Count	sample-random-1	uper	20	8	confirmed by independent implementations
+FruitTaggedInstances	Apple-Count	sample-random-1	aper	20	8	confirmed by independent implementations
+FruitTaggedInstances	Apple-Count	sample-random-1	oer	08	8	confirmed by independent implementations
+FruitTaggedInstances	Apple-Count	sample-random-1	der	020108	8	confirmed by independent implementations
+FruitTaggedInstances	Apple-Count	sample-random-1	cxer	<Apple-Count>8</Apple-Count>	8	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTaggedInstances	Apple-Count	sample-random-2	uper	D8	54	confirmed by independent implementations
+FruitTaggedInstances	Apple-Count	sample-random-2	aper	D8	54	confirmed by independent implementations
+FruitTaggedInstances	Apple-Count	sample-random-2	oer	36	54	confirmed by independent implementations
+FruitTaggedInstances	Apple-Count	sample-random-2	der	020136	54	confirmed by independent implementations
+FruitTaggedInstances	Apple-Count	sample-random-2	cxer	<Apple-Count>54</Apple-Count>	54	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTaggedInstances	Apple-Count	sample-random-3	uper	80	32	confirmed by independent implementations
+FruitTaggedInstances	Apple-Count	sample-random-3	aper	80	32	confirmed by independent implementations
+FruitTaggedInstances	Apple-Count	sample-random-3	oer	20	32	confirmed by independent implementations
+FruitTaggedInstances	Apple-Count	sample-random-3	der	020120	32	confirmed by independent implementations
+FruitTaggedInstances	Apple-Count	sample-random-3	cxer	<Apple-Count>32</Apple-Count>	32	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTaggedInstances	Apple-Count	sample-random-4	uper	08	2	confirmed by independent implementations
+FruitTaggedInstances	Apple-Count	sample-random-4	aper	08	2	confirmed by independent implementations
+FruitTaggedInstances	Apple-Count	sample-random-4	oer	02	2	confirmed by independent implementations
+FruitTaggedInstances	Apple-Count	sample-random-4	der	020102	2	confirmed by independent implementations
+FruitTaggedInstances	Apple-Count	sample-random-4	cxer	<Apple-Count>2</Apple-Count>	2	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTaggedInstances	Order	sample-minimal	uper	0000	{"first":{"slot":0,"item":0},"second":{"slot":0,"item":false}}	confirmed by independent implementations
+FruitTaggedInstances	Order	sample-minimal	aper	0000	{"first":{"slot":0,"item":0},"second":{"slot":0,"item":false}}	confirmed by independent implementations
+FruitTaggedInstances	Order	sample-minimal	oer	00000000	{"first":{"slot":0,"item":0},"second":{"slot":0,"item":false}}	confirmed by independent implementations
+FruitTaggedInstances	Order	sample-minimal	der	3012A0083006020100020100A106020100010100	{"first":{"slot":0,"item":0},"second":{"slot":0,"item":false}}	confirmed by independent implementations
+FruitTaggedInstances	Order	sample-minimal	cxer	<Order><first><slot>0</slot><item>0</item></first><second><slot>0</slot><item><false/></item></second></Order>	{"first":{"slot":0,"item":0},"second":{"slot":0,"item":false}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTaggedInstances	Order	sample-full	uper	FFFE	{"first":{"slot":15,"item":63},"second":{"slot":15,"item":true}}	confirmed by independent implementations
+FruitTaggedInstances	Order	sample-full	aper	FFFE	{"first":{"slot":15,"item":63},"second":{"slot":15,"item":true}}	confirmed by independent implementations
+FruitTaggedInstances	Order	sample-full	oer	0F3F0FFF	{"first":{"slot":15,"item":63},"second":{"slot":15,"item":true}}	confirmed by independent implementations
+FruitTaggedInstances	Order	sample-full	der	3012A008300602010F02013FA10602010F0101FF	{"first":{"slot":15,"item":63},"second":{"slot":15,"item":true}}	confirmed by independent implementations
+FruitTaggedInstances	Order	sample-full	cxer	<Order><first><slot>15</slot><item>63</item></first><second><slot>15</slot><item><true/></item></second></Order>	{"first":{"slot":15,"item":63},"second":{"slot":15,"item":true}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTaggedInstances	Order	sample-random-0	uper	8536	{"first":{"slot":8,"item":20},"second":{"slot":13,"item":true}}	confirmed by independent implementations
+FruitTaggedInstances	Order	sample-random-0	aper	8536	{"first":{"slot":8,"item":20},"second":{"slot":13,"item":true}}	confirmed by independent implementations
+FruitTaggedInstances	Order	sample-random-0	oer	08140DFF	{"first":{"slot":8,"item":20},"second":{"slot":13,"item":true}}	confirmed by independent implementations
+FruitTaggedInstances	Order	sample-random-0	der	3012A0083006020108020114A10602010D0101FF	{"first":{"slot":8,"item":20},"second":{"slot":13,"item":true}}	confirmed by independent implementations
+FruitTaggedInstances	Order	sample-random-0	cxer	<Order><first><slot>8</slot><item>20</item></first><second><slot>13</slot><item><true/></item></second></Order>	{"first":{"slot":8,"item":20},"second":{"slot":13,"item":true}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTaggedInstances	Order	sample-random-1	uper	2A7A	{"first":{"slot":2,"item":41},"second":{"slot":14,"item":true}}	confirmed by independent implementations
+FruitTaggedInstances	Order	sample-random-1	aper	2A7A	{"first":{"slot":2,"item":41},"second":{"slot":14,"item":true}}	confirmed by independent implementations
+FruitTaggedInstances	Order	sample-random-1	oer	02290EFF	{"first":{"slot":2,"item":41},"second":{"slot":14,"item":true}}	confirmed by independent implementations
+FruitTaggedInstances	Order	sample-random-1	der	3012A0083006020102020129A10602010E0101FF	{"first":{"slot":2,"item":41},"second":{"slot":14,"item":true}}	confirmed by independent implementations
+FruitTaggedInstances	Order	sample-random-1	cxer	<Order><first><slot>2</slot><item>41</item></first><second><slot>14</slot><item><true/></item></second></Order>	{"first":{"slot":2,"item":41},"second":{"slot":14,"item":true}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTaggedInstances	Order	sample-random-2	uper	D4B8	{"first":{"slot":13,"item":18},"second":{"slot":14,"item":false}}	confirmed by independent implementations
+FruitTaggedInstances	Order	sample-random-2	aper	D4B8	{"first":{"slot":13,"item":18},"second":{"slot":14,"item":false}}	confirmed by independent implementations
+FruitTaggedInstances	Order	sample-random-2	oer	0D120E00	{"first":{"slot":13,"item":18},"second":{"slot":14,"item":false}}	confirmed by independent implementations
+FruitTaggedInstances	Order	sample-random-2	der	3012A008300602010D020112A10602010E010100	{"first":{"slot":13,"item":18},"second":{"slot":14,"item":false}}	confirmed by independent implementations
+FruitTaggedInstances	Order	sample-random-2	cxer	<Order><first><slot>13</slot><item>18</item></first><second><slot>14</slot><item><false/></item></second></Order>	{"first":{"slot":13,"item":18},"second":{"slot":14,"item":false}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTaggedInstances	Order	sample-random-3	uper	8BBE	{"first":{"slot":8,"item":46},"second":{"slot":15,"item":true}}	confirmed by independent implementations
+FruitTaggedInstances	Order	sample-random-3	aper	8BBE	{"first":{"slot":8,"item":46},"second":{"slot":15,"item":true}}	confirmed by independent implementations
+FruitTaggedInstances	Order	sample-random-3	oer	082E0FFF	{"first":{"slot":8,"item":46},"second":{"slot":15,"item":true}}	confirmed by independent implementations
+FruitTaggedInstances	Order	sample-random-3	der	3012A008300602010802012EA10602010F0101FF	{"first":{"slot":8,"item":46},"second":{"slot":15,"item":true}}	confirmed by independent implementations
+FruitTaggedInstances	Order	sample-random-3	cxer	<Order><first><slot>8</slot><item>46</item></first><second><slot>15</slot><item><true/></item></second></Order>	{"first":{"slot":8,"item":46},"second":{"slot":15,"item":true}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTaggedInstances	Order	sample-random-4	uper	01EC	{"first":{"slot":0,"item":7},"second":{"slot":11,"item":false}}	confirmed by independent implementations
+FruitTaggedInstances	Order	sample-random-4	aper	01EC	{"first":{"slot":0,"item":7},"second":{"slot":11,"item":false}}	confirmed by independent implementations
+FruitTaggedInstances	Order	sample-random-4	oer	00070B00	{"first":{"slot":0,"item":7},"second":{"slot":11,"item":false}}	confirmed by independent implementations
+FruitTaggedInstances	Order	sample-random-4	der	3012A0083006020100020107A10602010B010100	{"first":{"slot":0,"item":7},"second":{"slot":11,"item":false}}	confirmed by independent implementations
+FruitTaggedInstances	Order	sample-random-4	cxer	<Order><first><slot>0</slot><item>7</item></first><second><slot>11</slot><item><false/></item></second></Order>	{"first":{"slot":0,"item":7},"second":{"slot":11,"item":false}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTaggedInstances	Wrapped-Tray	sample-minimal	uper	0000	{"slot":0,"item":0}	confirmed by independent implementations
+FruitTaggedInstances	Wrapped-Tray	sample-minimal	aper	0000	{"slot":0,"item":0}	confirmed by independent implementations
+FruitTaggedInstances	Wrapped-Tray	sample-minimal	oer	0000	{"slot":0,"item":0}	confirmed by independent implementations
+FruitTaggedInstances	Wrapped-Tray	sample-minimal	der	63083006020100020100	{"slot":0,"item":0}	confirmed by independent implementations
+FruitTaggedInstances	Wrapped-Tray	sample-minimal	cxer	<Wrapped-Tray><slot>0</slot><item>0</item></Wrapped-Tray>	{"slot":0,"item":0}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTaggedInstances	Wrapped-Tray	sample-full	uper	FFC0	{"slot":15,"item":63}	confirmed by independent implementations
+FruitTaggedInstances	Wrapped-Tray	sample-full	aper	FFC0	{"slot":15,"item":63}	confirmed by independent implementations
+FruitTaggedInstances	Wrapped-Tray	sample-full	oer	0F3F	{"slot":15,"item":63}	confirmed by independent implementations
+FruitTaggedInstances	Wrapped-Tray	sample-full	der	6308300602010F02013F	{"slot":15,"item":63}	confirmed by independent implementations
+FruitTaggedInstances	Wrapped-Tray	sample-full	cxer	<Wrapped-Tray><slot>15</slot><item>63</item></Wrapped-Tray>	{"slot":15,"item":63}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTaggedInstances	Wrapped-Tray	sample-random-0	uper	8500	{"slot":8,"item":20}	confirmed by independent implementations
+FruitTaggedInstances	Wrapped-Tray	sample-random-0	aper	8500	{"slot":8,"item":20}	confirmed by independent implementations
+FruitTaggedInstances	Wrapped-Tray	sample-random-0	oer	0814	{"slot":8,"item":20}	confirmed by independent implementations
+FruitTaggedInstances	Wrapped-Tray	sample-random-0	der	63083006020108020114	{"slot":8,"item":20}	confirmed by independent implementations
+FruitTaggedInstances	Wrapped-Tray	sample-random-0	cxer	<Wrapped-Tray><slot>8</slot><item>20</item></Wrapped-Tray>	{"slot":8,"item":20}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTaggedInstances	Wrapped-Tray	sample-random-1	uper	2A40	{"slot":2,"item":41}	confirmed by independent implementations
+FruitTaggedInstances	Wrapped-Tray	sample-random-1	aper	2A40	{"slot":2,"item":41}	confirmed by independent implementations
+FruitTaggedInstances	Wrapped-Tray	sample-random-1	oer	0229	{"slot":2,"item":41}	confirmed by independent implementations
+FruitTaggedInstances	Wrapped-Tray	sample-random-1	der	63083006020102020129	{"slot":2,"item":41}	confirmed by independent implementations
+FruitTaggedInstances	Wrapped-Tray	sample-random-1	cxer	<Wrapped-Tray><slot>2</slot><item>41</item></Wrapped-Tray>	{"slot":2,"item":41}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTaggedInstances	Wrapped-Tray	sample-random-2	uper	D480	{"slot":13,"item":18}	confirmed by independent implementations
+FruitTaggedInstances	Wrapped-Tray	sample-random-2	aper	D480	{"slot":13,"item":18}	confirmed by independent implementations
+FruitTaggedInstances	Wrapped-Tray	sample-random-2	oer	0D12	{"slot":13,"item":18}	confirmed by independent implementations
+FruitTaggedInstances	Wrapped-Tray	sample-random-2	der	6308300602010D020112	{"slot":13,"item":18}	confirmed by independent implementations
+FruitTaggedInstances	Wrapped-Tray	sample-random-2	cxer	<Wrapped-Tray><slot>13</slot><item>18</item></Wrapped-Tray>	{"slot":13,"item":18}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTaggedInstances	Wrapped-Tray	sample-random-3	uper	8B80	{"slot":8,"item":46}	confirmed by independent implementations
+FruitTaggedInstances	Wrapped-Tray	sample-random-3	aper	8B80	{"slot":8,"item":46}	confirmed by independent implementations
+FruitTaggedInstances	Wrapped-Tray	sample-random-3	oer	082E	{"slot":8,"item":46}	confirmed by independent implementations
+FruitTaggedInstances	Wrapped-Tray	sample-random-3	der	6308300602010802012E	{"slot":8,"item":46}	confirmed by independent implementations
+FruitTaggedInstances	Wrapped-Tray	sample-random-3	cxer	<Wrapped-Tray><slot>8</slot><item>46</item></Wrapped-Tray>	{"slot":8,"item":46}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTaggedInstances	Wrapped-Tray	sample-random-4	uper	01C0	{"slot":0,"item":7}	confirmed by independent implementations
+FruitTaggedInstances	Wrapped-Tray	sample-random-4	aper	01C0	{"slot":0,"item":7}	confirmed by independent implementations
+FruitTaggedInstances	Wrapped-Tray	sample-random-4	oer	0007	{"slot":0,"item":7}	confirmed by independent implementations
+FruitTaggedInstances	Wrapped-Tray	sample-random-4	der	63083006020100020107	{"slot":0,"item":7}	confirmed by independent implementations
+FruitTaggedInstances	Wrapped-Tray	sample-random-4	cxer	<Wrapped-Tray><slot>0</slot><item>7</item></Wrapped-Tray>	{"slot":0,"item":7}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTaggedInstances	Plain-Tray	sample-minimal	uper	0000	{"slot":0,"item":0}	confirmed by independent implementations
+FruitTaggedInstances	Plain-Tray	sample-minimal	aper	0000	{"slot":0,"item":0}	confirmed by independent implementations
+FruitTaggedInstances	Plain-Tray	sample-minimal	oer	0000	{"slot":0,"item":0}	confirmed by independent implementations
+FruitTaggedInstances	Plain-Tray	sample-minimal	der	6406020100020100	{"slot":0,"item":0}	confirmed by independent implementations
+FruitTaggedInstances	Plain-Tray	sample-minimal	cxer	<Plain-Tray><slot>0</slot><item>0</item></Plain-Tray>	{"slot":0,"item":0}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTaggedInstances	Plain-Tray	sample-full	uper	FFC0	{"slot":15,"item":63}	confirmed by independent implementations
+FruitTaggedInstances	Plain-Tray	sample-full	aper	FFC0	{"slot":15,"item":63}	confirmed by independent implementations
+FruitTaggedInstances	Plain-Tray	sample-full	oer	0F3F	{"slot":15,"item":63}	confirmed by independent implementations
+FruitTaggedInstances	Plain-Tray	sample-full	der	640602010F02013F	{"slot":15,"item":63}	confirmed by independent implementations
+FruitTaggedInstances	Plain-Tray	sample-full	cxer	<Plain-Tray><slot>15</slot><item>63</item></Plain-Tray>	{"slot":15,"item":63}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTaggedInstances	Plain-Tray	sample-random-0	uper	8500	{"slot":8,"item":20}	confirmed by independent implementations
+FruitTaggedInstances	Plain-Tray	sample-random-0	aper	8500	{"slot":8,"item":20}	confirmed by independent implementations
+FruitTaggedInstances	Plain-Tray	sample-random-0	oer	0814	{"slot":8,"item":20}	confirmed by independent implementations
+FruitTaggedInstances	Plain-Tray	sample-random-0	der	6406020108020114	{"slot":8,"item":20}	confirmed by independent implementations
+FruitTaggedInstances	Plain-Tray	sample-random-0	cxer	<Plain-Tray><slot>8</slot><item>20</item></Plain-Tray>	{"slot":8,"item":20}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTaggedInstances	Plain-Tray	sample-random-1	uper	2A40	{"slot":2,"item":41}	confirmed by independent implementations
+FruitTaggedInstances	Plain-Tray	sample-random-1	aper	2A40	{"slot":2,"item":41}	confirmed by independent implementations
+FruitTaggedInstances	Plain-Tray	sample-random-1	oer	0229	{"slot":2,"item":41}	confirmed by independent implementations
+FruitTaggedInstances	Plain-Tray	sample-random-1	der	6406020102020129	{"slot":2,"item":41}	confirmed by independent implementations
+FruitTaggedInstances	Plain-Tray	sample-random-1	cxer	<Plain-Tray><slot>2</slot><item>41</item></Plain-Tray>	{"slot":2,"item":41}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTaggedInstances	Plain-Tray	sample-random-2	uper	D480	{"slot":13,"item":18}	confirmed by independent implementations
+FruitTaggedInstances	Plain-Tray	sample-random-2	aper	D480	{"slot":13,"item":18}	confirmed by independent implementations
+FruitTaggedInstances	Plain-Tray	sample-random-2	oer	0D12	{"slot":13,"item":18}	confirmed by independent implementations
+FruitTaggedInstances	Plain-Tray	sample-random-2	der	640602010D020112	{"slot":13,"item":18}	confirmed by independent implementations
+FruitTaggedInstances	Plain-Tray	sample-random-2	cxer	<Plain-Tray><slot>13</slot><item>18</item></Plain-Tray>	{"slot":13,"item":18}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTaggedInstances	Plain-Tray	sample-random-3	uper	8B80	{"slot":8,"item":46}	confirmed by independent implementations
+FruitTaggedInstances	Plain-Tray	sample-random-3	aper	8B80	{"slot":8,"item":46}	confirmed by independent implementations
+FruitTaggedInstances	Plain-Tray	sample-random-3	oer	082E	{"slot":8,"item":46}	confirmed by independent implementations
+FruitTaggedInstances	Plain-Tray	sample-random-3	der	640602010802012E	{"slot":8,"item":46}	confirmed by independent implementations
+FruitTaggedInstances	Plain-Tray	sample-random-3	cxer	<Plain-Tray><slot>8</slot><item>46</item></Plain-Tray>	{"slot":8,"item":46}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTaggedInstances	Plain-Tray	sample-random-4	uper	01C0	{"slot":0,"item":7}	confirmed by independent implementations
+FruitTaggedInstances	Plain-Tray	sample-random-4	aper	01C0	{"slot":0,"item":7}	confirmed by independent implementations
+FruitTaggedInstances	Plain-Tray	sample-random-4	oer	0007	{"slot":0,"item":7}	confirmed by independent implementations
+FruitTaggedInstances	Plain-Tray	sample-random-4	der	6406020100020107	{"slot":0,"item":7}	confirmed by independent implementations
+FruitTaggedInstances	Plain-Tray	sample-random-4	cxer	<Plain-Tray><slot>0</slot><item>7</item></Plain-Tray>	{"slot":0,"item":7}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type

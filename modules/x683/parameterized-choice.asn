@@ -1,0 +1,33 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A parameterized CHOICE of an empty alternative and one of the type parameter, with instances
+-- of a defined type, of a constrained built-in type, and of a SEQUENCE, and an instance as a
+-- component.  The tags are written, so they are explicit whatever the actual parameter.
+-- Tests X.683 clauses 8.2, 9.2, 9.5 to 9.7; X.680 29, 31.2.7.
+
+FruitParameterizedChoice { joint-iso-itu-t example(999) asn1-test-suite(1) x683(683) parameterized-choice(29) }
+DEFINITIONS ::= BEGIN
+
+Keep-Or-Drop{Item} ::= CHOICE {
+   drop [0] NULL,
+   keep [1] Item
+}
+
+Apple-Count ::= INTEGER (0..63)
+
+Bin ::= SEQUENCE {
+   row INTEGER (0..7),
+   sealed BOOLEAN
+}
+
+Count-Change ::= Keep-Or-Drop{Apple-Count}
+Note-Change ::= Keep-Or-Drop{VisibleString (SIZE (1..8))}
+Bin-Change ::= Keep-Or-Drop{Bin}
+
+Order ::= SEQUENCE {
+   count Keep-Or-Drop{Apple-Count},
+   urgent BOOLEAN
+}
+
+END

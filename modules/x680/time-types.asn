@@ -1,0 +1,58 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- TIME and the useful time types DATE, TIME-OF-DAY, DATE-TIME and DURATION.
+-- Tests X.680 clause 38, and 51.10 to 51.13; X.690 8.26 and 11.9; X.691 clause 32; X.696 clause 29;
+-- X.693 9.13.
+
+FruitTimeTypes { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) time-types(38) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+-- TIME with no constraint (38.1.1).
+Orchard-Moment ::= TIME
+moment-date Orchard-Moment ::= "2026-07-04"
+moment-time Orchard-Moment ::= "15:30:00"
+moment-date-time Orchard-Moment ::= "2026-07-04T15:30:00Z"
+moment-duration Orchard-Moment ::= "P2DT3H"
+
+-- The useful time types (38.4.1 to 38.4.4).
+Bloom-Date ::= DATE
+bloom-date Bloom-Date ::= "2026-04-18"
+Market-Opens ::= TIME-OF-DAY
+market-opens Market-Opens ::= "07:00:00"
+Truck-Departs ::= DATE-TIME
+truck-departs Truck-Departs ::= "2026-07-05T04:45:00"
+Ripening-Period ::= DURATION
+ripening-period Ripening-Period ::= "P10D"
+ripening-weeks Ripening-Period ::= "P3W"
+ripening-fraction Ripening-Period ::= "PT36.5H"
+
+-- Property settings (51.10).
+Utc-Minute ::= TIME (SETTINGS "Basic=Time Time=HM Local-or-UTC=Z")
+Local-Second ::= TIME (SETTINGS "Basic=Time Time=HMS Local-or-UTC=L")
+Offset-Millisecond ::= TIME (SETTINGS "Basic=Time Time=HMSF3 Local-or-UTC=LD")
+Year-Month ::= TIME (SETTINGS "Basic=Date Date=YM Year=Basic")
+Week-Day ::= TIME (SETTINGS "Basic=Date Date=YWD Year=Basic")
+Day-Of-Year ::= TIME (SETTINGS "Basic=Date Date=YD Year=Basic")
+Proleptic-Date ::= TIME (SETTINGS "Basic=Date Date=YMD Year=Proleptic")
+Picking-Window ::= TIME (SETTINGS "Basic=Interval Interval-type=SE SE-point=Date Date=YMD Year=Basic")
+Watering-Cycle ::= TIME (SETTINGS "Basic=Rec-Interval Interval-type=SD Date=YMD Year=Basic Time=HM Local-or-UTC=Z")
+
+utc-minute Utc-Minute ::= "08:15Z"
+picking-window Picking-Window ::= "2026-08-01/2026-09-15"
+
+-- A range of time points (51.12) and of durations (51.11).
+Harvest-Season ::= DATE ("2026-08-01".."2026-10-31")
+Short-Rest ::= DURATION ("PT1H".."PT8H")
+
+-- Components of each kind.
+Picking-Plan ::= SEQUENCE {
+   bloom Bloom-Date,
+   opens Market-Opens DEFAULT "06:00:00",
+   departs Truck-Departs OPTIONAL,
+   period Ripening-Period OPTIONAL,
+   window Picking-Window OPTIONAL,
+   checks SEQUENCE OF Utc-Minute
+}
+
+END

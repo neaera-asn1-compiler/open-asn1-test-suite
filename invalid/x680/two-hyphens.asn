@@ -1,0 +1,15 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A type reference with a hyphen right after a hyphen, which starts a comment.
+-- A compiler must reject it.
+-- Breaks X.680 clause 12.2.1.
+
+FruitInvalidTwoHyphens { joint-iso-itu-t example(999) asn1-test-suite(1) invalid(2) x680(680) two-hyphens(3) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+Fig--Count ::= INTEGER
+
+Pear-Count ::= INTEGER
+
+END

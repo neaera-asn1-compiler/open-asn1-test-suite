@@ -1,0 +1,85 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- SEQUENCE types: components that are OPTIONAL, DEFAULT or written in place.
+-- Tests X.680 clause 25; X.690 8.9 and 11.5; X.691 clause 19; X.696 clause 16 and 31.9;
+-- X.697 clause 27.
+
+FruitSequence { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) sequence(25) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+-- An empty SEQUENCE (25.1).
+Nothing-Inside ::= SEQUENCE {}
+nothing-inside Nothing-Inside ::= {}
+
+-- One mandatory component.
+Lone-Pit ::= SEQUENCE { weight INTEGER (0..100) }
+
+-- OPTIONAL components (25.11).  PER and OER write one presence bit for each (X.691 19.2; X.696 16.2).
+Mixed-Bowl ::= SEQUENCE {
+   apples INTEGER (0..20) OPTIONAL,
+   bananas INTEGER (0..20),
+   cherries INTEGER (0..200) OPTIONAL,
+   dates INTEGER (0..20) OPTIONAL
+}
+
+-- Exactly eight presence bits, and nine, around the edge of one octet.
+Eight-Optional ::= SEQUENCE {
+   o1 BOOLEAN OPTIONAL, o2 BOOLEAN OPTIONAL, o3 BOOLEAN OPTIONAL, o4 BOOLEAN OPTIONAL,
+   o5 BOOLEAN OPTIONAL, o6 BOOLEAN OPTIONAL, o7 BOOLEAN OPTIONAL, o8 BOOLEAN OPTIONAL
+}
+Nine-Optional ::= SEQUENCE {
+   o1 BOOLEAN OPTIONAL, o2 BOOLEAN OPTIONAL, o3 BOOLEAN OPTIONAL, o4 BOOLEAN OPTIONAL,
+   o5 BOOLEAN OPTIONAL, o6 BOOLEAN OPTIONAL, o7 BOOLEAN OPTIONAL, o8 BOOLEAN OPTIONAL,
+   o9 BOOLEAN OPTIONAL
+}
+
+-- DEFAULT components (25.12).  DER and Canonical OER leave out a value equal to its default
+-- (X.690 11.5; X.696 31.9).  PER writes a presence bit for it (X.691 19.2).
+Smoothie ::= SEQUENCE {
+   size INTEGER (1..3) DEFAULT 2,
+   chilled BOOLEAN DEFAULT TRUE,
+   name UTF8String DEFAULT "House blend",
+   color ENUMERATED { green, orange, purple } DEFAULT orange,
+   extras SEQUENCE OF UTF8String DEFAULT {},
+   cup SEQUENCE { lid BOOLEAN, straw BOOLEAN } DEFAULT { lid TRUE, straw FALSE }
+}
+
+-- Components whose types are written in place: SEQUENCE, SET, CHOICE, ENUMERATED, lists and constrained
+-- types, several levels deep.
+Market-Stall ::= SEQUENCE {
+   owner SEQUENCE {
+      name UTF8String (SIZE (1..40)),
+      contact CHOICE {
+         phone NumericString (SIZE (7..15)),
+         stall-number INTEGER (1..500)
+      }
+   },
+   produce SEQUENCE (SIZE (1..10)) OF SEQUENCE {
+      kind ENUMERATED { apple, pear, quince },
+      crates INTEGER (0..99),
+      grade SET { color BOOLEAN, size BOOLEAN } OPTIONAL
+   },
+   open-days BIT STRING { mon(0), tue(1), wed(2), thu(3), fri(4), sat(5), sun(6) } (SIZE (7))
+}
+
+-- A component with the same name as a type.
+Pear ::= INTEGER (0..9)
+Pear-Box ::= SEQUENCE { pear Pear, pear-two Pear OPTIONAL }
+
+-- Only OPTIONAL and DEFAULT components, so an empty value is valid (25.19).
+All-Optional ::= SEQUENCE {
+   stem BOOLEAN OPTIONAL,
+   leaf INTEGER DEFAULT 0
+}
+all-optional-empty All-Optional ::= {}
+
+-- Values (25.18, 25.20).
+mixed-bowl Mixed-Bowl ::= { apples 3, bananas 5, dates 1 }
+smoothie-default Smoothie ::= {}
+smoothie-custom Smoothie ::= {
+   size 3, chilled FALSE, name "Kiwi kick", color green, extras { "mint", "ginger" },
+   cup { lid FALSE, straw TRUE }
+}
+
+END

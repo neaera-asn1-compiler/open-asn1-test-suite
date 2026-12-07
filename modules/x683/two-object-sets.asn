@@ -1,0 +1,37 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A parameterized type with two object set parameters of one class, each of which selects the type
+-- of its own open type.
+-- Tests X.683 clauses 8.3 c, 9.5 to 9.7; X.682 10.
+
+FruitTwoObjectSets { joint-iso-itu-t example(999) asn1-test-suite(1) x683(683) two-object-sets(836) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+CRATE-KIND ::= CLASS {
+   &code INTEGER (0..15) UNIQUE,
+   &Contents
+}
+
+Apple-Count ::= INTEGER (0..63)
+Pear-Count ::= INTEGER (0..255)
+Crate-Note ::= VisibleString (SIZE (1..8))
+
+apples CRATE-KIND ::= { &code 1, &Contents Apple-Count }
+pears CRATE-KIND ::= { &code 2, &Contents Pear-Count }
+notes CRATE-KIND ::= { &code 1, &Contents Crate-Note }
+
+Orchard-Kinds CRATE-KIND ::= { apples | pears }
+Note-Kinds CRATE-KIND ::= { notes }
+
+-- The same code selects an Apple-Count in fruit and a Crate-Note in paperwork.
+Pair-Crate{CRATE-KIND:Fruits, CRATE-KIND:Papers} ::= SEQUENCE {
+   fruit-code CRATE-KIND.&code ({Fruits}),
+   fruit CRATE-KIND.&Contents ({Fruits}{@fruit-code}),
+   paper-code CRATE-KIND.&code ({Papers}),
+   paperwork CRATE-KIND.&Contents ({Papers}{@paper-code})
+}
+
+Fruit-Pair ::= Pair-Crate{{Orchard-Kinds}, {Note-Kinds}}
+
+END

@@ -1,0 +1,10 @@
+module	type	label	jer
+FruitNamedCharacters	Crate-Label	tab-inside	{"text":"Ripe\tfig"}
+FruitNamedCharacters	Crate-Label	other-ending	{"text":"A~","ending":"\n\r"}
+FruitNamedCharacters	Crate-Label	default-ending	{"text":"Pear","ending":"\r\n"}
+FruitNamedCharacters	Shelf-Sign	words	"Fig Stand"
+FruitNamedCharacters	Shelf-Sign	last	"~"
+FruitNamedCharacters	Stall-Sign	words	"Fig Stand"
+FruitNamedCharacters	Stall-Sign	last	"~"
+FruitNamedCharacters	Grade-Letter	mixed	"A\u03a3A"
+FruitNamedCharacters	Grade-Letter	sigma	"\u03a3"

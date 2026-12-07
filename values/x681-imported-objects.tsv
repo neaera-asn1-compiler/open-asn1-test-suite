@@ -1,0 +1,3 @@
+module	type	label	jer
+FruitCrateUse	Crate	imported	{"code":1,"contents":42}
+FruitCrateUse	Crate	local	{"code":3,"contents":"Hill"}

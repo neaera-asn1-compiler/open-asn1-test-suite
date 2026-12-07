@@ -1,0 +1,5 @@
+module	type	label	jer
+FruitTaggedInstances	Wrapped-Tray	one-two	{"slot":1,"item":2}
+FruitTaggedInstances	Plain-Tray	one-two	{"slot":1,"item":2}
+FruitTaggedInstances	Plain-Tray	full	{"slot":15,"item":63}
+FruitTaggedInstances	Order	two-trays	{"first":{"slot":1,"item":2},"second":{"slot":3,"item":true}}

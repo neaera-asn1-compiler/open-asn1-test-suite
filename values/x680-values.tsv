@@ -1,0 +1,16 @@
+module	type	label	jer
+FruitValues	Pear-Lot	minimal	{"count":1,"origin":{"local":null},"tags":[]}
+FruitValues	Pear-Lot	full	{"count":900,"grade":"a","ripe":true,"origin":{"imported":"Valley farm"},"tags":["organic","large"],"certified":true,"inspector":"Station 7","price":1200}
+FruitValues	Lot-List	two-lots	[{"count":1,"origin":{"local":null},"tags":[]},{"count":2,"origin":{"local":null},"tags":["small"]}]
+FruitValues	Stall	any-order	{"rent":40,"name":"Pears and more","open":true}
+FruitValues	Stall-Names	sorted-in-canonical	["South","North"]
+FruitValues	Bin	choice-of-choice	{"small":{"square":null}}
+FruitValues	Lot-Holder	spare-only	{"spare":{"count":1,"origin":{"local":null},"tags":[]}}
+FruitValues	Lot-Holder	default-given	{"lot":{"count":1,"origin":{"local":null},"tags":[]}}
+FruitValues	Order	value-sets	{"count":2,"grade":"a","extra":2}
+FruitValues	Small-Count	upper-bound	3
+FruitValues	Extensible-Count	in-root	2
+FruitValues	Extensible-Count	outside-root	5
+FruitValues	Limited-Count	upper-bound	10
+FruitValues	Range-Count	upper-bound	30
+FruitValues	Fruit-Words	pear	"pear"

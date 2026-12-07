@@ -1,0 +1,6 @@
+module	type	label	jer
+FruitUserConstraints	Even-Count	four	4
+FruitUserConstraints	Even-Count	top	254
+FruitUserConstraints	Sealed-Count	one-octet	"05"
+FruitUserConstraints	Basket	negative	{"count":-5,"label":"Hi"}
+FruitUserConstraints	Basket	two-octets	{"count":300,"label":"Hill"}

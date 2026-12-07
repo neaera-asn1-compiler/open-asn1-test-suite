@@ -1,0 +1,51 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- The useful types: GeneralizedTime, UTCTime and ObjectDescriptor.
+-- Tests X.680 clauses 45 to 48; X.690 8.25, 11.7 and 11.8; X.691 10.3.16; X.693 9.10
+-- and 9.11; X.696 31.11.
+
+FruitUsefulTypes { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) useful-types(46) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+-- GeneralizedTime (46.1 to 46.3).
+Picked-At ::= GeneralizedTime
+
+-- Values: UTC, local time, an offset, fractions of a second, and no seconds or minutes (46.2).
+picked-utc Picked-At ::= "20260704153000Z"
+picked-local Picked-At ::= "20260704153000"
+picked-offset Picked-At ::= "20260704153000-0700"
+picked-fraction Picked-At ::= "20260704153000.25Z"
+picked-long-fraction Picked-At ::= "20260704153000.123456Z"
+picked-minutes Picked-At ::= "202607041530Z"
+picked-hours Picked-At ::= "2026070415Z"
+
+-- UTCTime (47.1 to 47.3).
+Shipped-At ::= UTCTime
+
+-- Values: UTC, an offset, and no seconds (47.2).
+shipped-utc Shipped-At ::= "260705083000Z"
+shipped-offset Shipped-At ::= "2607050830+0530"
+shipped-no-seconds Shipped-At ::= "2607050830Z"
+
+-- ObjectDescriptor (48.1).
+Variety-Description ::= ObjectDescriptor
+variety-description Variety-Description ::= "Honeycrisp apple, late season"
+
+-- Single values, the only subtype elements a time of these types takes (51.1, table 11).
+New-Year ::= GeneralizedTime ("20270101000000Z" | "20270101000000.5Z")
+
+-- A size and an alphabet on ObjectDescriptor, which PER does not see (X.691 10.3.16).  The alphabet is
+-- a list, as a range is not allowed on a GraphicString (51.1, table 11, note a).
+Short-Description ::= ObjectDescriptor (SIZE (1..40) ^ FROM ("abcdefghijklmnopqrstuvwxyz "))
+
+-- Components of each type, with DEFAULTs.
+Delivery ::= SEQUENCE {
+   picked Picked-At,
+   shipped Shipped-At DEFAULT "260101000000Z",
+   arrived GeneralizedTime OPTIONAL,
+   note Variety-Description OPTIONAL,
+   history SEQUENCE OF GeneralizedTime
+}
+
+END

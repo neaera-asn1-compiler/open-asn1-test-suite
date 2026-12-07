@@ -1,0 +1,3 @@
+module	type	label	jer
+FruitContainedOpenType	Sealed-Crate	apples	{"code":1,"sealed":{"containing":42}}
+FruitContainedOpenType	Sealed-Crate	notes	{"code":3,"sealed":{"containing":"Hill"}}

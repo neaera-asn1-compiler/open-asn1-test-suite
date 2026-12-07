@@ -1,0 +1,15 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A module of X.208 (1988) that defines a string type that X.680 has since built in, for
+-- labels.asn to import.
+-- Tests X.208 clauses 18 and 26.3.
+
+FruitImportedStrings1988 { joint-iso-itu-t example(999) asn1-test-suite(1) x208(208) redefined-imports(9) strings(1) }
+DEFINITIONS IMPLICIT TAGS ::= BEGIN
+
+UTF8String ::= [UNIVERSAL 12] IMPLICIT OCTET STRING
+
+Grower ::= INTEGER (0..99)
+
+END

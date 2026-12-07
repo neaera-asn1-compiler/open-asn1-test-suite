@@ -1,0 +1,5 @@
+module	type	label	encoding	octets	jer	clause
+FruitChoice	Dessert	index-3	uper	C0		X.691 23.6, 13.2.5
+FruitChoice	Dessert	index-3	aper	C0		X.691 23.6, 13.2.5
+FruitChoice	Snack	tag-4	oer	84		X.696 20.1, 8.7
+FruitChoice	Snack	tag-4	ber	8400		X.690 8.13

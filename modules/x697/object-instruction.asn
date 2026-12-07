@@ -1,0 +1,22 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- The OBJECT instruction: a set-of of pairs as a JSON object.
+-- Tests X.697 10, 17, 30.3; X.680 31.3; X.691 10.6.4, 20; X.696 8.4.3, 17; X.690 8.12, 11.6.
+
+FruitJerObject { joint-iso-itu-t example(999) asn1-test-suite(1) x697(697) object-instruction(17) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+-- A string key: one member for each item, named by the key (30.3.2).
+Price-List ::= [JER:OBJECT] SET OF SEQUENCE {
+   fruit UTF8String,
+   cents INTEGER (0..10000)
+}
+
+-- An enumerated key (17.2), and a value that is itself an object.
+Stock ::= [JER:OBJECT] SET (SIZE (0..3)) OF SEQUENCE {
+   kind ENUMERATED { apple, pear, plum },
+   level SEQUENCE { crates INTEGER (0..99), cold BOOLEAN }
+}
+
+END

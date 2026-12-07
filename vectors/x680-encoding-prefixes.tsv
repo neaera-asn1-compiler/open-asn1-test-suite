@@ -1,0 +1,41 @@
+module	type	label	encoding	octets	jer	clause
+FruitEncodingPrefixes	Crate-Photo	one-octet	uper	14A0	"A5"	X.680 31.1.4, 31.3; X.691 10.6.4; X.696 8.4.3; X.690 8.1.1.5; X.691 17.8, 11.9.4.1; X.696 14; X.690 8.7
+FruitEncodingPrefixes	Crate-Photo	one-octet	aper	00A5	"A5"	X.680 31.1.4, 31.3; X.691 10.6.4; X.696 8.4.3; X.690 8.1.1.5; X.691 17.8, 11.9.4.1; X.696 14; X.690 8.7
+FruitEncodingPrefixes	Crate-Photo	one-octet	oer	01A5	"A5"	X.680 31.1.4, 31.3; X.691 10.6.4; X.696 8.4.3; X.690 8.1.1.5; X.691 17.8, 11.9.4.1; X.696 14; X.690 8.7
+FruitEncodingPrefixes	Crate-Photo	one-octet	der	0401A5	"A5"	X.680 31.1.4, 31.3; X.691 10.6.4; X.696 8.4.3; X.690 8.1.1.5; X.691 17.8, 11.9.4.1; X.696 14; X.690 8.7
+FruitEncodingPrefixes	Crate-Photo	one-octet	cxer	<Crate-Photo>A5</Crate-Photo>	"A5"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEncodingPrefixes	Crate-Photo	eight-octets	uper	E020406080A0C0E100	"0102030405060708"	X.680 31.1.4, 31.3; X.691 10.6.4; X.696 8.4.3; X.690 8.1.1.5; X.691 17.8, 11.9.4.1; X.696 14; X.690 8.7
+FruitEncodingPrefixes	Crate-Photo	eight-octets	aper	E00102030405060708	"0102030405060708"	X.680 31.1.4, 31.3; X.691 10.6.4; X.696 8.4.3; X.690 8.1.1.5; X.691 17.8, 11.9.4.1; X.696 14; X.690 8.7
+FruitEncodingPrefixes	Crate-Photo	eight-octets	oer	080102030405060708	"0102030405060708"	X.680 31.1.4, 31.3; X.691 10.6.4; X.696 8.4.3; X.690 8.1.1.5; X.691 17.8, 11.9.4.1; X.696 14; X.690 8.7
+FruitEncodingPrefixes	Crate-Photo	eight-octets	der	04080102030405060708	"0102030405060708"	X.680 31.1.4, 31.3; X.691 10.6.4; X.696 8.4.3; X.690 8.1.1.5; X.691 17.8, 11.9.4.1; X.696 14; X.690 8.7
+FruitEncodingPrefixes	Crate-Photo	eight-octets	cxer	<Crate-Photo>0102030405060708</Crate-Photo>	"0102030405060708"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEncodingPrefixes	Crate-Label	no-photo	uper	01850776E40608	{"lot":12,"grower":"Ann","weights":[3,4]}	X.680 31.1.4, 31.3; X.691 10.6.4; X.696 8.4.3; X.690 8.1.1.5; X.680 25.2, 25.3; X.691 19, 13.2, 30.5.7, 20.6; X.696 16, 10, 27, 17; X.690 8.9, 8.10
+FruitEncodingPrefixes	Crate-Label	no-photo	aper	00000C20416E6E400304	{"lot":12,"grower":"Ann","weights":[3,4]}	X.680 31.1.4, 31.3; X.691 10.6.4; X.696 8.4.3; X.690 8.1.1.5; X.680 25.2, 25.3; X.691 19, 13.2, 30.5.7, 20.6; X.696 16, 10, 27, 17; X.690 8.9, 8.10
+FruitEncodingPrefixes	Crate-Label	no-photo	oer	00000C03416E6E01020304	{"lot":12,"grower":"Ann","weights":[3,4]}	X.680 31.1.4, 31.3; X.691 10.6.4; X.696 8.4.3; X.690 8.1.1.5; X.680 25.2, 25.3; X.691 19, 13.2, 30.5.7, 20.6; X.696 16, 10, 27, 17; X.690 8.9, 8.10
+FruitEncodingPrefixes	Crate-Label	no-photo	der	301080010C8103416E6EA206020103020104	{"lot":12,"grower":"Ann","weights":[3,4]}	X.680 31.1.4, 31.3; X.691 10.6.4; X.696 8.4.3; X.690 8.1.1.5; X.680 25.2, 25.3; X.691 19, 13.2, 30.5.7, 20.6; X.696 16, 10, 27, 17; X.690 8.9, 8.10
+FruitEncodingPrefixes	Crate-Label	no-photo	cxer	<Crate-Label><lot>12</lot><grower>Ann</grower><weights><INTEGER>3</INTEGER><INTEGER>4</INTEGER></weights></Crate-Label>	{"lot":12,"grower":"Ann","weights":[3,4]}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEncodingPrefixes	Crate-Label	with-photo	uper	FCF73F963D18796441330EECA0DF7780	{"lot":999,"grower":"Orchard Lane","weights":[],"photo":"BEEF"}	X.680 31.1.4, 31.3; X.691 10.6.4; X.696 8.4.3; X.690 8.1.1.5; X.680 25.2, 25.3; X.691 19, 13.2, 30.5.7, 20.6; X.696 16, 10, 27, 17; X.690 8.9, 8.10
+FruitEncodingPrefixes	Crate-Label	with-photo	aper	8003E7B04F726368617264204C616E6504BEEF	{"lot":999,"grower":"Orchard Lane","weights":[],"photo":"BEEF"}	X.680 31.1.4, 31.3; X.691 10.6.4; X.696 8.4.3; X.690 8.1.1.5; X.680 25.2, 25.3; X.691 19, 13.2, 30.5.7, 20.6; X.696 16, 10, 27, 17; X.690 8.9, 8.10
+FruitEncodingPrefixes	Crate-Label	with-photo	oer	8003E70C4F726368617264204C616E65010002BEEF	{"lot":999,"grower":"Orchard Lane","weights":[],"photo":"BEEF"}	X.680 31.1.4, 31.3; X.691 10.6.4; X.696 8.4.3; X.690 8.1.1.5; X.680 25.2, 25.3; X.691 19, 13.2, 30.5.7, 20.6; X.696 16, 10, 27, 17; X.690 8.9, 8.10
+FruitEncodingPrefixes	Crate-Label	with-photo	der	3018800203E7810C4F726368617264204C616E65A2008302BEEF	{"lot":999,"grower":"Orchard Lane","weights":[],"photo":"BEEF"}	X.680 31.1.4, 31.3; X.691 10.6.4; X.696 8.4.3; X.690 8.1.1.5; X.680 25.2, 25.3; X.691 19, 13.2, 30.5.7, 20.6; X.696 16, 10, 27, 17; X.690 8.9, 8.10
+FruitEncodingPrefixes	Crate-Label	with-photo	cxer	<Crate-Label><lot>999</lot><grower>Orchard Lane</grower><weights/><photo>BEEF</photo></Crate-Label>	{"lot":999,"grower":"Orchard Lane","weights":[],"photo":"BEEF"}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEncodingPrefixes	Bin-Tag	full	uper	55	{"bin":42,"row":true}	X.680 31.1.4, 31.3; X.691 10.6.4; X.696 8.4.3; X.690 8.1.1.5; X.680 31.2.2, 25.2 b, 25.3, 31.2.7; X.691 19, 13.2.5, 12; X.696 16, 10, 9; X.690 8.9, 8.14
+FruitEncodingPrefixes	Bin-Tag	full	aper	55	{"bin":42,"row":true}	X.680 31.1.4, 31.3; X.691 10.6.4; X.696 8.4.3; X.690 8.1.1.5; X.680 31.2.2, 25.2 b, 25.3, 31.2.7; X.691 19, 13.2.5, 12; X.696 16, 10, 9; X.690 8.9, 8.14
+FruitEncodingPrefixes	Bin-Tag	full	oer	2AFF	{"bin":42,"row":true}	X.680 31.1.4, 31.3; X.691 10.6.4; X.696 8.4.3; X.690 8.1.1.5; X.680 31.2.2, 25.2 b, 25.3, 31.2.7; X.691 19, 13.2.5, 12; X.696 16, 10, 9; X.690 8.9, 8.14
+FruitEncodingPrefixes	Bin-Tag	full	der	300687012A4201FF	{"bin":42,"row":true}	X.680 31.1.4, 31.3; X.691 10.6.4; X.696 8.4.3; X.690 8.1.1.5; X.680 31.2.2, 25.2 b, 25.3, 31.2.7; X.691 19, 13.2.5, 12; X.696 16, 10, 9; X.690 8.9, 8.14
+FruitEncodingPrefixes	Bin-Tag	full	cxer	<Bin-Tag><bin>42</bin><row><true/></row></Bin-Tag>	{"bin":42,"row":true}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEncodingPrefixes	Bin-Tag	empty-row	uper	00	{"bin":0,"row":false}	X.680 31.1.4, 31.3; X.691 10.6.4; X.696 8.4.3; X.690 8.1.1.5; X.680 31.2.2, 25.2 b, 25.3, 31.2.7; X.691 19, 13.2.5, 12; X.696 16, 10, 9; X.690 8.9, 8.14
+FruitEncodingPrefixes	Bin-Tag	empty-row	aper	00	{"bin":0,"row":false}	X.680 31.1.4, 31.3; X.691 10.6.4; X.696 8.4.3; X.690 8.1.1.5; X.680 31.2.2, 25.2 b, 25.3, 31.2.7; X.691 19, 13.2.5, 12; X.696 16, 10, 9; X.690 8.9, 8.14
+FruitEncodingPrefixes	Bin-Tag	empty-row	oer	0000	{"bin":0,"row":false}	X.680 31.1.4, 31.3; X.691 10.6.4; X.696 8.4.3; X.690 8.1.1.5; X.680 31.2.2, 25.2 b, 25.3, 31.2.7; X.691 19, 13.2.5, 12; X.696 16, 10, 9; X.690 8.9, 8.14
+FruitEncodingPrefixes	Bin-Tag	empty-row	der	3006870100420100	{"bin":0,"row":false}	X.680 31.1.4, 31.3; X.691 10.6.4; X.696 8.4.3; X.690 8.1.1.5; X.680 31.2.2, 25.2 b, 25.3, 31.2.7; X.691 19, 13.2.5, 12; X.696 16, 10, 9; X.690 8.9, 8.14
+FruitEncodingPrefixes	Bin-Tag	empty-row	cxer	<Bin-Tag><bin>0</bin><row><false/></row></Bin-Tag>	{"bin":0,"row":false}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEncodingPrefixes	Seed-Line	three	uper	9C24	[7,0,9]	X.680 9.5, 31.3; X.691 10.6.4, 20.6, 13.2.5; X.696 8.4.3, 17, 10; X.690 8.1.1.5, 8.10
+FruitEncodingPrefixes	Seed-Line	three	aper	9C24	[7,0,9]	X.680 9.5, 31.3; X.691 10.6.4, 20.6, 13.2.5; X.696 8.4.3, 17, 10; X.690 8.1.1.5, 8.10
+FruitEncodingPrefixes	Seed-Line	three	oer	0103070009	[7,0,9]	X.680 9.5, 31.3; X.691 10.6.4, 20.6, 13.2.5; X.696 8.4.3, 17, 10; X.690 8.1.1.5, 8.10
+FruitEncodingPrefixes	Seed-Line	three	der	3009020107020100020109	[7,0,9]	X.680 9.5, 31.3; X.691 10.6.4, 20.6, 13.2.5; X.696 8.4.3, 17, 10; X.690 8.1.1.5, 8.10
+FruitEncodingPrefixes	Seed-Line	three	cxer	<Seed-Line><INTEGER>7</INTEGER><INTEGER>0</INTEGER><INTEGER>9</INTEGER></Seed-Line>	[7,0,9]	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEncodingPrefixes	Seed-Line	one	uper	14	[5]	X.680 9.5, 31.3; X.691 10.6.4, 20.6, 13.2.5; X.696 8.4.3, 17, 10; X.690 8.1.1.5, 8.10
+FruitEncodingPrefixes	Seed-Line	one	aper	14	[5]	X.680 9.5, 31.3; X.691 10.6.4, 20.6, 13.2.5; X.696 8.4.3, 17, 10; X.690 8.1.1.5, 8.10
+FruitEncodingPrefixes	Seed-Line	one	oer	010105	[5]	X.680 9.5, 31.3; X.691 10.6.4, 20.6, 13.2.5; X.696 8.4.3, 17, 10; X.690 8.1.1.5, 8.10
+FruitEncodingPrefixes	Seed-Line	one	der	3003020105	[5]	X.680 9.5, 31.3; X.691 10.6.4, 20.6, 13.2.5; X.696 8.4.3, 17, 10; X.690 8.1.1.5, 8.10
+FruitEncodingPrefixes	Seed-Line	one	cxer	<Seed-Line><INTEGER>5</INTEGER></Seed-Line>	[5]	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type

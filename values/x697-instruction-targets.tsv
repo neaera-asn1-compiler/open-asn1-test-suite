@@ -1,0 +1,7 @@
+module	type	label	jer
+FruitJerTargets	Grade	upper-cased	"SECOND-CLASS"
+FruitJerTargets	Token	hex	"CAFE"
+FruitJerTargets	Mark	unwrapped-count	12
+FruitJerTargets	Mark	unwrapped-code	"AB"
+FruitJerTargets	Shipment	each-rule	{"grade":"FIRST-CLASS","plain-grade":"second-class","camel-grade":"secondClass","seal":"vu8=","token":"CAFE","mark":12,"wrapped-mark":{"seal-code":"AB"}}
+FruitJerTargets	Counts	two-stages	{"UNRIPE":3,"RIPE":40}

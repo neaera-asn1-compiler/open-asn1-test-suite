@@ -1,0 +1,43 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- Component relations that name the referenced component by a path through nested sequences.
+-- Tests X.682 10.7 to 10.10, 10.13.
+
+FruitComponentPaths { joint-iso-itu-t example(999) asn1-test-suite(1) x682(682) component-paths(112) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+STAMP ::= CLASS {
+   &kind INTEGER (0..7) UNIQUE,
+   &Mark
+}
+WITH SYNTAX { KIND &kind MARK &Mark }
+
+weight STAMP ::= { KIND 1 MARK INTEGER (0..1000) }
+origin STAMP ::= { KIND 2 MARK VisibleString (SIZE (2)) }
+
+Stamps STAMP ::= { weight | origin }
+
+-- A path from the outermost sequence (10.10 a) down into header
+Box ::= SEQUENCE {
+   header SEQUENCE {
+      kind STAMP.&kind ({Stamps}),
+      lot  INTEGER (0..255)
+   },
+   mark STAMP.&Mark ({Stamps}{@header.kind})
+}
+
+-- The referencing component is nested too, in another branch
+Pallet ::= SEQUENCE {
+   label SEQUENCE {
+      header SEQUENCE {
+         kind STAMP.&kind ({Stamps}),
+         lot  INTEGER (0..255)
+      }
+   },
+   body SEQUENCE {
+      mark STAMP.&Mark ({Stamps}{@label.header.kind})
+   }
+}
+
+END

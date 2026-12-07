@@ -1,0 +1,16 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A LIST instruction on a list whose items are sequences, which are not character-encodable.
+-- A compiler must reject it.
+-- Breaks X.693 clause 27.2.2.
+
+FruitInvalidListOfSequences { joint-iso-itu-t example(999) asn1-test-suite(1) invalid(2) x693(693) list-of-sequences(5) }
+DEFINITIONS XER INSTRUCTIONS AUTOMATIC TAGS ::= BEGIN
+
+Crate-Stack ::= [LIST] SEQUENCE OF SEQUENCE {
+   width INTEGER (1..9),
+   depth INTEGER (1..9)
+}
+
+END

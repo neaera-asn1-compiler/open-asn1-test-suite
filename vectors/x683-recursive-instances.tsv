@@ -1,0 +1,21 @@
+module	type	label	encoding	octets	jer	clause
+FruitRecursiveInstances	Pear-Chain	one-link	uper	51B4E7	{"link":"Fig"}	X.683 8.7, 8.8, 9.7; X.680 31.2.7 c; X.691 19.2, 30.5.7, 11.9.3.3; X.696 16.2, 27; X.690 8.9, 8.14, 8.23
+FruitRecursiveInstances	Pear-Chain	one-link	aper	40466967	{"link":"Fig"}	X.683 8.7, 8.8, 9.7; X.680 31.2.7 c; X.691 19.2, 30.5.7, 11.9.3.3; X.696 16.2, 27; X.690 8.9, 8.14, 8.23
+FruitRecursiveInstances	Pear-Chain	one-link	oer	0003466967	{"link":"Fig"}	X.683 8.7, 8.8, 9.7; X.680 31.2.7 c; X.691 19.2, 30.5.7, 11.9.3.3; X.696 16.2, 27; X.690 8.9, 8.14, 8.23
+FruitRecursiveInstances	Pear-Chain	one-link	der	3007A0051603466967	{"link":"Fig"}	X.683 8.7, 8.8, 9.7; X.680 31.2.7 c; X.691 19.2, 30.5.7, 11.9.3.3; X.696 16.2, 27; X.690 8.9, 8.14, 8.23
+FruitRecursiveInstances	Pear-Chain	one-link	cxer	<Pear-Chain><link>Fig</link></Pear-Chain>	{"link":"Fig"}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitRecursiveInstances	Pear-Chain	two-links	uper	F432E1E4A369CE	{"link":"Pear","next":{"link":"Fig"}}	X.683 8.7, 8.8, 9.7; X.680 31.2.7 c; X.691 19.2, 30.5.7, 11.9.3.3; X.696 16.2, 27; X.690 8.9, 8.14, 8.23
+FruitRecursiveInstances	Pear-Chain	two-links	aper	E05065617240466967	{"link":"Pear","next":{"link":"Fig"}}	X.683 8.7, 8.8, 9.7; X.680 31.2.7 c; X.691 19.2, 30.5.7, 11.9.3.3; X.696 16.2, 27; X.690 8.9, 8.14, 8.23
+FruitRecursiveInstances	Pear-Chain	two-links	oer	8004506561720003466967	{"link":"Pear","next":{"link":"Fig"}}	X.683 8.7, 8.8, 9.7; X.680 31.2.7 c; X.691 19.2, 30.5.7, 11.9.3.3; X.696 16.2, 27; X.690 8.9, 8.14, 8.23
+FruitRecursiveInstances	Pear-Chain	two-links	der	3011A006160450656172A107A0051603466967	{"link":"Pear","next":{"link":"Fig"}}	X.683 8.7, 8.8, 9.7; X.680 31.2.7 c; X.691 19.2, 30.5.7, 11.9.3.3; X.696 16.2, 27; X.690 8.9, 8.14, 8.23
+FruitRecursiveInstances	Pear-Chain	two-links	cxer	<Pear-Chain><link>Pear</link><next><link>Fig</link></next></Pear-Chain>	{"link":"Pear","next":{"link":"Fig"}}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitRecursiveInstances	Fig-Branching	leaf	uper	40	{"leaf":true}	X.683 8.8, 9.7; X.680 31.2.7 c; X.691 23, 20.5, 12; X.696 20, 17, 9; X.690 8.13, 8.10, 8.14, 8.2
+FruitRecursiveInstances	Fig-Branching	leaf	aper	40	{"leaf":true}	X.683 8.8, 9.7; X.680 31.2.7 c; X.691 23, 20.5, 12; X.696 20, 17, 9; X.690 8.13, 8.10, 8.14, 8.2
+FruitRecursiveInstances	Fig-Branching	leaf	oer	80FF	{"leaf":true}	X.683 8.8, 9.7; X.680 31.2.7 c; X.691 23, 20.5, 12; X.696 20, 17, 9; X.690 8.13, 8.10, 8.14, 8.2
+FruitRecursiveInstances	Fig-Branching	leaf	der	A0030101FF	{"leaf":true}	X.683 8.8, 9.7; X.680 31.2.7 c; X.691 23, 20.5, 12; X.696 20, 17, 9; X.690 8.13, 8.10, 8.14, 8.2
+FruitRecursiveInstances	Fig-Branching	leaf	cxer	<Fig-Branching><leaf><true/></leaf></Fig-Branching>	{"leaf":true}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitRecursiveInstances	Fig-Branching	fork-of-leaves	uper	A0	{"fork":[{"leaf":true},{"leaf":false}]}	X.683 8.8, 9.7; X.680 31.2.7 c; X.691 23, 20.5, 12; X.696 20, 17, 9; X.690 8.13, 8.10, 8.14, 8.2
+FruitRecursiveInstances	Fig-Branching	fork-of-leaves	aper	A0	{"fork":[{"leaf":true},{"leaf":false}]}	X.683 8.8, 9.7; X.680 31.2.7 c; X.691 23, 20.5, 12; X.696 20, 17, 9; X.690 8.13, 8.10, 8.14, 8.2
+FruitRecursiveInstances	Fig-Branching	fork-of-leaves	oer	81010280FF8000	{"fork":[{"leaf":true},{"leaf":false}]}	X.683 8.8, 9.7; X.680 31.2.7 c; X.691 23, 20.5, 12; X.696 20, 17, 9; X.690 8.13, 8.10, 8.14, 8.2
+FruitRecursiveInstances	Fig-Branching	fork-of-leaves	der	A10AA0030101FFA003010100	{"fork":[{"leaf":true},{"leaf":false}]}	X.683 8.8, 9.7; X.680 31.2.7 c; X.691 23, 20.5, 12; X.696 20, 17, 9; X.690 8.13, 8.10, 8.14, 8.2
+FruitRecursiveInstances	Fig-Branching	fork-of-leaves	cxer	<Fig-Branching><fork><leaf><true/></leaf><leaf><false/></leaf></fork></Fig-Branching>	{"fork":[{"leaf":true},{"leaf":false}]}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type

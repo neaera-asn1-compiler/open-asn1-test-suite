@@ -1,0 +1,27 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- Actual parameters that are themselves instances of parameterized types, in an assignment and
+-- in a component.  The module has no tag default, so no component is tagged.
+-- Tests X.683 clauses 9.5 to 9.7.
+
+FruitNestedInstances { joint-iso-itu-t example(999) asn1-test-suite(1) x683(683) type-parameters(8) nested(3) }
+DEFINITIONS ::= BEGIN
+
+Tray{Item} ::= SEQUENCE {
+   slot INTEGER (0..15),
+   item Item
+}
+
+Row{Item} ::= SEQUENCE (SIZE (1..3)) OF member Item
+
+Apple-Weight ::= INTEGER (0..255)
+
+Tray-Row ::= Row{Tray{Apple-Weight}}
+
+Stack ::= SEQUENCE {
+   rows Row{Row{BOOLEAN}},
+   top Tray{Tray{BOOLEAN}}
+}
+
+END

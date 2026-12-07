@@ -1,0 +1,4 @@
+module	type	label	encoding	octets	jer	clause
+FruitInteger	Harvest-Total	two-octets	oer	020005	5	X.696 10.4 e note 1, 31.4
+FruitInteger	Harvest-Total	two-octets-negative	oer	02FF80	-128	X.696 10.4 e note 1, 31.4
+FruitInteger	Seeds-Planted	padded-seven	oer	020007	7	X.696 10.3 e, 10.4 note 1, 31.4

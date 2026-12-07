@@ -1,0 +1,38 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- Object sets that begin with the extension marker, and object sets written in place as actual
+-- parameters.
+-- Tests X.681 12.3, 12.7, 12.9; X.682 10; X.683 9.5, 9.7.
+
+FruitEmptyObjectSets { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) empty-object-sets(135) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+NOTE-KIND ::= CLASS {
+   &id INTEGER (0..15) UNIQUE,
+   &Value
+}
+
+pick-day NOTE-KIND ::= { &id 2, &Value INTEGER (1..31) }
+bruised NOTE-KIND ::= { &id 5, &Value BOOLEAN }
+
+-- Empty until the application adds objects (12.3), and a set whose objects are all additions
+No-Notes NOTE-KIND ::= { ... }
+Late-Notes NOTE-KIND ::= { ..., pick-day | bruised }
+
+Note {NOTE-KIND:Kinds} ::= SEQUENCE {
+   id    NOTE-KIND.&id ({Kinds}),
+   value NOTE-KIND.&Value ({Kinds}{@id})
+}
+
+Bin-Note ::= Note {{Late-Notes}}
+Tray-Note ::= Note {{ ..., bruised }}
+Spare-Note ::= Note {{ ... }}
+
+-- No value of Spare-Note is written: its set has no object yet.
+Bin ::= SEQUENCE {
+   count INTEGER (0..255),
+   spare SEQUENCE (SIZE (1..4)) OF Spare-Note OPTIONAL
+}
+
+END

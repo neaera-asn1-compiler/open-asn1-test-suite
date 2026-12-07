@@ -1,0 +1,128 @@
+module	type	label	encoding	octets	jer	clause
+FruitUsefulTypes	Picked-At	utc	uper	0F64C193660DD83462D59B060C2D00	"20260704153000Z"	X.691 10.6.5, 30.5.7, 11.9; X.696 8.4.4, 27; X.690 8.23, 11.7, 11.8
+FruitUsefulTypes	Picked-At	utc	aper	0F32303236303730343135333030305A	"20260704153000Z"	X.691 10.6.5, 30.5.7, 11.9; X.696 8.4.4, 27; X.690 8.23, 11.7, 11.8
+FruitUsefulTypes	Picked-At	utc	oer	0F32303236303730343135333030305A	"20260704153000Z"	X.691 10.6.5, 30.5.7, 11.9; X.696 8.4.4, 27; X.690 8.23, 11.7, 11.8
+FruitUsefulTypes	Picked-At	utc	der	180F32303236303730343135333030305A	"20260704153000Z"	X.691 10.6.5, 30.5.7, 11.9; X.696 8.4.4, 27; X.690 8.23, 11.7, 11.8
+FruitUsefulTypes	Picked-At	utc	cxer	<Picked-At>20260704153000Z</Picked-At>	"20260704153000Z"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUsefulTypes	Picked-At	fraction	uper	1264C193660DD83462D59B060C17326B68	"20260704153000.25Z"	X.691 10.6.5, 30.5.7, 11.9; X.696 8.4.4, 27; X.690 8.23, 11.7, 11.8
+FruitUsefulTypes	Picked-At	fraction	aper	1232303236303730343135333030302E32355A	"20260704153000.25Z"	X.691 10.6.5, 30.5.7, 11.9; X.696 8.4.4, 27; X.690 8.23, 11.7, 11.8
+FruitUsefulTypes	Picked-At	fraction	oer	1232303236303730343135333030302E32355A	"20260704153000.25Z"	X.691 10.6.5, 30.5.7, 11.9; X.696 8.4.4, 27; X.690 8.23, 11.7, 11.8
+FruitUsefulTypes	Picked-At	fraction	der	181232303236303730343135333030302E32355A	"20260704153000.25Z"	X.691 10.6.5, 30.5.7, 11.9; X.696 8.4.4, 27; X.690 8.23, 11.7, 11.8
+FruitUsefulTypes	Picked-At	fraction	cxer	<Picked-At>20260704153000.25Z</Picked-At>	"20260704153000.25Z"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUsefulTypes	Shipped-At	utc	uper	0D64D983760D583866C1830B40	"260705083000Z"	X.691 10.6.5, 30.5.7, 11.9; X.696 8.4.4, 27; X.690 8.23, 11.7, 11.8
+FruitUsefulTypes	Shipped-At	utc	aper	0D3236303730353038333030305A	"260705083000Z"	X.691 10.6.5, 30.5.7, 11.9; X.696 8.4.4, 27; X.690 8.23, 11.7, 11.8
+FruitUsefulTypes	Shipped-At	utc	oer	0D3236303730353038333030305A	"260705083000Z"	X.691 10.6.5, 30.5.7, 11.9; X.696 8.4.4, 27; X.690 8.23, 11.7, 11.8
+FruitUsefulTypes	Shipped-At	utc	der	170D3236303730353038333030305A	"260705083000Z"	X.691 10.6.5, 30.5.7, 11.9; X.696 8.4.4, 27; X.690 8.23, 11.7, 11.8
+FruitUsefulTypes	Shipped-At	utc	cxer	<Shipped-At>260705083000Z</Shipped-At>	"260705083000Z"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUsefulTypes	Variety-Description	text	uper	1D486F6E65796372697370206170706C652C206C61746520736561736F6E	"486F6E65796372697370206170706C652C206C61746520736561736F6E"	X.691 10.6.5, 30.6; X.696 8.4.4, 27; X.690 8.23.5; X.697 7.4.5, 38.2
+FruitUsefulTypes	Variety-Description	text	aper	1D486F6E65796372697370206170706C652C206C61746520736561736F6E	"486F6E65796372697370206170706C652C206C61746520736561736F6E"	X.691 10.6.5, 30.6; X.696 8.4.4, 27; X.690 8.23.5; X.697 7.4.5, 38.2
+FruitUsefulTypes	Variety-Description	text	oer	1D486F6E65796372697370206170706C652C206C61746520736561736F6E	"486F6E65796372697370206170706C652C206C61746520736561736F6E"	X.691 10.6.5, 30.6; X.696 8.4.4, 27; X.690 8.23.5; X.697 7.4.5, 38.2
+FruitUsefulTypes	Variety-Description	text	der	071D486F6E65796372697370206170706C652C206C61746520736561736F6E	"486F6E65796372697370206170706C652C206C61746520736561736F6E"	X.691 10.6.5, 30.6; X.696 8.4.4, 27; X.690 8.23.5; X.697 7.4.5, 38.2
+FruitUsefulTypes	Variety-Description	text	cxer	<Variety-Description>Honeycrisp apple, late season</Variety-Description>	"486F6E65796372697370206170706C652C206C61746520736561736F6E"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUsefulTypes	Variety-Description	empty	uper	00	""	X.691 10.6.5, 30.6; X.696 8.4.4, 27; X.690 8.23.5; X.697 7.4.5, 38.2
+FruitUsefulTypes	Variety-Description	empty	aper	00	""	X.691 10.6.5, 30.6; X.696 8.4.4, 27; X.690 8.23.5; X.697 7.4.5, 38.2
+FruitUsefulTypes	Variety-Description	empty	oer	00	""	X.691 10.6.5, 30.6; X.696 8.4.4, 27; X.690 8.23.5; X.697 7.4.5, 38.2
+FruitUsefulTypes	Variety-Description	empty	der	0700	""	X.691 10.6.5, 30.6; X.696 8.4.4, 27; X.690 8.23.5; X.697 7.4.5, 38.2
+FruitUsefulTypes	Variety-Description	empty	cxer	<Variety-Description/>	""	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUsefulTypes	New-Year	fraction	uper	1164C193760C583160C183060C1735B4	"20270101000000.5Z"	X.691 10.6.5, 30.5.7, 11.9; X.696 8.4.4, 27; X.690 8.23, 11.7, 11.8; X.691 10.3.16
+FruitUsefulTypes	New-Year	fraction	aper	1132303237303130313030303030302E355A	"20270101000000.5Z"	X.691 10.6.5, 30.5.7, 11.9; X.696 8.4.4, 27; X.690 8.23, 11.7, 11.8; X.691 10.3.16
+FruitUsefulTypes	New-Year	fraction	oer	1132303237303130313030303030302E355A	"20270101000000.5Z"	X.691 10.6.5, 30.5.7, 11.9; X.696 8.4.4, 27; X.690 8.23, 11.7, 11.8; X.691 10.3.16
+FruitUsefulTypes	New-Year	fraction	der	181132303237303130313030303030302E355A	"20270101000000.5Z"	X.691 10.6.5, 30.5.7, 11.9; X.696 8.4.4, 27; X.690 8.23, 11.7, 11.8; X.691 10.3.16
+FruitUsefulTypes	New-Year	fraction	cxer	<New-Year>20270101000000.5Z</New-Year>	"20270101000000.5Z"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUsefulTypes	Short-Description	kiwi	uper	046B697769	"6B697769"	X.691 10.6.5, 30.6; X.696 8.4.4, 27; X.690 8.23.5; X.697 7.4.5, 38.2; X.691 10.3.16
+FruitUsefulTypes	Short-Description	kiwi	aper	046B697769	"6B697769"	X.691 10.6.5, 30.6; X.696 8.4.4, 27; X.690 8.23.5; X.697 7.4.5, 38.2; X.691 10.3.16
+FruitUsefulTypes	Short-Description	kiwi	oer	046B697769	"6B697769"	X.691 10.6.5, 30.6; X.696 8.4.4, 27; X.690 8.23.5; X.697 7.4.5, 38.2; X.691 10.3.16
+FruitUsefulTypes	Short-Description	kiwi	der	07046B697769	"6B697769"	X.691 10.6.5, 30.6; X.696 8.4.4, 27; X.690 8.23.5; X.697 7.4.5, 38.2; X.691 10.3.16
+FruitUsefulTypes	Short-Description	kiwi	cxer	<Short-Description>kiwi</Short-Description>	"6B697769"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUsefulTypes	Delivery	required-only	uper	01EC98326CC1BB068C5AB360C185A000	{"picked":"20260704153000Z","history":[]}	X.691 19, 20.6; X.696 16, 17; X.690 8.9, 8.10
+FruitUsefulTypes	Delivery	required-only	aper	000F32303236303730343135333030305A00	{"picked":"20260704153000Z","history":[]}	X.691 19, 20.6; X.696 16, 17; X.690 8.9, 8.10
+FruitUsefulTypes	Delivery	required-only	oer	000F32303236303730343135333030305A0100	{"picked":"20260704153000Z","history":[]}	X.691 19, 20.6; X.696 16, 17; X.690 8.9, 8.10
+FruitUsefulTypes	Delivery	required-only	der	3013800F32303236303730343135333030305AA400	{"picked":"20260704153000Z","history":[]}	X.691 19, 20.6; X.696 16, 17; X.690 8.9, 8.10
+FruitUsefulTypes	Delivery	required-only	cxer	<Delivery><picked>20260704153000Z</picked><shipped>260101000000Z</shipped><history/></Delivery>	{"picked":"20260704153000Z","history":[]}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUsefulTypes	Delivery	default-given	uper	01EC98326CC1BB068C5AB360C185A000	{"picked":"20260704153000Z","shipped":"260101000000Z","history":[]}	X.691 19.5; X.696 31.9; X.690 11.5
+FruitUsefulTypes	Delivery	default-given	aper	000F32303236303730343135333030305A00	{"picked":"20260704153000Z","shipped":"260101000000Z","history":[]}	X.691 19.5; X.696 31.9; X.690 11.5
+FruitUsefulTypes	Delivery	default-given	oer	000F32303236303730343135333030305A0100	{"picked":"20260704153000Z","shipped":"260101000000Z","history":[]}	X.691 19.5; X.696 31.9; X.690 11.5
+FruitUsefulTypes	Delivery	default-given	der	3013800F32303236303730343135333030305AA400	{"picked":"20260704153000Z","shipped":"260101000000Z","history":[]}	X.691 19.5; X.696 31.9; X.690 11.5
+FruitUsefulTypes	Delivery	default-given	cxer	<Delivery><picked>20260704153000Z</picked><shipped>260101000000Z</shipped><history/></Delivery>	{"picked":"20260704153000Z","shipped":"260101000000Z","history":[]}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUsefulTypes	Delivery	all-given	uper	E1EC98326CC1BB068C5AB360C185A0D64D983760D583866C1830B41EC98326CC1BB06AC1CB060C185A0447616C61010F64C193660DD83462D59B060C2D00	{"picked":"20260704153000Z","shipped":"260705083000Z","arrived":"20260705090000Z","note":"47616C61","history":["20260704153000Z"]}	X.691 19, 20.6, 30.5.7, 30.6; X.696 16, 17, 27; X.690 8.9, 8.10, 8.23
+FruitUsefulTypes	Delivery	all-given	aper	E00F32303236303730343135333030305A0D3236303730353038333030305A0F32303236303730353039303030305A0447616C61010F32303236303730343135333030305A	{"picked":"20260704153000Z","shipped":"260705083000Z","arrived":"20260705090000Z","note":"47616C61","history":["20260704153000Z"]}	X.691 19, 20.6, 30.5.7, 30.6; X.696 16, 17, 27; X.690 8.9, 8.10, 8.23
+FruitUsefulTypes	Delivery	all-given	oer	E00F32303236303730343135333030305A0D3236303730353038333030305A0F32303236303730353039303030305A0447616C6101010F32303236303730343135333030305A	{"picked":"20260704153000Z","shipped":"260705083000Z","arrived":"20260705090000Z","note":"47616C61","history":["20260704153000Z"]}	X.691 19, 20.6, 30.5.7, 30.6; X.696 16, 17, 27; X.690 8.9, 8.10, 8.23
+FruitUsefulTypes	Delivery	all-given	der	304A800F32303236303730343135333030305A810D3236303730353038333030305A820F32303236303730353039303030305A830447616C61A411180F32303236303730343135333030305A	{"picked":"20260704153000Z","shipped":"260705083000Z","arrived":"20260705090000Z","note":"47616C61","history":["20260704153000Z"]}	X.691 19, 20.6, 30.5.7, 30.6; X.696 16, 17, 27; X.690 8.9, 8.10, 8.23
+FruitUsefulTypes	Delivery	all-given	cxer	<Delivery><picked>20260704153000Z</picked><shipped>260705083000Z</shipped><arrived>20260705090000Z</arrived><note>Gala</note><history><GeneralizedTime>20260704153000Z</GeneralizedTime></history></Delivery>	{"picked":"20260704153000Z","shipped":"260705083000Z","arrived":"20260705090000Z","note":"47616C61","history":["20260704153000Z"]}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUsefulTypes	Picked-At	sample-minimal	uper	0F62E5BB060C583160C183060C2D00	"19700101000000Z"	confirmed by independent implementations
+FruitUsefulTypes	Picked-At	sample-minimal	aper	0F31393730303130313030303030305A	"19700101000000Z"	confirmed by independent implementations
+FruitUsefulTypes	Picked-At	sample-minimal	der	180F31393730303130313030303030305A	"19700101000000Z"	confirmed by independent implementations
+FruitUsefulTypes	Picked-At	sample-minimal	cxer	<Picked-At>19700101000000Z</Picked-At>	"19700101000000Z"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUsefulTypes	Picked-At	sample-full	uper	1164C1A3962C99B164CDAB96AE5735B4	"20491231235959.5Z"	confirmed by independent implementations
+FruitUsefulTypes	Picked-At	sample-full	aper	1132303439313233313233353935392E355A	"20491231235959.5Z"	confirmed by independent implementations
+FruitUsefulTypes	Picked-At	sample-full	der	181132303439313233313233353935392E355A	"20491231235959.5Z"	confirmed by independent implementations
+FruitUsefulTypes	Picked-At	sample-full	cxer	<Picked-At>20491231235959.5Z</Picked-At>	"20491231235959.5Z"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUsefulTypes	Picked-At	sample-random-0	uper	0F62E5B3460C593262D5A3268DED00	"19640122154247Z"	confirmed by independent implementations
+FruitUsefulTypes	Picked-At	sample-random-0	aper	0F31393634303132323135343234375A	"19640122154247Z"	confirmed by independent implementations
+FruitUsefulTypes	Picked-At	sample-random-0	der	180F31393634303132323135343234375A	"19640122154247Z"	confirmed by independent implementations
+FruitUsefulTypes	Picked-At	sample-random-0	cxer	<Picked-At>19640122154247Z</Picked-At>	"19640122154247Z"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUsefulTypes	Picked-At	sample-random-1	uper	0F64C18B560C593560D983968DED00	"20150125060947Z"	confirmed by independent implementations
+FruitUsefulTypes	Picked-At	sample-random-1	aper	0F32303135303132353036303934375A	"20150125060947Z"	confirmed by independent implementations
+FruitUsefulTypes	Picked-At	sample-random-1	der	180F32303135303132353036303934375A	"20150125060947Z"	confirmed by independent implementations
+FruitUsefulTypes	Picked-At	sample-random-1	cxer	<Picked-At>20150125060947Z</Picked-At>	"20150125060947Z"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUsefulTypes	Picked-At	sample-random-2	uper	0F62E5BB960D193362C58B16AE6D00	"19790423111159Z"	confirmed by independent implementations
+FruitUsefulTypes	Picked-At	sample-random-2	aper	0F31393739303432333131313135395A	"19790423111159Z"	confirmed by independent implementations
+FruitUsefulTypes	Picked-At	sample-random-2	der	180F31393739303432333131313135395A	"19790423111159Z"	confirmed by independent implementations
+FruitUsefulTypes	Picked-At	sample-random-2	cxer	<Picked-At>19790423111159Z</Picked-At>	"19790423111159Z"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUsefulTypes	Picked-At	sample-random-3	uper	0F62E5AB060D183862E18B062E6D00	"19500408181019Z"	confirmed by independent implementations
+FruitUsefulTypes	Picked-At	sample-random-3	aper	0F31393530303430383138313031395A	"19500408181019Z"	confirmed by independent implementations
+FruitUsefulTypes	Picked-At	sample-random-3	der	180F31393530303430383138313031395A	"19500408181019Z"	confirmed by independent implementations
+FruitUsefulTypes	Picked-At	sample-random-3	cxer	<Picked-At>19500408181019Z</Picked-At>	"19500408181019Z"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUsefulTypes	Picked-At	sample-random-4	uper	0F64C1A3660DD93262D58B564D2D00	"20460722151524Z"	confirmed by independent implementations
+FruitUsefulTypes	Picked-At	sample-random-4	aper	0F32303436303732323135313532345A	"20460722151524Z"	confirmed by independent implementations
+FruitUsefulTypes	Picked-At	sample-random-4	der	180F32303436303732323135313532345A	"20460722151524Z"	confirmed by independent implementations
+FruitUsefulTypes	Picked-At	sample-random-4	cxer	<Picked-At>20460722151524Z</Picked-At>	"20460722151524Z"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUsefulTypes	Shipped-At	sample-minimal	uper	0D6EC183160C583060C1830B40	"700101000000Z"	confirmed by independent implementations
+FruitUsefulTypes	Shipped-At	sample-minimal	aper	0D3730303130313030303030305A	"700101000000Z"	confirmed by independent implementations
+FruitUsefulTypes	Shipped-At	sample-minimal	der	170D3730303130313030303030305A	"700101000000Z"	confirmed by independent implementations
+FruitUsefulTypes	Shipped-At	sample-minimal	cxer	<Shipped-At>700101000000Z</Shipped-At>	"700101000000Z"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUsefulTypes	Shipped-At	sample-full	uper	0D68E58B266C59336AE5AB9B40	"491231235959Z"	confirmed by independent implementations
+FruitUsefulTypes	Shipped-At	sample-full	aper	0D3439313233313233353935395A	"491231235959Z"	confirmed by independent implementations
+FruitUsefulTypes	Shipped-At	sample-full	der	170D3439313233313233353935395A	"491231235959Z"	confirmed by independent implementations
+FruitUsefulTypes	Shipped-At	sample-full	cxer	<Shipped-At>491231235959Z</Shipped-At>	"491231235959Z"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUsefulTypes	Shipped-At	sample-random-0	uper	0D6CD183164C98B568C9A37B40	"640122154247Z"	confirmed by independent implementations
+FruitUsefulTypes	Shipped-At	sample-random-0	aper	0D3634303132323135343234375A	"640122154247Z"	confirmed by independent implementations
+FruitUsefulTypes	Shipped-At	sample-random-0	der	170D3634303132323135343234375A	"640122154247Z"	confirmed by independent implementations
+FruitUsefulTypes	Shipped-At	sample-random-0	cxer	<Shipped-At>640122154247Z</Shipped-At>	"640122154247Z"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUsefulTypes	Shipped-At	sample-random-1	uper	0D62D583164D583660E5A37B40	"150125060947Z"	confirmed by independent implementations
+FruitUsefulTypes	Shipped-At	sample-random-1	aper	0D3135303132353036303934375A	"150125060947Z"	confirmed by independent implementations
+FruitUsefulTypes	Shipped-At	sample-random-1	der	170D3135303132353036303934375A	"150125060947Z"	confirmed by independent implementations
+FruitUsefulTypes	Shipped-At	sample-random-1	cxer	<Shipped-At>150125060947Z</Shipped-At>	"150125060947Z"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUsefulTypes	Shipped-At	sample-random-2	uper	0D6EE583464CD8B162C5AB9B40	"790423111159Z"	confirmed by independent implementations
+FruitUsefulTypes	Shipped-At	sample-random-2	aper	0D3739303432333131313135395A	"790423111159Z"	confirmed by independent implementations
+FruitUsefulTypes	Shipped-At	sample-random-2	der	170D3739303432333131313135395A	"790423111159Z"	confirmed by independent implementations
+FruitUsefulTypes	Shipped-At	sample-random-2	cxer	<Shipped-At>790423111159Z</Shipped-At>	"790423111159Z"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUsefulTypes	Shipped-At	sample-random-3	uper	0D6AC183460E18B862C18B9B40	"500408181019Z"	confirmed by independent implementations
+FruitUsefulTypes	Shipped-At	sample-random-3	aper	0D3530303430383138313031395A	"500408181019Z"	confirmed by independent implementations
+FruitUsefulTypes	Shipped-At	sample-random-3	der	170D3530303430383138313031395A	"500408181019Z"	confirmed by independent implementations
+FruitUsefulTypes	Shipped-At	sample-random-3	cxer	<Shipped-At>500408181019Z</Shipped-At>	"500408181019Z"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUsefulTypes	Shipped-At	sample-random-4	uper	0D68D983764C98B562D5934B40	"460722151524Z"	confirmed by independent implementations
+FruitUsefulTypes	Shipped-At	sample-random-4	aper	0D3436303732323135313532345A	"460722151524Z"	confirmed by independent implementations
+FruitUsefulTypes	Shipped-At	sample-random-4	der	170D3436303732323135313532345A	"460722151524Z"	confirmed by independent implementations
+FruitUsefulTypes	Shipped-At	sample-random-4	cxer	<Shipped-At>460722151524Z</Shipped-At>	"460722151524Z"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUsefulTypes	Variety-Description	sample-minimal	cxer	<Variety-Description/>	""	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUsefulTypes	Variety-Description	sample-full	cxer	<Variety-Description>abcdefgh</Variety-Description>	"6162636465666768"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUsefulTypes	Variety-Description	sample-random-0	cxer	<Variety-Description>tja</Variety-Description>	"746A61"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUsefulTypes	Variety-Description	sample-random-1	cxer	<Variety-Description>wgvn</Variety-Description>	"7767766E"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUsefulTypes	Variety-Description	sample-random-3	cxer	<Variety-Description>jgsbdl</Variety-Description>	"6A677362646C"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUsefulTypes	Variety-Description	sample-random-4	cxer	<Variety-Description>vp</Variety-Description>	"7670"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUsefulTypes	New-Year	sample-minimal	uper	0F64C193760C583160C183060C2D00	"20270101000000Z"	confirmed by independent implementations
+FruitUsefulTypes	New-Year	sample-minimal	aper	0F32303237303130313030303030305A	"20270101000000Z"	confirmed by independent implementations
+FruitUsefulTypes	New-Year	sample-minimal	der	180F32303237303130313030303030305A	"20270101000000Z"	confirmed by independent implementations
+FruitUsefulTypes	New-Year	sample-minimal	cxer	<New-Year>20270101000000Z</New-Year>	"20270101000000Z"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUsefulTypes	New-Year	sample-full	uper	1164C193760C583160C183060C1735B4	"20270101000000.5Z"	confirmed by independent implementations
+FruitUsefulTypes	New-Year	sample-full	aper	1132303237303130313030303030302E355A	"20270101000000.5Z"	confirmed by independent implementations
+FruitUsefulTypes	New-Year	sample-full	der	181132303237303130313030303030302E355A	"20270101000000.5Z"	confirmed by independent implementations
+FruitUsefulTypes	New-Year	sample-full	cxer	<New-Year>20270101000000.5Z</New-Year>	"20270101000000.5Z"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUsefulTypes	Delivery	sample-minimal	cxer	<Delivery><picked>19700101000000Z</picked><shipped>260101000000Z</shipped><history/></Delivery>	{"picked":"19700101000000Z","history":[]}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUsefulTypes	Delivery	sample-full	cxer	<Delivery><picked>20491231235959.5Z</picked><shipped>491231235959Z</shipped><arrived>20491231235959.5Z</arrived><note>abcdefgh</note><history><GeneralizedTime>20491231235959.5Z</GeneralizedTime><GeneralizedTime>20491231235959.5Z</GeneralizedTime><GeneralizedTime>20491231235959.5Z</GeneralizedTime></history></Delivery>	{"picked":"20491231235959.5Z","shipped":"491231235959Z","arrived":"20491231235959.5Z","note":"6162636465666768","history":["20491231235959.5Z","20491231235959.5Z","20491231235959.5Z"]}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUsefulTypes	Delivery	sample-random-0	cxer	<Delivery><picked>19640122154247Z</picked><shipped>260101000000Z</shipped><history><GeneralizedTime>20380901222328Z</GeneralizedTime><GeneralizedTime>20241214045919Z</GeneralizedTime><GeneralizedTime>19680907031112Z</GeneralizedTime></history></Delivery>	{"picked":"19640122154247Z","history":["20380901222328Z","20241214045919Z","19680907031112Z"]}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUsefulTypes	Delivery	sample-random-1	cxer	<Delivery><picked>20150125060947Z</picked><shipped>670926130154Z</shipped><note>crjjsg</note><history><GeneralizedTime>20430708161207Z</GeneralizedTime><GeneralizedTime>20390802035535Z</GeneralizedTime></history></Delivery>	{"picked":"20150125060947Z","shipped":"670926130154Z","note":"63726A6A7367","history":["20430708161207Z","20390802035535Z"]}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUsefulTypes	Delivery	sample-random-2	cxer	<Delivery><picked>19790423111159Z</picked><shipped>260101000000Z</shipped><note>mleohjl</note><history><GeneralizedTime>20150712042728Z</GeneralizedTime><GeneralizedTime>20251025175321Z</GeneralizedTime><GeneralizedTime>19820217183958Z</GeneralizedTime></history></Delivery>	{"picked":"19790423111159Z","note":"6D6C656F686A6C","history":["20150712042728Z","20251025175321Z","19820217183958Z"]}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUsefulTypes	Delivery	sample-random-3	cxer	<Delivery><picked>19500408181019Z</picked><shipped>211216035705Z</shipped><note>y</note><history/></Delivery>	{"picked":"19500408181019Z","shipped":"211216035705Z","note":"79","history":[]}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUsefulTypes	Delivery	sample-random-4	cxer	<Delivery><picked>20460722151524Z</picked><shipped>260101000000Z</shipped><note>yj</note><history><GeneralizedTime>19890727064255Z</GeneralizedTime><GeneralizedTime>19740215012604Z</GeneralizedTime><GeneralizedTime>19521209015549Z</GeneralizedTime></history></Delivery>	{"picked":"20460722151524Z","note":"796A","history":["19890727064255Z","19740215012604Z","19521209015549Z"]}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type

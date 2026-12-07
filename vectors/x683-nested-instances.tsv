@@ -1,0 +1,126 @@
+module	type	label	encoding	octets	jer	clause
+FruitNestedInstances	Tray-Row	two	uper	4410BFC0	[{"slot":1,"item":4},{"slot":2,"item":255}]	X.683 9.5, 9.7; X.691 19, 20.6, 11.9.3.3, 13.2.5, 11.5.7.1, 11.5.7.2; X.696 16, 17.1, 17.2, 10.3 a; X.690 8.9, 8.10, 8.3
+FruitNestedInstances	Tray-Row	two	aper	440420FF	[{"slot":1,"item":4},{"slot":2,"item":255}]	X.683 9.5, 9.7; X.691 19, 20.6, 11.9.3.3, 13.2.5, 11.5.7.1, 11.5.7.2; X.696 16, 17.1, 17.2, 10.3 a; X.690 8.9, 8.10, 8.3
+FruitNestedInstances	Tray-Row	two	oer	0102010402FF	[{"slot":1,"item":4},{"slot":2,"item":255}]	X.683 9.5, 9.7; X.691 19, 20.6, 11.9.3.3, 13.2.5, 11.5.7.1, 11.5.7.2; X.696 16, 17.1, 17.2, 10.3 a; X.690 8.9, 8.10, 8.3
+FruitNestedInstances	Tray-Row	two	der	301130060201010201043007020102020200FF	[{"slot":1,"item":4},{"slot":2,"item":255}]	X.683 9.5, 9.7; X.691 19, 20.6, 11.9.3.3, 13.2.5, 11.5.7.1, 11.5.7.2; X.696 16, 17.1, 17.2, 10.3 a; X.690 8.9, 8.10, 8.3
+FruitNestedInstances	Tray-Row	two	cxer	<Tray-Row><member><slot>1</slot><item>4</item></member><member><slot>2</slot><item>255</item></member></Tray-Row>	[{"slot":1,"item":4},{"slot":2,"item":255}]	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitNestedInstances	Tray-Row	one	uper	0000	[{"slot":0,"item":0}]	X.683 9.5, 9.7; X.691 19, 20.6, 11.9.3.3, 13.2.5, 11.5.7.1, 11.5.7.2; X.696 16, 17.1, 17.2, 10.3 a; X.690 8.9, 8.10, 8.3
+FruitNestedInstances	Tray-Row	one	aper	0000	[{"slot":0,"item":0}]	X.683 9.5, 9.7; X.691 19, 20.6, 11.9.3.3, 13.2.5, 11.5.7.1, 11.5.7.2; X.696 16, 17.1, 17.2, 10.3 a; X.690 8.9, 8.10, 8.3
+FruitNestedInstances	Tray-Row	one	oer	01010000	[{"slot":0,"item":0}]	X.683 9.5, 9.7; X.691 19, 20.6, 11.9.3.3, 13.2.5, 11.5.7.1, 11.5.7.2; X.696 16, 17.1, 17.2, 10.3 a; X.690 8.9, 8.10, 8.3
+FruitNestedInstances	Tray-Row	one	der	30083006020100020100	[{"slot":0,"item":0}]	X.683 9.5, 9.7; X.691 19, 20.6, 11.9.3.3, 13.2.5, 11.5.7.1, 11.5.7.2; X.696 16, 17.1, 17.2, 10.3 a; X.690 8.9, 8.10, 8.3
+FruitNestedInstances	Tray-Row	one	cxer	<Tray-Row><member><slot>0</slot><item>0</item></member></Tray-Row>	[{"slot":0,"item":0}]	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitNestedInstances	Stack	two-rows	uper	4A8900	{"rows":[[true],[false,true]],"top":{"slot":1,"item":{"slot":2,"item":false}}}	X.683 9.5, 9.7; X.691 19, 20.6, 11.9.3.3, 13.2.5, 11.5.7.1, 11.5.7.2; X.696 16, 17.1, 17.2, 10.3 a; X.690 8.9, 8.10, 8.3; X.691 12; X.696 9; X.690 8.2
+FruitNestedInstances	Stack	two-rows	aper	4A8900	{"rows":[[true],[false,true]],"top":{"slot":1,"item":{"slot":2,"item":false}}}	X.683 9.5, 9.7; X.691 19, 20.6, 11.9.3.3, 13.2.5, 11.5.7.1, 11.5.7.2; X.696 16, 17.1, 17.2, 10.3 a; X.690 8.9, 8.10, 8.3; X.691 12; X.696 9; X.690 8.2
+FruitNestedInstances	Stack	two-rows	oer	01020101FF010200FF010200	{"rows":[[true],[false,true]],"top":{"slot":1,"item":{"slot":2,"item":false}}}	X.683 9.5, 9.7; X.691 19, 20.6, 11.9.3.3, 13.2.5, 11.5.7.1, 11.5.7.2; X.696 16, 17.1, 17.2, 10.3 a; X.690 8.9, 8.10, 8.3; X.691 12; X.696 9; X.690 8.2
+FruitNestedInstances	Stack	two-rows	der	301C300D30030101FF30060101000101FF300B0201013006020102010100	{"rows":[[true],[false,true]],"top":{"slot":1,"item":{"slot":2,"item":false}}}	X.683 9.5, 9.7; X.691 19, 20.6, 11.9.3.3, 13.2.5, 11.5.7.1, 11.5.7.2; X.696 16, 17.1, 17.2, 10.3 a; X.690 8.9, 8.10, 8.3; X.691 12; X.696 9; X.690 8.2
+FruitNestedInstances	Stack	two-rows	cxer	<Stack><rows><member><true/></member><member><false/><true/></member></rows><top><slot>1</slot><item><slot>2</slot><item><false/></item></item></top></Stack>	{"rows":[[true],[false,true]],"top":{"slot":1,"item":{"slot":2,"item":false}}}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitNestedInstances	Stack	three-rows	uper	81B784	{"rows":[[false],[true],[true,true,false]],"top":{"slot":15,"item":{"slot":0,"item":true}}}	X.683 9.5, 9.7; X.691 19, 20.6, 11.9.3.3, 13.2.5, 11.5.7.1, 11.5.7.2; X.696 16, 17.1, 17.2, 10.3 a; X.690 8.9, 8.10, 8.3; X.691 12; X.696 9; X.690 8.2
+FruitNestedInstances	Stack	three-rows	aper	81B784	{"rows":[[false],[true],[true,true,false]],"top":{"slot":15,"item":{"slot":0,"item":true}}}	X.683 9.5, 9.7; X.691 19, 20.6, 11.9.3.3, 13.2.5, 11.5.7.1, 11.5.7.2; X.696 16, 17.1, 17.2, 10.3 a; X.690 8.9, 8.10, 8.3; X.691 12; X.696 9; X.690 8.2
+FruitNestedInstances	Stack	three-rows	oer	01030101000101FF0103FFFF000F00FF	{"rows":[[false],[true],[true,true,false]],"top":{"slot":15,"item":{"slot":0,"item":true}}}	X.683 9.5, 9.7; X.691 19, 20.6, 11.9.3.3, 13.2.5, 11.5.7.1, 11.5.7.2; X.696 16, 17.1, 17.2, 10.3 a; X.690 8.9, 8.10, 8.3; X.691 12; X.696 9; X.690 8.2
+FruitNestedInstances	Stack	three-rows	der	30243015300301010030030101FF30090101FF0101FF010100300B02010F30060201000101FF	{"rows":[[false],[true],[true,true,false]],"top":{"slot":15,"item":{"slot":0,"item":true}}}	X.683 9.5, 9.7; X.691 19, 20.6, 11.9.3.3, 13.2.5, 11.5.7.1, 11.5.7.2; X.696 16, 17.1, 17.2, 10.3 a; X.690 8.9, 8.10, 8.3; X.691 12; X.696 9; X.690 8.2
+FruitNestedInstances	Stack	three-rows	cxer	<Stack><rows><member><false/></member><member><true/></member><member><true/><true/><false/></member></rows><top><slot>15</slot><item><slot>0</slot><item><true/></item></item></top></Stack>	{"rows":[[false],[true],[true,true,false]],"top":{"slot":15,"item":{"slot":0,"item":true}}}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitNestedInstances	Apple-Weight	sample-minimal	uper	00	0	confirmed by independent implementations
+FruitNestedInstances	Apple-Weight	sample-minimal	aper	00	0	confirmed by independent implementations
+FruitNestedInstances	Apple-Weight	sample-minimal	oer	00	0	confirmed by independent implementations
+FruitNestedInstances	Apple-Weight	sample-minimal	der	020100	0	confirmed by independent implementations
+FruitNestedInstances	Apple-Weight	sample-minimal	cxer	<Apple-Weight>0</Apple-Weight>	0	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitNestedInstances	Apple-Weight	sample-full	uper	FF	255	confirmed by independent implementations
+FruitNestedInstances	Apple-Weight	sample-full	aper	FF	255	confirmed by independent implementations
+FruitNestedInstances	Apple-Weight	sample-full	oer	FF	255	confirmed by independent implementations
+FruitNestedInstances	Apple-Weight	sample-full	der	020200FF	255	confirmed by independent implementations
+FruitNestedInstances	Apple-Weight	sample-full	cxer	<Apple-Weight>255</Apple-Weight>	255	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitNestedInstances	Apple-Weight	sample-random-0	uper	8C	140	confirmed by independent implementations
+FruitNestedInstances	Apple-Weight	sample-random-0	aper	8C	140	confirmed by independent implementations
+FruitNestedInstances	Apple-Weight	sample-random-0	oer	8C	140	confirmed by independent implementations
+FruitNestedInstances	Apple-Weight	sample-random-0	der	0202008C	140	confirmed by independent implementations
+FruitNestedInstances	Apple-Weight	sample-random-0	cxer	<Apple-Weight>140</Apple-Weight>	140	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitNestedInstances	Apple-Weight	sample-random-1	uper	23	35	confirmed by independent implementations
+FruitNestedInstances	Apple-Weight	sample-random-1	aper	23	35	confirmed by independent implementations
+FruitNestedInstances	Apple-Weight	sample-random-1	oer	23	35	confirmed by independent implementations
+FruitNestedInstances	Apple-Weight	sample-random-1	der	020123	35	confirmed by independent implementations
+FruitNestedInstances	Apple-Weight	sample-random-1	cxer	<Apple-Weight>35</Apple-Weight>	35	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitNestedInstances	Apple-Weight	sample-random-2	uper	D8	216	confirmed by independent implementations
+FruitNestedInstances	Apple-Weight	sample-random-2	aper	D8	216	confirmed by independent implementations
+FruitNestedInstances	Apple-Weight	sample-random-2	oer	D8	216	confirmed by independent implementations
+FruitNestedInstances	Apple-Weight	sample-random-2	der	020200D8	216	confirmed by independent implementations
+FruitNestedInstances	Apple-Weight	sample-random-2	cxer	<Apple-Weight>216</Apple-Weight>	216	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitNestedInstances	Apple-Weight	sample-random-3	uper	81	129	confirmed by independent implementations
+FruitNestedInstances	Apple-Weight	sample-random-3	aper	81	129	confirmed by independent implementations
+FruitNestedInstances	Apple-Weight	sample-random-3	oer	81	129	confirmed by independent implementations
+FruitNestedInstances	Apple-Weight	sample-random-3	der	02020081	129	confirmed by independent implementations
+FruitNestedInstances	Apple-Weight	sample-random-3	cxer	<Apple-Weight>129</Apple-Weight>	129	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitNestedInstances	Apple-Weight	sample-random-4	uper	08	8	confirmed by independent implementations
+FruitNestedInstances	Apple-Weight	sample-random-4	aper	08	8	confirmed by independent implementations
+FruitNestedInstances	Apple-Weight	sample-random-4	oer	08	8	confirmed by independent implementations
+FruitNestedInstances	Apple-Weight	sample-random-4	der	020108	8	confirmed by independent implementations
+FruitNestedInstances	Apple-Weight	sample-random-4	cxer	<Apple-Weight>8</Apple-Weight>	8	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitNestedInstances	Stack	sample-minimal	uper	0000	{"rows":[[false]],"top":{"slot":0,"item":{"slot":0,"item":false}}}	confirmed by independent implementations
+FruitNestedInstances	Stack	sample-minimal	aper	0000	{"rows":[[false]],"top":{"slot":0,"item":{"slot":0,"item":false}}}	confirmed by independent implementations
+FruitNestedInstances	Stack	sample-minimal	oer	0101010100000000	{"rows":[[false]],"top":{"slot":0,"item":{"slot":0,"item":false}}}	confirmed by independent implementations
+FruitNestedInstances	Stack	sample-minimal	der	301430053003010100300B0201003006020100010100	{"rows":[[false]],"top":{"slot":0,"item":{"slot":0,"item":false}}}	confirmed by independent implementations
+FruitNestedInstances	Stack	sample-minimal	cxer	<Stack><rows><member><false/></member></rows><top><slot>0</slot><item><slot>0</slot><item><false/></item></item></top></Stack>	{"rows":[[false]],"top":{"slot":0,"item":{"slot":0,"item":false}}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitNestedInstances	Stack	sample-full	uper	AF7BFFC0	{"rows":[[true,true,true],[true,true,true],[true,true,true]],"top":{"slot":15,"item":{"slot":15,"item":true}}}	confirmed by independent implementations
+FruitNestedInstances	Stack	sample-full	aper	AF7BFFC0	{"rows":[[true,true,true],[true,true,true],[true,true,true]],"top":{"slot":15,"item":{"slot":15,"item":true}}}	confirmed by independent implementations
+FruitNestedInstances	Stack	sample-full	oer	01030103FFFFFF0103FFFFFF0103FFFFFF0F0FFF	{"rows":[[true,true,true],[true,true,true],[true,true,true]],"top":{"slot":15,"item":{"slot":15,"item":true}}}	confirmed by independent implementations
+FruitNestedInstances	Stack	sample-full	der	3030302130090101FF0101FF0101FF30090101FF0101FF0101FF30090101FF0101FF0101FF300B02010F300602010F0101FF	{"rows":[[true,true,true],[true,true,true],[true,true,true]],"top":{"slot":15,"item":{"slot":15,"item":true}}}	confirmed by independent implementations
+FruitNestedInstances	Stack	sample-full	cxer	<Stack><rows><member><true/><true/><true/></member><member><true/><true/><true/></member><member><true/><true/><true/></member></rows><top><slot>15</slot><item><slot>15</slot><item><true/></item></item></top></Stack>	{"rows":[[true,true,true],[true,true,true],[true,true,true]],"top":{"slot":15,"item":{"slot":15,"item":true}}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitNestedInstances	Stack	sample-random-0	uper	0900	{"rows":[[true]],"top":{"slot":2,"item":{"slot":0,"item":false}}}	confirmed by independent implementations
+FruitNestedInstances	Stack	sample-random-0	aper	0900	{"rows":[[true]],"top":{"slot":2,"item":{"slot":0,"item":false}}}	confirmed by independent implementations
+FruitNestedInstances	Stack	sample-random-0	oer	01010101FF020000	{"rows":[[true]],"top":{"slot":2,"item":{"slot":0,"item":false}}}	confirmed by independent implementations
+FruitNestedInstances	Stack	sample-random-0	der	3014300530030101FF300B0201023006020100010100	{"rows":[[true]],"top":{"slot":2,"item":{"slot":0,"item":false}}}	confirmed by independent implementations
+FruitNestedInstances	Stack	sample-random-0	cxer	<Stack><rows><member><true/></member></rows><top><slot>2</slot><item><slot>0</slot><item><false/></item></item></top></Stack>	{"rows":[[true]],"top":{"slot":2,"item":{"slot":0,"item":false}}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitNestedInstances	Stack	sample-random-1	uper	591360	{"rows":[[true,false],[false,false]],"top":{"slot":4,"item":{"slot":13,"item":true}}}	confirmed by independent implementations
+FruitNestedInstances	Stack	sample-random-1	aper	591360	{"rows":[[true,false],[false,false]],"top":{"slot":4,"item":{"slot":13,"item":true}}}	confirmed by independent implementations
+FruitNestedInstances	Stack	sample-random-1	oer	01020102FF0001020000040DFF	{"rows":[[true,false],[false,false]],"top":{"slot":4,"item":{"slot":13,"item":true}}}	confirmed by independent implementations
+FruitNestedInstances	Stack	sample-random-1	der	301F301030060101FF0101003006010100010100300B020104300602010D0101FF	{"rows":[[true,false],[false,false]],"top":{"slot":4,"item":{"slot":13,"item":true}}}	confirmed by independent implementations
+FruitNestedInstances	Stack	sample-random-1	cxer	<Stack><rows><member><true/><false/></member><member><false/><false/></member></rows><top><slot>4</slot><item><slot>13</slot><item><true/></item></item></top></Stack>	{"rows":[[true,false],[false,false]],"top":{"slot":4,"item":{"slot":13,"item":true}}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitNestedInstances	Stack	sample-random-2	uper	0680	{"rows":[[false]],"top":{"slot":13,"item":{"slot":0,"item":false}}}	confirmed by independent implementations
+FruitNestedInstances	Stack	sample-random-2	aper	0680	{"rows":[[false]],"top":{"slot":13,"item":{"slot":0,"item":false}}}	confirmed by independent implementations
+FruitNestedInstances	Stack	sample-random-2	oer	01010101000D0000	{"rows":[[false]],"top":{"slot":13,"item":{"slot":0,"item":false}}}	confirmed by independent implementations
+FruitNestedInstances	Stack	sample-random-2	der	301430053003010100300B02010D3006020100010100	{"rows":[[false]],"top":{"slot":13,"item":{"slot":0,"item":false}}}	confirmed by independent implementations
+FruitNestedInstances	Stack	sample-random-2	cxer	<Stack><rows><member><false/></member></rows><top><slot>13</slot><item><slot>0</slot><item><false/></item></item></top></Stack>	{"rows":[[false]],"top":{"slot":13,"item":{"slot":0,"item":false}}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitNestedInstances	Stack	sample-random-3	uper	17FA	{"rows":[[false,true]],"top":{"slot":15,"item":{"slot":14,"item":true}}}	confirmed by independent implementations
+FruitNestedInstances	Stack	sample-random-3	aper	17FA	{"rows":[[false,true]],"top":{"slot":15,"item":{"slot":14,"item":true}}}	confirmed by independent implementations
+FruitNestedInstances	Stack	sample-random-3	oer	0101010200FF0F0EFF	{"rows":[[false,true]],"top":{"slot":15,"item":{"slot":14,"item":true}}}	confirmed by independent implementations
+FruitNestedInstances	Stack	sample-random-3	der	3017300830060101000101FF300B02010F300602010E0101FF	{"rows":[[false,true]],"top":{"slot":15,"item":{"slot":14,"item":true}}}	confirmed by independent implementations
+FruitNestedInstances	Stack	sample-random-3	cxer	<Stack><rows><member><false/><true/></member></rows><top><slot>15</slot><item><slot>14</slot><item><true/></item></item></top></Stack>	{"rows":[[false,true]],"top":{"slot":15,"item":{"slot":14,"item":true}}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitNestedInstances	Stack	sample-random-4	uper	8C94D8	{"rows":[[true],[false,true,false],[false,true]],"top":{"slot":3,"item":{"slot":6,"item":false}}}	confirmed by independent implementations
+FruitNestedInstances	Stack	sample-random-4	aper	8C94D8	{"rows":[[true],[false,true,false],[false,true]],"top":{"slot":3,"item":{"slot":6,"item":false}}}	confirmed by independent implementations
+FruitNestedInstances	Stack	sample-random-4	oer	01030101FF010300FF00010200FF030600	{"rows":[[true],[false,true,false],[false,true]],"top":{"slot":3,"item":{"slot":6,"item":false}}}	confirmed by independent implementations
+FruitNestedInstances	Stack	sample-random-4	der	3027301830030101FF30090101000101FF01010030060101000101FF300B0201033006020106010100	{"rows":[[true],[false,true,false],[false,true]],"top":{"slot":3,"item":{"slot":6,"item":false}}}	confirmed by independent implementations
+FruitNestedInstances	Stack	sample-random-4	cxer	<Stack><rows><member><true/></member><member><false/><true/><false/></member><member><false/><true/></member></rows><top><slot>3</slot><item><slot>6</slot><item><false/></item></item></top></Stack>	{"rows":[[true],[false,true,false],[false,true]],"top":{"slot":3,"item":{"slot":6,"item":false}}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitNestedInstances	Tray-Row	sample-minimal	uper	0000	[{"slot":0,"item":0}]	confirmed by independent implementations
+FruitNestedInstances	Tray-Row	sample-minimal	aper	0000	[{"slot":0,"item":0}]	confirmed by independent implementations
+FruitNestedInstances	Tray-Row	sample-minimal	oer	01010000	[{"slot":0,"item":0}]	confirmed by independent implementations
+FruitNestedInstances	Tray-Row	sample-minimal	der	30083006020100020100	[{"slot":0,"item":0}]	confirmed by independent implementations
+FruitNestedInstances	Tray-Row	sample-minimal	cxer	<Tray-Row><member><slot>0</slot><item>0</item></member></Tray-Row>	[{"slot":0,"item":0}]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitNestedInstances	Tray-Row	sample-full	uper	BFFFFFFFFC	[{"slot":15,"item":255},{"slot":15,"item":255},{"slot":15,"item":255}]	confirmed by independent implementations
+FruitNestedInstances	Tray-Row	sample-full	aper	BCFFF0FFF0FF	[{"slot":15,"item":255},{"slot":15,"item":255},{"slot":15,"item":255}]	confirmed by independent implementations
+FruitNestedInstances	Tray-Row	sample-full	oer	01030FFF0FFF0FFF	[{"slot":15,"item":255},{"slot":15,"item":255},{"slot":15,"item":255}]	confirmed by independent implementations
+FruitNestedInstances	Tray-Row	sample-full	der	301B300702010F020200FF300702010F020200FF300702010F020200FF	[{"slot":15,"item":255},{"slot":15,"item":255},{"slot":15,"item":255}]	confirmed by independent implementations
+FruitNestedInstances	Tray-Row	sample-full	cxer	<Tray-Row><member><slot>15</slot><item>255</item></member><member><slot>15</slot><item>255</item></member><member><slot>15</slot><item>255</item></member></Tray-Row>	[{"slot":15,"item":255},{"slot":15,"item":255},{"slot":15,"item":255}]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitNestedInstances	Tray-Row	sample-random-0	uper	36A4	[{"slot":13,"item":169}]	confirmed by independent implementations
+FruitNestedInstances	Tray-Row	sample-random-0	aper	34A9	[{"slot":13,"item":169}]	confirmed by independent implementations
+FruitNestedInstances	Tray-Row	sample-random-0	oer	01010DA9	[{"slot":13,"item":169}]	confirmed by independent implementations
+FruitNestedInstances	Tray-Row	sample-random-0	der	3009300702010D020200A9	[{"slot":13,"item":169}]	confirmed by independent implementations
+FruitNestedInstances	Tray-Row	sample-random-0	cxer	<Tray-Row><member><slot>13</slot><item>169</item></member></Tray-Row>	[{"slot":13,"item":169}]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitNestedInstances	Tray-Row	sample-random-1	uper	7A835100	[{"slot":14,"item":160},{"slot":13,"item":68}]	confirmed by independent implementations
+FruitNestedInstances	Tray-Row	sample-random-1	aper	78A0D044	[{"slot":14,"item":160},{"slot":13,"item":68}]	confirmed by independent implementations
+FruitNestedInstances	Tray-Row	sample-random-1	oer	01020EA00D44	[{"slot":14,"item":160},{"slot":13,"item":68}]	confirmed by independent implementations
+FruitNestedInstances	Tray-Row	sample-random-1	der	3011300702010E020200A0300602010D020144	[{"slot":14,"item":160},{"slot":13,"item":68}]	confirmed by independent implementations
+FruitNestedInstances	Tray-Row	sample-random-1	cxer	<Tray-Row><member><slot>14</slot><item>160</item></member><member><slot>13</slot><item>68</item></member></Tray-Row>	[{"slot":14,"item":160},{"slot":13,"item":68}]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitNestedInstances	Tray-Row	sample-random-2	uper	3800	[{"slot":14,"item":0}]	confirmed by independent implementations
+FruitNestedInstances	Tray-Row	sample-random-2	aper	3800	[{"slot":14,"item":0}]	confirmed by independent implementations
+FruitNestedInstances	Tray-Row	sample-random-2	oer	01010E00	[{"slot":14,"item":0}]	confirmed by independent implementations
+FruitNestedInstances	Tray-Row	sample-random-2	der	3008300602010E020100	[{"slot":14,"item":0}]	confirmed by independent implementations
+FruitNestedInstances	Tray-Row	sample-random-2	cxer	<Tray-Row><member><slot>14</slot><item>0</item></member></Tray-Row>	[{"slot":14,"item":0}]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitNestedInstances	Tray-Row	sample-random-3	uper	3F24	[{"slot":15,"item":201}]	confirmed by independent implementations
+FruitNestedInstances	Tray-Row	sample-random-3	aper	3CC9	[{"slot":15,"item":201}]	confirmed by independent implementations
+FruitNestedInstances	Tray-Row	sample-random-3	oer	01010FC9	[{"slot":15,"item":201}]	confirmed by independent implementations
+FruitNestedInstances	Tray-Row	sample-random-3	der	3009300702010F020200C9	[{"slot":15,"item":201}]	confirmed by independent implementations
+FruitNestedInstances	Tray-Row	sample-random-3	cxer	<Tray-Row><member><slot>15</slot><item>201</item></member></Tray-Row>	[{"slot":15,"item":201}]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitNestedInstances	Tray-Row	sample-random-4	uper	ACFE090874	[{"slot":11,"item":63},{"slot":8,"item":36},{"slot":2,"item":29}]	confirmed by independent implementations
+FruitNestedInstances	Tray-Row	sample-random-4	aper	AC3F8024201D	[{"slot":11,"item":63},{"slot":8,"item":36},{"slot":2,"item":29}]	confirmed by independent implementations
+FruitNestedInstances	Tray-Row	sample-random-4	oer	01030B3F0824021D	[{"slot":11,"item":63},{"slot":8,"item":36},{"slot":2,"item":29}]	confirmed by independent implementations
+FruitNestedInstances	Tray-Row	sample-random-4	der	3018300602010B02013F3006020108020124300602010202011D	[{"slot":11,"item":63},{"slot":8,"item":36},{"slot":2,"item":29}]	confirmed by independent implementations
+FruitNestedInstances	Tray-Row	sample-random-4	cxer	<Tray-Row><member><slot>11</slot><item>63</item></member><member><slot>8</slot><item>36</item></member><member><slot>2</slot><item>29</item></member></Tray-Row>	[{"slot":11,"item":63},{"slot":8,"item":36},{"slot":2,"item":29}]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type

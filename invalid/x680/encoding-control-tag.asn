@@ -1,0 +1,16 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- An encoding control section for the encoding reference TAG.
+-- A compiler must reject it.
+-- Breaks X.680 clause 54.3.
+
+FruitInvalidEncodingControlTag { joint-iso-itu-t example(999) asn1-test-suite(1) invalid(2) x680(680) encoding-control-tag(28) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+Plum-Count ::= INTEGER (0..50)
+
+ENCODING-CONTROL TAG
+   [APPLICATION 4] Plum-Count
+
+END

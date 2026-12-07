@@ -1,0 +1,11 @@
+module	type	label	encoding	octets	jer	clause
+FruitOidDefinedArc	Pear-Id	pears	uper	058837010502	"2.999.1.5.2"	X.690 8.19; X.691 24; X.696 21; X.697 32; X.680 32.4, 51.2
+FruitOidDefinedArc	Pear-Id	pears	aper	058837010502	"2.999.1.5.2"	X.690 8.19; X.691 24; X.696 21; X.697 32; X.680 32.4, 51.2
+FruitOidDefinedArc	Pear-Id	pears	oer	058837010502	"2.999.1.5.2"	X.690 8.19; X.691 24; X.696 21; X.697 32; X.680 32.4, 51.2
+FruitOidDefinedArc	Pear-Id	pears	der	06058837010502	"2.999.1.5.2"	X.690 8.19; X.691 24; X.696 21; X.697 32; X.680 32.4, 51.2
+FruitOidDefinedArc	Pear-Id	pears	cxer	<Pear-Id>2.999.1.5.2</Pear-Id>	"2.999.1.5.2"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitOidDefinedArc	Variety-Id	pears	uper	058837010502	"2.999.1.5.2"	X.690 8.19; X.691 24; X.696 21; X.697 32
+FruitOidDefinedArc	Variety-Id	pears	aper	058837010502	"2.999.1.5.2"	X.690 8.19; X.691 24; X.696 21; X.697 32
+FruitOidDefinedArc	Variety-Id	pears	oer	058837010502	"2.999.1.5.2"	X.690 8.19; X.691 24; X.696 21; X.697 32
+FruitOidDefinedArc	Variety-Id	pears	der	06058837010502	"2.999.1.5.2"	X.690 8.19; X.691 24; X.696 21; X.697 32
+FruitOidDefinedArc	Variety-Id	pears	cxer	<Variety-Id>2.999.1.5.2</Variety-Id>	"2.999.1.5.2"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type

@@ -1,0 +1,21 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- An OBJECT IDENTIFIER value whose number form is given by a value reference.
+-- Tests X.680 32.3 and 32.4.
+
+FruitOidDefinedArc { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) object-identifier(32) defined-arc(1) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+Variety-Id ::= OBJECT IDENTIFIER
+
+orchard Variety-Id ::= { joint-iso-itu-t example(999) asn1-test-suite(1) orchard(5) }
+
+-- The number of the arc pears is the value of pear-arc (32.4).
+pear-arc INTEGER ::= 2
+pears Variety-Id ::= { orchard pears(pear-arc) }
+
+-- A type whose one value is pears, 2.999.1.5.2, so a value of it shows how the reference was read.
+Pear-Id ::= Variety-Id (pears)
+
+END

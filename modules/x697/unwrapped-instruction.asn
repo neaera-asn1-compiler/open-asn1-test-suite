@@ -1,0 +1,31 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- The UNWRAPPED instruction: a choice as the encoding of its alternative alone.
+-- Tests X.697 10, 19, 31.2; X.680 31.3; X.691 10.6.4, 23; X.696 8.4.3, 20; X.690 8.13.
+
+FruitJerUnwrapped { joint-iso-itu-t example(999) asn1-test-suite(1) x697(697) unwrapped-instruction(19) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+-- One alternative of each kind of JSON value, so the value tells which (19.2.2).
+Crate-Content ::= [JER:UNWRAPPED] CHOICE {
+   count INTEGER (0..1000),
+   label UTF8String (SIZE (1..20)),
+   sealed BOOLEAN,
+   empty NULL,
+   sizes SEQUENCE (SIZE (1..4)) OF INTEGER (0..99)
+}
+
+-- Two objects, told apart by a member that one of them always has and the other never (19.2.3).
+Picker ::= [JER:UNWRAPPED] CHOICE {
+   person SEQUENCE { name UTF8String (SIZE (1..20)) },
+   robot SEQUENCE { serial INTEGER (1..9999), arm INTEGER (1..8) OPTIONAL }
+}
+
+-- An unwrapped choice as a component: its member holds the bare value.
+Crate-Note ::= SEQUENCE {
+   crate INTEGER (1..500),
+   content Crate-Content
+}
+
+END

@@ -1,0 +1,13 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A BASE64 instruction on an integer type.
+-- A compiler must reject it.
+-- Breaks X.697 clause 15.2.
+
+FruitInvalidBase64OnInteger { joint-iso-itu-t example(999) asn1-test-suite(1) invalid(2) x697(697) base64-on-integer(1) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+Seed-Weight ::= [JER:BASE64] INTEGER (0..500)
+
+END

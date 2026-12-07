@@ -1,0 +1,26 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- Tags written before instances of a parameterized type: explicit and implicit, on components and
+-- on type assignments.
+-- Tests X.683 clauses 9.2, 9.7; X.680 31.2.
+
+FruitTaggedInstances { joint-iso-itu-t example(999) asn1-test-suite(1) x683(683) tagged-instances(312) }
+DEFINITIONS EXPLICIT TAGS ::= BEGIN
+
+Tray{Item} ::= SEQUENCE {
+   slot INTEGER (0..15),
+   item Item
+}
+
+Apple-Count ::= INTEGER (0..63)
+
+Wrapped-Tray ::= [APPLICATION 3] Tray{Apple-Count}
+Plain-Tray ::= [APPLICATION 4] IMPLICIT Tray{Apple-Count}
+
+Order ::= SEQUENCE {
+   first [0] Tray{Apple-Count},
+   second [1] IMPLICIT Tray{BOOLEAN}
+}
+
+END

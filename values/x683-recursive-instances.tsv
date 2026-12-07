@@ -1,0 +1,5 @@
+module	type	label	jer
+FruitRecursiveInstances	Pear-Chain	one-link	{"link":"Fig"}
+FruitRecursiveInstances	Pear-Chain	two-links	{"link":"Pear","next":{"link":"Fig"}}
+FruitRecursiveInstances	Fig-Branching	leaf	{"leaf":true}
+FruitRecursiveInstances	Fig-Branching	fork-of-leaves	{"fork":[{"leaf":true},{"leaf":false}]}

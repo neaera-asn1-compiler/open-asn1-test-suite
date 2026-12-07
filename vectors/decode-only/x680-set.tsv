@@ -1,0 +1,3 @@
+module	type	label	encoding	octets	jer	clause
+FruitSetTags	Market-Day	definition-order	ber	311002010C0C085361747572646179010100	{"stalls":12,"name":"Saturday","raining":false}	X.690 8.11.2, 8.3, 8.23, 8.2
+FruitSet	Picnic	grapes-first	ber	31068101FF800104	{"sandwiches":4,"grapes":true}	X.690 8.11.2, 8.14, 8.3, 8.2

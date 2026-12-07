@@ -1,0 +1,25 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- Selection types of an instance of a parameterized CHOICE, as components.  The alternative has a
+-- written tag, so the selection type is the tagged type of the alternative.
+-- Tests X.680 clause 30; X.683 9.2, 9.7.
+
+FruitParameterizedSelection { joint-iso-itu-t example(999) asn1-test-suite(1) x683(683) parameterized-selection(30) }
+DEFINITIONS ::= BEGIN
+
+Keep-Or-Drop{Item} ::= CHOICE {
+   drop [0] NULL,
+   keep [1] Item
+}
+
+Apple-Count ::= INTEGER (0..63)
+
+-- amount is [1] Apple-Count, and label is [1] VisibleString (SIZE (1..8)) (30.4).
+Order-Line ::= SEQUENCE {
+   amount keep < Keep-Or-Drop{Apple-Count},
+   label keep < Keep-Or-Drop{VisibleString (SIZE (1..8))},
+   urgent BOOLEAN
+}
+
+END

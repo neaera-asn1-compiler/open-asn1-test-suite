@@ -1,0 +1,4 @@
+module	type	label	jer
+FruitFieldChains	Shelf-Code	one	1
+FruitFieldChains	Shelf-Code	top	15
+FruitFieldChains	Shelf-Label	top-shelf	{"slot":7,"code":9}

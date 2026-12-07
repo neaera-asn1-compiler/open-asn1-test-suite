@@ -1,0 +1,5 @@
+module	type	label	jer
+FruitObjectParameters	Apple-Single	usual-code	{"contents":5}
+FruitObjectParameters	Apple-Single	other-code	{"code":7,"contents":63}
+FruitObjectParameters	Note-Single	usual-code	{"contents":"Hi"}
+FruitObjectParameters	Note-Single	other-code	{"code":2,"contents":"Plum"}

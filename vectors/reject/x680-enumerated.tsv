@@ -1,0 +1,4 @@
+module	type	label	encoding	octets	jer	clause
+FruitEnumerated	Color	index-3	uper	C0		X.691 14.2, 11.5.6
+FruitEnumerated	Color	number-3	oer	03		X.696 11.1; X.680 20
+FruitEnumerated	Color	number-3	ber	0A0103		X.690 8.4; X.680 20

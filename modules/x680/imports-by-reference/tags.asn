@@ -1,0 +1,12 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A module that FruitReferencingBins imports from by a value reference.
+-- Tests X.680 clause 13.9.
+
+FruitReferencedTags { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) imports(13) referenced(10) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+Tag ::= VisibleString (SIZE (1..8))
+
+END

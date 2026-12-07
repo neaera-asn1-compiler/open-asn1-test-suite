@@ -1,0 +1,24 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A constraint written after a type parameter, which applies to the actual parameter: a size
+-- constraint on a character string type and a range on an integer type.  The module has no tag
+-- default, so no component is tagged.
+-- Tests X.683 clauses 8.3 a, 9.7; X.680 49.
+
+FruitConstrainedParameter { joint-iso-itu-t example(999) asn1-test-suite(1) x683(683) type-parameters(8) constrained(2) }
+DEFINITIONS ::= BEGIN
+
+Label{Text} ::= SEQUENCE {
+   label Text (SIZE (1..4)),
+   count INTEGER (0..7)
+}
+
+Measure{Number} ::= SEQUENCE {
+   reading Number (0..100)
+}
+
+Short-Label ::= Label{VisibleString}
+Weight-Measure ::= Measure{INTEGER}
+
+END

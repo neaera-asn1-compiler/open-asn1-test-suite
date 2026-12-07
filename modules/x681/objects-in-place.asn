@@ -1,0 +1,27 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- An object written in place in an object set that table constraints use.
+-- Tests X.681 clauses 11, 12.10; X.682 10.
+
+FruitObjectsInPlace { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) objects-in-place(12) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+CRATE-KIND ::= CLASS {
+   &code INTEGER (0..15) UNIQUE,
+   &Contents
+}
+
+Apple-Count ::= INTEGER (0..63)
+Pear-Count ::= INTEGER (0..255)
+
+apples CRATE-KIND ::= { &code 1, &Contents Apple-Count }
+
+Orchard-Kinds CRATE-KIND ::= { apples | { &code 2, &Contents Pear-Count } }
+
+Crate ::= SEQUENCE {
+   code CRATE-KIND.&code ({Orchard-Kinds}),
+   contents CRATE-KIND.&Contents ({Orchard-Kinds}{@code})
+}
+
+END

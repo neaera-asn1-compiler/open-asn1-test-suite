@@ -1,0 +1,7 @@
+module	type	label	jer
+FruitValueSetParameters	Ripe-Days	eleven	11
+FruitValueSetParameters	Ripe-Days	zero	0
+FruitValueSetParameters	Ripe-Days	thirteen	13
+FruitValueSetParameters	Low-Days	nine	9
+FruitValueSetParameters	Low-Days	seven	7
+FruitValueSetParameters	One-Day	twelve	12

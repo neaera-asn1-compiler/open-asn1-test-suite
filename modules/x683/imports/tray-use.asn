@@ -1,0 +1,19 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A parameterized type imported with its braces, and instances of it with an imported and a local
+-- actual parameter.
+-- Tests X.683 clauses 9.1, 9.2, 9.7, 9.8; X.680 13.
+
+FruitTrayUse { joint-iso-itu-t example(999) asn1-test-suite(1) x683(683) imports(9) use(2) }
+DEFINITIONS ::= BEGIN
+
+IMPORTS Tray{}, Apple-Count FROM FruitTrayBase
+   { joint-iso-itu-t example(999) asn1-test-suite(1) x683(683) imports(9) base(1) };
+
+Grower ::= VisibleString (SIZE (1..8))
+
+Count-Tray ::= Tray{Apple-Count}
+Grower-Tray ::= Tray{Grower}
+
+END

@@ -1,0 +1,4 @@
+module	type	label	jer
+FruitContainedParameter	Wrapped-Count	five	{"containing":5}
+FruitContainedParameter	Wrapped-Count	zero	{"containing":0}
+FruitContainedParameter	Wrapped-Pallet	sealed	{"containing":{"rows":3,"sealed":true}}

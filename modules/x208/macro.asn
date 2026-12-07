@@ -1,0 +1,29 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- The macro notation of X.208 (1988), which information object classes replaced.  A new
+-- specification should not have it.
+-- Tests X.208 annex A.3 and A.4.
+--
+-- A use of FRUIT-GRADE is the type of its VALUE, an INTEGER (X.208 A.3.9, A.4).  The unit has no
+-- values: it checks that the module compiles.
+
+FruitMacro1988 { joint-iso-itu-t example(999) asn1-test-suite(1) x208(208) macro(1) }
+DEFINITIONS IMPLICIT TAGS ::= BEGIN
+
+FRUIT-GRADE MACRO ::=
+BEGIN
+   TYPE NOTATION ::= "SCALE" "FROM" number "TO" number | empty
+   VALUE NOTATION ::= value(VALUE INTEGER)
+END
+
+Sweetness ::= FRUIT-GRADE SCALE FROM 0 TO 10
+
+Firmness ::= FRUIT-GRADE
+
+Tasting ::= SEQUENCE {
+   sweetness Sweetness,
+   firmness Firmness
+}
+
+END

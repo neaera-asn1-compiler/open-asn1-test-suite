@@ -1,0 +1,16 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- An UNTAGGED instruction in a module with no GLOBAL-DEFAULTS MODIFIED-ENCODINGS.
+-- A compiler must reject it.
+-- Breaks X.693 clause 32.2.5.
+
+FruitInvalidUntaggedUnmodified { joint-iso-itu-t example(999) asn1-test-suite(1) invalid(2) x693(693) untagged-unmodified(1) }
+DEFINITIONS XER INSTRUCTIONS AUTOMATIC TAGS ::= BEGIN
+
+Pear-Row ::= SEQUENCE {
+   row INTEGER (1..20),
+   pears [UNTAGGED] SEQUENCE (SIZE (1..4)) OF pear INTEGER (1..99)
+}
+
+END

@@ -1,0 +1,14 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A module that exports everything, with a name that FruitImportsBase also defines.
+-- Tests X.680 clause 13.14.
+
+FruitImportsOther { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) imports(13) other(3) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+EXPORTS ALL;
+
+Count ::= INTEGER (0..1000)
+
+END

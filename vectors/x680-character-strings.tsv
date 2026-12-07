@@ -1,0 +1,880 @@
+module	type	label	encoding	octets	jer	clause
+FruitCharacterStrings	Every-String	one-character-each	uper	010041014101410182030404806080A080A0808000002080A080A080C1	{"bmp":"A","general":"41","graphic":"41","ia5":"A","iso646":"A","numeric":"1","printable":"A","t61":"41","teletex":"41","universal":"A","utf8":"A","videotex":"41","visible":"A"}	X.680 41, table 8; X.691 30.5, 30.6; X.696 27; X.697 38; X.690 8.23
+FruitCharacterStrings	Every-String	one-character-each	aper	010041014101410141014101200141014101410100000041014101410141	{"bmp":"A","general":"41","graphic":"41","ia5":"A","iso646":"A","numeric":"1","printable":"A","t61":"41","teletex":"41","universal":"A","utf8":"A","videotex":"41","visible":"A"}	X.680 41, table 8; X.691 30.5, 30.6; X.696 27; X.697 38; X.690 8.23
+FruitCharacterStrings	Every-String	one-character-each	oer	020041014101410141014101310141014101410400000041014101410141	{"bmp":"A","general":"41","graphic":"41","ia5":"A","iso646":"A","numeric":"1","printable":"A","t61":"41","teletex":"41","universal":"A","utf8":"A","videotex":"41","visible":"A"}	X.680 41, table 8; X.691 30.5, 30.6; X.696 27; X.697 38; X.690 8.23
+FruitCharacterStrings	Every-String	one-character-each	der	302B800200418101418201418301418401418501318601418701418801418904000000418A01418B01418C0141	{"bmp":"A","general":"41","graphic":"41","ia5":"A","iso646":"A","numeric":"1","printable":"A","t61":"41","teletex":"41","universal":"A","utf8":"A","videotex":"41","visible":"A"}	X.680 41, table 8; X.691 30.5, 30.6; X.696 27; X.697 38; X.690 8.23
+FruitCharacterStrings	Every-String	one-character-each	cxer	<Every-String><bmp>A</bmp><general>A</general><graphic>A</graphic><ia5>A</ia5><iso646>A</iso646><numeric>1</numeric><printable>A</printable><t61>A</t61><teletex>A</teletex><universal>A</universal><utf8>A</utf8><videotex>A</videotex><visible>A</visible></Every-String>	{"bmp":"A","general":"41","graphic":"41","ia5":"A","iso646":"A","numeric":"1","printable":"A","t61":"41","teletex":"41","universal":"A","utf8":"A","videotex":"41","visible":"A"}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Note	plain	uper	07A1970E3D197980	"Peaches"	X.691 30.5, 11.9.3.5; X.696 27; X.690 8.23, 10.2
+FruitCharacterStrings	Note	plain	aper	0750656163686573	"Peaches"	X.691 30.5, 11.9.3.5; X.696 27; X.690 8.23, 10.2
+FruitCharacterStrings	Note	plain	oer	0750656163686573	"Peaches"	X.691 30.5, 11.9.3.5; X.696 27; X.690 8.23, 10.2
+FruitCharacterStrings	Note	plain	der	160750656163686573	"Peaches"	X.691 30.5, 11.9.3.5; X.696 27; X.690 8.23, 10.2
+FruitCharacterStrings	Note	plain	cxer	<Note>Peaches</Note>	"Peaches"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Note	control-character	uper	03C22710	"a\tb"	X.691 30.5, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.680 41, table 8; X.697 7.6.3
+FruitCharacterStrings	Note	control-character	aper	03610962	"a\tb"	X.691 30.5, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.680 41, table 8; X.697 7.6.3
+FruitCharacterStrings	Note	control-character	oer	03610962	"a\tb"	X.691 30.5, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.680 41, table 8; X.697 7.6.3
+FruitCharacterStrings	Note	control-character	der	1603610962	"a\tb"	X.691 30.5, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.680 41, table 8; X.697 7.6.3
+FruitCharacterStrings	Note	control-character	cxer	<Note>a\tb</Note>	"a\tb"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Name	plain	uper	0E506F6D6D65206465207465727265	"Pomme de terre"	X.691 30.6, 11.9.3.5; X.696 27; X.690 8.23, 10.2
+FruitCharacterStrings	Name	plain	aper	0E506F6D6D65206465207465727265	"Pomme de terre"	X.691 30.6, 11.9.3.5; X.696 27; X.690 8.23, 10.2
+FruitCharacterStrings	Name	plain	oer	0E506F6D6D65206465207465727265	"Pomme de terre"	X.691 30.6, 11.9.3.5; X.696 27; X.690 8.23, 10.2
+FruitCharacterStrings	Name	plain	der	0C0E506F6D6D65206465207465727265	"Pomme de terre"	X.691 30.6, 11.9.3.5; X.696 27; X.690 8.23, 10.2
+FruitCharacterStrings	Name	plain	cxer	<Name>Pomme de terre</Name>	"Pomme de terre"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Name	two-octet-character	uper	05436166C3A9	"Café"	X.691 30.6, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.690 8.23.10
+FruitCharacterStrings	Name	two-octet-character	aper	05436166C3A9	"Café"	X.691 30.6, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.690 8.23.10
+FruitCharacterStrings	Name	two-octet-character	oer	05436166C3A9	"Café"	X.691 30.6, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.690 8.23.10
+FruitCharacterStrings	Name	two-octet-character	der	0C05436166C3A9	"Café"	X.691 30.6, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.690 8.23.10
+FruitCharacterStrings	Name	two-octet-character	cxer	<Name>Café</Name>	"Café"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Name	four-octet-character	uper	04F09F8D91	"🍑"	X.691 30.6, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.690 8.23.10
+FruitCharacterStrings	Name	four-octet-character	aper	04F09F8D91	"🍑"	X.691 30.6, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.690 8.23.10
+FruitCharacterStrings	Name	four-octet-character	oer	04F09F8D91	"🍑"	X.691 30.6, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.690 8.23.10
+FruitCharacterStrings	Name	four-octet-character	der	0C04F09F8D91	"🍑"	X.691 30.6, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.690 8.23.10
+FruitCharacterStrings	Name	four-octet-character	cxer	<Name>🍑</Name>	"🍑"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Name	mixed-scripts	uper	1B4D616E646172696E612C20E6A998E5AD902C20CEBCCEAECEBBCEBF	"Mandarina, 橘子, μήλο"	X.691 30.6, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.690 8.23.10
+FruitCharacterStrings	Name	mixed-scripts	aper	1B4D616E646172696E612C20E6A998E5AD902C20CEBCCEAECEBBCEBF	"Mandarina, 橘子, μήλο"	X.691 30.6, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.690 8.23.10
+FruitCharacterStrings	Name	mixed-scripts	oer	1B4D616E646172696E612C20E6A998E5AD902C20CEBCCEAECEBBCEBF	"Mandarina, 橘子, μήλο"	X.691 30.6, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.690 8.23.10
+FruitCharacterStrings	Name	mixed-scripts	der	0C1B4D616E646172696E612C20E6A998E5AD902C20CEBCCEAECEBBCEBF	"Mandarina, 橘子, μήλο"	X.691 30.6, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.690 8.23.10
+FruitCharacterStrings	Name	mixed-scripts	cxer	<Name>Mandarina, 橘子, μήλο</Name>	"Mandarina, 橘子, μήλο"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Wide-Name	euro-sign	uper	06004B006900770069002020AC	"Kiwi €"	X.691 30.5, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.680 41.15
+FruitCharacterStrings	Wide-Name	euro-sign	aper	06004B006900770069002020AC	"Kiwi €"	X.691 30.5, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.680 41.15
+FruitCharacterStrings	Wide-Name	euro-sign	oer	0C004B006900770069002020AC	"Kiwi €"	X.691 30.5, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.680 41.15
+FruitCharacterStrings	Wide-Name	euro-sign	der	1E0C004B006900770069002020AC	"Kiwi €"	X.691 30.5, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.680 41.15
+FruitCharacterStrings	Wide-Name	euro-sign	cxer	<Wide-Name>Kiwi €</Wide-Name>	"Kiwi €"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Universal-Name	astral	uper	070000004700000072000000610000007000000065000000200001F347	"Grape 🍇"	X.691 30.5, 11.9.3.5; X.696 27; X.690 8.23, 10.2
+FruitCharacterStrings	Universal-Name	astral	aper	070000004700000072000000610000007000000065000000200001F347	"Grape 🍇"	X.691 30.5, 11.9.3.5; X.696 27; X.690 8.23, 10.2
+FruitCharacterStrings	Universal-Name	astral	oer	1C0000004700000072000000610000007000000065000000200001F347	"Grape 🍇"	X.691 30.5, 11.9.3.5; X.696 27; X.690 8.23, 10.2
+FruitCharacterStrings	Universal-Name	astral	der	1C1C0000004700000072000000610000007000000065000000200001F347	"Grape 🍇"	X.691 30.5, 11.9.3.5; X.696 27; X.690 8.23, 10.2
+FruitCharacterStrings	Universal-Name	astral	cxer	<Universal-Name>Grape 🍇</Universal-Name>	"Grape 🍇"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Grade-Code	fixed-two	uper	8304	"AA"	X.691 30.5.6; X.696 27.1; X.690 8.23
+FruitCharacterStrings	Grade-Code	fixed-two	aper	4141	"AA"	X.691 30.5.6; X.696 27.1; X.690 8.23
+FruitCharacterStrings	Grade-Code	fixed-two	oer	4141	"AA"	X.691 30.5.6; X.696 27.1; X.690 8.23
+FruitCharacterStrings	Grade-Code	fixed-two	der	13024141	"AA"	X.691 30.5.6; X.696 27.1; X.690 8.23
+FruitCharacterStrings	Grade-Code	fixed-two	cxer	<Grade-Code>AA</Grade-Code>	"AA"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Plot-Number	upper-bound	uper	A468ACE0	"123456"	X.691 30.5.4 b, 30.5.7; X.696 27; X.690 8.23
+FruitCharacterStrings	Plot-Number	upper-bound	aper	A0234567	"123456"	X.691 30.5.4 b, 30.5.7; X.696 27; X.690 8.23
+FruitCharacterStrings	Plot-Number	upper-bound	oer	06313233343536	"123456"	X.691 30.5.4 b, 30.5.7; X.696 27; X.690 8.23
+FruitCharacterStrings	Plot-Number	upper-bound	der	1206313233343536	"123456"	X.691 30.5.4 b, 30.5.7; X.696 27; X.690 8.23
+FruitCharacterStrings	Plot-Number	upper-bound	cxer	<Plot-Number>123456</Plot-Number>	"123456"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Plot-Number	lower-bound	uper	04	"1"	X.691 30.5.4 b, 30.5.7; X.696 27; X.690 8.23
+FruitCharacterStrings	Plot-Number	lower-bound	aper	0020	"1"	X.691 30.5.4 b, 30.5.7; X.696 27; X.690 8.23
+FruitCharacterStrings	Plot-Number	lower-bound	oer	0131	"1"	X.691 30.5.4 b, 30.5.7; X.696 27; X.690 8.23
+FruitCharacterStrings	Plot-Number	lower-bound	der	120131	"1"	X.691 30.5.4 b, 30.5.7; X.696 27; X.690 8.23
+FruitCharacterStrings	Plot-Number	lower-bound	cxer	<Plot-Number>1</Plot-Number>	"1"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Short-Name	kiwi	uper	497A7BE9	"Kiwi"	X.691 30.5.7, 11.9.3.3; X.696 27; X.690 8.23
+FruitCharacterStrings	Short-Name	kiwi	aper	404B697769	"Kiwi"	X.691 30.5.7, 11.9.3.3; X.696 27; X.690 8.23
+FruitCharacterStrings	Short-Name	kiwi	oer	044B697769	"Kiwi"	X.691 30.5.7, 11.9.3.3; X.696 27; X.690 8.23
+FruitCharacterStrings	Short-Name	kiwi	der	1A044B697769	"Kiwi"	X.691 30.5.7, 11.9.3.3; X.696 27; X.690 8.23
+FruitCharacterStrings	Short-Name	kiwi	cxer	<Short-Name>Kiwi</Short-Name>	"Kiwi"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Short-Name	empty	uper	00	""	X.691 30.5.7, 11.9.3.3; X.696 27; X.690 8.23
+FruitCharacterStrings	Short-Name	empty	aper	00	""	X.691 30.5.7, 11.9.3.3; X.696 27; X.690 8.23
+FruitCharacterStrings	Short-Name	empty	oer	00	""	X.691 30.5.7, 11.9.3.3; X.696 27; X.690 8.23
+FruitCharacterStrings	Short-Name	empty	der	1A00	""	X.691 30.5.7, 11.9.3.3; X.696 27; X.690 8.23
+FruitCharacterStrings	Short-Name	empty	cxer	<Short-Name/>	""	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Wide-Code	fixed-three	uper	006100620063	"abc"	X.691 30.5.6; X.696 27.1; X.690 8.23
+FruitCharacterStrings	Wide-Code	fixed-three	aper	006100620063	"abc"	X.691 30.5.6; X.696 27.1; X.690 8.23
+FruitCharacterStrings	Wide-Code	fixed-three	oer	006100620063	"abc"	X.691 30.5.6; X.696 27.1; X.690 8.23
+FruitCharacterStrings	Wide-Code	fixed-three	der	1E06006100620063	"abc"	X.691 30.5.6; X.696 27.1; X.690 8.23
+FruitCharacterStrings	Wide-Code	fixed-three	cxer	<Wide-Code>abc</Wide-Code>	"abc"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Full-Code	one-astral	uper	0000F9A880	"🍑"	X.691 30.5.7; X.696 27; X.690 8.23
+FruitCharacterStrings	Full-Code	one-astral	aper	000001F351	"🍑"	X.691 30.5.7; X.696 27; X.690 8.23
+FruitCharacterStrings	Full-Code	one-astral	oer	040001F351	"🍑"	X.691 30.5.7; X.696 27; X.690 8.23
+FruitCharacterStrings	Full-Code	one-astral	der	1C040001F351	"🍑"	X.691 30.5.7; X.696 27; X.690 8.23
+FruitCharacterStrings	Full-Code	one-astral	cxer	<Full-Code>🍑</Full-Code>	"🍑"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Short-Utf8	size-not-visible	uper	03466967	"Fig"	X.691 30.6, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.691 10.3.7
+FruitCharacterStrings	Short-Utf8	size-not-visible	aper	03466967	"Fig"	X.691 30.6, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.691 10.3.7
+FruitCharacterStrings	Short-Utf8	size-not-visible	oer	03466967	"Fig"	X.691 30.6, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.691 10.3.7
+FruitCharacterStrings	Short-Utf8	size-not-visible	der	0C03466967	"Fig"	X.691 30.6, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.691 10.3.7
+FruitCharacterStrings	Short-Utf8	size-not-visible	cxer	<Short-Utf8>Fig</Short-Utf8>	"Fig"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Short-General	size-not-visible	uper	0441424344	"41424344"	X.691 30.6, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.691 10.3.7; X.696 8.2.1 c, 31.10; X.697 38.2; X.690 11.4
+FruitCharacterStrings	Short-General	size-not-visible	aper	0441424344	"41424344"	X.691 30.6, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.691 10.3.7; X.696 8.2.1 c, 31.10; X.697 38.2; X.690 11.4
+FruitCharacterStrings	Short-General	size-not-visible	oer	0441424344	"41424344"	X.691 30.6, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.691 10.3.7; X.696 8.2.1 c, 31.10; X.697 38.2; X.690 11.4
+FruitCharacterStrings	Short-General	size-not-visible	der	1B0441424344	"41424344"	X.691 30.6, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.691 10.3.7; X.696 8.2.1 c, 31.10; X.697 38.2; X.690 11.4
+FruitCharacterStrings	Short-General	size-not-visible	cxer	<Short-General>ABCD</Short-General>	"41424344"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Dna-Base	two-bit-characters	uper	078F10	"GATTACA"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.4 b
+FruitCharacterStrings	Dna-Base	two-bit-characters	aper	078F10	"GATTACA"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.4 b
+FruitCharacterStrings	Dna-Base	two-bit-characters	oer	0747415454414341	"GATTACA"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.4 b
+FruitCharacterStrings	Dna-Base	two-bit-characters	der	160747415454414341	"GATTACA"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.4 b
+FruitCharacterStrings	Dna-Base	two-bit-characters	cxer	<Dna-Base>GATTACA</Dna-Base>	"GATTACA"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Digits	renumbered	uper	042026	"2026"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.4 b
+FruitCharacterStrings	Digits	renumbered	aper	042026	"2026"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.4 b
+FruitCharacterStrings	Digits	renumbered	oer	0432303236	"2026"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.4 b
+FruitCharacterStrings	Digits	renumbered	der	160432303236	"2026"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.4 b
+FruitCharacterStrings	Digits	renumbered	cxer	<Digits>2026</Digits>	"2026"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Upper-Letters	renumbered-in-uper-only	uper	04522C80	"KIWI"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.4 a
+FruitCharacterStrings	Upper-Letters	renumbered-in-uper-only	aper	044B495749	"KIWI"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.4 a
+FruitCharacterStrings	Upper-Letters	renumbered-in-uper-only	oer	044B495749	"KIWI"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.4 a
+FruitCharacterStrings	Upper-Letters	renumbered-in-uper-only	der	1A044B495749	"KIWI"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.4 a
+FruitCharacterStrings	Upper-Letters	renumbered-in-uper-only	cxer	<Upper-Letters>KIWI</Upper-Letters>	"KIWI"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Hex-Digits	union-alphabet	uper	04BEEF	"BEEF"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.4 b
+FruitCharacterStrings	Hex-Digits	union-alphabet	aper	04BEEF	"BEEF"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.4 b
+FruitCharacterStrings	Hex-Digits	union-alphabet	oer	0442454546	"BEEF"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.4 b
+FruitCharacterStrings	Hex-Digits	union-alphabet	der	130442454546	"BEEF"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.4 b
+FruitCharacterStrings	Hex-Digits	union-alphabet	cxer	<Hex-Digits>BEEF</Hex-Digits>	"BEEF"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Wide-Letters	bmp-alphabet	uper	04522C80	"KIWI"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.4 a
+FruitCharacterStrings	Wide-Letters	bmp-alphabet	aper	044B495749	"KIWI"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.4 a
+FruitCharacterStrings	Wide-Letters	bmp-alphabet	oer	08004B004900570049	"KIWI"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.4 a
+FruitCharacterStrings	Wide-Letters	bmp-alphabet	der	1E08004B004900570049	"KIWI"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.4 a
+FruitCharacterStrings	Wide-Letters	bmp-alphabet	cxer	<Wide-Letters>KIWI</Wide-Letters>	"KIWI"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Low-Ascii	values-kept	uper	03C72FC0	"12?"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.4 a; X.680 41.8
+FruitCharacterStrings	Low-Ascii	values-kept	aper	0331323F	"12?"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.4 a; X.680 41.8
+FruitCharacterStrings	Low-Ascii	values-kept	oer	0331323F	"12?"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.4 a; X.680 41.8
+FruitCharacterStrings	Low-Ascii	values-kept	der	160331323F	"12?"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.4 a; X.680 41.8
+FruitCharacterStrings	Low-Ascii	values-kept	cxer	<Low-Ascii>12?</Low-Ascii>	"12?"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Plu-Code	size-and-alphabet	uper	200880	"4011"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.680 50
+FruitCharacterStrings	Plu-Code	size-and-alphabet	aper	004011	"4011"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.680 50
+FruitCharacterStrings	Plu-Code	size-and-alphabet	oer	0434303131	"4011"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.680 50
+FruitCharacterStrings	Plu-Code	size-and-alphabet	der	120434303131	"4011"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.680 50
+FruitCharacterStrings	Plu-Code	size-and-alphabet	cxer	<Plu-Code>4011</Plu-Code>	"4011"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Bin-Code	alphabet-and-size	uper	081A0680	"BANANA"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.6; X.680 50
+FruitCharacterStrings	Bin-Code	alphabet-and-size	aper	42414E414E41	"BANANA"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.6; X.680 50
+FruitCharacterStrings	Bin-Code	alphabet-and-size	oer	42414E414E41	"BANANA"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.6; X.680 50
+FruitCharacterStrings	Bin-Code	alphabet-and-size	der	160642414E414E41	"BANANA"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.6; X.680 50
+FruitCharacterStrings	Bin-Code	alphabet-and-size	cxer	<Bin-Code>BANANA</Bin-Code>	"BANANA"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Tray-Code	serial	uper	2180	"BAD"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.6; X.680 50.11
+FruitCharacterStrings	Tray-Code	serial	aper	1030	"BAD"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.6; X.680 50.11
+FruitCharacterStrings	Tray-Code	serial	oer	424144	"BAD"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.6; X.680 50.11
+FruitCharacterStrings	Tray-Code	serial	der	1303424144	"BAD"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.691 30.5.6; X.680 50.11
+FruitCharacterStrings	Tray-Code	serial	cxer	<Tray-Code>BAD</Tray-Code>	"BAD"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Lot-Code	intersection	uper	2840	"A1"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.680 51.5, 51.7
+FruitCharacterStrings	Lot-Code	intersection	aper	00A1	"A1"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.680 51.5, 51.7
+FruitCharacterStrings	Lot-Code	intersection	oer	024131	"A1"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.680 51.5, 51.7
+FruitCharacterStrings	Lot-Code	intersection	der	16024131	"A1"	X.691 30.5.2 to 30.5.7; X.696 8.2.1 c, 27; X.690 8.23, 10.2; X.680 51.5, 51.7
+FruitCharacterStrings	Lot-Code	intersection	cxer	<Lot-Code>A1</Lot-Code>	"A1"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Brand	in-root	uper	0E375D5A40	"Fuji"	X.691 30.5.7, 30.3; X.696 8.2.1 c, 27; X.690 8.23
+FruitCharacterStrings	Brand	in-root	aper	0C46756A69	"Fuji"	X.691 30.5.7, 30.3; X.696 8.2.1 c, 27; X.690 8.23
+FruitCharacterStrings	Brand	in-root	oer	0446756A69	"Fuji"	X.691 30.5.7, 30.3; X.696 8.2.1 c, 27; X.690 8.23
+FruitCharacterStrings	Brand	in-root	der	1A0446756A69	"Fuji"	X.691 30.5.7, 30.3; X.696 8.2.1 c, 27; X.690 8.23
+FruitCharacterStrings	Brand	in-root	cxer	<Brand>Fuji</Brand>	"Fuji"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Brand	outside-root	uper	8AE1C3870E1C3870E1C3870E1C3870E1C3870E10	"aaaaaaaaaaaaaaaaaaaaa"	X.691 30.3, 30.5.7, 11.9.3.5; X.696 27; X.690 8.23
+FruitCharacterStrings	Brand	outside-root	aper	8015616161616161616161616161616161616161616161	"aaaaaaaaaaaaaaaaaaaaa"	X.691 30.3, 30.5.7, 11.9.3.5; X.696 27; X.690 8.23
+FruitCharacterStrings	Brand	outside-root	oer	15616161616161616161616161616161616161616161	"aaaaaaaaaaaaaaaaaaaaa"	X.691 30.3, 30.5.7, 11.9.3.5; X.696 27; X.690 8.23
+FruitCharacterStrings	Brand	outside-root	der	1A15616161616161616161616161616161616161616161	"aaaaaaaaaaaaaaaaaaaaa"	X.691 30.3, 30.5.7, 11.9.3.5; X.696 27; X.690 8.23
+FruitCharacterStrings	Brand	outside-root	cxer	<Brand>aaaaaaaaaaaaaaaaaaaaa</Brand>	"aaaaaaaaaaaaaaaaaaaaa"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Sticker	extensible-alphabet	uper	04D7A7BE90	"kiwi"	X.691 30.5, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.691 10.3.11
+FruitCharacterStrings	Sticker	extensible-alphabet	aper	046B697769	"kiwi"	X.691 30.5, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.691 10.3.11
+FruitCharacterStrings	Sticker	extensible-alphabet	oer	046B697769	"kiwi"	X.691 30.5, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.691 10.3.11
+FruitCharacterStrings	Sticker	extensible-alphabet	der	16046B697769	"kiwi"	X.691 30.5, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.691 10.3.11
+FruitCharacterStrings	Sticker	extensible-alphabet	cxer	<Sticker>kiwi</Sticker>	"kiwi"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Fruit-Word	single-value	uper	04E1970F20	"pear"	X.691 30.5, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.691 10.3.17
+FruitCharacterStrings	Fruit-Word	single-value	aper	0470656172	"pear"	X.691 30.5, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.691 10.3.17
+FruitCharacterStrings	Fruit-Word	single-value	oer	0470656172	"pear"	X.691 30.5, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.691 10.3.17
+FruitCharacterStrings	Fruit-Word	single-value	der	130470656172	"pear"	X.691 30.5, 11.9.3.5; X.696 27; X.690 8.23, 10.2; X.691 10.3.17
+FruitCharacterStrings	Fruit-Word	single-value	cxer	<Fruit-Word>pear</Fruit-Word>	"pear"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Label-Set	empty	uper	00	{}	X.691 19; X.696 16; X.690 8.9
+FruitCharacterStrings	Label-Set	empty	aper	00	{}	X.691 19; X.696 16; X.690 8.9
+FruitCharacterStrings	Label-Set	empty	oer	00	{}	X.691 19; X.696 16; X.690 8.9
+FruitCharacterStrings	Label-Set	empty	der	3000	{}	X.691 19; X.696 16; X.690 8.9
+FruitCharacterStrings	Label-Set	empty	cxer	<Label-Set><grade>AA</grade><plot>1</plot><name/><wide>Fig</wide></Label-Set>	{}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Label-Set	defaults-given	uper	00	{"grade":"AA","plot":"1","name":"","wide":"Fig"}	X.691 19.5; X.696 31.9; X.690 11.5
+FruitCharacterStrings	Label-Set	defaults-given	aper	00	{"grade":"AA","plot":"1","name":"","wide":"Fig"}	X.691 19.5; X.696 31.9; X.690 11.5
+FruitCharacterStrings	Label-Set	defaults-given	oer	00	{"grade":"AA","plot":"1","name":"","wide":"Fig"}	X.691 19.5; X.696 31.9; X.690 11.5
+FruitCharacterStrings	Label-Set	defaults-given	der	3000	{"grade":"AA","plot":"1","name":"","wide":"Fig"}	X.691 19.5; X.696 31.9; X.690 11.5
+FruitCharacterStrings	Label-Set	defaults-given	cxer	<Label-Set><grade>AA</grade><plot>1</plot><name/><wide>Fig</wide></Label-Set>	{"grade":"AA","plot":"1","name":"","wide":"Fig"}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Label-Set	mixed	uper	8E14202104E1B3AED0	{"grade":"BB","dna":"AC","word":"plum"}	X.691 19, 30.5; X.696 16, 27; X.690 8.9
+FruitCharacterStrings	Label-Set	mixed	aper	8D0908021004706C756D	{"grade":"BB","dna":"AC","word":"plum"}	X.691 19, 30.5; X.696 16, 27; X.690 8.9
+FruitCharacterStrings	Label-Set	mixed	oer	8C424202414304706C756D	{"grade":"BB","dna":"AC","word":"plum"}	X.691 19, 30.5; X.696 16, 27; X.690 8.9
+FruitCharacterStrings	Label-Set	mixed	der	300E80024242840241438504706C756D	{"grade":"BB","dna":"AC","word":"plum"}	X.691 19, 30.5; X.696 16, 27; X.690 8.9
+FruitCharacterStrings	Label-Set	mixed	cxer	<Label-Set><grade>BB</grade><plot>1</plot><name/><wide>Fig</wide><dna>AC</dna><word>plum</word></Label-Set>	{"grade":"BB","dna":"AC","word":"plum"}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Note	sample-minimal	uper	00	""	confirmed by independent implementations
+FruitCharacterStrings	Note	sample-minimal	aper	00	""	confirmed by independent implementations
+FruitCharacterStrings	Note	sample-minimal	oer	00	""	confirmed by independent implementations
+FruitCharacterStrings	Note	sample-minimal	der	1600	""	confirmed by independent implementations
+FruitCharacterStrings	Note	sample-minimal	cxer	<Note/>	""	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Note	sample-full	uper	0860C593368D5B37	"01234567"	confirmed by independent implementations
+FruitCharacterStrings	Note	sample-full	aper	083031323334353637	"01234567"	confirmed by independent implementations
+FruitCharacterStrings	Note	sample-full	oer	083031323334353637	"01234567"	confirmed by independent implementations
+FruitCharacterStrings	Note	sample-full	der	16083031323334353637	"01234567"	confirmed by independent implementations
+FruitCharacterStrings	Note	sample-full	cxer	<Note>01234567</Note>	"01234567"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Note	sample-random-0	uper	03A51190	"RD2"	confirmed by independent implementations
+FruitCharacterStrings	Note	sample-random-0	aper	03524432	"RD2"	confirmed by independent implementations
+FruitCharacterStrings	Note	sample-random-0	oer	03524432	"RD2"	confirmed by independent implementations
+FruitCharacterStrings	Note	sample-random-0	der	1603524432	"RD2"	confirmed by independent implementations
+FruitCharacterStrings	Note	sample-random-0	cxer	<Note>RD2</Note>	"RD2"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Note	sample-random-1	uper	0487AE4700	"CkHp"	confirmed by independent implementations
+FruitCharacterStrings	Note	sample-random-1	aper	04436B4870	"CkHp"	confirmed by independent implementations
+FruitCharacterStrings	Note	sample-random-1	oer	04436B4870	"CkHp"	confirmed by independent implementations
+FruitCharacterStrings	Note	sample-random-1	der	1604436B4870	"CkHp"	confirmed by independent implementations
+FruitCharacterStrings	Note	sample-random-1	cxer	<Note>CkHp</Note>	"CkHp"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Note	sample-random-3	uper	068DE76DAEDB00	"FymZvl"	confirmed by independent implementations
+FruitCharacterStrings	Note	sample-random-3	aper	0646796D5A766C	"FymZvl"	confirmed by independent implementations
+FruitCharacterStrings	Note	sample-random-3	oer	0646796D5A766C	"FymZvl"	confirmed by independent implementations
+FruitCharacterStrings	Note	sample-random-3	der	160646796D5A766C	"FymZvl"	confirmed by independent implementations
+FruitCharacterStrings	Note	sample-random-3	cxer	<Note>FymZvl</Note>	"FymZvl"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Note	sample-random-4	uper	02DD30	"nL"	confirmed by independent implementations
+FruitCharacterStrings	Note	sample-random-4	aper	026E4C	"nL"	confirmed by independent implementations
+FruitCharacterStrings	Note	sample-random-4	oer	026E4C	"nL"	confirmed by independent implementations
+FruitCharacterStrings	Note	sample-random-4	der	16026E4C	"nL"	confirmed by independent implementations
+FruitCharacterStrings	Note	sample-random-4	cxer	<Note>nL</Note>	"nL"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Name	sample-minimal	uper	00	""	confirmed by independent implementations
+FruitCharacterStrings	Name	sample-minimal	aper	00	""	confirmed by independent implementations
+FruitCharacterStrings	Name	sample-minimal	oer	00	""	confirmed by independent implementations
+FruitCharacterStrings	Name	sample-minimal	der	0C00	""	confirmed by independent implementations
+FruitCharacterStrings	Name	sample-minimal	cxer	<Name/>	""	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Name	sample-full	uper	086162636465666768	"abcdefgh"	confirmed by independent implementations
+FruitCharacterStrings	Name	sample-full	aper	086162636465666768	"abcdefgh"	confirmed by independent implementations
+FruitCharacterStrings	Name	sample-full	oer	086162636465666768	"abcdefgh"	confirmed by independent implementations
+FruitCharacterStrings	Name	sample-full	der	0C086162636465666768	"abcdefgh"	confirmed by independent implementations
+FruitCharacterStrings	Name	sample-full	cxer	<Name>abcdefgh</Name>	"abcdefgh"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Name	sample-random-0	uper	03746A61	"tja"	confirmed by independent implementations
+FruitCharacterStrings	Name	sample-random-0	aper	03746A61	"tja"	confirmed by independent implementations
+FruitCharacterStrings	Name	sample-random-0	oer	03746A61	"tja"	confirmed by independent implementations
+FruitCharacterStrings	Name	sample-random-0	der	0C03746A61	"tja"	confirmed by independent implementations
+FruitCharacterStrings	Name	sample-random-0	cxer	<Name>tja</Name>	"tja"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Name	sample-random-1	uper	047767766E	"wgvn"	confirmed by independent implementations
+FruitCharacterStrings	Name	sample-random-1	aper	047767766E	"wgvn"	confirmed by independent implementations
+FruitCharacterStrings	Name	sample-random-1	oer	047767766E	"wgvn"	confirmed by independent implementations
+FruitCharacterStrings	Name	sample-random-1	der	0C047767766E	"wgvn"	confirmed by independent implementations
+FruitCharacterStrings	Name	sample-random-1	cxer	<Name>wgvn</Name>	"wgvn"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Name	sample-random-3	uper	066A677362646C	"jgsbdl"	confirmed by independent implementations
+FruitCharacterStrings	Name	sample-random-3	aper	066A677362646C	"jgsbdl"	confirmed by independent implementations
+FruitCharacterStrings	Name	sample-random-3	oer	066A677362646C	"jgsbdl"	confirmed by independent implementations
+FruitCharacterStrings	Name	sample-random-3	der	0C066A677362646C	"jgsbdl"	confirmed by independent implementations
+FruitCharacterStrings	Name	sample-random-3	cxer	<Name>jgsbdl</Name>	"jgsbdl"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Name	sample-random-4	uper	027670	"vp"	confirmed by independent implementations
+FruitCharacterStrings	Name	sample-random-4	aper	027670	"vp"	confirmed by independent implementations
+FruitCharacterStrings	Name	sample-random-4	oer	027670	"vp"	confirmed by independent implementations
+FruitCharacterStrings	Name	sample-random-4	der	0C027670	"vp"	confirmed by independent implementations
+FruitCharacterStrings	Name	sample-random-4	cxer	<Name>vp</Name>	"vp"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Wide-Name	sample-minimal	uper	00	""	confirmed by independent implementations
+FruitCharacterStrings	Wide-Name	sample-minimal	aper	00	""	confirmed by independent implementations
+FruitCharacterStrings	Wide-Name	sample-minimal	oer	00	""	confirmed by independent implementations
+FruitCharacterStrings	Wide-Name	sample-minimal	der	1E00	""	confirmed by independent implementations
+FruitCharacterStrings	Wide-Name	sample-minimal	cxer	<Wide-Name/>	""	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Wide-Name	sample-full	uper	0800610062006300640065006600670068	"abcdefgh"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Name	sample-full	aper	0800610062006300640065006600670068	"abcdefgh"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Name	sample-full	oer	1000610062006300640065006600670068	"abcdefgh"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Name	sample-full	der	1E1000610062006300640065006600670068	"abcdefgh"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Name	sample-full	cxer	<Wide-Name>abcdefgh</Wide-Name>	"abcdefgh"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Wide-Name	sample-random-0	uper	030074006A0061	"tja"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Name	sample-random-0	aper	030074006A0061	"tja"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Name	sample-random-0	oer	060074006A0061	"tja"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Name	sample-random-0	der	1E060074006A0061	"tja"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Name	sample-random-0	cxer	<Wide-Name>tja</Wide-Name>	"tja"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Wide-Name	sample-random-1	uper	04007700670076006E	"wgvn"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Name	sample-random-1	aper	04007700670076006E	"wgvn"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Name	sample-random-1	oer	08007700670076006E	"wgvn"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Name	sample-random-1	der	1E08007700670076006E	"wgvn"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Name	sample-random-1	cxer	<Wide-Name>wgvn</Wide-Name>	"wgvn"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Wide-Name	sample-random-3	uper	06006A0067007300620064006C	"jgsbdl"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Name	sample-random-3	aper	06006A0067007300620064006C	"jgsbdl"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Name	sample-random-3	oer	0C006A0067007300620064006C	"jgsbdl"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Name	sample-random-3	der	1E0C006A0067007300620064006C	"jgsbdl"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Name	sample-random-3	cxer	<Wide-Name>jgsbdl</Wide-Name>	"jgsbdl"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Wide-Name	sample-random-4	uper	0200760070	"vp"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Name	sample-random-4	aper	0200760070	"vp"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Name	sample-random-4	oer	0400760070	"vp"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Name	sample-random-4	der	1E0400760070	"vp"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Name	sample-random-4	cxer	<Wide-Name>vp</Wide-Name>	"vp"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Universal-Name	sample-minimal	uper	00	""	confirmed by independent implementations
+FruitCharacterStrings	Universal-Name	sample-minimal	aper	00	""	confirmed by independent implementations
+FruitCharacterStrings	Universal-Name	sample-minimal	oer	00	""	confirmed by independent implementations
+FruitCharacterStrings	Universal-Name	sample-minimal	der	1C00	""	confirmed by independent implementations
+FruitCharacterStrings	Universal-Name	sample-minimal	cxer	<Universal-Name/>	""	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Universal-Name	sample-full	uper	080000006100000062000000630000006400000065000000660000006700000068	"abcdefgh"	confirmed by independent implementations
+FruitCharacterStrings	Universal-Name	sample-full	aper	080000006100000062000000630000006400000065000000660000006700000068	"abcdefgh"	confirmed by independent implementations
+FruitCharacterStrings	Universal-Name	sample-full	oer	200000006100000062000000630000006400000065000000660000006700000068	"abcdefgh"	confirmed by independent implementations
+FruitCharacterStrings	Universal-Name	sample-full	der	1C200000006100000062000000630000006400000065000000660000006700000068	"abcdefgh"	confirmed by independent implementations
+FruitCharacterStrings	Universal-Name	sample-full	cxer	<Universal-Name>abcdefgh</Universal-Name>	"abcdefgh"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Universal-Name	sample-random-0	uper	03000000740000006A00000061	"tja"	confirmed by independent implementations
+FruitCharacterStrings	Universal-Name	sample-random-0	aper	03000000740000006A00000061	"tja"	confirmed by independent implementations
+FruitCharacterStrings	Universal-Name	sample-random-0	oer	0C000000740000006A00000061	"tja"	confirmed by independent implementations
+FruitCharacterStrings	Universal-Name	sample-random-0	der	1C0C000000740000006A00000061	"tja"	confirmed by independent implementations
+FruitCharacterStrings	Universal-Name	sample-random-0	cxer	<Universal-Name>tja</Universal-Name>	"tja"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Universal-Name	sample-random-1	uper	040000007700000067000000760000006E	"wgvn"	confirmed by independent implementations
+FruitCharacterStrings	Universal-Name	sample-random-1	aper	040000007700000067000000760000006E	"wgvn"	confirmed by independent implementations
+FruitCharacterStrings	Universal-Name	sample-random-1	oer	100000007700000067000000760000006E	"wgvn"	confirmed by independent implementations
+FruitCharacterStrings	Universal-Name	sample-random-1	der	1C100000007700000067000000760000006E	"wgvn"	confirmed by independent implementations
+FruitCharacterStrings	Universal-Name	sample-random-1	cxer	<Universal-Name>wgvn</Universal-Name>	"wgvn"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Universal-Name	sample-random-3	uper	060000006A000000670000007300000062000000640000006C	"jgsbdl"	confirmed by independent implementations
+FruitCharacterStrings	Universal-Name	sample-random-3	aper	060000006A000000670000007300000062000000640000006C	"jgsbdl"	confirmed by independent implementations
+FruitCharacterStrings	Universal-Name	sample-random-3	oer	180000006A000000670000007300000062000000640000006C	"jgsbdl"	confirmed by independent implementations
+FruitCharacterStrings	Universal-Name	sample-random-3	der	1C180000006A000000670000007300000062000000640000006C	"jgsbdl"	confirmed by independent implementations
+FruitCharacterStrings	Universal-Name	sample-random-3	cxer	<Universal-Name>jgsbdl</Universal-Name>	"jgsbdl"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Universal-Name	sample-random-4	uper	020000007600000070	"vp"	confirmed by independent implementations
+FruitCharacterStrings	Universal-Name	sample-random-4	aper	020000007600000070	"vp"	confirmed by independent implementations
+FruitCharacterStrings	Universal-Name	sample-random-4	oer	080000007600000070	"vp"	confirmed by independent implementations
+FruitCharacterStrings	Universal-Name	sample-random-4	der	1C080000007600000070	"vp"	confirmed by independent implementations
+FruitCharacterStrings	Universal-Name	sample-random-4	cxer	<Universal-Name>vp</Universal-Name>	"vp"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Grade-Code	sample-minimal	uper	60C4	"01"	confirmed by independent implementations
+FruitCharacterStrings	Grade-Code	sample-minimal	aper	3031	"01"	confirmed by independent implementations
+FruitCharacterStrings	Grade-Code	sample-minimal	oer	3031	"01"	confirmed by independent implementations
+FruitCharacterStrings	Grade-Code	sample-minimal	der	13023031	"01"	confirmed by independent implementations
+FruitCharacterStrings	Grade-Code	sample-minimal	cxer	<Grade-Code>01</Grade-Code>	"01"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Grade-Code	sample-random-0	uper	E39C	"qg"	confirmed by independent implementations
+FruitCharacterStrings	Grade-Code	sample-random-0	aper	7167	"qg"	confirmed by independent implementations
+FruitCharacterStrings	Grade-Code	sample-random-0	oer	7167	"qg"	confirmed by independent implementations
+FruitCharacterStrings	Grade-Code	sample-random-0	der	13027167	"qg"	confirmed by independent implementations
+FruitCharacterStrings	Grade-Code	sample-random-0	cxer	<Grade-Code>qg</Grade-Code>	"qg"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Grade-Code	sample-random-1	uper	6F1C	"7G"	confirmed by independent implementations
+FruitCharacterStrings	Grade-Code	sample-random-1	aper	3747	"7G"	confirmed by independent implementations
+FruitCharacterStrings	Grade-Code	sample-random-1	oer	3747	"7G"	confirmed by independent implementations
+FruitCharacterStrings	Grade-Code	sample-random-1	der	13023747	"7G"	confirmed by independent implementations
+FruitCharacterStrings	Grade-Code	sample-random-1	cxer	<Grade-Code>7G</Grade-Code>	"7G"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Grade-Code	sample-random-2	uper	6718	"3F"	confirmed by independent implementations
+FruitCharacterStrings	Grade-Code	sample-random-2	aper	3346	"3F"	confirmed by independent implementations
+FruitCharacterStrings	Grade-Code	sample-random-2	oer	3346	"3F"	confirmed by independent implementations
+FruitCharacterStrings	Grade-Code	sample-random-2	der	13023346	"3F"	confirmed by independent implementations
+FruitCharacterStrings	Grade-Code	sample-random-2	cxer	<Grade-Code>3F</Grade-Code>	"3F"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Grade-Code	sample-random-3	uper	7130	"8L"	confirmed by independent implementations
+FruitCharacterStrings	Grade-Code	sample-random-3	aper	384C	"8L"	confirmed by independent implementations
+FruitCharacterStrings	Grade-Code	sample-random-3	oer	384C	"8L"	confirmed by independent implementations
+FruitCharacterStrings	Grade-Code	sample-random-3	der	1302384C	"8L"	confirmed by independent implementations
+FruitCharacterStrings	Grade-Code	sample-random-3	cxer	<Grade-Code>8L</Grade-Code>	"8L"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Grade-Code	sample-random-4	uper	9AC8	"M2"	confirmed by independent implementations
+FruitCharacterStrings	Grade-Code	sample-random-4	aper	4D32	"M2"	confirmed by independent implementations
+FruitCharacterStrings	Grade-Code	sample-random-4	oer	4D32	"M2"	confirmed by independent implementations
+FruitCharacterStrings	Grade-Code	sample-random-4	der	13024D32	"M2"	confirmed by independent implementations
+FruitCharacterStrings	Grade-Code	sample-random-4	cxer	<Grade-Code>M2</Grade-Code>	"M2"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Plot-Number	sample-minimal	uper	02	"0"	confirmed by independent implementations
+FruitCharacterStrings	Plot-Number	sample-minimal	aper	0010	"0"	confirmed by independent implementations
+FruitCharacterStrings	Plot-Number	sample-minimal	oer	0130	"0"	confirmed by independent implementations
+FruitCharacterStrings	Plot-Number	sample-minimal	der	120130	"0"	confirmed by independent implementations
+FruitCharacterStrings	Plot-Number	sample-minimal	cxer	<Plot-Number>0</Plot-Number>	"0"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Plot-Number	sample-full	uper	A2468AC0	"012345"	confirmed by independent implementations
+FruitCharacterStrings	Plot-Number	sample-full	aper	A0123456	"012345"	confirmed by independent implementations
+FruitCharacterStrings	Plot-Number	sample-full	oer	06303132333435	"012345"	confirmed by independent implementations
+FruitCharacterStrings	Plot-Number	sample-full	der	1206303132333435	"012345"	confirmed by independent implementations
+FruitCharacterStrings	Plot-Number	sample-full	cxer	<Plot-Number>012345</Plot-Number>	"012345"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Plot-Number	sample-random-0	uper	10	"7"	confirmed by independent implementations
+FruitCharacterStrings	Plot-Number	sample-random-0	aper	0080	"7"	confirmed by independent implementations
+FruitCharacterStrings	Plot-Number	sample-random-0	oer	0137	"7"	confirmed by independent implementations
+FruitCharacterStrings	Plot-Number	sample-random-0	der	120137	"7"	confirmed by independent implementations
+FruitCharacterStrings	Plot-Number	sample-random-0	cxer	<Plot-Number>7</Plot-Number>	"7"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Plot-Number	sample-random-1	uper	873504	"28971"	confirmed by independent implementations
+FruitCharacterStrings	Plot-Number	sample-random-1	aper	8039A820	"28971"	confirmed by independent implementations
+FruitCharacterStrings	Plot-Number	sample-random-1	oer	053238393731	"28971"	confirmed by independent implementations
+FruitCharacterStrings	Plot-Number	sample-random-1	der	12053238393731	"28971"	confirmed by independent implementations
+FruitCharacterStrings	Plot-Number	sample-random-1	cxer	<Plot-Number>28971</Plot-Number>	"28971"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Plot-Number	sample-random-2	uper	630540	"0719"	confirmed by independent implementations
+FruitCharacterStrings	Plot-Number	sample-random-2	aper	60182A	"0719"	confirmed by independent implementations
+FruitCharacterStrings	Plot-Number	sample-random-2	oer	0430373139	"0719"	confirmed by independent implementations
+FruitCharacterStrings	Plot-Number	sample-random-2	der	120430373139	"0719"	confirmed by independent implementations
+FruitCharacterStrings	Plot-Number	sample-random-2	cxer	<Plot-Number>0719</Plot-Number>	"0719"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Plot-Number	sample-random-3	uper	68E340	"3609"	confirmed by independent implementations
+FruitCharacterStrings	Plot-Number	sample-random-3	aper	60471A	"3609"	confirmed by independent implementations
+FruitCharacterStrings	Plot-Number	sample-random-3	oer	0433363039	"3609"	confirmed by independent implementations
+FruitCharacterStrings	Plot-Number	sample-random-3	der	120433363039	"3609"	confirmed by independent implementations
+FruitCharacterStrings	Plot-Number	sample-random-3	cxer	<Plot-Number>3609</Plot-Number>	"3609"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Plot-Number	sample-random-4	uper	54CC	"955"	confirmed by independent implementations
+FruitCharacterStrings	Plot-Number	sample-random-4	aper	40A660	"955"	confirmed by independent implementations
+FruitCharacterStrings	Plot-Number	sample-random-4	oer	03393535	"955"	confirmed by independent implementations
+FruitCharacterStrings	Plot-Number	sample-random-4	der	1203393535	"955"	confirmed by independent implementations
+FruitCharacterStrings	Plot-Number	sample-random-4	cxer	<Plot-Number>955</Plot-Number>	"955"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Short-Name	sample-minimal	uper	00	""	confirmed by independent implementations
+FruitCharacterStrings	Short-Name	sample-minimal	aper	00	""	confirmed by independent implementations
+FruitCharacterStrings	Short-Name	sample-minimal	oer	00	""	confirmed by independent implementations
+FruitCharacterStrings	Short-Name	sample-minimal	der	1A00	""	confirmed by independent implementations
+FruitCharacterStrings	Short-Name	sample-minimal	cxer	<Short-Name/>	""	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Short-Name	sample-full	uper	860C593368D5B370	"01234567"	confirmed by independent implementations
+FruitCharacterStrings	Short-Name	sample-full	aper	803031323334353637	"01234567"	confirmed by independent implementations
+FruitCharacterStrings	Short-Name	sample-full	oer	083031323334353637	"01234567"	confirmed by independent implementations
+FruitCharacterStrings	Short-Name	sample-full	der	1A083031323334353637	"01234567"	confirmed by independent implementations
+FruitCharacterStrings	Short-Name	sample-full	cxer	<Short-Name>01234567</Short-Name>	"01234567"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Short-Name	sample-random-0	uper	3A511900	"RD2"	confirmed by independent implementations
+FruitCharacterStrings	Short-Name	sample-random-0	aper	30524432	"RD2"	confirmed by independent implementations
+FruitCharacterStrings	Short-Name	sample-random-0	oer	03524432	"RD2"	confirmed by independent implementations
+FruitCharacterStrings	Short-Name	sample-random-0	der	1A03524432	"RD2"	confirmed by independent implementations
+FruitCharacterStrings	Short-Name	sample-random-0	cxer	<Short-Name>RD2</Short-Name>	"RD2"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Short-Name	sample-random-1	uper	487AE470	"CkHp"	confirmed by independent implementations
+FruitCharacterStrings	Short-Name	sample-random-1	aper	40436B4870	"CkHp"	confirmed by independent implementations
+FruitCharacterStrings	Short-Name	sample-random-1	oer	04436B4870	"CkHp"	confirmed by independent implementations
+FruitCharacterStrings	Short-Name	sample-random-1	der	1A04436B4870	"CkHp"	confirmed by independent implementations
+FruitCharacterStrings	Short-Name	sample-random-1	cxer	<Short-Name>CkHp</Short-Name>	"CkHp"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Short-Name	sample-random-3	uper	68DE76DAEDB0	"FymZvl"	confirmed by independent implementations
+FruitCharacterStrings	Short-Name	sample-random-3	aper	6046796D5A766C	"FymZvl"	confirmed by independent implementations
+FruitCharacterStrings	Short-Name	sample-random-3	oer	0646796D5A766C	"FymZvl"	confirmed by independent implementations
+FruitCharacterStrings	Short-Name	sample-random-3	der	1A0646796D5A766C	"FymZvl"	confirmed by independent implementations
+FruitCharacterStrings	Short-Name	sample-random-3	cxer	<Short-Name>FymZvl</Short-Name>	"FymZvl"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Short-Name	sample-random-4	uper	2DD300	"nL"	confirmed by independent implementations
+FruitCharacterStrings	Short-Name	sample-random-4	aper	206E4C	"nL"	confirmed by independent implementations
+FruitCharacterStrings	Short-Name	sample-random-4	oer	026E4C	"nL"	confirmed by independent implementations
+FruitCharacterStrings	Short-Name	sample-random-4	der	1A026E4C	"nL"	confirmed by independent implementations
+FruitCharacterStrings	Short-Name	sample-random-4	cxer	<Short-Name>nL</Short-Name>	"nL"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Wide-Code	sample-minimal	uper	006100620063	"abc"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Code	sample-minimal	aper	006100620063	"abc"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Code	sample-minimal	oer	006100620063	"abc"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Code	sample-minimal	der	1E06006100620063	"abc"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Code	sample-minimal	cxer	<Wide-Code>abc</Wide-Code>	"abc"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Wide-Code	sample-random-0	uper	006100650074	"aet"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Code	sample-random-0	aper	006100650074	"aet"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Code	sample-random-0	oer	006100650074	"aet"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Code	sample-random-0	der	1E06006100650074	"aet"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Code	sample-random-0	cxer	<Wide-Code>aet</Wide-Code>	"aet"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Wide-Code	sample-random-1	uper	007600710077	"vqw"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Code	sample-random-1	aper	007600710077	"vqw"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Code	sample-random-1	oer	007600710077	"vqw"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Code	sample-random-1	der	1E06007600710077	"vqw"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Code	sample-random-1	cxer	<Wide-Code>vqw</Wide-Code>	"vqw"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Wide-Code	sample-random-2	uper	007A0070006D	"zpm"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Code	sample-random-2	aper	007A0070006D	"zpm"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Code	sample-random-2	oer	007A0070006D	"zpm"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Code	sample-random-2	der	1E06007A0070006D	"zpm"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Code	sample-random-2	cxer	<Wide-Code>zpm</Wide-Code>	"zpm"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Wide-Code	sample-random-3	uper	0067006C006A	"glj"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Code	sample-random-3	aper	0067006C006A	"glj"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Code	sample-random-3	oer	0067006C006A	"glj"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Code	sample-random-3	der	1E060067006C006A	"glj"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Code	sample-random-3	cxer	<Wide-Code>glj</Wide-Code>	"glj"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Wide-Code	sample-random-4	uper	007300750076	"suv"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Code	sample-random-4	aper	007300750076	"suv"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Code	sample-random-4	oer	007300750076	"suv"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Code	sample-random-4	der	1E06007300750076	"suv"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Code	sample-random-4	cxer	<Wide-Code>suv</Wide-Code>	"suv"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Full-Code	sample-minimal	uper	0000003080	"a"	confirmed by independent implementations
+FruitCharacterStrings	Full-Code	sample-minimal	aper	0000000061	"a"	confirmed by independent implementations
+FruitCharacterStrings	Full-Code	sample-minimal	oer	0400000061	"a"	confirmed by independent implementations
+FruitCharacterStrings	Full-Code	sample-minimal	der	1C0400000061	"a"	confirmed by independent implementations
+FruitCharacterStrings	Full-Code	sample-minimal	cxer	<Full-Code>a</Full-Code>	"a"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Full-Code	sample-full	uper	800000308000003100	"ab"	confirmed by independent implementations
+FruitCharacterStrings	Full-Code	sample-full	aper	800000006100000062	"ab"	confirmed by independent implementations
+FruitCharacterStrings	Full-Code	sample-full	oer	080000006100000062	"ab"	confirmed by independent implementations
+FruitCharacterStrings	Full-Code	sample-full	der	1C080000006100000062	"ab"	confirmed by independent implementations
+FruitCharacterStrings	Full-Code	sample-full	cxer	<Full-Code>ab</Full-Code>	"ab"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Full-Code	sample-random-0	uper	800000328000003A00	"et"	confirmed by independent implementations
+FruitCharacterStrings	Full-Code	sample-random-0	aper	800000006500000074	"et"	confirmed by independent implementations
+FruitCharacterStrings	Full-Code	sample-random-0	oer	080000006500000074	"et"	confirmed by independent implementations
+FruitCharacterStrings	Full-Code	sample-random-0	der	1C080000006500000074	"et"	confirmed by independent implementations
+FruitCharacterStrings	Full-Code	sample-random-0	cxer	<Full-Code>et</Full-Code>	"et"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Full-Code	sample-random-1	uper	0000003880	"q"	confirmed by independent implementations
+FruitCharacterStrings	Full-Code	sample-random-1	aper	0000000071	"q"	confirmed by independent implementations
+FruitCharacterStrings	Full-Code	sample-random-1	oer	0400000071	"q"	confirmed by independent implementations
+FruitCharacterStrings	Full-Code	sample-random-1	der	1C0400000071	"q"	confirmed by independent implementations
+FruitCharacterStrings	Full-Code	sample-random-1	cxer	<Full-Code>q</Full-Code>	"q"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Full-Code	sample-random-2	uper	800000380000003680	"pm"	confirmed by independent implementations
+FruitCharacterStrings	Full-Code	sample-random-2	aper	80000000700000006D	"pm"	confirmed by independent implementations
+FruitCharacterStrings	Full-Code	sample-random-2	oer	08000000700000006D	"pm"	confirmed by independent implementations
+FruitCharacterStrings	Full-Code	sample-random-2	der	1C08000000700000006D	"pm"	confirmed by independent implementations
+FruitCharacterStrings	Full-Code	sample-random-2	cxer	<Full-Code>pm</Full-Code>	"pm"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Full-Code	sample-random-3	uper	800000360000003500	"lj"	confirmed by independent implementations
+FruitCharacterStrings	Full-Code	sample-random-3	aper	800000006C0000006A	"lj"	confirmed by independent implementations
+FruitCharacterStrings	Full-Code	sample-random-3	oer	080000006C0000006A	"lj"	confirmed by independent implementations
+FruitCharacterStrings	Full-Code	sample-random-3	der	1C080000006C0000006A	"lj"	confirmed by independent implementations
+FruitCharacterStrings	Full-Code	sample-random-3	cxer	<Full-Code>lj</Full-Code>	"lj"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Full-Code	sample-random-4	uper	0000003A80	"u"	confirmed by independent implementations
+FruitCharacterStrings	Full-Code	sample-random-4	aper	0000000075	"u"	confirmed by independent implementations
+FruitCharacterStrings	Full-Code	sample-random-4	oer	0400000075	"u"	confirmed by independent implementations
+FruitCharacterStrings	Full-Code	sample-random-4	der	1C0400000075	"u"	confirmed by independent implementations
+FruitCharacterStrings	Full-Code	sample-random-4	cxer	<Full-Code>u</Full-Code>	"u"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Short-Utf8	sample-minimal	uper	0161	"a"	confirmed by independent implementations
+FruitCharacterStrings	Short-Utf8	sample-minimal	aper	0161	"a"	confirmed by independent implementations
+FruitCharacterStrings	Short-Utf8	sample-minimal	oer	0161	"a"	confirmed by independent implementations
+FruitCharacterStrings	Short-Utf8	sample-minimal	der	0C0161	"a"	confirmed by independent implementations
+FruitCharacterStrings	Short-Utf8	sample-minimal	cxer	<Short-Utf8>a</Short-Utf8>	"a"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Short-Utf8	sample-full	uper	086162636465666768	"abcdefgh"	confirmed by independent implementations
+FruitCharacterStrings	Short-Utf8	sample-full	aper	086162636465666768	"abcdefgh"	confirmed by independent implementations
+FruitCharacterStrings	Short-Utf8	sample-full	oer	086162636465666768	"abcdefgh"	confirmed by independent implementations
+FruitCharacterStrings	Short-Utf8	sample-full	der	0C086162636465666768	"abcdefgh"	confirmed by independent implementations
+FruitCharacterStrings	Short-Utf8	sample-full	cxer	<Short-Utf8>abcdefgh</Short-Utf8>	"abcdefgh"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Short-Utf8	sample-random-0	uper	0565746A6178	"etjax"	confirmed by independent implementations
+FruitCharacterStrings	Short-Utf8	sample-random-0	aper	0565746A6178	"etjax"	confirmed by independent implementations
+FruitCharacterStrings	Short-Utf8	sample-random-0	oer	0565746A6178	"etjax"	confirmed by independent implementations
+FruitCharacterStrings	Short-Utf8	sample-random-0	der	0C0565746A6178	"etjax"	confirmed by independent implementations
+FruitCharacterStrings	Short-Utf8	sample-random-0	cxer	<Short-Utf8>etjax</Short-Utf8>	"etjax"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Short-Utf8	sample-random-1	uper	027177	"qw"	confirmed by independent implementations
+FruitCharacterStrings	Short-Utf8	sample-random-1	aper	027177	"qw"	confirmed by independent implementations
+FruitCharacterStrings	Short-Utf8	sample-random-1	oer	027177	"qw"	confirmed by independent implementations
+FruitCharacterStrings	Short-Utf8	sample-random-1	der	0C027177	"qw"	confirmed by independent implementations
+FruitCharacterStrings	Short-Utf8	sample-random-1	cxer	<Short-Utf8>qw</Short-Utf8>	"qw"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Short-Utf8	sample-random-2	uper	07706D706A6A6870	"pmpjjhp"	confirmed by independent implementations
+FruitCharacterStrings	Short-Utf8	sample-random-2	aper	07706D706A6A6870	"pmpjjhp"	confirmed by independent implementations
+FruitCharacterStrings	Short-Utf8	sample-random-2	oer	07706D706A6A6870	"pmpjjhp"	confirmed by independent implementations
+FruitCharacterStrings	Short-Utf8	sample-random-2	der	0C07706D706A6A6870	"pmpjjhp"	confirmed by independent implementations
+FruitCharacterStrings	Short-Utf8	sample-random-2	cxer	<Short-Utf8>pmpjjhp</Short-Utf8>	"pmpjjhp"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Short-Utf8	sample-random-3	uper	056C6A677362	"ljgsb"	confirmed by independent implementations
+FruitCharacterStrings	Short-Utf8	sample-random-3	aper	056C6A677362	"ljgsb"	confirmed by independent implementations
+FruitCharacterStrings	Short-Utf8	sample-random-3	oer	056C6A677362	"ljgsb"	confirmed by independent implementations
+FruitCharacterStrings	Short-Utf8	sample-random-3	der	0C056C6A677362	"ljgsb"	confirmed by independent implementations
+FruitCharacterStrings	Short-Utf8	sample-random-3	cxer	<Short-Utf8>ljgsb</Short-Utf8>	"ljgsb"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Short-Utf8	sample-random-4	uper	0175	"u"	confirmed by independent implementations
+FruitCharacterStrings	Short-Utf8	sample-random-4	aper	0175	"u"	confirmed by independent implementations
+FruitCharacterStrings	Short-Utf8	sample-random-4	oer	0175	"u"	confirmed by independent implementations
+FruitCharacterStrings	Short-Utf8	sample-random-4	der	0C0175	"u"	confirmed by independent implementations
+FruitCharacterStrings	Short-Utf8	sample-random-4	cxer	<Short-Utf8>u</Short-Utf8>	"u"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Short-General	sample-minimal	cxer	<Short-General>abcd</Short-General>	"61626364"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Short-General	sample-random-0	cxer	<Short-General>aetj</Short-General>	"6165746A"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Short-General	sample-random-1	cxer	<Short-General>vqwg</Short-General>	"76717767"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Short-General	sample-random-2	cxer	<Short-General>zpmp</Short-General>	"7A706D70"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Short-General	sample-random-3	cxer	<Short-General>gljg</Short-General>	"676C6A67"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Short-General	sample-random-4	cxer	<Short-General>suvp</Short-General>	"73757670"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Dna-Base	sample-minimal	uper	00	""	confirmed by independent implementations
+FruitCharacterStrings	Dna-Base	sample-minimal	aper	00	""	confirmed by independent implementations
+FruitCharacterStrings	Dna-Base	sample-minimal	oer	00	""	confirmed by independent implementations
+FruitCharacterStrings	Dna-Base	sample-minimal	der	1600	""	confirmed by independent implementations
+FruitCharacterStrings	Dna-Base	sample-minimal	cxer	<Dna-Base/>	""	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Dna-Base	sample-full	uper	081B1B	"ACGTACGT"	confirmed by independent implementations
+FruitCharacterStrings	Dna-Base	sample-full	aper	081B1B	"ACGTACGT"	confirmed by independent implementations
+FruitCharacterStrings	Dna-Base	sample-full	oer	084143475441434754	"ACGTACGT"	confirmed by independent implementations
+FruitCharacterStrings	Dna-Base	sample-full	der	16084143475441434754	"ACGTACGT"	confirmed by independent implementations
+FruitCharacterStrings	Dna-Base	sample-full	cxer	<Dna-Base>ACGTACGT</Dna-Base>	"ACGTACGT"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Dna-Base	sample-random-0	uper	03E8	"TGG"	confirmed by independent implementations
+FruitCharacterStrings	Dna-Base	sample-random-0	aper	03E8	"TGG"	confirmed by independent implementations
+FruitCharacterStrings	Dna-Base	sample-random-0	oer	03544747	"TGG"	confirmed by independent implementations
+FruitCharacterStrings	Dna-Base	sample-random-0	der	1603544747	"TGG"	confirmed by independent implementations
+FruitCharacterStrings	Dna-Base	sample-random-0	cxer	<Dna-Base>TGG</Dna-Base>	"TGG"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Dna-Base	sample-random-1	uper	04ED	"TGTC"	confirmed by independent implementations
+FruitCharacterStrings	Dna-Base	sample-random-1	aper	04ED	"TGTC"	confirmed by independent implementations
+FruitCharacterStrings	Dna-Base	sample-random-1	oer	0454475443	"TGTC"	confirmed by independent implementations
+FruitCharacterStrings	Dna-Base	sample-random-1	der	160454475443	"TGTC"	confirmed by independent implementations
+FruitCharacterStrings	Dna-Base	sample-random-1	cxer	<Dna-Base>TGTC</Dna-Base>	"TGTC"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Dna-Base	sample-random-3	uper	06F6F0	"TTCGTT"	confirmed by independent implementations
+FruitCharacterStrings	Dna-Base	sample-random-3	aper	06F6F0	"TTCGTT"	confirmed by independent implementations
+FruitCharacterStrings	Dna-Base	sample-random-3	oer	06545443475454	"TTCGTT"	confirmed by independent implementations
+FruitCharacterStrings	Dna-Base	sample-random-3	der	1606545443475454	"TTCGTT"	confirmed by independent implementations
+FruitCharacterStrings	Dna-Base	sample-random-3	cxer	<Dna-Base>TTCGTT</Dna-Base>	"TTCGTT"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Dna-Base	sample-random-4	uper	0280	"GA"	confirmed by independent implementations
+FruitCharacterStrings	Dna-Base	sample-random-4	aper	0280	"GA"	confirmed by independent implementations
+FruitCharacterStrings	Dna-Base	sample-random-4	oer	024741	"GA"	confirmed by independent implementations
+FruitCharacterStrings	Dna-Base	sample-random-4	der	16024741	"GA"	confirmed by independent implementations
+FruitCharacterStrings	Dna-Base	sample-random-4	cxer	<Dna-Base>GA</Dna-Base>	"GA"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Digits	sample-minimal	uper	00	""	confirmed by independent implementations
+FruitCharacterStrings	Digits	sample-minimal	aper	00	""	confirmed by independent implementations
+FruitCharacterStrings	Digits	sample-minimal	oer	00	""	confirmed by independent implementations
+FruitCharacterStrings	Digits	sample-minimal	der	1600	""	confirmed by independent implementations
+FruitCharacterStrings	Digits	sample-minimal	cxer	<Digits/>	""	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Digits	sample-full	uper	0801234567	"01234567"	confirmed by independent implementations
+FruitCharacterStrings	Digits	sample-full	aper	0801234567	"01234567"	confirmed by independent implementations
+FruitCharacterStrings	Digits	sample-full	oer	083031323334353637	"01234567"	confirmed by independent implementations
+FruitCharacterStrings	Digits	sample-full	der	16083031323334353637	"01234567"	confirmed by independent implementations
+FruitCharacterStrings	Digits	sample-full	cxer	<Digits>01234567</Digits>	"01234567"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Digits	sample-random-0	uper	037720	"772"	confirmed by independent implementations
+FruitCharacterStrings	Digits	sample-random-0	aper	037720	"772"	confirmed by independent implementations
+FruitCharacterStrings	Digits	sample-random-0	oer	03373732	"772"	confirmed by independent implementations
+FruitCharacterStrings	Digits	sample-random-0	der	1603373732	"772"	confirmed by independent implementations
+FruitCharacterStrings	Digits	sample-random-0	cxer	<Digits>772</Digits>	"772"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Digits	sample-random-1	uper	042897	"2897"	confirmed by independent implementations
+FruitCharacterStrings	Digits	sample-random-1	aper	042897	"2897"	confirmed by independent implementations
+FruitCharacterStrings	Digits	sample-random-1	oer	0432383937	"2897"	confirmed by independent implementations
+FruitCharacterStrings	Digits	sample-random-1	der	160432383937	"2897"	confirmed by independent implementations
+FruitCharacterStrings	Digits	sample-random-1	cxer	<Digits>2897</Digits>	"2897"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Digits	sample-random-3	uper	06360931	"360931"	confirmed by independent implementations
+FruitCharacterStrings	Digits	sample-random-3	aper	06360931	"360931"	confirmed by independent implementations
+FruitCharacterStrings	Digits	sample-random-3	oer	06333630393331	"360931"	confirmed by independent implementations
+FruitCharacterStrings	Digits	sample-random-3	der	1606333630393331	"360931"	confirmed by independent implementations
+FruitCharacterStrings	Digits	sample-random-3	cxer	<Digits>360931</Digits>	"360931"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Digits	sample-random-4	uper	0295	"95"	confirmed by independent implementations
+FruitCharacterStrings	Digits	sample-random-4	aper	0295	"95"	confirmed by independent implementations
+FruitCharacterStrings	Digits	sample-random-4	oer	023935	"95"	confirmed by independent implementations
+FruitCharacterStrings	Digits	sample-random-4	der	16023935	"95"	confirmed by independent implementations
+FruitCharacterStrings	Digits	sample-random-4	cxer	<Digits>95</Digits>	"95"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Upper-Letters	sample-minimal	uper	00	""	confirmed by independent implementations
+FruitCharacterStrings	Upper-Letters	sample-minimal	aper	00	""	confirmed by independent implementations
+FruitCharacterStrings	Upper-Letters	sample-minimal	oer	00	""	confirmed by independent implementations
+FruitCharacterStrings	Upper-Letters	sample-minimal	der	1A00	""	confirmed by independent implementations
+FruitCharacterStrings	Upper-Letters	sample-minimal	cxer	<Upper-Letters/>	""	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Upper-Letters	sample-full	uper	0800443214C7	"ABCDEFGH"	confirmed by independent implementations
+FruitCharacterStrings	Upper-Letters	sample-full	aper	084142434445464748	"ABCDEFGH"	confirmed by independent implementations
+FruitCharacterStrings	Upper-Letters	sample-full	oer	084142434445464748	"ABCDEFGH"	confirmed by independent implementations
+FruitCharacterStrings	Upper-Letters	sample-full	der	1A084142434445464748	"ABCDEFGH"	confirmed by independent implementations
+FruitCharacterStrings	Upper-Letters	sample-full	cxer	<Upper-Letters>ABCDEFGH</Upper-Letters>	"ABCDEFGH"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Upper-Letters	sample-random-0	uper	039A40	"TJA"	confirmed by independent implementations
+FruitCharacterStrings	Upper-Letters	sample-random-0	aper	03544A41	"TJA"	confirmed by independent implementations
+FruitCharacterStrings	Upper-Letters	sample-random-0	oer	03544A41	"TJA"	confirmed by independent implementations
+FruitCharacterStrings	Upper-Letters	sample-random-0	der	1A03544A41	"TJA"	confirmed by independent implementations
+FruitCharacterStrings	Upper-Letters	sample-random-0	cxer	<Upper-Letters>TJA</Upper-Letters>	"TJA"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Upper-Letters	sample-random-1	uper	04B1AAD0	"WGVN"	confirmed by independent implementations
+FruitCharacterStrings	Upper-Letters	sample-random-1	aper	045747564E	"WGVN"	confirmed by independent implementations
+FruitCharacterStrings	Upper-Letters	sample-random-1	oer	045747564E	"WGVN"	confirmed by independent implementations
+FruitCharacterStrings	Upper-Letters	sample-random-1	der	1A045747564E	"WGVN"	confirmed by independent implementations
+FruitCharacterStrings	Upper-Letters	sample-random-1	cxer	<Upper-Letters>WGVN</Upper-Letters>	"WGVN"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Upper-Letters	sample-random-3	uper	0649A411AC	"JGSBDL"	confirmed by independent implementations
+FruitCharacterStrings	Upper-Letters	sample-random-3	aper	064A475342444C	"JGSBDL"	confirmed by independent implementations
+FruitCharacterStrings	Upper-Letters	sample-random-3	oer	064A475342444C	"JGSBDL"	confirmed by independent implementations
+FruitCharacterStrings	Upper-Letters	sample-random-3	der	1A064A475342444C	"JGSBDL"	confirmed by independent implementations
+FruitCharacterStrings	Upper-Letters	sample-random-3	cxer	<Upper-Letters>JGSBDL</Upper-Letters>	"JGSBDL"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Upper-Letters	sample-random-4	uper	02ABC0	"VP"	confirmed by independent implementations
+FruitCharacterStrings	Upper-Letters	sample-random-4	aper	025650	"VP"	confirmed by independent implementations
+FruitCharacterStrings	Upper-Letters	sample-random-4	oer	025650	"VP"	confirmed by independent implementations
+FruitCharacterStrings	Upper-Letters	sample-random-4	der	1A025650	"VP"	confirmed by independent implementations
+FruitCharacterStrings	Upper-Letters	sample-random-4	cxer	<Upper-Letters>VP</Upper-Letters>	"VP"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Hex-Digits	sample-minimal	uper	00	""	confirmed by independent implementations
+FruitCharacterStrings	Hex-Digits	sample-minimal	aper	00	""	confirmed by independent implementations
+FruitCharacterStrings	Hex-Digits	sample-minimal	oer	00	""	confirmed by independent implementations
+FruitCharacterStrings	Hex-Digits	sample-minimal	der	1300	""	confirmed by independent implementations
+FruitCharacterStrings	Hex-Digits	sample-minimal	cxer	<Hex-Digits/>	""	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Hex-Digits	sample-full	uper	0801234567	"01234567"	confirmed by independent implementations
+FruitCharacterStrings	Hex-Digits	sample-full	aper	0801234567	"01234567"	confirmed by independent implementations
+FruitCharacterStrings	Hex-Digits	sample-full	oer	083031323334353637	"01234567"	confirmed by independent implementations
+FruitCharacterStrings	Hex-Digits	sample-full	der	13083031323334353637	"01234567"	confirmed by independent implementations
+FruitCharacterStrings	Hex-Digits	sample-full	cxer	<Hex-Digits>01234567</Hex-Digits>	"01234567"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Hex-Digits	sample-random-0	uper	03DAA0	"DAA"	confirmed by independent implementations
+FruitCharacterStrings	Hex-Digits	sample-random-0	aper	03DAA0	"DAA"	confirmed by independent implementations
+FruitCharacterStrings	Hex-Digits	sample-random-0	oer	03444141	"DAA"	confirmed by independent implementations
+FruitCharacterStrings	Hex-Digits	sample-random-0	der	1303444141	"DAA"	confirmed by independent implementations
+FruitCharacterStrings	Hex-Digits	sample-random-0	cxer	<Hex-Digits>DAA</Hex-Digits>	"DAA"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Hex-Digits	sample-random-1	uper	04EAD4	"EAD4"	confirmed by independent implementations
+FruitCharacterStrings	Hex-Digits	sample-random-1	aper	04EAD4	"EAD4"	confirmed by independent implementations
+FruitCharacterStrings	Hex-Digits	sample-random-1	oer	0445414434	"EAD4"	confirmed by independent implementations
+FruitCharacterStrings	Hex-Digits	sample-random-1	der	130445414434	"EAD4"	confirmed by independent implementations
+FruitCharacterStrings	Hex-Digits	sample-random-1	cxer	<Hex-Digits>EAD4</Hex-Digits>	"EAD4"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Hex-Digits	sample-random-3	uper	06FC7BFE	"FC7BFE"	confirmed by independent implementations
+FruitCharacterStrings	Hex-Digits	sample-random-3	aper	06FC7BFE	"FC7BFE"	confirmed by independent implementations
+FruitCharacterStrings	Hex-Digits	sample-random-3	oer	06464337424645	"FC7BFE"	confirmed by independent implementations
+FruitCharacterStrings	Hex-Digits	sample-random-3	der	1306464337424645	"FC7BFE"	confirmed by independent implementations
+FruitCharacterStrings	Hex-Digits	sample-random-3	cxer	<Hex-Digits>FC7BFE</Hex-Digits>	"FC7BFE"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Hex-Digits	sample-random-4	uper	02B3	"B3"	confirmed by independent implementations
+FruitCharacterStrings	Hex-Digits	sample-random-4	aper	02B3	"B3"	confirmed by independent implementations
+FruitCharacterStrings	Hex-Digits	sample-random-4	oer	024233	"B3"	confirmed by independent implementations
+FruitCharacterStrings	Hex-Digits	sample-random-4	der	13024233	"B3"	confirmed by independent implementations
+FruitCharacterStrings	Hex-Digits	sample-random-4	cxer	<Hex-Digits>B3</Hex-Digits>	"B3"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Wide-Letters	sample-minimal	oer	00	""	confirmed by independent implementations
+FruitCharacterStrings	Wide-Letters	sample-minimal	der	1E00	""	confirmed by independent implementations
+FruitCharacterStrings	Wide-Letters	sample-minimal	cxer	<Wide-Letters/>	""	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Wide-Letters	sample-full	oer	1000410042004300440045004600470048	"ABCDEFGH"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Letters	sample-full	der	1E1000410042004300440045004600470048	"ABCDEFGH"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Letters	sample-full	cxer	<Wide-Letters>ABCDEFGH</Wide-Letters>	"ABCDEFGH"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Wide-Letters	sample-random-0	oer	060054004A0041	"TJA"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Letters	sample-random-0	der	1E060054004A0041	"TJA"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Letters	sample-random-0	cxer	<Wide-Letters>TJA</Wide-Letters>	"TJA"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Wide-Letters	sample-random-1	oer	08005700470056004E	"WGVN"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Letters	sample-random-1	der	1E08005700470056004E	"WGVN"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Letters	sample-random-1	cxer	<Wide-Letters>WGVN</Wide-Letters>	"WGVN"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Wide-Letters	sample-random-3	oer	0C004A0047005300420044004C	"JGSBDL"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Letters	sample-random-3	der	1E0C004A0047005300420044004C	"JGSBDL"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Letters	sample-random-3	cxer	<Wide-Letters>JGSBDL</Wide-Letters>	"JGSBDL"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Wide-Letters	sample-random-4	oer	0400560050	"VP"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Letters	sample-random-4	der	1E0400560050	"VP"	confirmed by independent implementations
+FruitCharacterStrings	Wide-Letters	sample-random-4	cxer	<Wide-Letters>VP</Wide-Letters>	"VP"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Plu-Code	sample-minimal	uper	009180	"0123"	confirmed by independent implementations
+FruitCharacterStrings	Plu-Code	sample-minimal	aper	000123	"0123"	confirmed by independent implementations
+FruitCharacterStrings	Plu-Code	sample-minimal	oer	0430313233	"0123"	confirmed by independent implementations
+FruitCharacterStrings	Plu-Code	sample-minimal	der	120430313233	"0123"	confirmed by independent implementations
+FruitCharacterStrings	Plu-Code	sample-minimal	cxer	<Plu-Code>0123</Plu-Code>	"0123"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Plu-Code	sample-full	uper	8091A0	"01234"	confirmed by independent implementations
+FruitCharacterStrings	Plu-Code	sample-full	aper	80012340	"01234"	confirmed by independent implementations
+FruitCharacterStrings	Plu-Code	sample-full	oer	053031323334	"01234"	confirmed by independent implementations
+FruitCharacterStrings	Plu-Code	sample-full	der	12053031323334	"01234"	confirmed by independent implementations
+FruitCharacterStrings	Plu-Code	sample-full	cxer	<Plu-Code>01234</Plu-Code>	"01234"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Plu-Code	sample-random-0	uper	C3B938	"87727"	confirmed by independent implementations
+FruitCharacterStrings	Plu-Code	sample-random-0	aper	80877270	"87727"	confirmed by independent implementations
+FruitCharacterStrings	Plu-Code	sample-random-0	oer	053837373237	"87727"	confirmed by independent implementations
+FruitCharacterStrings	Plu-Code	sample-random-0	der	12053837373237	"87727"	confirmed by independent implementations
+FruitCharacterStrings	Plu-Code	sample-random-0	cxer	<Plu-Code>87727</Plu-Code>	"87727"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Plu-Code	sample-random-1	uper	314480	"6289"	confirmed by independent implementations
+FruitCharacterStrings	Plu-Code	sample-random-1	aper	006289	"6289"	confirmed by independent implementations
+FruitCharacterStrings	Plu-Code	sample-random-1	oer	0436323839	"6289"	confirmed by independent implementations
+FruitCharacterStrings	Plu-Code	sample-random-1	der	120436323839	"6289"	confirmed by independent implementations
+FruitCharacterStrings	Plu-Code	sample-random-1	cxer	<Plu-Code>6289</Plu-Code>	"6289"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Plu-Code	sample-random-2	uper	C838C8	"90719"	confirmed by independent implementations
+FruitCharacterStrings	Plu-Code	sample-random-2	aper	80907190	"90719"	confirmed by independent implementations
+FruitCharacterStrings	Plu-Code	sample-random-2	oer	053930373139	"90719"	confirmed by independent implementations
+FruitCharacterStrings	Plu-Code	sample-random-2	der	12053930373139	"90719"	confirmed by independent implementations
+FruitCharacterStrings	Plu-Code	sample-random-2	cxer	<Plu-Code>90719</Plu-Code>	"90719"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Plu-Code	sample-random-3	uper	A9B048	"53609"	confirmed by independent implementations
+FruitCharacterStrings	Plu-Code	sample-random-3	aper	80536090	"53609"	confirmed by independent implementations
+FruitCharacterStrings	Plu-Code	sample-random-3	oer	053533363039	"53609"	confirmed by independent implementations
+FruitCharacterStrings	Plu-Code	sample-random-3	der	12053533363039	"53609"	confirmed by independent implementations
+FruitCharacterStrings	Plu-Code	sample-random-3	cxer	<Plu-Code>53609</Plu-Code>	"53609"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Plu-Code	sample-random-4	uper	44AA80	"8955"	confirmed by independent implementations
+FruitCharacterStrings	Plu-Code	sample-random-4	aper	008955	"8955"	confirmed by independent implementations
+FruitCharacterStrings	Plu-Code	sample-random-4	oer	0438393535	"8955"	confirmed by independent implementations
+FruitCharacterStrings	Plu-Code	sample-random-4	der	120438393535	"8955"	confirmed by independent implementations
+FruitCharacterStrings	Plu-Code	sample-random-4	cxer	<Plu-Code>8955</Plu-Code>	"8955"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Bin-Code	sample-minimal	uper	00443214	"ABCDEF"	confirmed by independent implementations
+FruitCharacterStrings	Bin-Code	sample-minimal	aper	414243444546	"ABCDEF"	confirmed by independent implementations
+FruitCharacterStrings	Bin-Code	sample-minimal	oer	414243444546	"ABCDEF"	confirmed by independent implementations
+FruitCharacterStrings	Bin-Code	sample-minimal	der	1606414243444546	"ABCDEF"	confirmed by independent implementations
+FruitCharacterStrings	Bin-Code	sample-minimal	cxer	<Bin-Code>ABCDEF</Bin-Code>	"ABCDEF"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Bin-Code	sample-random-0	uper	0126905C	"AETJAX"	confirmed by independent implementations
+FruitCharacterStrings	Bin-Code	sample-random-0	aper	4145544A4158	"AETJAX"	confirmed by independent implementations
+FruitCharacterStrings	Bin-Code	sample-random-0	oer	4145544A4158	"AETJAX"	confirmed by independent implementations
+FruitCharacterStrings	Bin-Code	sample-random-0	der	16064145544A4158	"AETJAX"	confirmed by independent implementations
+FruitCharacterStrings	Bin-Code	sample-random-0	cxer	<Bin-Code>AETJAX</Bin-Code>	"AETJAX"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Bin-Code	sample-random-1	uper	AC2C6AB4	"VQWGVN"	confirmed by independent implementations
+FruitCharacterStrings	Bin-Code	sample-random-1	aper	56515747564E	"VQWGVN"	confirmed by independent implementations
+FruitCharacterStrings	Bin-Code	sample-random-1	oer	56515747564E	"VQWGVN"	confirmed by independent implementations
+FruitCharacterStrings	Bin-Code	sample-random-1	der	160656515747564E	"VQWGVN"	confirmed by independent implementations
+FruitCharacterStrings	Bin-Code	sample-random-1	cxer	<Bin-Code>VQWGVN</Bin-Code>	"VQWGVN"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Bin-Code	sample-random-2	uper	CBD8F4A4	"ZPMPJJ"	confirmed by independent implementations
+FruitCharacterStrings	Bin-Code	sample-random-2	aper	5A504D504A4A	"ZPMPJJ"	confirmed by independent implementations
+FruitCharacterStrings	Bin-Code	sample-random-2	oer	5A504D504A4A	"ZPMPJJ"	confirmed by independent implementations
+FruitCharacterStrings	Bin-Code	sample-random-2	der	16065A504D504A4A	"ZPMPJJ"	confirmed by independent implementations
+FruitCharacterStrings	Bin-Code	sample-random-2	cxer	<Bin-Code>ZPMPJJ</Bin-Code>	"ZPMPJJ"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Bin-Code	sample-random-3	uper	32D26904	"GLJGSB"	confirmed by independent implementations
+FruitCharacterStrings	Bin-Code	sample-random-3	aper	474C4A475342	"GLJGSB"	confirmed by independent implementations
+FruitCharacterStrings	Bin-Code	sample-random-3	oer	474C4A475342	"GLJGSB"	confirmed by independent implementations
+FruitCharacterStrings	Bin-Code	sample-random-3	der	1606474C4A475342	"GLJGSB"	confirmed by independent implementations
+FruitCharacterStrings	Bin-Code	sample-random-3	cxer	<Bin-Code>GLJGSB</Bin-Code>	"GLJGSB"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Bin-Code	sample-random-4	uper	952AF890	"SUVPRE"	confirmed by independent implementations
+FruitCharacterStrings	Bin-Code	sample-random-4	aper	535556505245	"SUVPRE"	confirmed by independent implementations
+FruitCharacterStrings	Bin-Code	sample-random-4	oer	535556505245	"SUVPRE"	confirmed by independent implementations
+FruitCharacterStrings	Bin-Code	sample-random-4	der	1606535556505245	"SUVPRE"	confirmed by independent implementations
+FruitCharacterStrings	Bin-Code	sample-random-4	cxer	<Bin-Code>SUVPRE</Bin-Code>	"SUVPRE"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Tray-Code	sample-minimal	uper	0500	"ABC"	confirmed by independent implementations
+FruitCharacterStrings	Tray-Code	sample-minimal	aper	0120	"ABC"	confirmed by independent implementations
+FruitCharacterStrings	Tray-Code	sample-minimal	oer	414243	"ABC"	confirmed by independent implementations
+FruitCharacterStrings	Tray-Code	sample-minimal	der	1303414243	"ABC"	confirmed by independent implementations
+FruitCharacterStrings	Tray-Code	sample-minimal	cxer	<Tray-Code>ABC</Tray-Code>	"ABC"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Tray-Code	sample-random-0	uper	8B00	"ECG"	confirmed by independent implementations
+FruitCharacterStrings	Tray-Code	sample-random-0	aper	4260	"ECG"	confirmed by independent implementations
+FruitCharacterStrings	Tray-Code	sample-random-0	oer	454347	"ECG"	confirmed by independent implementations
+FruitCharacterStrings	Tray-Code	sample-random-0	der	1303454347	"ECG"	confirmed by independent implementations
+FruitCharacterStrings	Tray-Code	sample-random-0	cxer	<Tray-Code>ECG</Tray-Code>	"ECG"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Tray-Code	sample-random-1	uper	3780	"BFH"	confirmed by independent implementations
+FruitCharacterStrings	Tray-Code	sample-random-1	aper	1570	"BFH"	confirmed by independent implementations
+FruitCharacterStrings	Tray-Code	sample-random-1	oer	424648	"BFH"	confirmed by independent implementations
+FruitCharacterStrings	Tray-Code	sample-random-1	der	1303424648	"BFH"	confirmed by independent implementations
+FruitCharacterStrings	Tray-Code	sample-random-1	cxer	<Tray-Code>BFH</Tray-Code>	"BFH"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Tray-Code	sample-random-2	uper	CB80	"GCH"	confirmed by independent implementations
+FruitCharacterStrings	Tray-Code	sample-random-2	aper	6270	"GCH"	confirmed by independent implementations
+FruitCharacterStrings	Tray-Code	sample-random-2	oer	474348	"GCH"	confirmed by independent implementations
+FruitCharacterStrings	Tray-Code	sample-random-2	der	1303474348	"GCH"	confirmed by independent implementations
+FruitCharacterStrings	Tray-Code	sample-random-2	cxer	<Tray-Code>GCH</Tray-Code>	"GCH"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Tray-Code	sample-random-3	uper	9780	"EFH"	confirmed by independent implementations
+FruitCharacterStrings	Tray-Code	sample-random-3	aper	4570	"EFH"	confirmed by independent implementations
+FruitCharacterStrings	Tray-Code	sample-random-3	oer	454648	"EFH"	confirmed by independent implementations
+FruitCharacterStrings	Tray-Code	sample-random-3	der	1303454648	"EFH"	confirmed by independent implementations
+FruitCharacterStrings	Tray-Code	sample-random-3	cxer	<Tray-Code>EFH</Tray-Code>	"EFH"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Tray-Code	sample-random-4	uper	0280	"AAF"	confirmed by independent implementations
+FruitCharacterStrings	Tray-Code	sample-random-4	aper	0050	"AAF"	confirmed by independent implementations
+FruitCharacterStrings	Tray-Code	sample-random-4	oer	414146	"AAF"	confirmed by independent implementations
+FruitCharacterStrings	Tray-Code	sample-random-4	der	1303414146	"AAF"	confirmed by independent implementations
+FruitCharacterStrings	Tray-Code	sample-random-4	cxer	<Tray-Code>AAF</Tray-Code>	"AAF"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Lot-Code	sample-minimal	uper	0040	"01"	confirmed by independent implementations
+FruitCharacterStrings	Lot-Code	sample-minimal	aper	0001	"01"	confirmed by independent implementations
+FruitCharacterStrings	Lot-Code	sample-minimal	oer	023031	"01"	confirmed by independent implementations
+FruitCharacterStrings	Lot-Code	sample-minimal	der	16023031	"01"	confirmed by independent implementations
+FruitCharacterStrings	Lot-Code	sample-minimal	cxer	<Lot-Code>01</Lot-Code>	"01"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Lot-Code	sample-full	uper	8048C0	"0123"	confirmed by independent implementations
+FruitCharacterStrings	Lot-Code	sample-full	aper	800123	"0123"	confirmed by independent implementations
+FruitCharacterStrings	Lot-Code	sample-full	oer	0430313233	"0123"	confirmed by independent implementations
+FruitCharacterStrings	Lot-Code	sample-full	der	160430313233	"0123"	confirmed by independent implementations
+FruitCharacterStrings	Lot-Code	sample-full	cxer	<Lot-Code>0123</Lot-Code>	"0123"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Lot-Code	sample-random-0	uper	3680	"DA"	confirmed by independent implementations
+FruitCharacterStrings	Lot-Code	sample-random-0	aper	00DA	"DA"	confirmed by independent implementations
+FruitCharacterStrings	Lot-Code	sample-random-0	oer	024441	"DA"	confirmed by independent implementations
+FruitCharacterStrings	Lot-Code	sample-random-0	der	16024441	"DA"	confirmed by independent implementations
+FruitCharacterStrings	Lot-Code	sample-random-0	cxer	<Lot-Code>DA</Lot-Code>	"DA"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Lot-Code	sample-random-1	uper	7AB4	"EAD"	confirmed by independent implementations
+FruitCharacterStrings	Lot-Code	sample-random-1	aper	40EAD0	"EAD"	confirmed by independent implementations
+FruitCharacterStrings	Lot-Code	sample-random-1	oer	03454144	"EAD"	confirmed by independent implementations
+FruitCharacterStrings	Lot-Code	sample-random-1	der	1603454144	"EAD"	confirmed by independent implementations
+FruitCharacterStrings	Lot-Code	sample-random-1	cxer	<Lot-Code>EAD</Lot-Code>	"EAD"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Lot-Code	sample-random-2	uper	3800	"E0"	confirmed by independent implementations
+FruitCharacterStrings	Lot-Code	sample-random-2	aper	00E0	"E0"	confirmed by independent implementations
+FruitCharacterStrings	Lot-Code	sample-random-2	oer	024530	"E0"	confirmed by independent implementations
+FruitCharacterStrings	Lot-Code	sample-random-2	der	16024530	"E0"	confirmed by independent implementations
+FruitCharacterStrings	Lot-Code	sample-random-2	cxer	<Lot-Code>E0</Lot-Code>	"E0"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Lot-Code	sample-random-3	uper	3F00	"FC"	confirmed by independent implementations
+FruitCharacterStrings	Lot-Code	sample-random-3	aper	00FC	"FC"	confirmed by independent implementations
+FruitCharacterStrings	Lot-Code	sample-random-3	oer	024643	"FC"	confirmed by independent implementations
+FruitCharacterStrings	Lot-Code	sample-random-3	der	16024643	"FC"	confirmed by independent implementations
+FruitCharacterStrings	Lot-Code	sample-random-3	cxer	<Lot-Code>FC</Lot-Code>	"FC"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Lot-Code	sample-random-4	uper	ACE080	"B382"	confirmed by independent implementations
+FruitCharacterStrings	Lot-Code	sample-random-4	aper	80B382	"B382"	confirmed by independent implementations
+FruitCharacterStrings	Lot-Code	sample-random-4	oer	0442333832	"B382"	confirmed by independent implementations
+FruitCharacterStrings	Lot-Code	sample-random-4	der	160442333832	"B382"	confirmed by independent implementations
+FruitCharacterStrings	Lot-Code	sample-random-4	cxer	<Lot-Code>B382</Lot-Code>	"B382"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Brand	sample-minimal	uper	0180	"0"	confirmed by independent implementations
+FruitCharacterStrings	Brand	sample-minimal	aper	0030	"0"	confirmed by independent implementations
+FruitCharacterStrings	Brand	sample-minimal	oer	0130	"0"	confirmed by independent implementations
+FruitCharacterStrings	Brand	sample-minimal	der	1A0130	"0"	confirmed by independent implementations
+FruitCharacterStrings	Brand	sample-minimal	cxer	<Brand>0</Brand>	"0"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Brand	sample-full	uper	1D83164CDA356CDC	"01234567"	confirmed by independent implementations
+FruitCharacterStrings	Brand	sample-full	aper	1C3031323334353637	"01234567"	confirmed by independent implementations
+FruitCharacterStrings	Brand	sample-full	oer	083031323334353637	"01234567"	confirmed by independent implementations
+FruitCharacterStrings	Brand	sample-full	der	1A083031323334353637	"01234567"	confirmed by independent implementations
+FruitCharacterStrings	Brand	sample-full	cxer	<Brand>01234567</Brand>	"01234567"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Brand	sample-random-0	uper	133D288C9C80	"gRD29"	confirmed by independent implementations
+FruitCharacterStrings	Brand	sample-random-0	aper	106752443239	"gRD29"	confirmed by independent implementations
+FruitCharacterStrings	Brand	sample-random-0	oer	056752443239	"gRD29"	confirmed by independent implementations
+FruitCharacterStrings	Brand	sample-random-0	der	1A056752443239	"gRD29"	confirmed by independent implementations
+FruitCharacterStrings	Brand	sample-random-0	cxer	<Brand>gRD29</Brand>	"gRD29"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Brand	sample-random-1	uper	063C30	"GC"	confirmed by independent implementations
+FruitCharacterStrings	Brand	sample-random-1	aper	044743	"GC"	confirmed by independent implementations
+FruitCharacterStrings	Brand	sample-random-1	oer	024743	"GC"	confirmed by independent implementations
+FruitCharacterStrings	Brand	sample-random-1	der	1A024743	"GC"	confirmed by independent implementations
+FruitCharacterStrings	Brand	sample-random-1	cxer	<Brand>GC</Brand>	"GC"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Brand	sample-random-2	uper	1A36BD1898EC94	"Fkhb1lJ"	confirmed by independent implementations
+FruitCharacterStrings	Brand	sample-random-2	aper	18466B6862316C4A	"Fkhb1lJ"	confirmed by independent implementations
+FruitCharacterStrings	Brand	sample-random-2	oer	07466B6862316C4A	"Fkhb1lJ"	confirmed by independent implementations
+FruitCharacterStrings	Brand	sample-random-2	der	1A07466B6862316C4A	"Fkhb1lJ"	confirmed by independent implementations
+FruitCharacterStrings	Brand	sample-random-2	cxer	<Brand>Fkhb1lJ</Brand>	"Fkhb1lJ"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Brand	sample-random-3	uper	12646F3B6D00	"LFymZ"	confirmed by independent implementations
+FruitCharacterStrings	Brand	sample-random-3	aper	104C46796D5A	"LFymZ"	confirmed by independent implementations
+FruitCharacterStrings	Brand	sample-random-3	oer	054C46796D5A	"LFymZ"	confirmed by independent implementations
+FruitCharacterStrings	Brand	sample-random-3	der	1A054C46796D5A	"LFymZ"	confirmed by independent implementations
+FruitCharacterStrings	Brand	sample-random-3	cxer	<Brand>LFymZ</Brand>	"LFymZ"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Brand	sample-random-4	uper	0190	"2"	confirmed by independent implementations
+FruitCharacterStrings	Brand	sample-random-4	aper	0032	"2"	confirmed by independent implementations
+FruitCharacterStrings	Brand	sample-random-4	oer	0132	"2"	confirmed by independent implementations
+FruitCharacterStrings	Brand	sample-random-4	der	1A0132	"2"	confirmed by independent implementations
+FruitCharacterStrings	Brand	sample-random-4	cxer	<Brand>2</Brand>	"2"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Sticker	sample-minimal	uper	00	""	confirmed by independent implementations
+FruitCharacterStrings	Sticker	sample-minimal	aper	00	""	confirmed by independent implementations
+FruitCharacterStrings	Sticker	sample-minimal	oer	00	""	confirmed by independent implementations
+FruitCharacterStrings	Sticker	sample-minimal	der	1600	""	confirmed by independent implementations
+FruitCharacterStrings	Sticker	sample-minimal	cxer	<Sticker/>	""	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Sticker	sample-full	uper	08C38B1E4CB9B3E8	"abcdefgh"	confirmed by independent implementations
+FruitCharacterStrings	Sticker	sample-full	aper	086162636465666768	"abcdefgh"	confirmed by independent implementations
+FruitCharacterStrings	Sticker	sample-full	oer	086162636465666768	"abcdefgh"	confirmed by independent implementations
+FruitCharacterStrings	Sticker	sample-full	der	16086162636465666768	"abcdefgh"	confirmed by independent implementations
+FruitCharacterStrings	Sticker	sample-full	cxer	<Sticker>abcdefgh</Sticker>	"abcdefgh"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Sticker	sample-random-0	uper	03E9AB08	"tja"	confirmed by independent implementations
+FruitCharacterStrings	Sticker	sample-random-0	aper	03746A61	"tja"	confirmed by independent implementations
+FruitCharacterStrings	Sticker	sample-random-0	oer	03746A61	"tja"	confirmed by independent implementations
+FruitCharacterStrings	Sticker	sample-random-0	der	1603746A61	"tja"	confirmed by independent implementations
+FruitCharacterStrings	Sticker	sample-random-0	cxer	<Sticker>tja</Sticker>	"tja"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Sticker	sample-random-1	uper	04EF9FB6E0	"wgvn"	confirmed by independent implementations
+FruitCharacterStrings	Sticker	sample-random-1	aper	047767766E	"wgvn"	confirmed by independent implementations
+FruitCharacterStrings	Sticker	sample-random-1	oer	047767766E	"wgvn"	confirmed by independent implementations
+FruitCharacterStrings	Sticker	sample-random-1	der	16047767766E	"wgvn"	confirmed by independent implementations
+FruitCharacterStrings	Sticker	sample-random-1	cxer	<Sticker>wgvn</Sticker>	"wgvn"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Sticker	sample-random-3	uper	06D59F9E2C9B00	"jgsbdl"	confirmed by independent implementations
+FruitCharacterStrings	Sticker	sample-random-3	aper	066A677362646C	"jgsbdl"	confirmed by independent implementations
+FruitCharacterStrings	Sticker	sample-random-3	oer	066A677362646C	"jgsbdl"	confirmed by independent implementations
+FruitCharacterStrings	Sticker	sample-random-3	der	16066A677362646C	"jgsbdl"	confirmed by independent implementations
+FruitCharacterStrings	Sticker	sample-random-3	cxer	<Sticker>jgsbdl</Sticker>	"jgsbdl"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Sticker	sample-random-4	uper	02EDC0	"vp"	confirmed by independent implementations
+FruitCharacterStrings	Sticker	sample-random-4	aper	027670	"vp"	confirmed by independent implementations
+FruitCharacterStrings	Sticker	sample-random-4	oer	027670	"vp"	confirmed by independent implementations
+FruitCharacterStrings	Sticker	sample-random-4	der	16027670	"vp"	confirmed by independent implementations
+FruitCharacterStrings	Sticker	sample-random-4	cxer	<Sticker>vp</Sticker>	"vp"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Fruit-Word	sample-minimal	uper	05C3C386CCA0	"apple"	confirmed by independent implementations
+FruitCharacterStrings	Fruit-Word	sample-minimal	aper	056170706C65	"apple"	confirmed by independent implementations
+FruitCharacterStrings	Fruit-Word	sample-minimal	oer	056170706C65	"apple"	confirmed by independent implementations
+FruitCharacterStrings	Fruit-Word	sample-minimal	der	13056170706C65	"apple"	confirmed by independent implementations
+FruitCharacterStrings	Fruit-Word	sample-minimal	cxer	<Fruit-Word>apple</Fruit-Word>	"apple"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Fruit-Word	sample-full	uper	04E1B3AED0	"plum"	confirmed by independent implementations
+FruitCharacterStrings	Fruit-Word	sample-full	aper	04706C756D	"plum"	confirmed by independent implementations
+FruitCharacterStrings	Fruit-Word	sample-full	oer	04706C756D	"plum"	confirmed by independent implementations
+FruitCharacterStrings	Fruit-Word	sample-full	der	1304706C756D	"plum"	confirmed by independent implementations
+FruitCharacterStrings	Fruit-Word	sample-full	cxer	<Fruit-Word>plum</Fruit-Word>	"plum"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Fruit-Word	sample-random-2	uper	04E1970F20	"pear"	confirmed by independent implementations
+FruitCharacterStrings	Fruit-Word	sample-random-2	aper	0470656172	"pear"	confirmed by independent implementations
+FruitCharacterStrings	Fruit-Word	sample-random-2	oer	0470656172	"pear"	confirmed by independent implementations
+FruitCharacterStrings	Fruit-Word	sample-random-2	der	130470656172	"pear"	confirmed by independent implementations
+FruitCharacterStrings	Fruit-Word	sample-random-2	cxer	<Fruit-Word>pear</Fruit-Word>	"pear"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Label-Set	sample-minimal	uper	00	{}	confirmed by independent implementations
+FruitCharacterStrings	Label-Set	sample-minimal	aper	00	{}	confirmed by independent implementations
+FruitCharacterStrings	Label-Set	sample-minimal	oer	00	{}	confirmed by independent implementations
+FruitCharacterStrings	Label-Set	sample-minimal	der	3000	{}	confirmed by independent implementations
+FruitCharacterStrings	Label-Set	sample-minimal	cxer	<Label-Set><grade>AA</grade><plot>1</plot><name/><wide>Fig</wide></Label-Set>	{}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Label-Set	sample-full	uper	FD831A2468AC10C2C4C6C8CACCCED01000C200C400C600C800CA00CC00CE00D010363609C3675DA0	{"grade":"01","plot":"012345","name":"abcdefgh","wide":"abcdefgh","dna":"ACGTACGT","word":"plum"}	confirmed by independent implementations
+FruitCharacterStrings	Label-Set	sample-full	aper	FCC0C6801234560861626364656667680800610062006300640065006600670068081B1B04706C756D	{"grade":"01","plot":"012345","name":"abcdefgh","wide":"abcdefgh","dna":"ACGTACGT","word":"plum"}	confirmed by independent implementations
+FruitCharacterStrings	Label-Set	sample-full	oer	FC303106303132333435086162636465666768100061006200630064006500660067006808414347544143475404706C756D	{"grade":"01","plot":"012345","name":"abcdefgh","wide":"abcdefgh","dna":"ACGTACGT","word":"plum"}	confirmed by independent implementations
+FruitCharacterStrings	Label-Set	sample-full	der	303880023031810630313233343582086162636465666768831000610062006300640065006600670068840841434754414347548504706C756D	{"grade":"01","plot":"012345","name":"abcdefgh","wide":"abcdefgh","dna":"ACGTACGT","word":"plum"}	confirmed by independent implementations
+FruitCharacterStrings	Label-Set	sample-full	cxer	<Label-Set><grade>01</grade><plot>012345</plot><name>abcdefgh</name><wide>abcdefgh</wide><dna>ACGTACGT</dna><word>plum</word></Label-Set>	{"grade":"01","plot":"012345","name":"abcdefgh","wide":"abcdefgh","dna":"ACGTACGT","word":"plum"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Label-Set	sample-random-0	uper	EB3D2A50B52A06E2E6EC0E8C80	{"grade":"gR","plot":"174984","name":"qsv","dna":"CACGCAA"}	confirmed by independent implementations
+FruitCharacterStrings	Label-Set	sample-random-0	aper	E99D4A80285A9503717376074640	{"grade":"gR","plot":"174984","name":"qsv","dna":"CACGCAA"}	confirmed by independent implementations
+FruitCharacterStrings	Label-Set	sample-random-0	oer	E8675206313734393834037173760743414347434141	{"grade":"gR","plot":"174984","name":"qsv","dna":"CACGCAA"}	confirmed by independent implementations
+FruitCharacterStrings	Label-Set	sample-random-0	der	301A8002675281063137343938348203717376840743414347434141	{"grade":"gR","plot":"174984","name":"qsv","dna":"CACGCAA"}	confirmed by independent implementations
+FruitCharacterStrings	Label-Set	sample-random-0	cxer	<Label-Set><grade>gR</grade><plot>174984</plot><name>qsv</name><wide>Fig</wide><dna>CACGCAA</dna></Label-Set>	{"grade":"gR","plot":"174984","name":"qsv","dna":"CACGCAA"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Label-Set	sample-random-1	uper	4E5414082D9209C3675DA0	{"plot":"97170","dna":"GTAGC","word":"plum"}	confirmed by independent implementations
+FruitCharacterStrings	Label-Set	sample-random-1	aper	4E00A8281005B24004706C756D	{"plot":"97170","dna":"GTAGC","word":"plum"}	confirmed by independent implementations
+FruitCharacterStrings	Label-Set	sample-random-1	oer	4C05393731373005475441474304706C756D	{"plot":"97170","dna":"GTAGC","word":"plum"}	confirmed by independent implementations
+FruitCharacterStrings	Label-Set	sample-random-1	der	301481053937313730840547544147438504706C756D	{"plot":"97170","dna":"GTAGC","word":"plum"}	confirmed by independent implementations
+FruitCharacterStrings	Label-Set	sample-random-1	cxer	<Label-Set><grade>AA</grade><plot>97170</plot><name/><wide>Fig</wide><dna>GTAGC</dna><word>plum</word></Label-Set>	{"plot":"97170","dna":"GTAGC","word":"plum"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Label-Set	sample-random-2	uper	9236B07007200700063006D006C0065006F0	{"grade":"Fk","wide":"rpcmleo"}	confirmed by independent implementations
+FruitCharacterStrings	Label-Set	sample-random-2	aper	9119AC07007200700063006D006C0065006F	{"grade":"Fk","wide":"rpcmleo"}	confirmed by independent implementations
+FruitCharacterStrings	Label-Set	sample-random-2	oer	90466B0E007200700063006D006C0065006F	{"grade":"Fk","wide":"rpcmleo"}	confirmed by independent implementations
+FruitCharacterStrings	Label-Set	sample-random-2	der	30148002466B830E007200700063006D006C0065006F	{"grade":"Fk","wide":"rpcmleo"}	confirmed by independent implementations
+FruitCharacterStrings	Label-Set	sample-random-2	cxer	<Label-Set><grade>Fk</grade><plot>1</plot><name/><wide>rpcmleo</wide></Label-Set>	{"grade":"Fk","wide":"rpcmleo"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Label-Set	sample-random-3	uper	CA646A8504900200	{"grade":"LF","plot":"317137","dna":"A"}	confirmed by independent implementations
+FruitCharacterStrings	Label-Set	sample-random-3	aper	C9311A804282480100	{"grade":"LF","plot":"317137","dna":"A"}	confirmed by independent implementations
+FruitCharacterStrings	Label-Set	sample-random-3	oer	C84C46063331373133370141	{"grade":"LF","plot":"317137","dna":"A"}	confirmed by independent implementations
+FruitCharacterStrings	Label-Set	sample-random-3	der	300F80024C468106333137313337840141	{"grade":"LF","plot":"317137","dna":"A"}	confirmed by independent implementations
+FruitCharacterStrings	Label-Set	sample-random-3	cxer	<Label-Set><grade>LF</grade><plot>317137</plot><name/><wide>Fig</wide><dna>A</dna></Label-Set>	{"grade":"LF","plot":"317137","dna":"A"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCharacterStrings	Label-Set	sample-random-4	uper	301995958DB9C9C40C01A0018401E4	{"name":"eecnrq","wide":"hay"}	confirmed by independent implementations
+FruitCharacterStrings	Label-Set	sample-random-4	aper	30066565636E727103006800610079	{"name":"eecnrq","wide":"hay"}	confirmed by independent implementations
+FruitCharacterStrings	Label-Set	sample-random-4	oer	30066565636E727106006800610079	{"name":"eecnrq","wide":"hay"}	confirmed by independent implementations
+FruitCharacterStrings	Label-Set	sample-random-4	der	301082066565636E72718306006800610079	{"name":"eecnrq","wide":"hay"}	confirmed by independent implementations
+FruitCharacterStrings	Label-Set	sample-random-4	cxer	<Label-Set><grade>AA</grade><plot>1</plot><name>eecnrq</name><wide>hay</wide></Label-Set>	{"name":"eecnrq","wide":"hay"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type

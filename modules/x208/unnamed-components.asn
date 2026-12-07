@@ -1,0 +1,44 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- Components and alternatives with no name, the notation of X.208 (1988).  A new specification
+-- should give each a name.
+-- Tests X.208 clauses 12.5, 12.6, 20, 22 and 24.
+--
+-- A name is not part of the type (X.208 12.6), so the encodings are those of the types with names.
+-- The values of the suite name a component that has none after its type: a type reference with
+-- its first letter in lower case, or the first word of a built-in type in lower case, with 2, 3
+-- and so on after a name that is taken.
+
+FruitUnnamed1988 { joint-iso-itu-t example(999) asn1-test-suite(1) x208(208) unnamed-components(12) }
+DEFINITIONS IMPLICIT TAGS ::= BEGIN
+
+Ripeness ::= ENUMERATED { green(0), ripe(1), overripe(2) }
+
+Ounces ::= INTEGER (0..255)
+
+-- Named ripeness, ounces, choice and ounces2.
+Weigh-In ::= SEQUENCE {
+   Ripeness,
+   Ounces,
+   CHOICE {
+      loose [0] NULL,
+      bagged [1] NULL
+   },
+   [2] Ounces OPTIONAL
+}
+
+-- Named ripeness, ounces and count.
+Stall-Pick ::= CHOICE {
+   Ripeness,
+   [0] Ounces,
+   count [1] INTEGER
+}
+
+-- Named ripeness and boolean.
+Shelf-Check ::= SET {
+   Ripeness,
+   BOOLEAN
+}
+
+END

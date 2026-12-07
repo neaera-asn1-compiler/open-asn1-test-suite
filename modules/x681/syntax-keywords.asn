@@ -1,0 +1,74 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A defined syntax whose literals are reserved words, settings that are built-in types named by a
+-- reserved word, objects and object sets as settings, and optional value set and value fields.
+-- Tests X.681 7.9, 7.10, 9.8, 9.9, 9.11, 9.12, 10.6 to 10.12, 11.7; X.682 10.
+
+FruitSyntaxKeywords { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) syntax-keywords(136) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+GRADER ::= CLASS {
+   &code INTEGER (0..7) UNIQUE
+}
+WITH SYNTAX { IDENTIFIER &code }
+
+panel GRADER ::= { IDENTIFIER 1 }
+machine GRADER ::= { IDENTIFIER 2 }
+Graders GRADER ::= { panel | machine }
+
+-- WITH, SYNTAX, IDENTIFIER, BY, OF, DEFAULT, APPLICATION, MIN, MAX, OPTIONAL and ABSENT are
+-- reserved words that can't begin a type, a value, an object or an object set, so they can be
+-- literals (10.6 NOTE).
+LABEL-RULE ::= CLASS {
+   &id      INTEGER (0..15) UNIQUE,
+   &Type,
+   &Sizes   INTEGER OPTIONAL,
+   &Ranks   INTEGER DEFAULT { 1 | 2 | 3 },
+   &usual   &Type OPTIONAL,
+   &grader  GRADER OPTIONAL,
+   &Graders GRADER OPTIONAL,
+   &least   INTEGER OPTIONAL,
+   &most    INTEGER OPTIONAL,
+   &keep    BOOLEAN OPTIONAL
+}
+WITH SYNTAX {
+   WITH SYNTAX &Type
+   IDENTIFIED BY &id
+   [SIZE OF &Sizes]
+   [RANKS &Ranks]
+   [DEFAULT &usual]
+   [GRADED BY &grader]
+   [APPLICATION OF &Graders]
+   [MIN &least MAX &most]
+   [OPTIONAL IF ABSENT &keep]
+}
+
+variety LABEL-RULE ::= { WITH SYNTAX IA5String IDENTIFIED BY 1 }
+grower LABEL-RULE ::= { WITH SYNTAX UTF8String IDENTIFIED BY 2 GRADED BY panel }
+packed LABEL-RULE ::= { WITH SYNTAX GeneralizedTime IDENTIFIED BY 3 GRADED BY { IDENTIFIER 3 } }
+lot LABEL-RULE ::= {
+   WITH SYNTAX NumericString
+   IDENTIFIED BY 4
+   SIZE OF { 4 | 6 }
+   DEFAULT "0000"
+   APPLICATION OF { ..., machine }
+}
+grade LABEL-RULE ::= {
+   WITH SYNTAX PrintableString
+   IDENTIFIED BY 5
+   RANKS { 1 | 2 }
+   APPLICATION OF { panel | machine }
+}
+count LABEL-RULE ::= { WITH SYNTAX INTEGER IDENTIFIED BY 6 APPLICATION OF Graders MIN 0 MAX 99 }
+picked LABEL-RULE ::= { WITH SYNTAX UTCTime IDENTIFIED BY 7 OPTIONAL IF ABSENT TRUE }
+registry LABEL-RULE ::= { WITH SYNTAX OBJECT IDENTIFIER IDENTIFIED BY 8 }
+
+Labels LABEL-RULE ::= { variety | grower | packed | lot | grade | count | picked | registry }
+
+Label ::= SEQUENCE {
+   id   LABEL-RULE.&id ({Labels}),
+   text LABEL-RULE.&Type ({Labels}{@id})
+}
+
+END

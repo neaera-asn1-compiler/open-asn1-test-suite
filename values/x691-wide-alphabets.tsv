@@ -1,0 +1,12 @@
+module	type	label	jer
+FruitWideAlphabets	Orchard-Sign	peach-pear	"桃梨"
+FruitWideAlphabets	Orchard-Sign	first-and-last	"最窇"
+FruitWideAlphabets	Orchard-Sign	empty	""
+FruitWideAlphabets	Market-Sign	digit-and-peach	"3桃"
+FruitWideAlphabets	Market-Sign	digits	"42"
+FruitWideAlphabets	Crate-Sign	peach-pear	"桃梨"
+FruitWideAlphabets	Crate-Sign	last	"盿"
+FruitWideAlphabets	Crate-Sign-Plus	peach-pear	"桃梨"
+FruitWideAlphabets	Crate-Sign-Plus	last	"眀"
+FruitWideAlphabets	Seed-Sign	three	"𐀀𐂀𑎇"
+FruitWideAlphabets	Fruit-Stand	open	{"open": true, "sign": "果"}

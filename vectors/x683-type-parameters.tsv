@@ -1,0 +1,231 @@
+module	type	label	encoding	octets	jer	clause
+FruitTypeParameters	Weight-Tray	heavy	uper	3C80	{"slot":3,"item":200}	X.683 9.7; X.691 19, 13.2.5, 11.5.7.1, 11.5.7.2; X.696 16, 10.3 a; X.690 8.9, 8.3
+FruitTypeParameters	Weight-Tray	heavy	aper	30C8	{"slot":3,"item":200}	X.683 9.7; X.691 19, 13.2.5, 11.5.7.1, 11.5.7.2; X.696 16, 10.3 a; X.690 8.9, 8.3
+FruitTypeParameters	Weight-Tray	heavy	oer	03C8	{"slot":3,"item":200}	X.683 9.7; X.691 19, 13.2.5, 11.5.7.1, 11.5.7.2; X.696 16, 10.3 a; X.690 8.9, 8.3
+FruitTypeParameters	Weight-Tray	heavy	der	3007020103020200C8	{"slot":3,"item":200}	X.683 9.7; X.691 19, 13.2.5, 11.5.7.1, 11.5.7.2; X.696 16, 10.3 a; X.690 8.9, 8.3
+FruitTypeParameters	Weight-Tray	heavy	cxer	<Weight-Tray><slot>3</slot><item>200</item></Weight-Tray>	{"slot":3,"item":200}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeParameters	Weight-Tray	empty	uper	0000	{"slot":0,"item":0}	X.683 9.7; X.691 19, 13.2.5, 11.5.7.1, 11.5.7.2; X.696 16, 10.3 a; X.690 8.9, 8.3
+FruitTypeParameters	Weight-Tray	empty	aper	0000	{"slot":0,"item":0}	X.683 9.7; X.691 19, 13.2.5, 11.5.7.1, 11.5.7.2; X.696 16, 10.3 a; X.690 8.9, 8.3
+FruitTypeParameters	Weight-Tray	empty	oer	0000	{"slot":0,"item":0}	X.683 9.7; X.691 19, 13.2.5, 11.5.7.1, 11.5.7.2; X.696 16, 10.3 a; X.690 8.9, 8.3
+FruitTypeParameters	Weight-Tray	empty	der	3006020100020100	{"slot":0,"item":0}	X.683 9.7; X.691 19, 13.2.5, 11.5.7.1, 11.5.7.2; X.696 16, 10.3 a; X.690 8.9, 8.3
+FruitTypeParameters	Weight-Tray	empty	cxer	<Weight-Tray><slot>0</slot><item>0</item></Weight-Tray>	{"slot":0,"item":0}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeParameters	Flag-Tray	last-slot	uper	F8	{"slot":15,"item":true}	X.683 9.7; X.691 19, 13.2.5, 11.5.7.1, 11.5.7.2; X.696 16, 10.3 a; X.690 8.9, 8.3; X.691 12; X.696 9; X.690 8.2
+FruitTypeParameters	Flag-Tray	last-slot	aper	F8	{"slot":15,"item":true}	X.683 9.7; X.691 19, 13.2.5, 11.5.7.1, 11.5.7.2; X.696 16, 10.3 a; X.690 8.9, 8.3; X.691 12; X.696 9; X.690 8.2
+FruitTypeParameters	Flag-Tray	last-slot	oer	0FFF	{"slot":15,"item":true}	X.683 9.7; X.691 19, 13.2.5, 11.5.7.1, 11.5.7.2; X.696 16, 10.3 a; X.690 8.9, 8.3; X.691 12; X.696 9; X.690 8.2
+FruitTypeParameters	Flag-Tray	last-slot	der	300602010F0101FF	{"slot":15,"item":true}	X.683 9.7; X.691 19, 13.2.5, 11.5.7.1, 11.5.7.2; X.696 16, 10.3 a; X.690 8.9, 8.3; X.691 12; X.696 9; X.690 8.2
+FruitTypeParameters	Flag-Tray	last-slot	cxer	<Flag-Tray><slot>15</slot><item><true/></item></Flag-Tray>	{"slot":15,"item":true}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeParameters	Grower-Weight	hill	uper	7234ECD80E	{"first":"Hill","second":7}	X.683 9.7; X.691 19, 13.2.5, 11.5.7.1, 11.5.7.2; X.696 16, 10.3 a; X.690 8.9, 8.3; X.691 30.5, 11.9.3.3; X.696 27; X.690 8.23
+FruitTypeParameters	Grower-Weight	hill	aper	6048696C6C07	{"first":"Hill","second":7}	X.683 9.7; X.691 19, 13.2.5, 11.5.7.1, 11.5.7.2; X.696 16, 10.3 a; X.690 8.9, 8.3; X.691 30.5, 11.9.3.3; X.696 27; X.690 8.23
+FruitTypeParameters	Grower-Weight	hill	oer	0448696C6C07	{"first":"Hill","second":7}	X.683 9.7; X.691 19, 13.2.5, 11.5.7.1, 11.5.7.2; X.696 16, 10.3 a; X.690 8.9, 8.3; X.691 30.5, 11.9.3.3; X.696 27; X.690 8.23
+FruitTypeParameters	Grower-Weight	hill	der	30091A0448696C6C020107	{"first":"Hill","second":7}	X.683 9.7; X.691 19, 13.2.5, 11.5.7.1, 11.5.7.2; X.696 16, 10.3 a; X.690 8.9, 8.3; X.691 30.5, 11.9.3.3; X.696 27; X.690 8.23
+FruitTypeParameters	Grower-Weight	hill	cxer	<Grower-Weight><first>Hill</first><second>7</second></Grower-Weight>	{"first":"Hill","second":7}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeParameters	Shipment	two-trays	uper	4414818A369CE0	{"trays":[{"slot":1,"item":5},{"slot":2,"item":6}],"pair":{"first":false,"second":"Fig"}}	X.683 9.7; X.691 19, 13.2.5, 11.5.7.1, 11.5.7.2; X.696 16, 10.3 a; X.690 8.9, 8.3; X.691 30.5, 11.9.3.3; X.696 27; X.690 8.23; X.691 12; X.696 9; X.690 8.2; X.691 20.6, 11.9.3.3; X.696 17.1, 17.2; X.690 8.10
+FruitTypeParameters	Shipment	two-trays	aper	4405200620466967	{"trays":[{"slot":1,"item":5},{"slot":2,"item":6}],"pair":{"first":false,"second":"Fig"}}	X.683 9.7; X.691 19, 13.2.5, 11.5.7.1, 11.5.7.2; X.696 16, 10.3 a; X.690 8.9, 8.3; X.691 30.5, 11.9.3.3; X.696 27; X.690 8.23; X.691 12; X.696 9; X.690 8.2; X.691 20.6, 11.9.3.3; X.696 17.1, 17.2; X.690 8.10
+FruitTypeParameters	Shipment	two-trays	oer	0102010502060003466967	{"trays":[{"slot":1,"item":5},{"slot":2,"item":6}],"pair":{"first":false,"second":"Fig"}}	X.683 9.7; X.691 19, 13.2.5, 11.5.7.1, 11.5.7.2; X.696 16, 10.3 a; X.690 8.9, 8.3; X.691 30.5, 11.9.3.3; X.696 27; X.690 8.23; X.691 12; X.696 9; X.690 8.2; X.691 20.6, 11.9.3.3; X.696 17.1, 17.2; X.690 8.10
+FruitTypeParameters	Shipment	two-trays	der	301C30103006020101020105300602010202010630080101001A03466967	{"trays":[{"slot":1,"item":5},{"slot":2,"item":6}],"pair":{"first":false,"second":"Fig"}}	X.683 9.7; X.691 19, 13.2.5, 11.5.7.1, 11.5.7.2; X.696 16, 10.3 a; X.690 8.9, 8.3; X.691 30.5, 11.9.3.3; X.696 27; X.690 8.23; X.691 12; X.696 9; X.690 8.2; X.691 20.6, 11.9.3.3; X.696 17.1, 17.2; X.690 8.10
+FruitTypeParameters	Shipment	two-trays	cxer	<Shipment><trays><member><slot>1</slot><item>5</item></member><member><slot>2</slot><item>6</item></member></trays><pair><first><false/></first><second>Fig</second></pair></Shipment>	{"trays":[{"slot":1,"item":5},{"slot":2,"item":6}],"pair":{"first":false,"second":"Fig"}}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeParameters	Apple-Weight	sample-minimal	uper	00	0	confirmed by independent implementations
+FruitTypeParameters	Apple-Weight	sample-minimal	aper	00	0	confirmed by independent implementations
+FruitTypeParameters	Apple-Weight	sample-minimal	oer	00	0	confirmed by independent implementations
+FruitTypeParameters	Apple-Weight	sample-minimal	der	020100	0	confirmed by independent implementations
+FruitTypeParameters	Apple-Weight	sample-minimal	cxer	<Apple-Weight>0</Apple-Weight>	0	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeParameters	Apple-Weight	sample-full	uper	FF	255	confirmed by independent implementations
+FruitTypeParameters	Apple-Weight	sample-full	aper	FF	255	confirmed by independent implementations
+FruitTypeParameters	Apple-Weight	sample-full	oer	FF	255	confirmed by independent implementations
+FruitTypeParameters	Apple-Weight	sample-full	der	020200FF	255	confirmed by independent implementations
+FruitTypeParameters	Apple-Weight	sample-full	cxer	<Apple-Weight>255</Apple-Weight>	255	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeParameters	Apple-Weight	sample-random-0	uper	8C	140	confirmed by independent implementations
+FruitTypeParameters	Apple-Weight	sample-random-0	aper	8C	140	confirmed by independent implementations
+FruitTypeParameters	Apple-Weight	sample-random-0	oer	8C	140	confirmed by independent implementations
+FruitTypeParameters	Apple-Weight	sample-random-0	der	0202008C	140	confirmed by independent implementations
+FruitTypeParameters	Apple-Weight	sample-random-0	cxer	<Apple-Weight>140</Apple-Weight>	140	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeParameters	Apple-Weight	sample-random-1	uper	23	35	confirmed by independent implementations
+FruitTypeParameters	Apple-Weight	sample-random-1	aper	23	35	confirmed by independent implementations
+FruitTypeParameters	Apple-Weight	sample-random-1	oer	23	35	confirmed by independent implementations
+FruitTypeParameters	Apple-Weight	sample-random-1	der	020123	35	confirmed by independent implementations
+FruitTypeParameters	Apple-Weight	sample-random-1	cxer	<Apple-Weight>35</Apple-Weight>	35	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeParameters	Apple-Weight	sample-random-2	uper	D8	216	confirmed by independent implementations
+FruitTypeParameters	Apple-Weight	sample-random-2	aper	D8	216	confirmed by independent implementations
+FruitTypeParameters	Apple-Weight	sample-random-2	oer	D8	216	confirmed by independent implementations
+FruitTypeParameters	Apple-Weight	sample-random-2	der	020200D8	216	confirmed by independent implementations
+FruitTypeParameters	Apple-Weight	sample-random-2	cxer	<Apple-Weight>216</Apple-Weight>	216	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeParameters	Apple-Weight	sample-random-3	uper	81	129	confirmed by independent implementations
+FruitTypeParameters	Apple-Weight	sample-random-3	aper	81	129	confirmed by independent implementations
+FruitTypeParameters	Apple-Weight	sample-random-3	oer	81	129	confirmed by independent implementations
+FruitTypeParameters	Apple-Weight	sample-random-3	der	02020081	129	confirmed by independent implementations
+FruitTypeParameters	Apple-Weight	sample-random-3	cxer	<Apple-Weight>129</Apple-Weight>	129	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeParameters	Apple-Weight	sample-random-4	uper	08	8	confirmed by independent implementations
+FruitTypeParameters	Apple-Weight	sample-random-4	aper	08	8	confirmed by independent implementations
+FruitTypeParameters	Apple-Weight	sample-random-4	oer	08	8	confirmed by independent implementations
+FruitTypeParameters	Apple-Weight	sample-random-4	der	020108	8	confirmed by independent implementations
+FruitTypeParameters	Apple-Weight	sample-random-4	cxer	<Apple-Weight>8</Apple-Weight>	8	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeParameters	Grower	sample-minimal	uper	0C00	"0"	confirmed by independent implementations
+FruitTypeParameters	Grower	sample-minimal	aper	0030	"0"	confirmed by independent implementations
+FruitTypeParameters	Grower	sample-minimal	oer	0130	"0"	confirmed by independent implementations
+FruitTypeParameters	Grower	sample-minimal	der	1A0130	"0"	confirmed by independent implementations
+FruitTypeParameters	Grower	sample-minimal	cxer	<Grower>0</Grower>	"0"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeParameters	Grower	sample-full	uper	EC18B266D1AB66E0	"01234567"	confirmed by independent implementations
+FruitTypeParameters	Grower	sample-full	aper	E03031323334353637	"01234567"	confirmed by independent implementations
+FruitTypeParameters	Grower	sample-full	oer	083031323334353637	"01234567"	confirmed by independent implementations
+FruitTypeParameters	Grower	sample-full	der	1A083031323334353637	"01234567"	confirmed by independent implementations
+FruitTypeParameters	Grower	sample-full	cxer	<Grower>01234567</Grower>	"01234567"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeParameters	Grower	sample-random-0	uper	99E94464E4	"gRD29"	confirmed by independent implementations
+FruitTypeParameters	Grower	sample-random-0	aper	806752443239	"gRD29"	confirmed by independent implementations
+FruitTypeParameters	Grower	sample-random-0	oer	056752443239	"gRD29"	confirmed by independent implementations
+FruitTypeParameters	Grower	sample-random-0	der	1A056752443239	"gRD29"	confirmed by independent implementations
+FruitTypeParameters	Grower	sample-random-0	cxer	<Grower>gRD29</Grower>	"gRD29"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeParameters	Grower	sample-random-1	uper	31E180	"GC"	confirmed by independent implementations
+FruitTypeParameters	Grower	sample-random-1	aper	204743	"GC"	confirmed by independent implementations
+FruitTypeParameters	Grower	sample-random-1	oer	024743	"GC"	confirmed by independent implementations
+FruitTypeParameters	Grower	sample-random-1	der	1A024743	"GC"	confirmed by independent implementations
+FruitTypeParameters	Grower	sample-random-1	cxer	<Grower>GC</Grower>	"GC"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeParameters	Grower	sample-random-2	uper	D1B5E8C4C764A0	"Fkhb1lJ"	confirmed by independent implementations
+FruitTypeParameters	Grower	sample-random-2	aper	C0466B6862316C4A	"Fkhb1lJ"	confirmed by independent implementations
+FruitTypeParameters	Grower	sample-random-2	oer	07466B6862316C4A	"Fkhb1lJ"	confirmed by independent implementations
+FruitTypeParameters	Grower	sample-random-2	der	1A07466B6862316C4A	"Fkhb1lJ"	confirmed by independent implementations
+FruitTypeParameters	Grower	sample-random-2	cxer	<Grower>Fkhb1lJ</Grower>	"Fkhb1lJ"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeParameters	Grower	sample-random-3	uper	932379DB68	"LFymZ"	confirmed by independent implementations
+FruitTypeParameters	Grower	sample-random-3	aper	804C46796D5A	"LFymZ"	confirmed by independent implementations
+FruitTypeParameters	Grower	sample-random-3	oer	054C46796D5A	"LFymZ"	confirmed by independent implementations
+FruitTypeParameters	Grower	sample-random-3	der	1A054C46796D5A	"LFymZ"	confirmed by independent implementations
+FruitTypeParameters	Grower	sample-random-3	cxer	<Grower>LFymZ</Grower>	"LFymZ"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeParameters	Grower	sample-random-4	uper	0C80	"2"	confirmed by independent implementations
+FruitTypeParameters	Grower	sample-random-4	aper	0032	"2"	confirmed by independent implementations
+FruitTypeParameters	Grower	sample-random-4	oer	0132	"2"	confirmed by independent implementations
+FruitTypeParameters	Grower	sample-random-4	der	1A0132	"2"	confirmed by independent implementations
+FruitTypeParameters	Grower	sample-random-4	cxer	<Grower>2</Grower>	"2"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeParameters	Shipment	sample-minimal	uper	00001800	{"trays":[{"slot":0,"item":0}],"pair":{"first":false,"second":"0"}}	confirmed by independent implementations
+FruitTypeParameters	Shipment	sample-minimal	aper	00000030	{"trays":[{"slot":0,"item":0}],"pair":{"first":false,"second":"0"}}	confirmed by independent implementations
+FruitTypeParameters	Shipment	sample-minimal	oer	01010000000130	{"trays":[{"slot":0,"item":0}],"pair":{"first":false,"second":"0"}}	confirmed by independent implementations
+FruitTypeParameters	Shipment	sample-minimal	der	30123008300602010002010030060101001A0130	{"trays":[{"slot":0,"item":0}],"pair":{"first":false,"second":"0"}}	confirmed by independent implementations
+FruitTypeParameters	Shipment	sample-minimal	cxer	<Shipment><trays><member><slot>0</slot><item>0</item></member></trays><pair><first><false/></first><second>0</second></pair></Shipment>	{"trays":[{"slot":0,"item":0}],"pair":{"first":false,"second":"0"}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeParameters	Shipment	sample-full	uper	BFFFFFFFFFD83164CDA356CDC0	{"trays":[{"slot":15,"item":255},{"slot":15,"item":255},{"slot":15,"item":255}],"pair":{"first":true,"second":"01234567"}}	confirmed by independent implementations
+FruitTypeParameters	Shipment	sample-full	aper	BCFFF0FFF0FFF03031323334353637	{"trays":[{"slot":15,"item":255},{"slot":15,"item":255},{"slot":15,"item":255}],"pair":{"first":true,"second":"01234567"}}	confirmed by independent implementations
+FruitTypeParameters	Shipment	sample-full	oer	01030FFF0FFF0FFFFF083031323334353637	{"trays":[{"slot":15,"item":255},{"slot":15,"item":255},{"slot":15,"item":255}],"pair":{"first":true,"second":"01234567"}}	confirmed by independent implementations
+FruitTypeParameters	Shipment	sample-full	der	302C301B300702010F020200FF300702010F020200FF300702010F020200FF300D0101FF1A083031323334353637	{"trays":[{"slot":15,"item":255},{"slot":15,"item":255},{"slot":15,"item":255}],"pair":{"first":true,"second":"01234567"}}	confirmed by independent implementations
+FruitTypeParameters	Shipment	sample-full	cxer	<Shipment><trays><member><slot>15</slot><item>255</item></member><member><slot>15</slot><item>255</item></member><member><slot>15</slot><item>255</item></member></trays><pair><first><true/></first><second>01234567</second></pair></Shipment>	{"trays":[{"slot":15,"item":255},{"slot":15,"item":255},{"slot":15,"item":255}],"pair":{"first":true,"second":"01234567"}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeParameters	Shipment	sample-random-0	uper	36A67764	{"trays":[{"slot":13,"item":169}],"pair":{"first":true,"second":"nd"}}	confirmed by independent implementations
+FruitTypeParameters	Shipment	sample-random-0	aper	34A9906E64	{"trays":[{"slot":13,"item":169}],"pair":{"first":true,"second":"nd"}}	confirmed by independent implementations
+FruitTypeParameters	Shipment	sample-random-0	oer	01010DA9FF026E64	{"trays":[{"slot":13,"item":169}],"pair":{"first":true,"second":"nd"}}	confirmed by independent implementations
+FruitTypeParameters	Shipment	sample-random-0	der	30143009300702010D020200A930070101FF1A026E64	{"trays":[{"slot":13,"item":169}],"pair":{"first":true,"second":"nd"}}	confirmed by independent implementations
+FruitTypeParameters	Shipment	sample-random-0	cxer	<Shipment><trays><member><slot>13</slot><item>169</item></member></trays><pair><first><true/></first><second>nd</second></pair></Shipment>	{"trays":[{"slot":13,"item":169}],"pair":{"first":true,"second":"nd"}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeParameters	Shipment	sample-random-1	uper	7A835133AB5A952080	{"trays":[{"slot":14,"item":160},{"slot":13,"item":68}],"pair":{"first":true,"second":"u5TTA"}}	confirmed by independent implementations
+FruitTypeParameters	Shipment	sample-random-1	aper	78A0D044C07535545441	{"trays":[{"slot":14,"item":160},{"slot":13,"item":68}],"pair":{"first":true,"second":"u5TTA"}}	confirmed by independent implementations
+FruitTypeParameters	Shipment	sample-random-1	oer	01020EA00D44FF057535545441	{"trays":[{"slot":14,"item":160},{"slot":13,"item":68}],"pair":{"first":true,"second":"u5TTA"}}	confirmed by independent implementations
+FruitTypeParameters	Shipment	sample-random-1	der	301F3011300702010E020200A0300602010D020144300A0101FF1A057535545441	{"trays":[{"slot":14,"item":160},{"slot":13,"item":68}],"pair":{"first":true,"second":"u5TTA"}}	confirmed by independent implementations
+FruitTypeParameters	Shipment	sample-random-1	cxer	<Shipment><trays><member><slot>14</slot><item>160</item></member><member><slot>13</slot><item>68</item></member></trays><pair><first><true/></first><second>u5TTA</second></pair></Shipment>	{"trays":[{"slot":14,"item":160},{"slot":13,"item":68}],"pair":{"first":true,"second":"u5TTA"}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeParameters	Shipment	sample-random-2	uper	3801B64A6F535B8980	{"trays":[{"slot":14,"item":0}],"pair":{"first":false,"second":"lJ7Tk8L"}}	confirmed by independent implementations
+FruitTypeParameters	Shipment	sample-random-2	aper	3800606C4A37546B384C	{"trays":[{"slot":14,"item":0}],"pair":{"first":false,"second":"lJ7Tk8L"}}	confirmed by independent implementations
+FruitTypeParameters	Shipment	sample-random-2	oer	01010E0000076C4A37546B384C	{"trays":[{"slot":14,"item":0}],"pair":{"first":false,"second":"lJ7Tk8L"}}	confirmed by independent implementations
+FruitTypeParameters	Shipment	sample-random-2	der	30183008300602010E020100300C0101001A076C4A37546B384C	{"trays":[{"slot":14,"item":0}],"pair":{"first":false,"second":"lJ7Tk8L"}}	confirmed by independent implementations
+FruitTypeParameters	Shipment	sample-random-2	cxer	<Shipment><trays><member><slot>14</slot><item>0</item></member></trays><pair><first><false/></first><second>lJ7Tk8L</second></pair></Shipment>	{"trays":[{"slot":14,"item":0}],"pair":{"first":false,"second":"lJ7Tk8L"}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeParameters	Shipment	sample-random-3	uper	3F257B6C73A28780	{"trays":[{"slot":15,"item":201}],"pair":{"first":false,"second":"vl9hPx"}}	confirmed by independent implementations
+FruitTypeParameters	Shipment	sample-random-3	aper	3CC950766C39685078	{"trays":[{"slot":15,"item":201}],"pair":{"first":false,"second":"vl9hPx"}}	confirmed by independent implementations
+FruitTypeParameters	Shipment	sample-random-3	oer	01010FC90006766C39685078	{"trays":[{"slot":15,"item":201}],"pair":{"first":false,"second":"vl9hPx"}}	confirmed by independent implementations
+FruitTypeParameters	Shipment	sample-random-3	der	30183009300702010F020200C9300B0101001A06766C39685078	{"trays":[{"slot":15,"item":201}],"pair":{"first":false,"second":"vl9hPx"}}	confirmed by independent implementations
+FruitTypeParameters	Shipment	sample-random-3	cxer	<Shipment><trays><member><slot>15</slot><item>201</item></member></trays><pair><first><false/></first><second>vl9hPx</second></pair></Shipment>	{"trays":[{"slot":15,"item":201}],"pair":{"first":false,"second":"vl9hPx"}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeParameters	Shipment	sample-random-4	uper	ACFE0908765C41	{"trays":[{"slot":11,"item":63},{"slot":8,"item":36},{"slot":2,"item":29}],"pair":{"first":true,"second":"8A"}}	confirmed by independent implementations
+FruitTypeParameters	Shipment	sample-random-4	aper	AC3F8024201D903841	{"trays":[{"slot":11,"item":63},{"slot":8,"item":36},{"slot":2,"item":29}],"pair":{"first":true,"second":"8A"}}	confirmed by independent implementations
+FruitTypeParameters	Shipment	sample-random-4	oer	01030B3F0824021DFF023841	{"trays":[{"slot":11,"item":63},{"slot":8,"item":36},{"slot":2,"item":29}],"pair":{"first":true,"second":"8A"}}	confirmed by independent implementations
+FruitTypeParameters	Shipment	sample-random-4	der	30233018300602010B02013F3006020108020124300602010202011D30070101FF1A023841	{"trays":[{"slot":11,"item":63},{"slot":8,"item":36},{"slot":2,"item":29}],"pair":{"first":true,"second":"8A"}}	confirmed by independent implementations
+FruitTypeParameters	Shipment	sample-random-4	cxer	<Shipment><trays><member><slot>11</slot><item>63</item></member><member><slot>8</slot><item>36</item></member><member><slot>2</slot><item>29</item></member></trays><pair><first><true/></first><second>8A</second></pair></Shipment>	{"trays":[{"slot":11,"item":63},{"slot":8,"item":36},{"slot":2,"item":29}],"pair":{"first":true,"second":"8A"}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeParameters	Weight-Tray	sample-minimal	uper	0000	{"slot":0,"item":0}	confirmed by independent implementations
+FruitTypeParameters	Weight-Tray	sample-minimal	aper	0000	{"slot":0,"item":0}	confirmed by independent implementations
+FruitTypeParameters	Weight-Tray	sample-minimal	oer	0000	{"slot":0,"item":0}	confirmed by independent implementations
+FruitTypeParameters	Weight-Tray	sample-minimal	der	3006020100020100	{"slot":0,"item":0}	confirmed by independent implementations
+FruitTypeParameters	Weight-Tray	sample-minimal	cxer	<Weight-Tray><slot>0</slot><item>0</item></Weight-Tray>	{"slot":0,"item":0}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeParameters	Weight-Tray	sample-full	uper	FFF0	{"slot":15,"item":255}	confirmed by independent implementations
+FruitTypeParameters	Weight-Tray	sample-full	aper	F0FF	{"slot":15,"item":255}	confirmed by independent implementations
+FruitTypeParameters	Weight-Tray	sample-full	oer	0FFF	{"slot":15,"item":255}	confirmed by independent implementations
+FruitTypeParameters	Weight-Tray	sample-full	der	300702010F020200FF	{"slot":15,"item":255}	confirmed by independent implementations
+FruitTypeParameters	Weight-Tray	sample-full	cxer	<Weight-Tray><slot>15</slot><item>255</item></Weight-Tray>	{"slot":15,"item":255}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeParameters	Weight-Tray	sample-random-0	uper	8530	{"slot":8,"item":83}	confirmed by independent implementations
+FruitTypeParameters	Weight-Tray	sample-random-0	aper	8053	{"slot":8,"item":83}	confirmed by independent implementations
+FruitTypeParameters	Weight-Tray	sample-random-0	oer	0853	{"slot":8,"item":83}	confirmed by independent implementations
+FruitTypeParameters	Weight-Tray	sample-random-0	der	3006020108020153	{"slot":8,"item":83}	confirmed by independent implementations
+FruitTypeParameters	Weight-Tray	sample-random-0	cxer	<Weight-Tray><slot>8</slot><item>83</item></Weight-Tray>	{"slot":8,"item":83}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeParameters	Weight-Tray	sample-random-1	uper	2A40	{"slot":2,"item":164}	confirmed by independent implementations
+FruitTypeParameters	Weight-Tray	sample-random-1	aper	20A4	{"slot":2,"item":164}	confirmed by independent implementations
+FruitTypeParameters	Weight-Tray	sample-random-1	oer	02A4	{"slot":2,"item":164}	confirmed by independent implementations
+FruitTypeParameters	Weight-Tray	sample-random-1	der	3007020102020200A4	{"slot":2,"item":164}	confirmed by independent implementations
+FruitTypeParameters	Weight-Tray	sample-random-1	cxer	<Weight-Tray><slot>2</slot><item>164</item></Weight-Tray>	{"slot":2,"item":164}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeParameters	Weight-Tray	sample-random-2	uper	D480	{"slot":13,"item":72}	confirmed by independent implementations
+FruitTypeParameters	Weight-Tray	sample-random-2	aper	D048	{"slot":13,"item":72}	confirmed by independent implementations
+FruitTypeParameters	Weight-Tray	sample-random-2	oer	0D48	{"slot":13,"item":72}	confirmed by independent implementations
+FruitTypeParameters	Weight-Tray	sample-random-2	der	300602010D020148	{"slot":13,"item":72}	confirmed by independent implementations
+FruitTypeParameters	Weight-Tray	sample-random-2	cxer	<Weight-Tray><slot>13</slot><item>72</item></Weight-Tray>	{"slot":13,"item":72}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeParameters	Weight-Tray	sample-random-3	uper	8B80	{"slot":8,"item":184}	confirmed by independent implementations
+FruitTypeParameters	Weight-Tray	sample-random-3	aper	80B8	{"slot":8,"item":184}	confirmed by independent implementations
+FruitTypeParameters	Weight-Tray	sample-random-3	oer	08B8	{"slot":8,"item":184}	confirmed by independent implementations
+FruitTypeParameters	Weight-Tray	sample-random-3	der	3007020108020200B8	{"slot":8,"item":184}	confirmed by independent implementations
+FruitTypeParameters	Weight-Tray	sample-random-3	cxer	<Weight-Tray><slot>8</slot><item>184</item></Weight-Tray>	{"slot":8,"item":184}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeParameters	Weight-Tray	sample-random-4	uper	01C0	{"slot":0,"item":28}	confirmed by independent implementations
+FruitTypeParameters	Weight-Tray	sample-random-4	aper	001C	{"slot":0,"item":28}	confirmed by independent implementations
+FruitTypeParameters	Weight-Tray	sample-random-4	oer	001C	{"slot":0,"item":28}	confirmed by independent implementations
+FruitTypeParameters	Weight-Tray	sample-random-4	der	300602010002011C	{"slot":0,"item":28}	confirmed by independent implementations
+FruitTypeParameters	Weight-Tray	sample-random-4	cxer	<Weight-Tray><slot>0</slot><item>28</item></Weight-Tray>	{"slot":0,"item":28}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeParameters	Flag-Tray	sample-minimal	uper	00	{"slot":0,"item":false}	confirmed by independent implementations
+FruitTypeParameters	Flag-Tray	sample-minimal	aper	00	{"slot":0,"item":false}	confirmed by independent implementations
+FruitTypeParameters	Flag-Tray	sample-minimal	oer	0000	{"slot":0,"item":false}	confirmed by independent implementations
+FruitTypeParameters	Flag-Tray	sample-minimal	der	3006020100010100	{"slot":0,"item":false}	confirmed by independent implementations
+FruitTypeParameters	Flag-Tray	sample-minimal	cxer	<Flag-Tray><slot>0</slot><item><false/></item></Flag-Tray>	{"slot":0,"item":false}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeParameters	Flag-Tray	sample-full	uper	F8	{"slot":15,"item":true}	confirmed by independent implementations
+FruitTypeParameters	Flag-Tray	sample-full	aper	F8	{"slot":15,"item":true}	confirmed by independent implementations
+FruitTypeParameters	Flag-Tray	sample-full	oer	0FFF	{"slot":15,"item":true}	confirmed by independent implementations
+FruitTypeParameters	Flag-Tray	sample-full	der	300602010F0101FF	{"slot":15,"item":true}	confirmed by independent implementations
+FruitTypeParameters	Flag-Tray	sample-full	cxer	<Flag-Tray><slot>15</slot><item><true/></item></Flag-Tray>	{"slot":15,"item":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeParameters	Flag-Tray	sample-random-0	uper	80	{"slot":8,"item":false}	confirmed by independent implementations
+FruitTypeParameters	Flag-Tray	sample-random-0	aper	80	{"slot":8,"item":false}	confirmed by independent implementations
+FruitTypeParameters	Flag-Tray	sample-random-0	oer	0800	{"slot":8,"item":false}	confirmed by independent implementations
+FruitTypeParameters	Flag-Tray	sample-random-0	der	3006020108010100	{"slot":8,"item":false}	confirmed by independent implementations
+FruitTypeParameters	Flag-Tray	sample-random-0	cxer	<Flag-Tray><slot>8</slot><item><false/></item></Flag-Tray>	{"slot":8,"item":false}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeParameters	Flag-Tray	sample-random-1	uper	28	{"slot":2,"item":true}	confirmed by independent implementations
+FruitTypeParameters	Flag-Tray	sample-random-1	aper	28	{"slot":2,"item":true}	confirmed by independent implementations
+FruitTypeParameters	Flag-Tray	sample-random-1	oer	02FF	{"slot":2,"item":true}	confirmed by independent implementations
+FruitTypeParameters	Flag-Tray	sample-random-1	der	30060201020101FF	{"slot":2,"item":true}	confirmed by independent implementations
+FruitTypeParameters	Flag-Tray	sample-random-1	cxer	<Flag-Tray><slot>2</slot><item><true/></item></Flag-Tray>	{"slot":2,"item":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeParameters	Flag-Tray	sample-random-2	uper	D0	{"slot":13,"item":false}	confirmed by independent implementations
+FruitTypeParameters	Flag-Tray	sample-random-2	aper	D0	{"slot":13,"item":false}	confirmed by independent implementations
+FruitTypeParameters	Flag-Tray	sample-random-2	oer	0D00	{"slot":13,"item":false}	confirmed by independent implementations
+FruitTypeParameters	Flag-Tray	sample-random-2	der	300602010D010100	{"slot":13,"item":false}	confirmed by independent implementations
+FruitTypeParameters	Flag-Tray	sample-random-2	cxer	<Flag-Tray><slot>13</slot><item><false/></item></Flag-Tray>	{"slot":13,"item":false}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeParameters	Flag-Tray	sample-random-3	uper	88	{"slot":8,"item":true}	confirmed by independent implementations
+FruitTypeParameters	Flag-Tray	sample-random-3	aper	88	{"slot":8,"item":true}	confirmed by independent implementations
+FruitTypeParameters	Flag-Tray	sample-random-3	oer	08FF	{"slot":8,"item":true}	confirmed by independent implementations
+FruitTypeParameters	Flag-Tray	sample-random-3	der	30060201080101FF	{"slot":8,"item":true}	confirmed by independent implementations
+FruitTypeParameters	Flag-Tray	sample-random-3	cxer	<Flag-Tray><slot>8</slot><item><true/></item></Flag-Tray>	{"slot":8,"item":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeParameters	Grower-Weight	sample-minimal	uper	0C0000	{"first":"0","second":0}	confirmed by independent implementations
+FruitTypeParameters	Grower-Weight	sample-minimal	aper	003000	{"first":"0","second":0}	confirmed by independent implementations
+FruitTypeParameters	Grower-Weight	sample-minimal	oer	013000	{"first":"0","second":0}	confirmed by independent implementations
+FruitTypeParameters	Grower-Weight	sample-minimal	der	30061A0130020100	{"first":"0","second":0}	confirmed by independent implementations
+FruitTypeParameters	Grower-Weight	sample-minimal	cxer	<Grower-Weight><first>0</first><second>0</second></Grower-Weight>	{"first":"0","second":0}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeParameters	Grower-Weight	sample-full	uper	EC18B266D1AB66FFE0	{"first":"01234567","second":255}	confirmed by independent implementations
+FruitTypeParameters	Grower-Weight	sample-full	aper	E03031323334353637FF	{"first":"01234567","second":255}	confirmed by independent implementations
+FruitTypeParameters	Grower-Weight	sample-full	oer	083031323334353637FF	{"first":"01234567","second":255}	confirmed by independent implementations
+FruitTypeParameters	Grower-Weight	sample-full	der	300E1A083031323334353637020200FF	{"first":"01234567","second":255}	confirmed by independent implementations
+FruitTypeParameters	Grower-Weight	sample-full	cxer	<Grower-Weight><first>01234567</first><second>255</second></Grower-Weight>	{"first":"01234567","second":255}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeParameters	Grower-Weight	sample-random-0	uper	99E94464E408	{"first":"gRD29","second":2}	confirmed by independent implementations
+FruitTypeParameters	Grower-Weight	sample-random-0	aper	80675244323902	{"first":"gRD29","second":2}	confirmed by independent implementations
+FruitTypeParameters	Grower-Weight	sample-random-0	oer	05675244323902	{"first":"gRD29","second":2}	confirmed by independent implementations
+FruitTypeParameters	Grower-Weight	sample-random-0	der	300A1A056752443239020102	{"first":"gRD29","second":2}	confirmed by independent implementations
+FruitTypeParameters	Grower-Weight	sample-random-0	cxer	<Grower-Weight><first>gRD29</first><second>2</second></Grower-Weight>	{"first":"gRD29","second":2}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeParameters	Grower-Weight	sample-random-1	uper	31E1D000	{"first":"GC","second":160}	confirmed by independent implementations
+FruitTypeParameters	Grower-Weight	sample-random-1	aper	204743A0	{"first":"GC","second":160}	confirmed by independent implementations
+FruitTypeParameters	Grower-Weight	sample-random-1	oer	024743A0	{"first":"GC","second":160}	confirmed by independent implementations
+FruitTypeParameters	Grower-Weight	sample-random-1	der	30081A024743020200A0	{"first":"GC","second":160}	confirmed by independent implementations
+FruitTypeParameters	Grower-Weight	sample-random-1	cxer	<Grower-Weight><first>GC</first><second>160</second></Grower-Weight>	{"first":"GC","second":160}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeParameters	Grower-Weight	sample-random-2	uper	D1B5E8C4C764AE70	{"first":"Fkhb1lJ","second":231}	confirmed by independent implementations
+FruitTypeParameters	Grower-Weight	sample-random-2	aper	C0466B6862316C4AE7	{"first":"Fkhb1lJ","second":231}	confirmed by independent implementations
+FruitTypeParameters	Grower-Weight	sample-random-2	oer	07466B6862316C4AE7	{"first":"Fkhb1lJ","second":231}	confirmed by independent implementations
+FruitTypeParameters	Grower-Weight	sample-random-2	der	300D1A07466B6862316C4A020200E7	{"first":"Fkhb1lJ","second":231}	confirmed by independent implementations
+FruitTypeParameters	Grower-Weight	sample-random-2	cxer	<Grower-Weight><first>Fkhb1lJ</first><second>231</second></Grower-Weight>	{"first":"Fkhb1lJ","second":231}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeParameters	Grower-Weight	sample-random-3	uper	932379DB6BE0	{"first":"LFymZ","second":248}	confirmed by independent implementations
+FruitTypeParameters	Grower-Weight	sample-random-3	aper	804C46796D5AF8	{"first":"LFymZ","second":248}	confirmed by independent implementations
+FruitTypeParameters	Grower-Weight	sample-random-3	oer	054C46796D5AF8	{"first":"LFymZ","second":248}	confirmed by independent implementations
+FruitTypeParameters	Grower-Weight	sample-random-3	der	300B1A054C46796D5A020200F8	{"first":"LFymZ","second":248}	confirmed by independent implementations
+FruitTypeParameters	Grower-Weight	sample-random-3	cxer	<Grower-Weight><first>LFymZ</first><second>248</second></Grower-Weight>	{"first":"LFymZ","second":248}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTypeParameters	Grower-Weight	sample-random-4	uper	0CACC0	{"first":"2","second":179}	confirmed by independent implementations
+FruitTypeParameters	Grower-Weight	sample-random-4	aper	0032B3	{"first":"2","second":179}	confirmed by independent implementations
+FruitTypeParameters	Grower-Weight	sample-random-4	oer	0132B3	{"first":"2","second":179}	confirmed by independent implementations
+FruitTypeParameters	Grower-Weight	sample-random-4	der	30071A0132020200B3	{"first":"2","second":179}	confirmed by independent implementations
+FruitTypeParameters	Grower-Weight	sample-random-4	cxer	<Grower-Weight><first>2</first><second>179</second></Grower-Weight>	{"first":"2","second":179}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type

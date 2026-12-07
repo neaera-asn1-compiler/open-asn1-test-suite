@@ -1,0 +1,426 @@
+module	type	label	encoding	octets	jer	clause
+FruitPredefinedNames	Map	one-pair	uper	01016B01AB	[{"key":"k","value":"AB"}]	X.691 20, 19; X.696 17, 16; X.690 8.10
+FruitPredefinedNames	Map	one-pair	aper	01016B01AB	[{"key":"k","value":"AB"}]	X.691 20, 19; X.696 17, 16; X.690 8.10
+FruitPredefinedNames	Map	one-pair	oer	0101016B01AB	[{"key":"k","value":"AB"}]	X.691 20, 19; X.696 17, 16; X.690 8.10
+FruitPredefinedNames	Map	one-pair	der	3008300680016B8101AB	[{"key":"k","value":"AB"}]	X.691 20, 19; X.696 17, 16; X.690 8.10
+FruitPredefinedNames	Map	one-pair	cxer	<Map><Pair><key>k</key><value>AB</value></Pair></Map>	[{"key":"k","value":"AB"}]	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Any	second-alternative	uper	808280	{"number":5}	X.691 23; X.696 20; X.690 8.13
+FruitPredefinedNames	Any	second-alternative	aper	800105	{"number":5}	X.691 23; X.696 20; X.690 8.13
+FruitPredefinedNames	Any	second-alternative	oer	810105	{"number":5}	X.691 23; X.696 20; X.690 8.13
+FruitPredefinedNames	Any	second-alternative	der	810105	{"number":5}	X.691 23; X.696 20; X.690 8.13
+FruitPredefinedNames	Any	second-alternative	cxer	<Any><number>5</number></Any>	{"number":5}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Number	upper-bound	uper	C6	99	X.680 12; X.691 13.2.2, 11.5; X.696 10.3; X.690 8.3
+FruitPredefinedNames	Number	upper-bound	aper	C6	99	X.680 12; X.691 13.2.2, 11.5; X.696 10.3; X.690 8.3
+FruitPredefinedNames	Number	upper-bound	oer	63	99	X.680 12; X.691 13.2.2, 11.5; X.696 10.3; X.690 8.3
+FruitPredefinedNames	Number	upper-bound	der	020163	99	X.680 12; X.691 13.2.2, 11.5; X.696 10.3; X.690 8.3
+FruitPredefinedNames	Number	upper-bound	cxer	<Number>99</Number>	99	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Result	enumerated-alternative	uper	C0	{"error":"rotten"}	X.691 23, 14; X.696 20, 11; X.690 8.13
+FruitPredefinedNames	Result	enumerated-alternative	aper	C0	{"error":"rotten"}	X.691 23, 14; X.696 20, 11; X.690 8.13
+FruitPredefinedNames	Result	enumerated-alternative	oer	8101	{"error":"rotten"}	X.691 23, 14; X.696 20, 11; X.690 8.13
+FruitPredefinedNames	Result	enumerated-alternative	der	810101	{"error":"rotten"}	X.691 23, 14; X.696 20, 11; X.690 8.13
+FruitPredefinedNames	Result	enumerated-alternative	cxer	<Result><error><rotten/></error></Result>	{"error":"rotten"}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Byte	upper-bound	uper	FF	255	X.680 12; X.691 13.2.2, 11.5; X.696 10.3; X.690 8.3
+FruitPredefinedNames	Byte	upper-bound	aper	FF	255	X.680 12; X.691 13.2.2, 11.5; X.696 10.3; X.690 8.3
+FruitPredefinedNames	Byte	upper-bound	oer	FF	255	X.680 12; X.691 13.2.2, 11.5; X.696 10.3; X.690 8.3
+FruitPredefinedNames	Byte	upper-bound	der	020200FF	255	X.680 12; X.691 13.2.2, 11.5; X.696 10.3; X.690 8.3
+FruitPredefinedNames	Byte	upper-bound	cxer	<Byte>255</Byte>	255	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Type	upper-bound	uper	80	3	X.680 12; X.691 13.2.2, 11.5; X.696 10.3; X.690 8.3
+FruitPredefinedNames	Type	upper-bound	aper	80	3	X.680 12; X.691 13.2.2, 11.5; X.696 10.3; X.690 8.3
+FruitPredefinedNames	Type	upper-bound	oer	03	3	X.680 12; X.691 13.2.2, 11.5; X.696 10.3; X.690 8.3
+FruitPredefinedNames	Type	upper-bound	der	020103	3	X.680 12; X.691 13.2.2, 11.5; X.696 10.3; X.690 8.3
+FruitPredefinedNames	Type	upper-bound	cxer	<Type>3</Type>	3	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Char	fixed-one	uper	F0	"x"	X.691 30.5.6; X.696 27.1; X.690 8.23
+FruitPredefinedNames	Char	fixed-one	aper	78	"x"	X.691 30.5.6; X.696 27.1; X.690 8.23
+FruitPredefinedNames	Char	fixed-one	oer	78	"x"	X.691 30.5.6; X.696 27.1; X.690 8.23
+FruitPredefinedNames	Char	fixed-one	der	160178	"x"	X.691 30.5.6; X.696 27.1; X.690 8.23
+FruitPredefinedNames	Char	fixed-one	cxer	<Char>x</Char>	"x"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	String	sample-minimal	uper	00	""	confirmed by independent implementations
+FruitPredefinedNames	String	sample-minimal	aper	00	""	confirmed by independent implementations
+FruitPredefinedNames	String	sample-minimal	oer	00	""	confirmed by independent implementations
+FruitPredefinedNames	String	sample-minimal	der	0C00	""	confirmed by independent implementations
+FruitPredefinedNames	String	sample-minimal	cxer	<String/>	""	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	String	sample-full	uper	086162636465666768	"abcdefgh"	confirmed by independent implementations
+FruitPredefinedNames	String	sample-full	aper	086162636465666768	"abcdefgh"	confirmed by independent implementations
+FruitPredefinedNames	String	sample-full	oer	086162636465666768	"abcdefgh"	confirmed by independent implementations
+FruitPredefinedNames	String	sample-full	der	0C086162636465666768	"abcdefgh"	confirmed by independent implementations
+FruitPredefinedNames	String	sample-full	cxer	<String>abcdefgh</String>	"abcdefgh"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	String	sample-random-0	uper	03746A61	"tja"	confirmed by independent implementations
+FruitPredefinedNames	String	sample-random-0	aper	03746A61	"tja"	confirmed by independent implementations
+FruitPredefinedNames	String	sample-random-0	oer	03746A61	"tja"	confirmed by independent implementations
+FruitPredefinedNames	String	sample-random-0	der	0C03746A61	"tja"	confirmed by independent implementations
+FruitPredefinedNames	String	sample-random-0	cxer	<String>tja</String>	"tja"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	String	sample-random-1	uper	047767766E	"wgvn"	confirmed by independent implementations
+FruitPredefinedNames	String	sample-random-1	aper	047767766E	"wgvn"	confirmed by independent implementations
+FruitPredefinedNames	String	sample-random-1	oer	047767766E	"wgvn"	confirmed by independent implementations
+FruitPredefinedNames	String	sample-random-1	der	0C047767766E	"wgvn"	confirmed by independent implementations
+FruitPredefinedNames	String	sample-random-1	cxer	<String>wgvn</String>	"wgvn"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	String	sample-random-3	uper	066A677362646C	"jgsbdl"	confirmed by independent implementations
+FruitPredefinedNames	String	sample-random-3	aper	066A677362646C	"jgsbdl"	confirmed by independent implementations
+FruitPredefinedNames	String	sample-random-3	oer	066A677362646C	"jgsbdl"	confirmed by independent implementations
+FruitPredefinedNames	String	sample-random-3	der	0C066A677362646C	"jgsbdl"	confirmed by independent implementations
+FruitPredefinedNames	String	sample-random-3	cxer	<String>jgsbdl</String>	"jgsbdl"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	String	sample-random-4	uper	027670	"vp"	confirmed by independent implementations
+FruitPredefinedNames	String	sample-random-4	aper	027670	"vp"	confirmed by independent implementations
+FruitPredefinedNames	String	sample-random-4	oer	027670	"vp"	confirmed by independent implementations
+FruitPredefinedNames	String	sample-random-4	der	0C027670	"vp"	confirmed by independent implementations
+FruitPredefinedNames	String	sample-random-4	cxer	<String>vp</String>	"vp"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Object	sample-minimal	uper	00	""	confirmed by independent implementations
+FruitPredefinedNames	Object	sample-minimal	aper	00	""	confirmed by independent implementations
+FruitPredefinedNames	Object	sample-minimal	oer	00	""	confirmed by independent implementations
+FruitPredefinedNames	Object	sample-minimal	der	0400	""	confirmed by independent implementations
+FruitPredefinedNames	Object	sample-minimal	cxer	<Object/>	""	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Object	sample-full	uper	080102030405060708	"0102030405060708"	confirmed by independent implementations
+FruitPredefinedNames	Object	sample-full	aper	080102030405060708	"0102030405060708"	confirmed by independent implementations
+FruitPredefinedNames	Object	sample-full	oer	080102030405060708	"0102030405060708"	confirmed by independent implementations
+FruitPredefinedNames	Object	sample-full	der	04080102030405060708	"0102030405060708"	confirmed by independent implementations
+FruitPredefinedNames	Object	sample-full	cxer	<Object>0102030405060708</Object>	"0102030405060708"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Object	sample-random-0	uper	03974ED9	"974ED9"	confirmed by independent implementations
+FruitPredefinedNames	Object	sample-random-0	aper	03974ED9	"974ED9"	confirmed by independent implementations
+FruitPredefinedNames	Object	sample-random-0	oer	03974ED9	"974ED9"	confirmed by independent implementations
+FruitPredefinedNames	Object	sample-random-0	der	0403974ED9	"974ED9"	confirmed by independent implementations
+FruitPredefinedNames	Object	sample-random-0	cxer	<Object>974ED9</Object>	"974ED9"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Object	sample-random-1	uper	04614893E0	"614893E0"	confirmed by independent implementations
+FruitPredefinedNames	Object	sample-random-1	aper	04614893E0	"614893E0"	confirmed by independent implementations
+FruitPredefinedNames	Object	sample-random-1	oer	04614893E0	"614893E0"	confirmed by independent implementations
+FruitPredefinedNames	Object	sample-random-1	der	0404614893E0	"614893E0"	confirmed by independent implementations
+FruitPredefinedNames	Object	sample-random-1	cxer	<Object>614893E0</Object>	"614893E0"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Object	sample-random-3	uper	06E7F9B1F012C9	"E7F9B1F012C9"	confirmed by independent implementations
+FruitPredefinedNames	Object	sample-random-3	aper	06E7F9B1F012C9	"E7F9B1F012C9"	confirmed by independent implementations
+FruitPredefinedNames	Object	sample-random-3	oer	06E7F9B1F012C9	"E7F9B1F012C9"	confirmed by independent implementations
+FruitPredefinedNames	Object	sample-random-3	der	0406E7F9B1F012C9	"E7F9B1F012C9"	confirmed by independent implementations
+FruitPredefinedNames	Object	sample-random-3	cxer	<Object>E7F9B1F012C9</Object>	"E7F9B1F012C9"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Object	sample-random-4	uper	02A8B3	"A8B3"	confirmed by independent implementations
+FruitPredefinedNames	Object	sample-random-4	aper	02A8B3	"A8B3"	confirmed by independent implementations
+FruitPredefinedNames	Object	sample-random-4	oer	02A8B3	"A8B3"	confirmed by independent implementations
+FruitPredefinedNames	Object	sample-random-4	der	0402A8B3	"A8B3"	confirmed by independent implementations
+FruitPredefinedNames	Object	sample-random-4	cxer	<Object>A8B3</Object>	"A8B3"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Integer	sample-minimal	uper	0100	0	confirmed by independent implementations
+FruitPredefinedNames	Integer	sample-minimal	aper	0100	0	confirmed by independent implementations
+FruitPredefinedNames	Integer	sample-minimal	oer	0100	0	confirmed by independent implementations
+FruitPredefinedNames	Integer	sample-minimal	der	020100	0	confirmed by independent implementations
+FruitPredefinedNames	Integer	sample-minimal	cxer	<Integer>0</Integer>	0	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Integer	sample-full	uper	012A	42	confirmed by independent implementations
+FruitPredefinedNames	Integer	sample-full	aper	012A	42	confirmed by independent implementations
+FruitPredefinedNames	Integer	sample-full	oer	012A	42	confirmed by independent implementations
+FruitPredefinedNames	Integer	sample-full	der	02012A	42	confirmed by independent implementations
+FruitPredefinedNames	Integer	sample-full	cxer	<Integer>42</Integer>	42	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Integer	sample-random-0	uper	0200F2	242	confirmed by independent implementations
+FruitPredefinedNames	Integer	sample-random-0	aper	0200F2	242	confirmed by independent implementations
+FruitPredefinedNames	Integer	sample-random-0	oer	0200F2	242	confirmed by independent implementations
+FruitPredefinedNames	Integer	sample-random-0	der	020200F2	242	confirmed by independent implementations
+FruitPredefinedNames	Integer	sample-random-0	cxer	<Integer>242</Integer>	242	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Integer	sample-random-1	uper	0201E3	483	confirmed by independent implementations
+FruitPredefinedNames	Integer	sample-random-1	aper	0201E3	483	confirmed by independent implementations
+FruitPredefinedNames	Integer	sample-random-1	oer	0201E3	483	confirmed by independent implementations
+FruitPredefinedNames	Integer	sample-random-1	der	020201E3	483	confirmed by independent implementations
+FruitPredefinedNames	Integer	sample-random-1	cxer	<Integer>483</Integer>	483	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Integer	sample-random-2	uper	02FF27	-217	confirmed by independent implementations
+FruitPredefinedNames	Integer	sample-random-2	aper	02FF27	-217	confirmed by independent implementations
+FruitPredefinedNames	Integer	sample-random-2	oer	02FF27	-217	confirmed by independent implementations
+FruitPredefinedNames	Integer	sample-random-2	der	0202FF27	-217	confirmed by independent implementations
+FruitPredefinedNames	Integer	sample-random-2	cxer	<Integer>-217</Integer>	-217	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Integer	sample-random-3	uper	02FDD4	-556	confirmed by independent implementations
+FruitPredefinedNames	Integer	sample-random-3	aper	02FDD4	-556	confirmed by independent implementations
+FruitPredefinedNames	Integer	sample-random-3	oer	02FDD4	-556	confirmed by independent implementations
+FruitPredefinedNames	Integer	sample-random-3	der	0202FDD4	-556	confirmed by independent implementations
+FruitPredefinedNames	Integer	sample-random-3	cxer	<Integer>-556</Integer>	-556	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Integer	sample-random-4	uper	0161	97	confirmed by independent implementations
+FruitPredefinedNames	Integer	sample-random-4	aper	0161	97	confirmed by independent implementations
+FruitPredefinedNames	Integer	sample-random-4	oer	0161	97	confirmed by independent implementations
+FruitPredefinedNames	Integer	sample-random-4	der	020161	97	confirmed by independent implementations
+FruitPredefinedNames	Integer	sample-random-4	cxer	<Integer>97</Integer>	97	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Boolean	sample-minimal	uper	00	false	confirmed by independent implementations
+FruitPredefinedNames	Boolean	sample-minimal	aper	00	false	confirmed by independent implementations
+FruitPredefinedNames	Boolean	sample-minimal	oer	00	false	confirmed by independent implementations
+FruitPredefinedNames	Boolean	sample-minimal	der	010100	false	confirmed by independent implementations
+FruitPredefinedNames	Boolean	sample-minimal	cxer	<Boolean><false/></Boolean>	false	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Boolean	sample-full	uper	80	true	confirmed by independent implementations
+FruitPredefinedNames	Boolean	sample-full	aper	80	true	confirmed by independent implementations
+FruitPredefinedNames	Boolean	sample-full	oer	FF	true	confirmed by independent implementations
+FruitPredefinedNames	Boolean	sample-full	der	0101FF	true	confirmed by independent implementations
+FruitPredefinedNames	Boolean	sample-full	cxer	<Boolean><true/></Boolean>	true	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	List	sample-minimal	uper	00	[]	confirmed by independent implementations
+FruitPredefinedNames	List	sample-minimal	aper	00	[]	confirmed by independent implementations
+FruitPredefinedNames	List	sample-minimal	oer	0100	[]	confirmed by independent implementations
+FruitPredefinedNames	List	sample-minimal	der	3000	[]	confirmed by independent implementations
+FruitPredefinedNames	List	sample-minimal	cxer	<List/>	[]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	List	sample-full	uper	03012A012A012A	[42,42,42]	confirmed by independent implementations
+FruitPredefinedNames	List	sample-full	aper	03012A012A012A	[42,42,42]	confirmed by independent implementations
+FruitPredefinedNames	List	sample-full	oer	0103012A012A012A	[42,42,42]	confirmed by independent implementations
+FruitPredefinedNames	List	sample-full	der	300902012A02012A02012A	[42,42,42]	confirmed by independent implementations
+FruitPredefinedNames	List	sample-full	cxer	<List><Integer>42</Integer><Integer>42</Integer><Integer>42</Integer></List>	[42,42,42]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	List	sample-random-0	uper	0202019502FDBD	[405,-579]	confirmed by independent implementations
+FruitPredefinedNames	List	sample-random-0	aper	0202019502FDBD	[405,-579]	confirmed by independent implementations
+FruitPredefinedNames	List	sample-random-0	oer	010202019502FDBD	[405,-579]	confirmed by independent implementations
+FruitPredefinedNames	List	sample-random-0	der	3008020201950202FDBD	[405,-579]	confirmed by independent implementations
+FruitPredefinedNames	List	sample-random-0	cxer	<List><Integer>405</Integer><Integer>-579</Integer></List>	[405,-579]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	List	sample-random-2	uper	0302015202FCC902FF31	[338,-823,-207]	confirmed by independent implementations
+FruitPredefinedNames	List	sample-random-2	aper	0302015202FCC902FF31	[338,-823,-207]	confirmed by independent implementations
+FruitPredefinedNames	List	sample-random-2	oer	010302015202FCC902FF31	[338,-823,-207]	confirmed by independent implementations
+FruitPredefinedNames	List	sample-random-2	der	300C020201520202FCC90202FF31	[338,-823,-207]	confirmed by independent implementations
+FruitPredefinedNames	List	sample-random-2	cxer	<List><Integer>338</Integer><Integer>-823</Integer><Integer>-207</Integer></List>	[338,-823,-207]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	List	sample-random-3	uper	0202FEF902012F	[-263,303]	confirmed by independent implementations
+FruitPredefinedNames	List	sample-random-3	aper	0202FEF902012F	[-263,303]	confirmed by independent implementations
+FruitPredefinedNames	List	sample-random-3	oer	010202FEF902012F	[-263,303]	confirmed by independent implementations
+FruitPredefinedNames	List	sample-random-3	der	30080202FEF90202012F	[-263,303]	confirmed by independent implementations
+FruitPredefinedNames	List	sample-random-3	cxer	<List><Integer>-263</Integer><Integer>303</Integer></List>	[-263,303]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Map	sample-minimal	uper	00	[]	confirmed by independent implementations
+FruitPredefinedNames	Map	sample-minimal	aper	00	[]	confirmed by independent implementations
+FruitPredefinedNames	Map	sample-minimal	oer	0100	[]	confirmed by independent implementations
+FruitPredefinedNames	Map	sample-minimal	der	3000	[]	confirmed by independent implementations
+FruitPredefinedNames	Map	sample-minimal	cxer	<Map/>	[]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Map	sample-full	uper	03086162636465666768080102030405060708086162636465666768080102030405060708086162636465666768080102030405060708	[{"key":"abcdefgh","value":"0102030405060708"},{"key":"abcdefgh","value":"0102030405060708"},{"key":"abcdefgh","value":"0102030405060708"}]	confirmed by independent implementations
+FruitPredefinedNames	Map	sample-full	aper	03086162636465666768080102030405060708086162636465666768080102030405060708086162636465666768080102030405060708	[{"key":"abcdefgh","value":"0102030405060708"},{"key":"abcdefgh","value":"0102030405060708"},{"key":"abcdefgh","value":"0102030405060708"}]	confirmed by independent implementations
+FruitPredefinedNames	Map	sample-full	oer	0103086162636465666768080102030405060708086162636465666768080102030405060708086162636465666768080102030405060708	[{"key":"abcdefgh","value":"0102030405060708"},{"key":"abcdefgh","value":"0102030405060708"},{"key":"abcdefgh","value":"0102030405060708"}]	confirmed by independent implementations
+FruitPredefinedNames	Map	sample-full	der	3042301480086162636465666768810801020304050607083014800861626364656667688108010203040506070830148008616263646566676881080102030405060708	[{"key":"abcdefgh","value":"0102030405060708"},{"key":"abcdefgh","value":"0102030405060708"},{"key":"abcdefgh","value":"0102030405060708"}]	confirmed by independent implementations
+FruitPredefinedNames	Map	sample-full	cxer	<Map><Pair><key>abcdefgh</key><value>0102030405060708</value></Pair><Pair><key>abcdefgh</key><value>0102030405060708</value></Pair><Pair><key>abcdefgh</key><value>0102030405060708</value></Pair></Map>	[{"key":"abcdefgh","value":"0102030405060708"},{"key":"abcdefgh","value":"0102030405060708"},{"key":"abcdefgh","value":"0102030405060708"}]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Map	sample-random-0	uper	02016A05537F0B0230000188	[{"key":"j","value":"537F0B0230"},{"key":"","value":"88"}]	confirmed by independent implementations
+FruitPredefinedNames	Map	sample-random-0	aper	02016A05537F0B0230000188	[{"key":"j","value":"537F0B0230"},{"key":"","value":"88"}]	confirmed by independent implementations
+FruitPredefinedNames	Map	sample-random-0	oer	0102016A05537F0B0230000188	[{"key":"j","value":"537F0B0230"},{"key":"","value":"88"}]	confirmed by independent implementations
+FruitPredefinedNames	Map	sample-random-0	der	3013300A80016A8105537F0B023030058000810188	[{"key":"j","value":"537F0B0230"},{"key":"","value":"88"}]	confirmed by independent implementations
+FruitPredefinedNames	Map	sample-random-0	cxer	<Map><Pair><key>j</key><value>537F0B0230</value></Pair><Pair><key/><value>88</value></Pair></Map>	[{"key":"j","value":"537F0B0230"},{"key":"","value":"88"}]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Map	sample-random-2	uper	030003F73CD4077270636D6C656F05EBDB159FC00464737A690751A96C549BF9A4	[{"key":"","value":"F73CD4"},{"key":"rpcmleo","value":"EBDB159FC0"},{"key":"dszi","value":"51A96C549BF9A4"}]	confirmed by independent implementations
+FruitPredefinedNames	Map	sample-random-2	aper	030003F73CD4077270636D6C656F05EBDB159FC00464737A690751A96C549BF9A4	[{"key":"","value":"F73CD4"},{"key":"rpcmleo","value":"EBDB159FC0"},{"key":"dszi","value":"51A96C549BF9A4"}]	confirmed by independent implementations
+FruitPredefinedNames	Map	sample-random-2	oer	01030003F73CD4077270636D6C656F05EBDB159FC00464737A690751A96C549BF9A4	[{"key":"","value":"F73CD4"},{"key":"rpcmleo","value":"EBDB159FC0"},{"key":"dszi","value":"51A96C549BF9A4"}]	confirmed by independent implementations
+FruitPredefinedNames	Map	sample-random-2	der	302C300780008103F73CD4301080077270636D6C656F8105EBDB159FC0300F800464737A69810751A96C549BF9A4	[{"key":"","value":"F73CD4"},{"key":"rpcmleo","value":"EBDB159FC0"},{"key":"dszi","value":"51A96C549BF9A4"}]	confirmed by independent implementations
+FruitPredefinedNames	Map	sample-random-2	cxer	<Map><Pair><key/><value>F73CD4</value></Pair><Pair><key>rpcmleo</key><value>EBDB159FC0</value></Pair><Pair><key>dszi</key><value>51A96C549BF9A4</value></Pair></Map>	[{"key":"","value":"F73CD4"},{"key":"rpcmleo","value":"EBDB159FC0"},{"key":"dszi","value":"51A96C549BF9A4"}]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Map	sample-random-3	uper	02026773051E6627E7A8076C766A726D767900	[{"key":"gs","value":"1E6627E7A8"},{"key":"lvjrmvy","value":""}]	confirmed by independent implementations
+FruitPredefinedNames	Map	sample-random-3	aper	02026773051E6627E7A8076C766A726D767900	[{"key":"gs","value":"1E6627E7A8"},{"key":"lvjrmvy","value":""}]	confirmed by independent implementations
+FruitPredefinedNames	Map	sample-random-3	oer	0102026773051E6627E7A8076C766A726D767900	[{"key":"gs","value":"1E6627E7A8"},{"key":"lvjrmvy","value":""}]	confirmed by independent implementations
+FruitPredefinedNames	Map	sample-random-3	der	301A300B8002677381051E6627E7A8300B80076C766A726D76798100	[{"key":"gs","value":"1E6627E7A8"},{"key":"lvjrmvy","value":""}]	confirmed by independent implementations
+FruitPredefinedNames	Map	sample-random-3	cxer	<Map><Pair><key>gs</key><value>1E6627E7A8</value></Pair><Pair><key>lvjrmvy</key><value/></Pair></Map>	[{"key":"gs","value":"1E6627E7A8"},{"key":"lvjrmvy","value":""}]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Pair	sample-minimal	uper	0000	{"key":"","value":""}	confirmed by independent implementations
+FruitPredefinedNames	Pair	sample-minimal	aper	0000	{"key":"","value":""}	confirmed by independent implementations
+FruitPredefinedNames	Pair	sample-minimal	oer	0000	{"key":"","value":""}	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitPredefinedNames	Pair	sample-minimal	der	300480008100	{"key":"","value":""}	confirmed by independent implementations
+FruitPredefinedNames	Pair	sample-minimal	cxer	<Pair><key/><value/></Pair>	{"key":"","value":""}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Pair	sample-full	uper	086162636465666768080102030405060708	{"key":"abcdefgh","value":"0102030405060708"}	confirmed by independent implementations
+FruitPredefinedNames	Pair	sample-full	aper	086162636465666768080102030405060708	{"key":"abcdefgh","value":"0102030405060708"}	confirmed by independent implementations
+FruitPredefinedNames	Pair	sample-full	oer	086162636465666768080102030405060708	{"key":"abcdefgh","value":"0102030405060708"}	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitPredefinedNames	Pair	sample-full	der	30148008616263646566676881080102030405060708	{"key":"abcdefgh","value":"0102030405060708"}	confirmed by independent implementations
+FruitPredefinedNames	Pair	sample-full	cxer	<Pair><key>abcdefgh</key><value>0102030405060708</value></Pair>	{"key":"abcdefgh","value":"0102030405060708"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Pair	sample-random-0	uper	03746A610130	{"key":"tja","value":"30"}	confirmed by independent implementations
+FruitPredefinedNames	Pair	sample-random-0	aper	03746A610130	{"key":"tja","value":"30"}	confirmed by independent implementations
+FruitPredefinedNames	Pair	sample-random-0	oer	03746A610130	{"key":"tja","value":"30"}	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitPredefinedNames	Pair	sample-random-0	der	30088003746A61810130	{"key":"tja","value":"30"}	confirmed by independent implementations
+FruitPredefinedNames	Pair	sample-random-0	cxer	<Pair><key>tja</key><value>30</value></Pair>	{"key":"tja","value":"30"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Pair	sample-random-1	uper	047767766E07A8F6D01245D339	{"key":"wgvn","value":"A8F6D01245D339"}	confirmed by independent implementations
+FruitPredefinedNames	Pair	sample-random-1	aper	047767766E07A8F6D01245D339	{"key":"wgvn","value":"A8F6D01245D339"}	confirmed by independent implementations
+FruitPredefinedNames	Pair	sample-random-1	oer	047767766E07A8F6D01245D339	{"key":"wgvn","value":"A8F6D01245D339"}	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitPredefinedNames	Pair	sample-random-1	der	300F80047767766E8107A8F6D01245D339	{"key":"wgvn","value":"A8F6D01245D339"}	confirmed by independent implementations
+FruitPredefinedNames	Pair	sample-random-1	cxer	<Pair><key>wgvn</key><value>A8F6D01245D339</value></Pair>	{"key":"wgvn","value":"A8F6D01245D339"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Pair	sample-random-3	uper	066A677362646C0219F2	{"key":"jgsbdl","value":"19F2"}	confirmed by independent implementations
+FruitPredefinedNames	Pair	sample-random-3	aper	066A677362646C0219F2	{"key":"jgsbdl","value":"19F2"}	confirmed by independent implementations
+FruitPredefinedNames	Pair	sample-random-3	oer	066A677362646C0219F2	{"key":"jgsbdl","value":"19F2"}	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitPredefinedNames	Pair	sample-random-3	der	300C80066A677362646C810219F2	{"key":"jgsbdl","value":"19F2"}	confirmed by independent implementations
+FruitPredefinedNames	Pair	sample-random-3	cxer	<Pair><key>jgsbdl</key><value>19F2</value></Pair>	{"key":"jgsbdl","value":"19F2"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Pair	sample-random-4	uper	02767000	{"key":"vp","value":""}	confirmed by independent implementations
+FruitPredefinedNames	Pair	sample-random-4	aper	02767000	{"key":"vp","value":""}	confirmed by independent implementations
+FruitPredefinedNames	Pair	sample-random-4	oer	02767000	{"key":"vp","value":""}	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitPredefinedNames	Pair	sample-random-4	der	3006800276708100	{"key":"vp","value":""}	confirmed by independent implementations
+FruitPredefinedNames	Pair	sample-random-4	cxer	<Pair><key>vp</key><value/></Pair>	{"key":"vp","value":""}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Any	sample-minimal	uper	0000	{"text":""}	confirmed by independent implementations
+FruitPredefinedNames	Any	sample-minimal	aper	0000	{"text":""}	confirmed by independent implementations
+FruitPredefinedNames	Any	sample-minimal	oer	8000	{"text":""}	confirmed by independent implementations
+FruitPredefinedNames	Any	sample-minimal	der	8000	{"text":""}	confirmed by independent implementations
+FruitPredefinedNames	Any	sample-minimal	cxer	<Any><text/></Any>	{"text":""}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Any	sample-full	uper	0430B131B232B333B400	{"text":"abcdefgh"}	confirmed by independent implementations
+FruitPredefinedNames	Any	sample-full	aper	00086162636465666768	{"text":"abcdefgh"}	confirmed by independent implementations
+FruitPredefinedNames	Any	sample-full	oer	80086162636465666768	{"text":"abcdefgh"}	confirmed by independent implementations
+FruitPredefinedNames	Any	sample-full	der	80086162636465666768	{"text":"abcdefgh"}	confirmed by independent implementations
+FruitPredefinedNames	Any	sample-full	cxer	<Any><text>abcdefgh</text></Any>	{"text":"abcdefgh"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Any	sample-random-0	uper	00B500	{"text":"j"}	confirmed by independent implementations
+FruitPredefinedNames	Any	sample-random-0	aper	00016A	{"text":"j"}	confirmed by independent implementations
+FruitPredefinedNames	Any	sample-random-0	oer	80016A	{"text":"j"}	confirmed by independent implementations
+FruitPredefinedNames	Any	sample-random-0	der	80016A	{"text":"j"}	confirmed by independent implementations
+FruitPredefinedNames	Any	sample-random-0	cxer	<Any><text>j</text></Any>	{"text":"j"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Any	sample-random-1	uper	817F3480	{"number":-407}	confirmed by independent implementations
+FruitPredefinedNames	Any	sample-random-1	aper	8002FE69	{"number":-407}	confirmed by independent implementations
+FruitPredefinedNames	Any	sample-random-1	oer	8102FE69	{"number":-407}	confirmed by independent implementations
+FruitPredefinedNames	Any	sample-random-1	der	8102FE69	{"number":-407}	confirmed by independent implementations
+FruitPredefinedNames	Any	sample-random-1	cxer	<Any><number>-407</number></Any>	{"number":-407}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Any	sample-random-3	uper	0133B980	{"text":"gs"}	confirmed by independent implementations
+FruitPredefinedNames	Any	sample-random-3	aper	00026773	{"text":"gs"}	confirmed by independent implementations
+FruitPredefinedNames	Any	sample-random-3	oer	80026773	{"text":"gs"}	confirmed by independent implementations
+FruitPredefinedNames	Any	sample-random-3	der	80026773	{"text":"gs"}	confirmed by independent implementations
+FruitPredefinedNames	Any	sample-random-3	cxer	<Any><text>gs</text></Any>	{"text":"gs"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Any	sample-random-4	uper	817F6280	{"number":-315}	confirmed by independent implementations
+FruitPredefinedNames	Any	sample-random-4	aper	8002FEC5	{"number":-315}	confirmed by independent implementations
+FruitPredefinedNames	Any	sample-random-4	oer	8102FEC5	{"number":-315}	confirmed by independent implementations
+FruitPredefinedNames	Any	sample-random-4	der	8102FEC5	{"number":-315}	confirmed by independent implementations
+FruitPredefinedNames	Any	sample-random-4	cxer	<Any><number>-315</number></Any>	{"number":-315}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Unit	sample-minimal	uper	00	null	confirmed by independent implementations
+FruitPredefinedNames	Unit	sample-minimal	aper	00	null	confirmed by independent implementations
+FruitPredefinedNames	Unit	sample-minimal	oer		null	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitPredefinedNames	Unit	sample-minimal	der	0500	null	confirmed by independent implementations
+FruitPredefinedNames	Unit	sample-minimal	cxer	<Unit/>	null	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Nothing	sample-minimal	uper	00	null	confirmed by independent implementations
+FruitPredefinedNames	Nothing	sample-minimal	aper	00	null	confirmed by independent implementations
+FruitPredefinedNames	Nothing	sample-minimal	oer		null	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitPredefinedNames	Nothing	sample-minimal	der	0500	null	confirmed by independent implementations
+FruitPredefinedNames	Nothing	sample-minimal	cxer	<Nothing/>	null	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Number	sample-minimal	uper	00	0	confirmed by independent implementations
+FruitPredefinedNames	Number	sample-minimal	aper	00	0	confirmed by independent implementations
+FruitPredefinedNames	Number	sample-minimal	oer	00	0	confirmed by independent implementations
+FruitPredefinedNames	Number	sample-minimal	der	020100	0	confirmed by independent implementations
+FruitPredefinedNames	Number	sample-minimal	cxer	<Number>0</Number>	0	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Number	sample-full	uper	C6	99	confirmed by independent implementations
+FruitPredefinedNames	Number	sample-full	aper	C6	99	confirmed by independent implementations
+FruitPredefinedNames	Number	sample-full	oer	63	99	confirmed by independent implementations
+FruitPredefinedNames	Number	sample-full	der	020163	99	confirmed by independent implementations
+FruitPredefinedNames	Number	sample-full	cxer	<Number>99</Number>	99	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Number	sample-random-0	uper	B8	92	confirmed by independent implementations
+FruitPredefinedNames	Number	sample-random-0	aper	B8	92	confirmed by independent implementations
+FruitPredefinedNames	Number	sample-random-0	oer	5C	92	confirmed by independent implementations
+FruitPredefinedNames	Number	sample-random-0	der	02015C	92	confirmed by independent implementations
+FruitPredefinedNames	Number	sample-random-0	cxer	<Number>92</Number>	92	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Number	sample-random-1	uper	88	68	confirmed by independent implementations
+FruitPredefinedNames	Number	sample-random-1	aper	88	68	confirmed by independent implementations
+FruitPredefinedNames	Number	sample-random-1	oer	44	68	confirmed by independent implementations
+FruitPredefinedNames	Number	sample-random-1	der	020144	68	confirmed by independent implementations
+FruitPredefinedNames	Number	sample-random-1	cxer	<Number>68</Number>	68	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Number	sample-random-2	uper	8E	71	confirmed by independent implementations
+FruitPredefinedNames	Number	sample-random-2	aper	8E	71	confirmed by independent implementations
+FruitPredefinedNames	Number	sample-random-2	oer	47	71	confirmed by independent implementations
+FruitPredefinedNames	Number	sample-random-2	der	020147	71	confirmed by independent implementations
+FruitPredefinedNames	Number	sample-random-2	cxer	<Number>71</Number>	71	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Number	sample-random-3	uper	6E	55	confirmed by independent implementations
+FruitPredefinedNames	Number	sample-random-3	aper	6E	55	confirmed by independent implementations
+FruitPredefinedNames	Number	sample-random-3	oer	37	55	confirmed by independent implementations
+FruitPredefinedNames	Number	sample-random-3	der	020137	55	confirmed by independent implementations
+FruitPredefinedNames	Number	sample-random-3	cxer	<Number>55</Number>	55	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Number	sample-random-4	uper	A4	82	confirmed by independent implementations
+FruitPredefinedNames	Number	sample-random-4	aper	A4	82	confirmed by independent implementations
+FruitPredefinedNames	Number	sample-random-4	oer	52	82	confirmed by independent implementations
+FruitPredefinedNames	Number	sample-random-4	der	020152	82	confirmed by independent implementations
+FruitPredefinedNames	Number	sample-random-4	cxer	<Number>82</Number>	82	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Error	sample-minimal	uper	00	"bruised"	confirmed by independent implementations
+FruitPredefinedNames	Error	sample-minimal	aper	00	"bruised"	confirmed by independent implementations
+FruitPredefinedNames	Error	sample-minimal	oer	00	"bruised"	confirmed by independent implementations
+FruitPredefinedNames	Error	sample-minimal	der	0A0100	"bruised"	confirmed by independent implementations
+FruitPredefinedNames	Error	sample-minimal	cxer	<Error><bruised/></Error>	"bruised"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Error	sample-full	uper	80	"rotten"	confirmed by independent implementations
+FruitPredefinedNames	Error	sample-full	aper	80	"rotten"	confirmed by independent implementations
+FruitPredefinedNames	Error	sample-full	oer	01	"rotten"	confirmed by independent implementations
+FruitPredefinedNames	Error	sample-full	der	0A0101	"rotten"	confirmed by independent implementations
+FruitPredefinedNames	Error	sample-full	cxer	<Error><rotten/></Error>	"rotten"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Type	sample-minimal	uper	00	1	confirmed by independent implementations
+FruitPredefinedNames	Type	sample-minimal	aper	00	1	confirmed by independent implementations
+FruitPredefinedNames	Type	sample-minimal	oer	01	1	confirmed by independent implementations
+FruitPredefinedNames	Type	sample-minimal	der	020101	1	confirmed by independent implementations
+FruitPredefinedNames	Type	sample-minimal	cxer	<Type>1</Type>	1	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Type	sample-full	uper	80	3	confirmed by independent implementations
+FruitPredefinedNames	Type	sample-full	aper	80	3	confirmed by independent implementations
+FruitPredefinedNames	Type	sample-full	oer	03	3	confirmed by independent implementations
+FruitPredefinedNames	Type	sample-full	der	020103	3	confirmed by independent implementations
+FruitPredefinedNames	Type	sample-full	cxer	<Type>3</Type>	3	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Type	sample-random-1	uper	40	2	confirmed by independent implementations
+FruitPredefinedNames	Type	sample-random-1	aper	40	2	confirmed by independent implementations
+FruitPredefinedNames	Type	sample-random-1	oer	02	2	confirmed by independent implementations
+FruitPredefinedNames	Type	sample-random-1	der	020102	2	confirmed by independent implementations
+FruitPredefinedNames	Type	sample-random-1	cxer	<Type>2</Type>	2	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Class	sample-minimal	uper	00	false	confirmed by independent implementations
+FruitPredefinedNames	Class	sample-minimal	aper	00	false	confirmed by independent implementations
+FruitPredefinedNames	Class	sample-minimal	oer	00	false	confirmed by independent implementations
+FruitPredefinedNames	Class	sample-minimal	der	010100	false	confirmed by independent implementations
+FruitPredefinedNames	Class	sample-minimal	cxer	<Class><false/></Class>	false	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Class	sample-full	uper	80	true	confirmed by independent implementations
+FruitPredefinedNames	Class	sample-full	aper	80	true	confirmed by independent implementations
+FruitPredefinedNames	Class	sample-full	oer	FF	true	confirmed by independent implementations
+FruitPredefinedNames	Class	sample-full	der	0101FF	true	confirmed by independent implementations
+FruitPredefinedNames	Class	sample-full	cxer	<Class><true/></Class>	true	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Optional	sample-minimal	uper	00	{"present":false}	confirmed by independent implementations
+FruitPredefinedNames	Optional	sample-minimal	aper	00	{"present":false}	confirmed by independent implementations
+FruitPredefinedNames	Optional	sample-minimal	oer	00	{"present":false}	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitPredefinedNames	Optional	sample-minimal	der	3003800100	{"present":false}	confirmed by independent implementations
+FruitPredefinedNames	Optional	sample-minimal	cxer	<Optional><present><false/></present></Optional>	{"present":false}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Optional	sample-full	uper	80	{"present":true}	confirmed by independent implementations
+FruitPredefinedNames	Optional	sample-full	aper	80	{"present":true}	confirmed by independent implementations
+FruitPredefinedNames	Optional	sample-full	oer	FF	{"present":true}	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitPredefinedNames	Optional	sample-full	der	30038001FF	{"present":true}	confirmed by independent implementations
+FruitPredefinedNames	Optional	sample-full	cxer	<Optional><present><true/></present></Optional>	{"present":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Result	sample-minimal	uper	00	{"ok":null}	confirmed by independent implementations
+FruitPredefinedNames	Result	sample-minimal	aper	00	{"ok":null}	confirmed by independent implementations
+FruitPredefinedNames	Result	sample-minimal	oer	80	{"ok":null}	confirmed by independent implementations
+FruitPredefinedNames	Result	sample-minimal	der	8000	{"ok":null}	confirmed by independent implementations
+FruitPredefinedNames	Result	sample-minimal	cxer	<Result><ok/></Result>	{"ok":null}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Result	sample-random-1	uper	C0	{"error":"rotten"}	confirmed by independent implementations
+FruitPredefinedNames	Result	sample-random-1	aper	C0	{"error":"rotten"}	confirmed by independent implementations
+FruitPredefinedNames	Result	sample-random-1	oer	8101	{"error":"rotten"}	confirmed by independent implementations
+FruitPredefinedNames	Result	sample-random-1	der	810101	{"error":"rotten"}	confirmed by independent implementations
+FruitPredefinedNames	Result	sample-random-1	cxer	<Result><error><rotten/></error></Result>	{"error":"rotten"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Result	sample-random-4	uper	80	{"error":"bruised"}	confirmed by independent implementations
+FruitPredefinedNames	Result	sample-random-4	aper	80	{"error":"bruised"}	confirmed by independent implementations
+FruitPredefinedNames	Result	sample-random-4	oer	8100	{"error":"bruised"}	confirmed by independent implementations
+FruitPredefinedNames	Result	sample-random-4	der	810100	{"error":"bruised"}	confirmed by independent implementations
+FruitPredefinedNames	Result	sample-random-4	cxer	<Result><error><bruised/></error></Result>	{"error":"bruised"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Void	sample-minimal	uper	00	null	confirmed by independent implementations
+FruitPredefinedNames	Void	sample-minimal	aper	00	null	confirmed by independent implementations
+FruitPredefinedNames	Void	sample-minimal	oer		null	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitPredefinedNames	Void	sample-minimal	der	0500	null	confirmed by independent implementations
+FruitPredefinedNames	Void	sample-minimal	cxer	<Void/>	null	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Byte	sample-minimal	uper	00	0	confirmed by independent implementations
+FruitPredefinedNames	Byte	sample-minimal	aper	00	0	confirmed by independent implementations
+FruitPredefinedNames	Byte	sample-minimal	oer	00	0	confirmed by independent implementations
+FruitPredefinedNames	Byte	sample-minimal	der	020100	0	confirmed by independent implementations
+FruitPredefinedNames	Byte	sample-minimal	cxer	<Byte>0</Byte>	0	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Byte	sample-full	uper	FF	255	confirmed by independent implementations
+FruitPredefinedNames	Byte	sample-full	aper	FF	255	confirmed by independent implementations
+FruitPredefinedNames	Byte	sample-full	oer	FF	255	confirmed by independent implementations
+FruitPredefinedNames	Byte	sample-full	der	020200FF	255	confirmed by independent implementations
+FruitPredefinedNames	Byte	sample-full	cxer	<Byte>255</Byte>	255	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Byte	sample-random-0	uper	8C	140	confirmed by independent implementations
+FruitPredefinedNames	Byte	sample-random-0	aper	8C	140	confirmed by independent implementations
+FruitPredefinedNames	Byte	sample-random-0	oer	8C	140	confirmed by independent implementations
+FruitPredefinedNames	Byte	sample-random-0	der	0202008C	140	confirmed by independent implementations
+FruitPredefinedNames	Byte	sample-random-0	cxer	<Byte>140</Byte>	140	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Byte	sample-random-1	uper	23	35	confirmed by independent implementations
+FruitPredefinedNames	Byte	sample-random-1	aper	23	35	confirmed by independent implementations
+FruitPredefinedNames	Byte	sample-random-1	oer	23	35	confirmed by independent implementations
+FruitPredefinedNames	Byte	sample-random-1	der	020123	35	confirmed by independent implementations
+FruitPredefinedNames	Byte	sample-random-1	cxer	<Byte>35</Byte>	35	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Byte	sample-random-2	uper	D8	216	confirmed by independent implementations
+FruitPredefinedNames	Byte	sample-random-2	aper	D8	216	confirmed by independent implementations
+FruitPredefinedNames	Byte	sample-random-2	oer	D8	216	confirmed by independent implementations
+FruitPredefinedNames	Byte	sample-random-2	der	020200D8	216	confirmed by independent implementations
+FruitPredefinedNames	Byte	sample-random-2	cxer	<Byte>216</Byte>	216	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Byte	sample-random-3	uper	81	129	confirmed by independent implementations
+FruitPredefinedNames	Byte	sample-random-3	aper	81	129	confirmed by independent implementations
+FruitPredefinedNames	Byte	sample-random-3	oer	81	129	confirmed by independent implementations
+FruitPredefinedNames	Byte	sample-random-3	der	02020081	129	confirmed by independent implementations
+FruitPredefinedNames	Byte	sample-random-3	cxer	<Byte>129</Byte>	129	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Byte	sample-random-4	uper	08	8	confirmed by independent implementations
+FruitPredefinedNames	Byte	sample-random-4	aper	08	8	confirmed by independent implementations
+FruitPredefinedNames	Byte	sample-random-4	oer	08	8	confirmed by independent implementations
+FruitPredefinedNames	Byte	sample-random-4	der	020108	8	confirmed by independent implementations
+FruitPredefinedNames	Byte	sample-random-4	cxer	<Byte>8</Byte>	8	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Char	sample-minimal	uper	60	"0"	confirmed by independent implementations
+FruitPredefinedNames	Char	sample-minimal	aper	30	"0"	confirmed by independent implementations
+FruitPredefinedNames	Char	sample-minimal	oer	30	"0"	confirmed by independent implementations
+FruitPredefinedNames	Char	sample-minimal	der	160130	"0"	confirmed by independent implementations
+FruitPredefinedNames	Char	sample-minimal	cxer	<Char>0</Char>	"0"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Char	sample-random-0	uper	E2	"q"	confirmed by independent implementations
+FruitPredefinedNames	Char	sample-random-0	aper	71	"q"	confirmed by independent implementations
+FruitPredefinedNames	Char	sample-random-0	oer	71	"q"	confirmed by independent implementations
+FruitPredefinedNames	Char	sample-random-0	der	160171	"q"	confirmed by independent implementations
+FruitPredefinedNames	Char	sample-random-0	cxer	<Char>q</Char>	"q"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Char	sample-random-1	uper	6E	"7"	confirmed by independent implementations
+FruitPredefinedNames	Char	sample-random-1	aper	37	"7"	confirmed by independent implementations
+FruitPredefinedNames	Char	sample-random-1	oer	37	"7"	confirmed by independent implementations
+FruitPredefinedNames	Char	sample-random-1	der	160137	"7"	confirmed by independent implementations
+FruitPredefinedNames	Char	sample-random-1	cxer	<Char>7</Char>	"7"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Char	sample-random-2	uper	66	"3"	confirmed by independent implementations
+FruitPredefinedNames	Char	sample-random-2	aper	33	"3"	confirmed by independent implementations
+FruitPredefinedNames	Char	sample-random-2	oer	33	"3"	confirmed by independent implementations
+FruitPredefinedNames	Char	sample-random-2	der	160133	"3"	confirmed by independent implementations
+FruitPredefinedNames	Char	sample-random-2	cxer	<Char>3</Char>	"3"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Char	sample-random-3	uper	70	"8"	confirmed by independent implementations
+FruitPredefinedNames	Char	sample-random-3	aper	38	"8"	confirmed by independent implementations
+FruitPredefinedNames	Char	sample-random-3	oer	38	"8"	confirmed by independent implementations
+FruitPredefinedNames	Char	sample-random-3	der	160138	"8"	confirmed by independent implementations
+FruitPredefinedNames	Char	sample-random-3	cxer	<Char>8</Char>	"8"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPredefinedNames	Char	sample-random-4	uper	9A	"M"	confirmed by independent implementations
+FruitPredefinedNames	Char	sample-random-4	aper	4D	"M"	confirmed by independent implementations
+FruitPredefinedNames	Char	sample-random-4	oer	4D	"M"	confirmed by independent implementations
+FruitPredefinedNames	Char	sample-random-4	der	16014D	"M"	confirmed by independent implementations
+FruitPredefinedNames	Char	sample-random-4	cxer	<Char>M</Char>	"M"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type

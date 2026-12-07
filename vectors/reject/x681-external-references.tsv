@@ -1,0 +1,5 @@
+module	type	label	encoding	octets	jer	clause
+FruitPestSightings	Sighting	code-not-watched	uper	-	{"code":2,"report":"mite"}	X.681 8.3; X.682 10.7
+FruitPestSightings	Sighting	code-not-watched	aper	-	{"code":2,"report":"mite"}	X.681 8.3; X.682 10.7
+FruitPestSightings	Sighting	code-not-watched	oer	-	{"code":2,"report":"mite"}	X.681 8.3; X.682 10.7
+FruitPestSightings	Sighting	code-not-watched	der	-	{"code":2,"report":"mite"}	X.681 8.3; X.682 10.7

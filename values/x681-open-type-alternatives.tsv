@@ -1,0 +1,4 @@
+module	type	label	jer
+FruitOpenTypeAlternatives	Crate	apples	{"code":1,"body":{"filled":42}}
+FruitOpenTypeAlternatives	Crate	note	{"code":3,"body":{"filled":"Hill"}}
+FruitOpenTypeAlternatives	Crate	empty	{"code":3,"body":{"empty":null}}

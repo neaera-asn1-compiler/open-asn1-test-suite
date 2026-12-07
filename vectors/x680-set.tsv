@@ -1,0 +1,258 @@
+module	type	label	encoding	octets	jer	clause
+FruitSet	Picnic	required-and-optional	uper	92	{"sandwiches":4,"grapes":true}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3
+FruitSet	Picnic	required-and-optional	aper	92	{"sandwiches":4,"grapes":true}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3
+FruitSet	Picnic	required-and-optional	oer	8004FF	{"sandwiches":4,"grapes":true}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3
+FruitSet	Picnic	required-and-optional	der	31068001048101FF	{"sandwiches":4,"grapes":true}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3
+FruitSet	Picnic	required-and-optional	cxer	<Picnic><sandwiches>4</sandwiches><grapes><true/></grapes><blanket>plaid</blanket></Picnic>	{"sandwiches":4,"grapes":true}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSet	Picnic	default-given	uper	10	{"sandwiches":4,"blanket":"plaid"}	X.691 19.5; X.696 31.9; X.690 11.5
+FruitSet	Picnic	default-given	aper	10	{"sandwiches":4,"blanket":"plaid"}	X.691 19.5; X.696 31.9; X.690 11.5
+FruitSet	Picnic	default-given	oer	0004	{"sandwiches":4,"blanket":"plaid"}	X.691 19.5; X.696 31.9; X.690 11.5
+FruitSet	Picnic	default-given	der	3103800104	{"sandwiches":4,"blanket":"plaid"}	X.691 19.5; X.696 31.9; X.690 11.5
+FruitSet	Picnic	default-given	cxer	<Picnic><sandwiches>4</sandwiches><blanket>plaid</blanket></Picnic>	{"sandwiches":4,"blanket":"plaid"}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSet	Picnic	other-blanket	uper	5011DDBDBDB0	{"sandwiches":4,"blanket":"wool"}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3
+FruitSet	Picnic	other-blanket	aper	5004776F6F6C	{"sandwiches":4,"blanket":"wool"}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3
+FruitSet	Picnic	other-blanket	oer	400404776F6F6C	{"sandwiches":4,"blanket":"wool"}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3
+FruitSet	Picnic	other-blanket	der	31098001048204776F6F6C	{"sandwiches":4,"blanket":"wool"}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3
+FruitSet	Picnic	other-blanket	cxer	<Picnic><sandwiches>4</sandwiches><blanket>wool</blanket></Picnic>	{"sandwiches":4,"blanket":"wool"}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSet	Empty-Basket	empty	uper	00	{}	X.691 21, 11.1.3.1; X.696 18; X.690 8.11
+FruitSet	Empty-Basket	empty	aper	00	{}	X.691 21, 11.1.3.1; X.696 18; X.690 8.11
+FruitSet	Empty-Basket	empty	oer		{}	X.691 21, 11.1.3.1; X.696 18; X.690 8.11
+FruitSet	Empty-Basket	empty	der	3100	{}	X.691 21, 11.1.3.1; X.696 18; X.690 8.11
+FruitSet	Empty-Basket	empty	cxer	<Empty-Basket/>	{}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSetTags	Market-Day	universal-order	uper	00430214D85D1D5C99185E40	{"stalls":12,"name":"Saturday","raining":false}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3
+FruitSetTags	Market-Day	universal-order	aper	00010C085361747572646179	{"stalls":12,"name":"Saturday","raining":false}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3
+FruitSetTags	Market-Day	universal-order	oer	0000010C085361747572646179	{"stalls":12,"name":"Saturday","raining":false}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3
+FruitSetTags	Market-Day	universal-order	der	311001010002010C0C085361747572646179	{"stalls":12,"name":"Saturday","raining":false}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3
+FruitSetTags	Market-Day	universal-order	cxer	<Market-Day><raining><false/></raining><stalls>12</stalls><name>Saturday</name></Market-Day>	{"stalls":12,"name":"Saturday","raining":false}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSetTags	Market-Day	with-null	uper	C0400000	{"stalls":0,"name":"","raining":true,"closed":null}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3
+FruitSetTags	Market-Day	with-null	aper	C0010000	{"stalls":0,"name":"","raining":true,"closed":null}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3
+FruitSetTags	Market-Day	with-null	oer	80FF010000	{"stalls":0,"name":"","raining":true,"closed":null}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3
+FruitSetTags	Market-Day	with-null	der	310A0101FF02010005000C00	{"stalls":0,"name":"","raining":true,"closed":null}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3
+FruitSetTags	Market-Day	with-null	cxer	<Market-Day><raining><true/></raining><stalls>0</stalls><closed/><name/></Market-Day>	{"stalls":0,"name":"","raining":true,"closed":null}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSetTags	Stall-Count	class-order	uper	4040C040804040	{"sold":1,"left":2,"spoiled":3,"open":true}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3
+FruitSetTags	Stall-Count	class-order	aper	40010301020101	{"sold":1,"left":2,"spoiled":3,"open":true}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3
+FruitSetTags	Stall-Count	class-order	oer	00FF010301020101	{"sold":1,"left":2,"spoiled":3,"open":true}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3
+FruitSetTags	Stall-Count	class-order	der	310C0101FF470103830102C10101	{"sold":1,"left":2,"spoiled":3,"open":true}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3
+FruitSetTags	Stall-Count	class-order	cxer	<Stall-Count><open><true/></open><spoiled>3</spoiled><left>2</left><sold>1</sold></Stall-Count>	{"sold":1,"left":2,"spoiled":3,"open":true}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSetTags	Stall-Count	with-optional	uper	C040C0424040804040	{"sold":1,"left":2,"spoiled":3,"given":9,"open":true}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3
+FruitSetTags	Stall-Count	with-optional	aper	C00103010901020101	{"sold":1,"left":2,"spoiled":3,"given":9,"open":true}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3
+FruitSetTags	Stall-Count	with-optional	oer	80FF0103010901020101	{"sold":1,"left":2,"spoiled":3,"given":9,"open":true}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3
+FruitSetTags	Stall-Count	with-optional	der	310F0101FF470103800109830102C10101	{"sold":1,"left":2,"spoiled":3,"given":9,"open":true}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3
+FruitSetTags	Stall-Count	with-optional	cxer	<Stall-Count><open><true/></open><spoiled>3</spoiled><given>9</given><left>2</left><sold>1</sold></Stall-Count>	{"sold":1,"left":2,"spoiled":3,"given":9,"open":true}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSetTags	Sale	choice-after-item-in-der	uper	C040C11419585C80	{"item":"Pear","payment":{"cash":3},"receipt":true}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3; X.690 10.3 note
+FruitSetTags	Sale	choice-after-item-in-der	aper	C001030450656172	{"item":"Pear","payment":{"cash":3},"receipt":true}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3; X.690 10.3 note
+FruitSetTags	Sale	choice-after-item-in-der	oer	FF8501030450656172	{"item":"Pear","payment":{"cash":3},"receipt":true}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3; X.690 10.3 note
+FruitSetTags	Sale	choice-after-item-in-der	der	310C8101FF840450656172850103	{"item":"Pear","payment":{"cash":3},"receipt":true}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3; X.690 10.3 note
+FruitSetTags	Sale	choice-after-item-in-der	cxer	<Sale><receipt><true/></receipt><payment><cash>3</cash></payment><item>Pear</item></Sale>	{"item":"Pear","payment":{"cash":3},"receipt":true}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSetTags	Sale	choice-before-item	uper	00AB3103466967	{"item":"Fig","payment":{"card":"V1"},"receipt":false}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3; X.690 10.3 note
+FruitSetTags	Sale	choice-before-item	aper	0002563103466967	{"item":"Fig","payment":{"card":"V1"},"receipt":false}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3; X.690 10.3 note
+FruitSetTags	Sale	choice-before-item	oer	008202563103466967	{"item":"Fig","payment":{"card":"V1"},"receipt":false}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3; X.690 10.3 note
+FruitSetTags	Sale	choice-before-item	der	310C810100820256318403466967	{"item":"Fig","payment":{"card":"V1"},"receipt":false}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3; X.690 10.3 note
+FruitSetTags	Sale	choice-before-item	cxer	<Sale><receipt><false/></receipt><payment><card>V1</card></payment><item>Fig</item></Sale>	{"item":"Fig","payment":{"card":"V1"},"receipt":false}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSetTags	Stall-Stock	root	uper	0080808100	{"apples":1,"pears":2}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3; X.691 19.1; X.696 16.2
+FruitSetTags	Stall-Stock	root	aper	0001010102	{"apples":1,"pears":2}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3; X.691 19.1; X.696 16.2
+FruitSetTags	Stall-Stock	root	oer	0001010102	{"apples":1,"pears":2}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3; X.691 19.1; X.696 16.2
+FruitSetTags	Stall-Stock	root	der	3106800101810102	{"apples":1,"pears":2}	X.691 21; X.680 8.6; X.696 18; X.690 8.11, 10.3; X.691 19.1; X.696 16.2
+FruitSetTags	Stall-Stock	root	cxer	<Stall-Stock><apples>1</apples><pears>2</pears></Stall-Stock>	{"apples":1,"pears":2}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSetTags	Stall-Stock	second-addition	uper	808080810140804140	{"apples":1,"pears":2,"figs":5}	X.691 21, 19.7 to 19.9, 11.9.3.4; X.696 16.4, 16.5; X.690 10.3
+FruitSetTags	Stall-Stock	second-addition	aper	80010101020280020105	{"apples":1,"pears":2,"figs":5}	X.691 21, 19.7 to 19.9, 11.9.3.4; X.696 16.4, 16.5; X.690 10.3
+FruitSetTags	Stall-Stock	second-addition	oer	8001010102020640020105	{"apples":1,"pears":2,"figs":5}	X.691 21, 19.7 to 19.9, 11.9.3.4; X.696 16.4, 16.5; X.690 10.3
+FruitSetTags	Stall-Stock	second-addition	der	3109800101810102830105	{"apples":1,"pears":2,"figs":5}	X.691 21, 19.7 to 19.9, 11.9.3.4; X.696 16.4, 16.5; X.690 10.3
+FruitSetTags	Stall-Stock	second-addition	cxer	<Stall-Stock><apples>1</apples><pears>2</pears><figs>5</figs></Stall-Stock>	{"apples":1,"pears":2,"figs":5}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSet	Picnic	sample-minimal	uper	00	{"sandwiches":0}	confirmed by independent implementations
+FruitSet	Picnic	sample-minimal	aper	00	{"sandwiches":0}	confirmed by independent implementations
+FruitSet	Picnic	sample-minimal	der	3103800100	{"sandwiches":0}	confirmed by independent implementations
+FruitSet	Picnic	sample-minimal	cxer	<Picnic><sandwiches>0</sandwiches><blanket>plaid</blanket></Picnic>	{"sandwiches":0}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSet	Picnic	sample-full	uper	EA10C2C4C6C8CACCCED0	{"sandwiches":10,"grapes":true,"blanket":"abcdefgh"}	confirmed by independent implementations
+FruitSet	Picnic	sample-full	aper	EA086162636465666768	{"sandwiches":10,"grapes":true,"blanket":"abcdefgh"}	confirmed by independent implementations
+FruitSet	Picnic	sample-full	oer	C00AFF086162636465666768	{"sandwiches":10,"grapes":true,"blanket":"abcdefgh"}	confirmed by independent implementations
+FruitSet	Picnic	sample-full	der	311080010A8101FF82086162636465666768	{"sandwiches":10,"grapes":true,"blanket":"abcdefgh"}	confirmed by independent implementations
+FruitSet	Picnic	sample-full	cxer	<Picnic><sandwiches>10</sandwiches><grapes><true/></grapes><blanket>abcdefgh</blanket></Picnic>	{"sandwiches":10,"grapes":true,"blanket":"abcdefgh"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSet	Picnic	sample-random-0	uper	CE02CC	{"sandwiches":3,"grapes":true,"blanket":"f"}	confirmed by independent implementations
+FruitSet	Picnic	sample-random-0	aper	CE0166	{"sandwiches":3,"grapes":true,"blanket":"f"}	confirmed by independent implementations
+FruitSet	Picnic	sample-random-0	oer	C003FF0166	{"sandwiches":3,"grapes":true,"blanket":"f"}	confirmed by independent implementations
+FruitSet	Picnic	sample-random-0	der	31098001038101FF820166	{"sandwiches":3,"grapes":true,"blanket":"f"}	confirmed by independent implementations
+FruitSet	Picnic	sample-random-0	cxer	<Picnic><sandwiches>3</sandwiches><grapes><true/></grapes><blanket>f</blanket></Picnic>	{"sandwiches":3,"grapes":true,"blanket":"f"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSet	Picnic	sample-random-1	uper	C20CD4CAE8ECE4E6	{"sandwiches":0,"grapes":true,"blanket":"jetvrs"}	confirmed by independent implementations
+FruitSet	Picnic	sample-random-1	aper	C2066A6574767273	{"sandwiches":0,"grapes":true,"blanket":"jetvrs"}	confirmed by independent implementations
+FruitSet	Picnic	sample-random-1	oer	C000FF066A6574767273	{"sandwiches":0,"grapes":true,"blanket":"jetvrs"}	confirmed by independent implementations
+FruitSet	Picnic	sample-random-1	der	310E8001008101FF82066A6574767273	{"sandwiches":0,"grapes":true,"blanket":"jetvrs"}	confirmed by independent implementations
+FruitSet	Picnic	sample-random-1	cxer	<Picnic><sandwiches>0</sandwiches><grapes><true/></grapes><blanket>jetvrs</blanket></Picnic>	{"sandwiches":0,"grapes":true,"blanket":"jetvrs"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSet	Picnic	sample-random-2	uper	A4	{"sandwiches":9,"grapes":false}	confirmed by independent implementations
+FruitSet	Picnic	sample-random-2	aper	A4	{"sandwiches":9,"grapes":false}	confirmed by independent implementations
+FruitSet	Picnic	sample-random-2	der	3106800109810100	{"sandwiches":9,"grapes":false}	confirmed by independent implementations
+FruitSet	Picnic	sample-random-2	cxer	<Picnic><sandwiches>9</sandwiches><grapes><false/></grapes><blanket>plaid</blanket></Picnic>	{"sandwiches":9,"grapes":false}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSet	Picnic	sample-random-3	uper	8E	{"sandwiches":3,"grapes":true}	confirmed by independent implementations
+FruitSet	Picnic	sample-random-3	aper	8E	{"sandwiches":3,"grapes":true}	confirmed by independent implementations
+FruitSet	Picnic	sample-random-3	der	31068001038101FF	{"sandwiches":3,"grapes":true}	confirmed by independent implementations
+FruitSet	Picnic	sample-random-3	cxer	<Picnic><sandwiches>3</sandwiches><grapes><true/></grapes><blanket>plaid</blanket></Picnic>	{"sandwiches":3,"grapes":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSet	Picnic	sample-random-4	uper	CC04C6DC	{"sandwiches":3,"grapes":false,"blanket":"cn"}	confirmed by independent implementations
+FruitSet	Picnic	sample-random-4	aper	CC02636E	{"sandwiches":3,"grapes":false,"blanket":"cn"}	confirmed by independent implementations
+FruitSet	Picnic	sample-random-4	oer	C0030002636E	{"sandwiches":3,"grapes":false,"blanket":"cn"}	confirmed by independent implementations
+FruitSet	Picnic	sample-random-4	der	310A8001038101008202636E	{"sandwiches":3,"grapes":false,"blanket":"cn"}	confirmed by independent implementations
+FruitSet	Picnic	sample-random-4	cxer	<Picnic><sandwiches>3</sandwiches><grapes><false/></grapes><blanket>cn</blanket></Picnic>	{"sandwiches":3,"grapes":false,"blanket":"cn"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSet	Empty-Basket	sample-minimal	uper	00	{}	confirmed by independent implementations
+FruitSet	Empty-Basket	sample-minimal	aper	00	{}	confirmed by independent implementations
+FruitSet	Empty-Basket	sample-minimal	der	3100	{}	confirmed by independent implementations
+FruitSet	Empty-Basket	sample-minimal	cxer	<Empty-Basket/>	{}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSetTags	Market-Day	sample-minimal	uper	00400000	{"stalls":0,"name":"","raining":false}	confirmed by independent implementations
+FruitSetTags	Market-Day	sample-minimal	aper	00010000	{"stalls":0,"name":"","raining":false}	confirmed by independent implementations
+FruitSetTags	Market-Day	sample-minimal	oer	0000010000	{"stalls":0,"name":"","raining":false}	confirmed by independent implementations
+FruitSetTags	Market-Day	sample-minimal	der	31080101000201000C00	{"stalls":0,"name":"","raining":false}	confirmed by independent implementations
+FruitSetTags	Market-Day	sample-minimal	cxer	<Market-Day><raining><false/></raining><stalls>0</stalls><name/></Market-Day>	{"stalls":0,"name":"","raining":false}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSetTags	Market-Day	sample-full	uper	C04A82185898D9195999DA00	{"stalls":42,"name":"abcdefgh","raining":true,"closed":null}	confirmed by independent implementations
+FruitSetTags	Market-Day	sample-full	aper	C0012A086162636465666768	{"stalls":42,"name":"abcdefgh","raining":true,"closed":null}	confirmed by independent implementations
+FruitSetTags	Market-Day	sample-full	oer	80FF012A086162636465666768	{"stalls":42,"name":"abcdefgh","raining":true,"closed":null}	confirmed by independent implementations
+FruitSetTags	Market-Day	sample-full	der	31120101FF02012A05000C086162636465666768	{"stalls":42,"name":"abcdefgh","raining":true,"closed":null}	confirmed by independent implementations
+FruitSetTags	Market-Day	sample-full	cxer	<Market-Day><raining><true/></raining><stalls>42</stalls><closed/><name>abcdefgh</name></Market-Day>	{"stalls":42,"name":"abcdefgh","raining":true,"closed":null}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSetTags	Market-Day	sample-random-0	uper	40803C8000	{"stalls":242,"name":"","raining":true}	confirmed by independent implementations
+FruitSetTags	Market-Day	sample-random-0	aper	400200F200	{"stalls":242,"name":"","raining":true}	confirmed by independent implementations
+FruitSetTags	Market-Day	sample-random-0	oer	00FF0200F200	{"stalls":242,"name":"","raining":true}	confirmed by independent implementations
+FruitSetTags	Market-Day	sample-random-0	der	31090101FF020200F20C00	{"stalls":242,"name":"","raining":true}	confirmed by independent implementations
+FruitSetTags	Market-Day	sample-random-0	cxer	<Market-Day><raining><true/></raining><stalls>242</stalls><name/></Market-Day>	{"stalls":242,"name":"","raining":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSetTags	Market-Day	sample-random-1	uper	C08078C1DD9B9C9A995D1D80	{"stalls":483,"name":"vnrjetv","raining":true,"closed":null}	confirmed by independent implementations
+FruitSetTags	Market-Day	sample-random-1	aper	C00201E307766E726A657476	{"stalls":483,"name":"vnrjetv","raining":true,"closed":null}	confirmed by independent implementations
+FruitSetTags	Market-Day	sample-random-1	oer	80FF0201E307766E726A657476	{"stalls":483,"name":"vnrjetv","raining":true,"closed":null}	confirmed by independent implementations
+FruitSetTags	Market-Day	sample-random-1	der	31120101FF020201E305000C07766E726A657476	{"stalls":483,"name":"vnrjetv","raining":true,"closed":null}	confirmed by independent implementations
+FruitSetTags	Market-Day	sample-random-1	cxer	<Market-Day><raining><true/></raining><stalls>483</stalls><closed/><name>vnrjetv</name></Market-Day>	{"stalls":483,"name":"vnrjetv","raining":true,"closed":null}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSetTags	Market-Day	sample-random-2	uper	80BFC9C000	{"stalls":-217,"name":"","raining":false,"closed":null}	confirmed by independent implementations
+FruitSetTags	Market-Day	sample-random-2	aper	8002FF2700	{"stalls":-217,"name":"","raining":false,"closed":null}	confirmed by independent implementations
+FruitSetTags	Market-Day	sample-random-2	oer	800002FF2700	{"stalls":-217,"name":"","raining":false,"closed":null}	confirmed by independent implementations
+FruitSetTags	Market-Day	sample-random-2	der	310B0101000202FF2705000C00	{"stalls":-217,"name":"","raining":false,"closed":null}	confirmed by independent implementations
+FruitSetTags	Market-Day	sample-random-2	cxer	<Market-Day><raining><false/></raining><stalls>-217</stalls><closed/><name/></Market-Day>	{"stalls":-217,"name":"","raining":false,"closed":null}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSetTags	Market-Day	sample-random-3	uper	C0BF75005CC0	{"stalls":-556,"name":"s","raining":true,"closed":null}	confirmed by independent implementations
+FruitSetTags	Market-Day	sample-random-3	aper	C002FDD40173	{"stalls":-556,"name":"s","raining":true,"closed":null}	confirmed by independent implementations
+FruitSetTags	Market-Day	sample-random-3	oer	80FF02FDD40173	{"stalls":-556,"name":"s","raining":true,"closed":null}	confirmed by independent implementations
+FruitSetTags	Market-Day	sample-random-3	der	310C0101FF0202FDD405000C0173	{"stalls":-556,"name":"s","raining":true,"closed":null}	confirmed by independent implementations
+FruitSetTags	Market-Day	sample-random-3	cxer	<Market-Day><raining><true/></raining><stalls>-556</stalls><closed/><name>s</name></Market-Day>	{"stalls":-556,"name":"s","raining":true,"closed":null}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSetTags	Market-Day	sample-random-4	uper	805840DC995940	{"stalls":97,"name":"ree","raining":false,"closed":null}	confirmed by independent implementations
+FruitSetTags	Market-Day	sample-random-4	aper	80016103726565	{"stalls":97,"name":"ree","raining":false,"closed":null}	confirmed by independent implementations
+FruitSetTags	Market-Day	sample-random-4	oer	8000016103726565	{"stalls":97,"name":"ree","raining":false,"closed":null}	confirmed by independent implementations
+FruitSetTags	Market-Day	sample-random-4	der	310D01010002016105000C03726565	{"stalls":97,"name":"ree","raining":false,"closed":null}	confirmed by independent implementations
+FruitSetTags	Market-Day	sample-random-4	cxer	<Market-Day><raining><false/></raining><stalls>97</stalls><closed/><name>ree</name></Market-Day>	{"stalls":97,"name":"ree","raining":false,"closed":null}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSetTags	Stall-Count	sample-minimal	uper	00400040004000	{"sold":0,"left":0,"spoiled":0,"open":false}	confirmed by independent implementations
+FruitSetTags	Stall-Count	sample-minimal	aper	00010001000100	{"sold":0,"left":0,"spoiled":0,"open":false}	confirmed by independent implementations
+FruitSetTags	Stall-Count	sample-minimal	oer	0000010001000100	{"sold":0,"left":0,"spoiled":0,"open":false}	confirmed by independent implementations
+FruitSetTags	Stall-Count	sample-minimal	der	310C010100470100830100C10100	{"sold":0,"left":0,"spoiled":0,"open":false}	confirmed by independent implementations
+FruitSetTags	Stall-Count	sample-minimal	cxer	<Stall-Count><open><false/></open><spoiled>0</spoiled><left>0</left><sold>0</sold></Stall-Count>	{"sold":0,"left":0,"spoiled":0,"open":false}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSetTags	Stall-Count	sample-full	uper	C04A804A804A804A80	{"sold":42,"left":42,"spoiled":42,"given":42,"open":true}	confirmed by independent implementations
+FruitSetTags	Stall-Count	sample-full	aper	C0012A012A012A012A	{"sold":42,"left":42,"spoiled":42,"given":42,"open":true}	confirmed by independent implementations
+FruitSetTags	Stall-Count	sample-full	oer	80FF012A012A012A012A	{"sold":42,"left":42,"spoiled":42,"given":42,"open":true}	confirmed by independent implementations
+FruitSetTags	Stall-Count	sample-full	der	310F0101FF47012A80012A83012AC1012A	{"sold":42,"left":42,"spoiled":42,"given":42,"open":true}	confirmed by independent implementations
+FruitSetTags	Stall-Count	sample-full	cxer	<Stall-Count><open><true/></open><spoiled>42</spoiled><given>42</given><left>42</left><sold>42</sold></Stall-Count>	{"sold":42,"left":42,"spoiled":42,"given":42,"open":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSetTags	Stall-Count	sample-random-0	uper	00809D0080B6C0803C80	{"sold":242,"left":731,"spoiled":628,"open":false}	confirmed by independent implementations
+FruitSetTags	Stall-Count	sample-random-0	aper	000202740202DB0200F2	{"sold":242,"left":731,"spoiled":628,"open":false}	confirmed by independent implementations
+FruitSetTags	Stall-Count	sample-random-0	oer	00000202740202DB0200F2	{"sold":242,"left":731,"spoiled":628,"open":false}	confirmed by independent implementations
+FruitSetTags	Stall-Count	sample-random-0	der	310F01010047020274830202DBC10200F2	{"sold":242,"left":731,"spoiled":628,"open":false}	confirmed by independent implementations
+FruitSetTags	Stall-Count	sample-random-0	cxer	<Stall-Count><open><false/></open><spoiled>628</spoiled><left>731</left><sold>242</sold></Stall-Count>	{"sold":242,"left":731,"spoiled":628,"open":false}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSetTags	Stall-Count	sample-random-1	uper	8080DFC05C00BF84408078C0	{"sold":483,"left":-495,"spoiled":895,"given":112,"open":false}	confirmed by independent implementations
+FruitSetTags	Stall-Count	sample-random-1	aper	8002037F017002FE110201E3	{"sold":483,"left":-495,"spoiled":895,"given":112,"open":false}	confirmed by independent implementations
+FruitSetTags	Stall-Count	sample-random-1	oer	800002037F017002FE110201E3	{"sold":483,"left":-495,"spoiled":895,"given":112,"open":false}	confirmed by independent implementations
+FruitSetTags	Stall-Count	sample-random-1	der	31120101004702037F8001708302FE11C10201E3	{"sold":483,"left":-495,"spoiled":895,"given":112,"open":false}	confirmed by independent implementations
+FruitSetTags	Stall-Count	sample-random-1	cxer	<Stall-Count><open><false/></open><spoiled>895</spoiled><given>112</given><left>-495</left><sold>483</sold></Stall-Count>	{"sold":483,"left":-495,"spoiled":895,"given":112,"open":false}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSetTags	Stall-Count	sample-random-2	uper	00BF7780BF4980BFC9C0	{"sold":-217,"left":-730,"spoiled":-546,"open":false}	confirmed by independent implementations
+FruitSetTags	Stall-Count	sample-random-2	aper	0002FDDE02FD2602FF27	{"sold":-217,"left":-730,"spoiled":-546,"open":false}	confirmed by independent implementations
+FruitSetTags	Stall-Count	sample-random-2	oer	000002FDDE02FD2602FF27	{"sold":-217,"left":-730,"spoiled":-546,"open":false}	confirmed by independent implementations
+FruitSetTags	Stall-Count	sample-random-2	der	310F0101004702FDDE8302FD26C102FF27	{"sold":-217,"left":-730,"spoiled":-546,"open":false}	confirmed by independent implementations
+FruitSetTags	Stall-Count	sample-random-2	cxer	<Stall-Count><open><false/></open><spoiled>-546</spoiled><left>-730</left><sold>-217</sold></Stall-Count>	{"sold":-217,"left":-730,"spoiled":-546,"open":false}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSetTags	Stall-Count	sample-random-3	uper	807980BF684080F300BF7500	{"sold":-556,"left":972,"spoiled":-26,"given":-607,"open":false}	confirmed by independent implementations
+FruitSetTags	Stall-Count	sample-random-3	aper	8001E602FDA10203CC02FDD4	{"sold":-556,"left":972,"spoiled":-26,"given":-607,"open":false}	confirmed by independent implementations
+FruitSetTags	Stall-Count	sample-random-3	oer	800001E602FDA10203CC02FDD4	{"sold":-556,"left":972,"spoiled":-26,"given":-607,"open":false}	confirmed by independent implementations
+FruitSetTags	Stall-Count	sample-random-3	der	31120101004701E68002FDA1830203CCC102FDD4	{"sold":-556,"left":972,"spoiled":-26,"given":-607,"open":false}	confirmed by independent implementations
+FruitSetTags	Stall-Count	sample-random-3	cxer	<Stall-Count><open><false/></open><spoiled>-26</spoiled><given>-607</given><left>972</left><sold>-556</sold></Stall-Count>	{"sold":-556,"left":972,"spoiled":-26,"given":-607,"open":false}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSetTags	Stall-Count	sample-random-4	uper	00BFABC0BFCC005840	{"sold":97,"left":-208,"spoiled":-337,"open":false}	confirmed by independent implementations
+FruitSetTags	Stall-Count	sample-random-4	aper	0002FEAF02FF300161	{"sold":97,"left":-208,"spoiled":-337,"open":false}	confirmed by independent implementations
+FruitSetTags	Stall-Count	sample-random-4	oer	000002FEAF02FF300161	{"sold":97,"left":-208,"spoiled":-337,"open":false}	confirmed by independent implementations
+FruitSetTags	Stall-Count	sample-random-4	der	310E0101004702FEAF8302FF30C10161	{"sold":97,"left":-208,"spoiled":-337,"open":false}	confirmed by independent implementations
+FruitSetTags	Stall-Count	sample-random-4	cxer	<Stall-Count><open><false/></open><spoiled>-337</spoiled><left>-208</left><sold>97</sold></Stall-Count>	{"sold":97,"left":-208,"spoiled":-337,"open":false}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSetTags	Payment	sample-minimal	uper	808000	{"cash":0}	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitSetTags	Payment	sample-minimal	aper	800100	{"cash":0}	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitSetTags	Payment	sample-minimal	oer	850100	{"cash":0}	confirmed by independent implementations
+FruitSetTags	Payment	sample-minimal	der	850100	{"cash":0}	confirmed by independent implementations
+FruitSetTags	Payment	sample-minimal	cxer	<Payment><cash>0</cash></Payment>	{"cash":0}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSetTags	Payment	sample-full	uper	809500	{"cash":42}	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitSetTags	Payment	sample-full	aper	80012A	{"cash":42}	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitSetTags	Payment	sample-full	oer	85012A	{"cash":42}	confirmed by independent implementations
+FruitSetTags	Payment	sample-full	der	85012A	{"cash":42}	confirmed by independent implementations
+FruitSetTags	Payment	sample-full	cxer	<Payment><cash>42</cash></Payment>	{"cash":42}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSetTags	Payment	sample-random-0	uper	8100CA80	{"cash":405}	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitSetTags	Payment	sample-random-0	aper	80020195	{"cash":405}	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitSetTags	Payment	sample-random-0	oer	85020195	{"cash":405}	confirmed by independent implementations
+FruitSetTags	Payment	sample-random-0	der	85020195	{"cash":405}	confirmed by independent implementations
+FruitSetTags	Payment	sample-random-0	cxer	<Payment><cash>405</cash></Payment>	{"cash":405}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSetTags	Payment	sample-random-1	uper	02EB91C34740	{"card":"kHpht"}	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitSetTags	Payment	sample-random-1	aper	00056B48706874	{"card":"kHpht"}	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitSetTags	Payment	sample-random-1	oer	82056B48706874	{"card":"kHpht"}	confirmed by independent implementations
+FruitSetTags	Payment	sample-random-1	der	82056B48706874	{"card":"kHpht"}	confirmed by independent implementations
+FruitSetTags	Payment	sample-random-1	cxer	<Payment><card>kHpht</card></Payment>	{"card":"kHpht"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSetTags	Payment	sample-random-2	uper	8100A900	{"cash":338}	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitSetTags	Payment	sample-random-2	aper	80020152	{"cash":338}	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitSetTags	Payment	sample-random-2	oer	85020152	{"cash":338}	confirmed by independent implementations
+FruitSetTags	Payment	sample-random-2	der	85020152	{"cash":338}	confirmed by independent implementations
+FruitSetTags	Payment	sample-random-2	cxer	<Payment><cash>338</cash></Payment>	{"cash":338}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSetTags	Payment	sample-random-3	uper	817F7C80	{"cash":-263}	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitSetTags	Payment	sample-random-3	aper	8002FEF9	{"cash":-263}	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitSetTags	Payment	sample-random-3	oer	8502FEF9	{"cash":-263}	confirmed by independent implementations
+FruitSetTags	Payment	sample-random-3	der	8502FEF9	{"cash":-263}	confirmed by independent implementations
+FruitSetTags	Payment	sample-random-3	cxer	<Payment><cash>-263</cash></Payment>	{"cash":-263}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSetTags	Payment	sample-random-4	uper	024CB1B698	{"card":"LXmS"}	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitSetTags	Payment	sample-random-4	aper	00044C586D53	{"card":"LXmS"}	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitSetTags	Payment	sample-random-4	oer	82044C586D53	{"card":"LXmS"}	confirmed by independent implementations
+FruitSetTags	Payment	sample-random-4	der	82044C586D53	{"card":"LXmS"}	confirmed by independent implementations
+FruitSetTags	Payment	sample-random-4	cxer	<Payment><card>LXmS</card></Payment>	{"card":"LXmS"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSetTags	Sale	sample-minimal	oer	0085010000	{"item":"","payment":{"cash":0},"receipt":false}	confirmed by independent implementations
+FruitSetTags	Sale	sample-minimal	der	31088101008400850100	{"item":"","payment":{"cash":0},"receipt":false}	confirmed by independent implementations
+FruitSetTags	Sale	sample-minimal	cxer	<Sale><receipt><false/></receipt><payment><cash>0</cash></payment><item/></Sale>	{"item":"","payment":{"cash":0},"receipt":false}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSetTags	Sale	sample-full	oer	FF85012A086162636465666768	{"item":"abcdefgh","payment":{"cash":42},"receipt":true}	confirmed by independent implementations
+FruitSetTags	Sale	sample-full	der	31108101FF8408616263646566676885012A	{"item":"abcdefgh","payment":{"cash":42},"receipt":true}	confirmed by independent implementations
+FruitSetTags	Sale	sample-full	cxer	<Sale><receipt><true/></receipt><payment><cash>42</cash></payment><item>abcdefgh</item></Sale>	{"item":"abcdefgh","payment":{"cash":42},"receipt":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSetTags	Sale	sample-random-0	oer	FF820645463057576B03746A61	{"item":"tja","payment":{"card":"EF0WWk"},"receipt":true}	confirmed by independent implementations
+FruitSetTags	Sale	sample-random-0	der	31108101FF820645463057576B8403746A61	{"item":"tja","payment":{"card":"EF0WWk"},"receipt":true}	confirmed by independent implementations
+FruitSetTags	Sale	sample-random-0	cxer	<Sale><receipt><true/></receipt><payment><card>EF0WWk</card></payment><item>tja</item></Sale>	{"item":"tja","payment":{"card":"EF0WWk"},"receipt":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSetTags	Sale	sample-random-1	oer	00850170047767766E	{"item":"wgvn","payment":{"cash":112},"receipt":false}	confirmed by independent implementations
+FruitSetTags	Sale	sample-random-1	der	310C81010084047767766E850170	{"item":"wgvn","payment":{"cash":112},"receipt":false}	confirmed by independent implementations
+FruitSetTags	Sale	sample-random-1	cxer	<Sale><receipt><false/></receipt><payment><cash>112</cash></payment><item>wgvn</item></Sale>	{"item":"wgvn","payment":{"cash":112},"receipt":false}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSetTags	Sale	sample-random-2	oer	FF8502FCC900	{"item":"","payment":{"cash":-823},"receipt":true}	confirmed by independent implementations
+FruitSetTags	Sale	sample-random-2	der	31098101FF84008502FCC9	{"item":"","payment":{"cash":-823},"receipt":true}	confirmed by independent implementations
+FruitSetTags	Sale	sample-random-2	cxer	<Sale><receipt><true/></receipt><payment><cash>-823</cash></payment><item/></Sale>	{"item":"","payment":{"cash":-823},"receipt":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSetTags	Sale	sample-random-3	oer	FF8502FC46066A677362646C	{"item":"jgsbdl","payment":{"cash":-954},"receipt":true}	confirmed by independent implementations
+FruitSetTags	Sale	sample-random-3	der	310F8101FF84066A677362646C8502FC46	{"item":"jgsbdl","payment":{"cash":-954},"receipt":true}	confirmed by independent implementations
+FruitSetTags	Sale	sample-random-3	cxer	<Sale><receipt><true/></receipt><payment><cash>-954</cash></payment><item>jgsbdl</item></Sale>	{"item":"jgsbdl","payment":{"cash":-954},"receipt":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSetTags	Sale	sample-random-4	oer	00850200F1027670	{"item":"vp","payment":{"cash":241},"receipt":false}	confirmed by independent implementations
+FruitSetTags	Sale	sample-random-4	der	310B81010084027670850200F1	{"item":"vp","payment":{"cash":241},"receipt":false}	confirmed by independent implementations
+FruitSetTags	Sale	sample-random-4	cxer	<Sale><receipt><false/></receipt><payment><cash>241</cash></payment><item>vp</item></Sale>	{"item":"vp","payment":{"cash":241},"receipt":false}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSetTags	Stall-Stock	sample-minimal	uper	0080008000	{"apples":0,"pears":0}	confirmed by independent implementations
+FruitSetTags	Stall-Stock	sample-minimal	aper	0001000100	{"apples":0,"pears":0}	confirmed by independent implementations
+FruitSetTags	Stall-Stock	sample-minimal	oer	0001000100	{"apples":0,"pears":0}	confirmed by independent implementations
+FruitSetTags	Stall-Stock	sample-minimal	der	3106800100810100	{"apples":0,"pears":0}	confirmed by independent implementations
+FruitSetTags	Stall-Stock	sample-minimal	cxer	<Stall-Stock><apples>0</apples><pears>0</pears></Stall-Stock>	{"apples":0,"pears":0}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSetTags	Stall-Stock	sample-full	uper	8095009501C0804A80804A80	{"apples":42,"pears":42,"plums":42,"figs":42}	confirmed by independent implementations
+FruitSetTags	Stall-Stock	sample-full	aper	80012A012A038002012A02012A	{"apples":42,"pears":42,"plums":42,"figs":42}	confirmed by independent implementations
+FruitSetTags	Stall-Stock	sample-full	oer	80012A012A0206C002012A02012A	{"apples":42,"pears":42,"plums":42,"figs":42}	confirmed by independent implementations
+FruitSetTags	Stall-Stock	sample-full	der	310C80012A81012A82012A83012A	{"apples":42,"pears":42,"plums":42,"figs":42}	confirmed by independent implementations
+FruitSetTags	Stall-Stock	sample-full	cxer	<Stall-Stock><apples>42</apples><pears>42</pears><plums>42</plums><figs>42</figs></Stall-Stock>	{"apples":42,"pears":42,"plums":42,"figs":42}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSetTags	Stall-Stock	sample-random-0	uper	81007901016D8180C080D740	{"apples":242,"pears":731,"plums":861}	confirmed by independent implementations
+FruitSetTags	Stall-Stock	sample-random-0	aper	800200F20202DB03000302035D	{"apples":242,"pears":731,"plums":861}	confirmed by independent implementations
+FruitSetTags	Stall-Stock	sample-random-0	oer	800200F20202DB0206800302035D	{"apples":242,"pears":731,"plums":861}	confirmed by independent implementations
+FruitSetTags	Stall-Stock	sample-random-0	der	310C800200F2810202DB8202035D	{"apples":242,"pears":731,"plums":861}	confirmed by independent implementations
+FruitSetTags	Stall-Stock	sample-random-0	cxer	<Stall-Stock><apples>242</apples><pears>731</pears><plums>861</plums></Stall-Stock>	{"apples":242,"pears":731,"plums":861}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSetTags	Stall-Stock	sample-random-1	uper	8100F1817F0881C0C0BFAEC0C0BF6740	{"apples":483,"pears":-495,"plums":-325,"figs":-611}	confirmed by independent implementations
+FruitSetTags	Stall-Stock	sample-random-1	aper	800201E302FE1103800302FEBB0302FD9D	{"apples":483,"pears":-495,"plums":-325,"figs":-611}	confirmed by independent implementations
+FruitSetTags	Stall-Stock	sample-random-1	oer	800201E302FE110206C00302FEBB0302FD9D	{"apples":483,"pears":-495,"plums":-325,"figs":-611}	confirmed by independent implementations
+FruitSetTags	Stall-Stock	sample-random-1	der	3110800201E38102FE118202FEBB8302FD9D	{"apples":483,"pears":-495,"plums":-325,"figs":-611}	confirmed by independent implementations
+FruitSetTags	Stall-Stock	sample-random-1	cxer	<Stall-Stock><apples>483</apples><pears>-495</pears><plums>-325</plums><figs>-611</figs></Stall-Stock>	{"apples":483,"pears":-495,"plums":-325,"figs":-611}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSetTags	Stall-Stock	sample-random-2	uper	817F93817E930140807700	{"apples":-217,"pears":-730,"figs":-36}	confirmed by independent implementations
+FruitSetTags	Stall-Stock	sample-random-2	aper	8002FF2702FD2602800201DC	{"apples":-217,"pears":-730,"figs":-36}	confirmed by independent implementations
+FruitSetTags	Stall-Stock	sample-random-2	oer	8002FF2702FD260206400201DC	{"apples":-217,"pears":-730,"figs":-36}	confirmed by independent implementations
+FruitSetTags	Stall-Stock	sample-random-2	der	310B8002FF278102FD268301DC	{"apples":-217,"pears":-730,"figs":-36}	confirmed by independent implementations
+FruitSetTags	Stall-Stock	sample-random-2	cxer	<Stall-Stock><apples>-217</apples><pears>-730</pears><figs>-36</figs></Stall-Stock>	{"apples":-217,"pears":-730,"figs":-36}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSetTags	Stall-Stock	sample-random-3	uper	817EEA0101E60140C0BF2C80	{"apples":-556,"pears":972,"figs":-846}	confirmed by independent implementations
+FruitSetTags	Stall-Stock	sample-random-3	aper	8002FDD40203CC02800302FCB2	{"apples":-556,"pears":972,"figs":-846}	confirmed by independent implementations
+FruitSetTags	Stall-Stock	sample-random-3	oer	8002FDD40203CC0206400302FCB2	{"apples":-556,"pears":972,"figs":-846}	confirmed by independent implementations
+FruitSetTags	Stall-Stock	sample-random-3	der	310C8002FDD4810203CC8302FCB2	{"apples":-556,"pears":972,"figs":-846}	confirmed by independent implementations
+FruitSetTags	Stall-Stock	sample-random-3	cxer	<Stall-Stock><apples>-556</apples><pears>972</pears><figs>-846</figs></Stall-Stock>	{"apples":-556,"pears":972,"figs":-846}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSetTags	Stall-Stock	sample-random-4	uper	80B0817F980180C0803C40	{"apples":97,"pears":-208,"plums":241}	confirmed by independent implementations
+FruitSetTags	Stall-Stock	sample-random-4	aper	80016102FF300300030200F1	{"apples":97,"pears":-208,"plums":241}	confirmed by independent implementations
+FruitSetTags	Stall-Stock	sample-random-4	oer	80016102FF30020680030200F1	{"apples":97,"pears":-208,"plums":241}	confirmed by independent implementations
+FruitSetTags	Stall-Stock	sample-random-4	der	310B8001618102FF30820200F1	{"apples":97,"pears":-208,"plums":241}	confirmed by independent implementations
+FruitSetTags	Stall-Stock	sample-random-4	cxer	<Stall-Stock><apples>97</apples><pears>-208</pears><plums>241</plums></Stall-Stock>	{"apples":97,"pears":-208,"plums":241}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type

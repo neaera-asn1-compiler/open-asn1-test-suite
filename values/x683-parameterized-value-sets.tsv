@@ -1,0 +1,5 @@
+module	type	label	jer
+FruitParameterizedValueSets	Picking-Days	first	3
+FruitParameterizedValueSets	Picking-Days	last	9
+FruitParameterizedValueSets	Harvest	late	{"day":30,"crates":15}
+FruitParameterizedValueSets	Harvest	early	{"day":1,"crates":0}

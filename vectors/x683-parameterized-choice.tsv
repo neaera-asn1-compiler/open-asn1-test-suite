@@ -1,0 +1,166 @@
+module	type	label	encoding	octets	jer	clause
+FruitParameterizedChoice	Count-Change	keep	uper	D4	{"keep":42}	X.683 9.7; X.691 23.6, 13.2.5, 11.5.7.1; X.696 20.1, 10.3 a; X.690 8.13, 8.14, 8.3; X.680 31.2.7 b
+FruitParameterizedChoice	Count-Change	keep	aper	D4	{"keep":42}	X.683 9.7; X.691 23.6, 13.2.5, 11.5.7.1; X.696 20.1, 10.3 a; X.690 8.13, 8.14, 8.3; X.680 31.2.7 b
+FruitParameterizedChoice	Count-Change	keep	oer	812A	{"keep":42}	X.683 9.7; X.691 23.6, 13.2.5, 11.5.7.1; X.696 20.1, 10.3 a; X.690 8.13, 8.14, 8.3; X.680 31.2.7 b
+FruitParameterizedChoice	Count-Change	keep	der	A10302012A	{"keep":42}	X.683 9.7; X.691 23.6, 13.2.5, 11.5.7.1; X.696 20.1, 10.3 a; X.690 8.13, 8.14, 8.3; X.680 31.2.7 b
+FruitParameterizedChoice	Count-Change	keep	cxer	<Count-Change><keep>42</keep></Count-Change>	{"keep":42}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedChoice	Count-Change	drop	uper	00	{"drop":null}	X.683 9.7; X.691 23.6, 24; X.696 20.1, 21; X.690 8.13, 8.14, 8.8; X.680 31.2.7 b
+FruitParameterizedChoice	Count-Change	drop	aper	00	{"drop":null}	X.683 9.7; X.691 23.6, 24; X.696 20.1, 21; X.690 8.13, 8.14, 8.8; X.680 31.2.7 b
+FruitParameterizedChoice	Count-Change	drop	oer	80	{"drop":null}	X.683 9.7; X.691 23.6, 24; X.696 20.1, 21; X.690 8.13, 8.14, 8.8; X.680 31.2.7 b
+FruitParameterizedChoice	Count-Change	drop	der	A0020500	{"drop":null}	X.683 9.7; X.691 23.6, 24; X.696 20.1, 21; X.690 8.13, 8.14, 8.8; X.680 31.2.7 b
+FruitParameterizedChoice	Count-Change	drop	cxer	<Count-Change><drop/></Count-Change>	{"drop":null}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedChoice	Note-Change	keep	uper	BA1970F2	{"keep":"Pear"}	X.683 9.7; X.691 23.6, 13.2.5, 11.5.7.1; X.696 20.1, 10.3 a; X.690 8.13, 8.14, 8.3; X.680 31.2.7 b; X.691 30.5; X.696 27; X.690 8.23
+FruitParameterizedChoice	Note-Change	keep	aper	B050656172	{"keep":"Pear"}	X.683 9.7; X.691 23.6, 13.2.5, 11.5.7.1; X.696 20.1, 10.3 a; X.690 8.13, 8.14, 8.3; X.680 31.2.7 b; X.691 30.5; X.696 27; X.690 8.23
+FruitParameterizedChoice	Note-Change	keep	oer	810450656172	{"keep":"Pear"}	X.683 9.7; X.691 23.6, 13.2.5, 11.5.7.1; X.696 20.1, 10.3 a; X.690 8.13, 8.14, 8.3; X.680 31.2.7 b; X.691 30.5; X.696 27; X.690 8.23
+FruitParameterizedChoice	Note-Change	keep	der	A1061A0450656172	{"keep":"Pear"}	X.683 9.7; X.691 23.6, 13.2.5, 11.5.7.1; X.696 20.1, 10.3 a; X.690 8.13, 8.14, 8.3; X.680 31.2.7 b; X.691 30.5; X.696 27; X.690 8.23
+FruitParameterizedChoice	Note-Change	keep	cxer	<Note-Change><keep>Pear</keep></Note-Change>	{"keep":"Pear"}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedChoice	Note-Change	drop	uper	00	{"drop":null}	X.683 9.7; X.691 23.6, 24; X.696 20.1, 21; X.690 8.13, 8.14, 8.8; X.680 31.2.7 b
+FruitParameterizedChoice	Note-Change	drop	aper	00	{"drop":null}	X.683 9.7; X.691 23.6, 24; X.696 20.1, 21; X.690 8.13, 8.14, 8.8; X.680 31.2.7 b
+FruitParameterizedChoice	Note-Change	drop	oer	80	{"drop":null}	X.683 9.7; X.691 23.6, 24; X.696 20.1, 21; X.690 8.13, 8.14, 8.8; X.680 31.2.7 b
+FruitParameterizedChoice	Note-Change	drop	der	A0020500	{"drop":null}	X.683 9.7; X.691 23.6, 24; X.696 20.1, 21; X.690 8.13, 8.14, 8.8; X.680 31.2.7 b
+FruitParameterizedChoice	Note-Change	drop	cxer	<Note-Change><drop/></Note-Change>	{"drop":null}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedChoice	Bin-Change	keep	uper	A8	{"keep":{"row":2,"sealed":true}}	X.683 9.7; X.691 23.6, 13.2.5, 11.5.7.1; X.696 20.1, 10.3 a; X.690 8.13, 8.14, 8.3; X.680 31.2.7 b; X.691 19, 12; X.696 16, 9; X.690 8.9, 8.2
+FruitParameterizedChoice	Bin-Change	keep	aper	A8	{"keep":{"row":2,"sealed":true}}	X.683 9.7; X.691 23.6, 13.2.5, 11.5.7.1; X.696 20.1, 10.3 a; X.690 8.13, 8.14, 8.3; X.680 31.2.7 b; X.691 19, 12; X.696 16, 9; X.690 8.9, 8.2
+FruitParameterizedChoice	Bin-Change	keep	oer	8102FF	{"keep":{"row":2,"sealed":true}}	X.683 9.7; X.691 23.6, 13.2.5, 11.5.7.1; X.696 20.1, 10.3 a; X.690 8.13, 8.14, 8.3; X.680 31.2.7 b; X.691 19, 12; X.696 16, 9; X.690 8.9, 8.2
+FruitParameterizedChoice	Bin-Change	keep	der	A10830060201020101FF	{"keep":{"row":2,"sealed":true}}	X.683 9.7; X.691 23.6, 13.2.5, 11.5.7.1; X.696 20.1, 10.3 a; X.690 8.13, 8.14, 8.3; X.680 31.2.7 b; X.691 19, 12; X.696 16, 9; X.690 8.9, 8.2
+FruitParameterizedChoice	Bin-Change	keep	cxer	<Bin-Change><keep><row>2</row><sealed><true/></sealed></keep></Bin-Change>	{"keep":{"row":2,"sealed":true}}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedChoice	Order	dropped	uper	00	{"count":{"drop":null},"urgent":false}	X.683 9.7; X.691 23.6, 24; X.696 20.1, 21; X.690 8.13, 8.14, 8.8; X.680 31.2.7 b; X.691 19, 12; X.696 16, 9; X.690 8.9, 8.2
+FruitParameterizedChoice	Order	dropped	aper	00	{"count":{"drop":null},"urgent":false}	X.683 9.7; X.691 23.6, 24; X.696 20.1, 21; X.690 8.13, 8.14, 8.8; X.680 31.2.7 b; X.691 19, 12; X.696 16, 9; X.690 8.9, 8.2
+FruitParameterizedChoice	Order	dropped	oer	8000	{"count":{"drop":null},"urgent":false}	X.683 9.7; X.691 23.6, 24; X.696 20.1, 21; X.690 8.13, 8.14, 8.8; X.680 31.2.7 b; X.691 19, 12; X.696 16, 9; X.690 8.9, 8.2
+FruitParameterizedChoice	Order	dropped	der	3007A0020500010100	{"count":{"drop":null},"urgent":false}	X.683 9.7; X.691 23.6, 24; X.696 20.1, 21; X.690 8.13, 8.14, 8.8; X.680 31.2.7 b; X.691 19, 12; X.696 16, 9; X.690 8.9, 8.2
+FruitParameterizedChoice	Order	dropped	cxer	<Order><count><drop/></count><urgent><false/></urgent></Order>	{"count":{"drop":null},"urgent":false}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedChoice	Order	kept	uper	FF	{"count":{"keep":63},"urgent":true}	X.683 9.7; X.691 23.6, 13.2.5, 11.5.7.1; X.696 20.1, 10.3 a; X.690 8.13, 8.14, 8.3; X.680 31.2.7 b; X.691 19, 12; X.696 16, 9; X.690 8.9, 8.2
+FruitParameterizedChoice	Order	kept	aper	FF	{"count":{"keep":63},"urgent":true}	X.683 9.7; X.691 23.6, 13.2.5, 11.5.7.1; X.696 20.1, 10.3 a; X.690 8.13, 8.14, 8.3; X.680 31.2.7 b; X.691 19, 12; X.696 16, 9; X.690 8.9, 8.2
+FruitParameterizedChoice	Order	kept	oer	813FFF	{"count":{"keep":63},"urgent":true}	X.683 9.7; X.691 23.6, 13.2.5, 11.5.7.1; X.696 20.1, 10.3 a; X.690 8.13, 8.14, 8.3; X.680 31.2.7 b; X.691 19, 12; X.696 16, 9; X.690 8.9, 8.2
+FruitParameterizedChoice	Order	kept	der	3008A10302013F0101FF	{"count":{"keep":63},"urgent":true}	X.683 9.7; X.691 23.6, 13.2.5, 11.5.7.1; X.696 20.1, 10.3 a; X.690 8.13, 8.14, 8.3; X.680 31.2.7 b; X.691 19, 12; X.696 16, 9; X.690 8.9, 8.2
+FruitParameterizedChoice	Order	kept	cxer	<Order><count><keep>63</keep></count><urgent><true/></urgent></Order>	{"count":{"keep":63},"urgent":true}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedChoice	Apple-Count	sample-minimal	uper	00	0	confirmed by independent implementations
+FruitParameterizedChoice	Apple-Count	sample-minimal	aper	00	0	confirmed by independent implementations
+FruitParameterizedChoice	Apple-Count	sample-minimal	oer	00	0	confirmed by independent implementations
+FruitParameterizedChoice	Apple-Count	sample-minimal	der	020100	0	confirmed by independent implementations
+FruitParameterizedChoice	Apple-Count	sample-minimal	cxer	<Apple-Count>0</Apple-Count>	0	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedChoice	Apple-Count	sample-full	uper	FC	63	confirmed by independent implementations
+FruitParameterizedChoice	Apple-Count	sample-full	aper	FC	63	confirmed by independent implementations
+FruitParameterizedChoice	Apple-Count	sample-full	oer	3F	63	confirmed by independent implementations
+FruitParameterizedChoice	Apple-Count	sample-full	der	02013F	63	confirmed by independent implementations
+FruitParameterizedChoice	Apple-Count	sample-full	cxer	<Apple-Count>63</Apple-Count>	63	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedChoice	Apple-Count	sample-random-0	uper	8C	35	confirmed by independent implementations
+FruitParameterizedChoice	Apple-Count	sample-random-0	aper	8C	35	confirmed by independent implementations
+FruitParameterizedChoice	Apple-Count	sample-random-0	oer	23	35	confirmed by independent implementations
+FruitParameterizedChoice	Apple-Count	sample-random-0	der	020123	35	confirmed by independent implementations
+FruitParameterizedChoice	Apple-Count	sample-random-0	cxer	<Apple-Count>35</Apple-Count>	35	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedChoice	Apple-Count	sample-random-1	uper	20	8	confirmed by independent implementations
+FruitParameterizedChoice	Apple-Count	sample-random-1	aper	20	8	confirmed by independent implementations
+FruitParameterizedChoice	Apple-Count	sample-random-1	oer	08	8	confirmed by independent implementations
+FruitParameterizedChoice	Apple-Count	sample-random-1	der	020108	8	confirmed by independent implementations
+FruitParameterizedChoice	Apple-Count	sample-random-1	cxer	<Apple-Count>8</Apple-Count>	8	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedChoice	Apple-Count	sample-random-2	uper	D8	54	confirmed by independent implementations
+FruitParameterizedChoice	Apple-Count	sample-random-2	aper	D8	54	confirmed by independent implementations
+FruitParameterizedChoice	Apple-Count	sample-random-2	oer	36	54	confirmed by independent implementations
+FruitParameterizedChoice	Apple-Count	sample-random-2	der	020136	54	confirmed by independent implementations
+FruitParameterizedChoice	Apple-Count	sample-random-2	cxer	<Apple-Count>54</Apple-Count>	54	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedChoice	Apple-Count	sample-random-3	uper	80	32	confirmed by independent implementations
+FruitParameterizedChoice	Apple-Count	sample-random-3	aper	80	32	confirmed by independent implementations
+FruitParameterizedChoice	Apple-Count	sample-random-3	oer	20	32	confirmed by independent implementations
+FruitParameterizedChoice	Apple-Count	sample-random-3	der	020120	32	confirmed by independent implementations
+FruitParameterizedChoice	Apple-Count	sample-random-3	cxer	<Apple-Count>32</Apple-Count>	32	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedChoice	Apple-Count	sample-random-4	uper	08	2	confirmed by independent implementations
+FruitParameterizedChoice	Apple-Count	sample-random-4	aper	08	2	confirmed by independent implementations
+FruitParameterizedChoice	Apple-Count	sample-random-4	oer	02	2	confirmed by independent implementations
+FruitParameterizedChoice	Apple-Count	sample-random-4	der	020102	2	confirmed by independent implementations
+FruitParameterizedChoice	Apple-Count	sample-random-4	cxer	<Apple-Count>2</Apple-Count>	2	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedChoice	Bin	sample-minimal	uper	00	{"row":0,"sealed":false}	confirmed by independent implementations
+FruitParameterizedChoice	Bin	sample-minimal	aper	00	{"row":0,"sealed":false}	confirmed by independent implementations
+FruitParameterizedChoice	Bin	sample-minimal	oer	0000	{"row":0,"sealed":false}	confirmed by independent implementations
+FruitParameterizedChoice	Bin	sample-minimal	der	3006020100010100	{"row":0,"sealed":false}	confirmed by independent implementations
+FruitParameterizedChoice	Bin	sample-minimal	cxer	<Bin><row>0</row><sealed><false/></sealed></Bin>	{"row":0,"sealed":false}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedChoice	Bin	sample-full	uper	F0	{"row":7,"sealed":true}	confirmed by independent implementations
+FruitParameterizedChoice	Bin	sample-full	aper	F0	{"row":7,"sealed":true}	confirmed by independent implementations
+FruitParameterizedChoice	Bin	sample-full	oer	07FF	{"row":7,"sealed":true}	confirmed by independent implementations
+FruitParameterizedChoice	Bin	sample-full	der	30060201070101FF	{"row":7,"sealed":true}	confirmed by independent implementations
+FruitParameterizedChoice	Bin	sample-full	cxer	<Bin><row>7</row><sealed><true/></sealed></Bin>	{"row":7,"sealed":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedChoice	Bin	sample-random-0	uper	80	{"row":4,"sealed":false}	confirmed by independent implementations
+FruitParameterizedChoice	Bin	sample-random-0	aper	80	{"row":4,"sealed":false}	confirmed by independent implementations
+FruitParameterizedChoice	Bin	sample-random-0	oer	0400	{"row":4,"sealed":false}	confirmed by independent implementations
+FruitParameterizedChoice	Bin	sample-random-0	der	3006020104010100	{"row":4,"sealed":false}	confirmed by independent implementations
+FruitParameterizedChoice	Bin	sample-random-0	cxer	<Bin><row>4</row><sealed><false/></sealed></Bin>	{"row":4,"sealed":false}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedChoice	Bin	sample-random-1	uper	30	{"row":1,"sealed":true}	confirmed by independent implementations
+FruitParameterizedChoice	Bin	sample-random-1	aper	30	{"row":1,"sealed":true}	confirmed by independent implementations
+FruitParameterizedChoice	Bin	sample-random-1	oer	01FF	{"row":1,"sealed":true}	confirmed by independent implementations
+FruitParameterizedChoice	Bin	sample-random-1	der	30060201010101FF	{"row":1,"sealed":true}	confirmed by independent implementations
+FruitParameterizedChoice	Bin	sample-random-1	cxer	<Bin><row>1</row><sealed><true/></sealed></Bin>	{"row":1,"sealed":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedChoice	Bin	sample-random-2	uper	C0	{"row":6,"sealed":false}	confirmed by independent implementations
+FruitParameterizedChoice	Bin	sample-random-2	aper	C0	{"row":6,"sealed":false}	confirmed by independent implementations
+FruitParameterizedChoice	Bin	sample-random-2	oer	0600	{"row":6,"sealed":false}	confirmed by independent implementations
+FruitParameterizedChoice	Bin	sample-random-2	der	3006020106010100	{"row":6,"sealed":false}	confirmed by independent implementations
+FruitParameterizedChoice	Bin	sample-random-2	cxer	<Bin><row>6</row><sealed><false/></sealed></Bin>	{"row":6,"sealed":false}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedChoice	Bin	sample-random-3	uper	90	{"row":4,"sealed":true}	confirmed by independent implementations
+FruitParameterizedChoice	Bin	sample-random-3	aper	90	{"row":4,"sealed":true}	confirmed by independent implementations
+FruitParameterizedChoice	Bin	sample-random-3	oer	04FF	{"row":4,"sealed":true}	confirmed by independent implementations
+FruitParameterizedChoice	Bin	sample-random-3	der	30060201040101FF	{"row":4,"sealed":true}	confirmed by independent implementations
+FruitParameterizedChoice	Bin	sample-random-3	cxer	<Bin><row>4</row><sealed><true/></sealed></Bin>	{"row":4,"sealed":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedChoice	Order	sample-minimal	uper	00	{"count":{"drop":null},"urgent":false}	confirmed by independent implementations
+FruitParameterizedChoice	Order	sample-minimal	aper	00	{"count":{"drop":null},"urgent":false}	confirmed by independent implementations
+FruitParameterizedChoice	Order	sample-minimal	oer	8000	{"count":{"drop":null},"urgent":false}	confirmed by independent implementations
+FruitParameterizedChoice	Order	sample-minimal	der	3007A0020500010100	{"count":{"drop":null},"urgent":false}	confirmed by independent implementations
+FruitParameterizedChoice	Order	sample-minimal	cxer	<Order><count><drop/></count><urgent><false/></urgent></Order>	{"count":{"drop":null},"urgent":false}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedChoice	Order	sample-full	uper	40	{"count":{"drop":null},"urgent":true}	confirmed by independent implementations
+FruitParameterizedChoice	Order	sample-full	aper	40	{"count":{"drop":null},"urgent":true}	confirmed by independent implementations
+FruitParameterizedChoice	Order	sample-full	oer	80FF	{"count":{"drop":null},"urgent":true}	confirmed by independent implementations
+FruitParameterizedChoice	Order	sample-full	der	3007A00205000101FF	{"count":{"drop":null},"urgent":true}	confirmed by independent implementations
+FruitParameterizedChoice	Order	sample-full	cxer	<Order><count><drop/></count><urgent><true/></urgent></Order>	{"count":{"drop":null},"urgent":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedChoice	Order	sample-random-1	uper	D3	{"count":{"keep":41},"urgent":true}	confirmed by independent implementations
+FruitParameterizedChoice	Order	sample-random-1	aper	D3	{"count":{"keep":41},"urgent":true}	confirmed by independent implementations
+FruitParameterizedChoice	Order	sample-random-1	oer	8129FF	{"count":{"keep":41},"urgent":true}	confirmed by independent implementations
+FruitParameterizedChoice	Order	sample-random-1	der	3008A1030201290101FF	{"count":{"keep":41},"urgent":true}	confirmed by independent implementations
+FruitParameterizedChoice	Order	sample-random-1	cxer	<Order><count><keep>41</keep></count><urgent><true/></urgent></Order>	{"count":{"keep":41},"urgent":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedChoice	Order	sample-random-4	uper	8F	{"count":{"keep":7},"urgent":true}	confirmed by independent implementations
+FruitParameterizedChoice	Order	sample-random-4	aper	8F	{"count":{"keep":7},"urgent":true}	confirmed by independent implementations
+FruitParameterizedChoice	Order	sample-random-4	oer	8107FF	{"count":{"keep":7},"urgent":true}	confirmed by independent implementations
+FruitParameterizedChoice	Order	sample-random-4	der	3008A1030201070101FF	{"count":{"keep":7},"urgent":true}	confirmed by independent implementations
+FruitParameterizedChoice	Order	sample-random-4	cxer	<Order><count><keep>7</keep></count><urgent><true/></urgent></Order>	{"count":{"keep":7},"urgent":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedChoice	Count-Change	sample-minimal	uper	00	{"drop":null}	confirmed by independent implementations
+FruitParameterizedChoice	Count-Change	sample-minimal	aper	00	{"drop":null}	confirmed by independent implementations
+FruitParameterizedChoice	Count-Change	sample-minimal	oer	80	{"drop":null}	confirmed by independent implementations
+FruitParameterizedChoice	Count-Change	sample-minimal	der	A0020500	{"drop":null}	confirmed by independent implementations
+FruitParameterizedChoice	Count-Change	sample-minimal	cxer	<Count-Change><drop/></Count-Change>	{"drop":null}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedChoice	Count-Change	sample-random-1	uper	D2	{"keep":41}	confirmed by independent implementations
+FruitParameterizedChoice	Count-Change	sample-random-1	aper	D2	{"keep":41}	confirmed by independent implementations
+FruitParameterizedChoice	Count-Change	sample-random-1	oer	8129	{"keep":41}	confirmed by independent implementations
+FruitParameterizedChoice	Count-Change	sample-random-1	der	A103020129	{"keep":41}	confirmed by independent implementations
+FruitParameterizedChoice	Count-Change	sample-random-1	cxer	<Count-Change><keep>41</keep></Count-Change>	{"keep":41}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedChoice	Count-Change	sample-random-4	uper	8E	{"keep":7}	confirmed by independent implementations
+FruitParameterizedChoice	Count-Change	sample-random-4	aper	8E	{"keep":7}	confirmed by independent implementations
+FruitParameterizedChoice	Count-Change	sample-random-4	oer	8107	{"keep":7}	confirmed by independent implementations
+FruitParameterizedChoice	Count-Change	sample-random-4	der	A103020107	{"keep":7}	confirmed by independent implementations
+FruitParameterizedChoice	Count-Change	sample-random-4	cxer	<Count-Change><keep>7</keep></Count-Change>	{"keep":7}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedChoice	Note-Change	sample-minimal	uper	00	{"drop":null}	confirmed by independent implementations
+FruitParameterizedChoice	Note-Change	sample-minimal	aper	00	{"drop":null}	confirmed by independent implementations
+FruitParameterizedChoice	Note-Change	sample-minimal	oer	80	{"drop":null}	confirmed by independent implementations
+FruitParameterizedChoice	Note-Change	sample-minimal	der	A0020500	{"drop":null}	confirmed by independent implementations
+FruitParameterizedChoice	Note-Change	sample-minimal	cxer	<Note-Change><drop/></Note-Change>	{"drop":null}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedChoice	Note-Change	sample-random-1	uper	D87AE470D1D0	{"keep":"CkHpht"}	confirmed by independent implementations
+FruitParameterizedChoice	Note-Change	sample-random-1	aper	D0436B48706874	{"keep":"CkHpht"}	confirmed by independent implementations
+FruitParameterizedChoice	Note-Change	sample-random-1	oer	8106436B48706874	{"keep":"CkHpht"}	confirmed by independent implementations
+FruitParameterizedChoice	Note-Change	sample-random-1	der	A1081A06436B48706874	{"keep":"CkHpht"}	confirmed by independent implementations
+FruitParameterizedChoice	Note-Change	sample-random-1	cxer	<Note-Change><keep>CkHpht</keep></Note-Change>	{"keep":"CkHpht"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedChoice	Note-Change	sample-random-4	uper	8DC0	{"keep":"n"}	confirmed by independent implementations
+FruitParameterizedChoice	Note-Change	sample-random-4	aper	806E	{"keep":"n"}	confirmed by independent implementations
+FruitParameterizedChoice	Note-Change	sample-random-4	oer	81016E	{"keep":"n"}	confirmed by independent implementations
+FruitParameterizedChoice	Note-Change	sample-random-4	der	A1031A016E	{"keep":"n"}	confirmed by independent implementations
+FruitParameterizedChoice	Note-Change	sample-random-4	cxer	<Note-Change><keep>n</keep></Note-Change>	{"keep":"n"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedChoice	Bin-Change	sample-minimal	uper	00	{"drop":null}	confirmed by independent implementations
+FruitParameterizedChoice	Bin-Change	sample-minimal	aper	00	{"drop":null}	confirmed by independent implementations
+FruitParameterizedChoice	Bin-Change	sample-minimal	oer	80	{"drop":null}	confirmed by independent implementations
+FruitParameterizedChoice	Bin-Change	sample-minimal	der	A0020500	{"drop":null}	confirmed by independent implementations
+FruitParameterizedChoice	Bin-Change	sample-minimal	cxer	<Bin-Change><drop/></Bin-Change>	{"drop":null}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedChoice	Bin-Change	sample-random-1	uper	D8	{"keep":{"row":5,"sealed":true}}	confirmed by independent implementations
+FruitParameterizedChoice	Bin-Change	sample-random-1	aper	D8	{"keep":{"row":5,"sealed":true}}	confirmed by independent implementations
+FruitParameterizedChoice	Bin-Change	sample-random-1	oer	8105FF	{"keep":{"row":5,"sealed":true}}	confirmed by independent implementations
+FruitParameterizedChoice	Bin-Change	sample-random-1	der	A10830060201050101FF	{"keep":{"row":5,"sealed":true}}	confirmed by independent implementations
+FruitParameterizedChoice	Bin-Change	sample-random-1	cxer	<Bin-Change><keep><row>5</row><sealed><true/></sealed></keep></Bin-Change>	{"keep":{"row":5,"sealed":true}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedChoice	Bin-Change	sample-random-4	uper	88	{"keep":{"row":0,"sealed":true}}	confirmed by independent implementations
+FruitParameterizedChoice	Bin-Change	sample-random-4	aper	88	{"keep":{"row":0,"sealed":true}}	confirmed by independent implementations
+FruitParameterizedChoice	Bin-Change	sample-random-4	oer	8100FF	{"keep":{"row":0,"sealed":true}}	confirmed by independent implementations
+FruitParameterizedChoice	Bin-Change	sample-random-4	der	A10830060201000101FF	{"keep":{"row":0,"sealed":true}}	confirmed by independent implementations
+FruitParameterizedChoice	Bin-Change	sample-random-4	cxer	<Bin-Change><keep><row>0</row><sealed><true/></sealed></keep></Bin-Change>	{"keep":{"row":0,"sealed":true}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type

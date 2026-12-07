@@ -1,0 +1,115 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- CHOICE types.
+-- Tests X.680 clause 29; X.690 8.13; X.691 clause 23; X.696 clause 20; X.697 clause 31.
+
+FruitChoice { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) choice(29) automatic(1) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+-- Alternatives of several types (29.1).
+Snack ::= CHOICE {
+   apple-slices INTEGER (1..12),
+   raisins BOOLEAN,
+   juice UTF8String,
+   nothing NULL
+}
+
+-- One alternative.  PER writes no index for it (X.691 23.4).
+Only-Plum ::= CHOICE { plum INTEGER (0..7) }
+
+-- A CHOICE inside a CHOICE, untagged in place.
+Dessert ::= CHOICE {
+   pie CHOICE { cherry NULL, apple NULL },
+   fresh Snack,
+   none NULL
+}
+
+-- A CHOICE as a component, OPTIONAL and with a DEFAULT.
+Lunch-Box ::= SEQUENCE {
+   main Snack,
+   side Snack OPTIONAL,
+   treat Dessert DEFAULT none : NULL
+}
+
+-- An extension marker with no additions, and with additions (29.1; X.691 23.5 to 23.8).
+Topping ::= CHOICE { honey NULL, yogurt NULL, ... }
+Spread ::= CHOICE {
+   jam INTEGER (0..3),
+   butter BOOLEAN,
+   ...,
+   marmalade UTF8String,
+   curd INTEGER
+}
+
+-- More than 64 alternatives in the root: PER needs a seven-bit index (X.691 23.6).
+Fruit-Code ::= CHOICE {
+   c1 NULL, c2 NULL, c3 NULL, c4 NULL, c5 NULL, c6 NULL, c7 NULL, c8 NULL,
+   c9 NULL, c10 NULL, c11 NULL, c12 NULL, c13 NULL, c14 NULL, c15 NULL, c16 NULL,
+   c17 NULL, c18 NULL, c19 NULL, c20 NULL, c21 NULL, c22 NULL, c23 NULL, c24 NULL,
+   c25 NULL, c26 NULL, c27 NULL, c28 NULL, c29 NULL, c30 NULL, c31 NULL, c32 NULL,
+   c33 NULL, c34 NULL, c35 NULL, c36 NULL, c37 NULL, c38 NULL, c39 NULL, c40 NULL,
+   c41 NULL, c42 NULL, c43 NULL, c44 NULL, c45 NULL, c46 NULL, c47 NULL, c48 NULL,
+   c49 NULL, c50 NULL, c51 NULL, c52 NULL, c53 NULL, c54 NULL, c55 NULL, c56 NULL,
+   c57 NULL, c58 NULL, c59 NULL, c60 NULL, c61 NULL, c62 NULL, c63 NULL, c64 NULL,
+   c65 NULL, c66 NULL
+}
+
+-- More than 64 additions: the index of the later ones is not a small number (X.691 23.8 and 11.6.2).
+Fruit-Code-Extended ::= CHOICE {
+   root NULL,
+   ...,
+   e1 NULL, e2 NULL, e3 NULL, e4 NULL, e5 NULL, e6 NULL, e7 NULL, e8 NULL,
+   e9 NULL, e10 NULL, e11 NULL, e12 NULL, e13 NULL, e14 NULL, e15 NULL, e16 NULL,
+   e17 NULL, e18 NULL, e19 NULL, e20 NULL, e21 NULL, e22 NULL, e23 NULL, e24 NULL,
+   e25 NULL, e26 NULL, e27 NULL, e28 NULL, e29 NULL, e30 NULL, e31 NULL, e32 NULL,
+   e33 NULL, e34 NULL, e35 NULL, e36 NULL, e37 NULL, e38 NULL, e39 NULL, e40 NULL,
+   e41 NULL, e42 NULL, e43 NULL, e44 NULL, e45 NULL, e46 NULL, e47 NULL, e48 NULL,
+   e49 NULL, e50 NULL, e51 NULL, e52 NULL, e53 NULL, e54 NULL, e55 NULL, e56 NULL,
+   e57 NULL, e58 NULL, e59 NULL, e60 NULL, e61 NULL, e62 NULL, e63 NULL, e64 NULL,
+   e65 NULL, e66 NULL
+}
+
+-- Values (29.11, 29.12).
+snack-raisins Snack ::= raisins : TRUE
+dessert-pie Dessert ::= pie : cherry : NULL
+spread-curd Spread ::= curd : 4
+
+END
+
+FruitChoiceTags { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) choice(29) tags(2) }
+DEFINITIONS IMPLICIT TAGS ::= BEGIN
+
+-- Tags written out of order.  PER numbers the alternatives in the canonical order of their tags, not
+-- in the order of the definition (X.691 23.2; X.680 8.6): kiwi is 0, lime 1, fig 2.
+Tagged-Snack ::= CHOICE {
+   fig [2] INTEGER,
+   kiwi [0] BOOLEAN,
+   lime [1] NULL
+}
+
+-- Universal tags decide the order the same way: BOOLEAN 1, INTEGER 2, OCTET STRING 4, IA5String 22.
+Untagged-Snack ::= CHOICE {
+   name IA5String,
+   count INTEGER,
+   code OCTET STRING,
+   ripe BOOLEAN
+}
+
+-- A nested untagged CHOICE sorts by its least tag (X.680 8.6).
+Nested-Snack ::= CHOICE {
+   whole [3] INTEGER,
+   cut CHOICE { half [5] NULL, quarter [1] NULL },
+   juice [2] NULL
+}
+
+-- An addition must take a tag greater than the other additions (29.7).
+Tagged-Spread ::= CHOICE {
+   jam [1] INTEGER,
+   honey [0] NULL,
+   ...,
+   curd [4] NULL,
+   ghee [6] NULL
+}
+
+END

@@ -1,0 +1,18 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A module of X.208 (1988) that imports only a string type that strings.asn defines, the last
+-- symbol of its list.
+-- Tests X.208 clauses 9 and 18.
+--
+-- The imported BMPString is an OCTET STRING, so a value is given in hex.
+
+FruitLastLabels1988 { joint-iso-itu-t example(999) asn1-test-suite(1) x208(208) redefined-import-last(10) labels(2) }
+DEFINITIONS IMPLICIT TAGS ::= BEGIN
+
+IMPORTS BMPString FROM FruitLastStrings1988
+   { joint-iso-itu-t example(999) asn1-test-suite(1) x208(208) redefined-import-last(10) strings(1) };
+
+Wide-Label ::= BMPString
+
+END

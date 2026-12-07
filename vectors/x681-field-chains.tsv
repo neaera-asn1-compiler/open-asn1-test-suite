@@ -1,0 +1,16 @@
+module	type	label	encoding	octets	jer	clause
+FruitFieldChains	Shelf-Code	one	uper	10	1	X.681 9.14, 14.3; X.691 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3
+FruitFieldChains	Shelf-Code	one	aper	10	1	X.681 9.14, 14.3; X.691 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3
+FruitFieldChains	Shelf-Code	one	oer	01	1	X.681 9.14, 14.3; X.691 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3
+FruitFieldChains	Shelf-Code	one	der	020101	1	X.681 9.14, 14.3; X.691 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3
+FruitFieldChains	Shelf-Code	one	cxer	<Shelf-Code>1</Shelf-Code>	1	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitFieldChains	Shelf-Code	top	uper	F0	15	X.681 9.14, 14.3; X.691 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3
+FruitFieldChains	Shelf-Code	top	aper	F0	15	X.681 9.14, 14.3; X.691 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3
+FruitFieldChains	Shelf-Code	top	oer	0F	15	X.681 9.14, 14.3; X.691 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3
+FruitFieldChains	Shelf-Code	top	der	02010F	15	X.681 9.14, 14.3; X.691 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3
+FruitFieldChains	Shelf-Code	top	cxer	<Shelf-Code>15</Shelf-Code>	15	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitFieldChains	Shelf-Label	top-shelf	uper	F2	{"slot":7,"code":9}	X.681 9.14, 14.3; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.3
+FruitFieldChains	Shelf-Label	top-shelf	aper	F2	{"slot":7,"code":9}	X.681 9.14, 14.3; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.3
+FruitFieldChains	Shelf-Label	top-shelf	oer	0709	{"slot":7,"code":9}	X.681 9.14, 14.3; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.3
+FruitFieldChains	Shelf-Label	top-shelf	der	3006800107810109	{"slot":7,"code":9}	X.681 9.14, 14.3; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.3
+FruitFieldChains	Shelf-Label	top-shelf	cxer	<Shelf-Label><slot>7</slot><code>9</code></Shelf-Label>	{"slot":7,"code":9}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type

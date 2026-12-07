@@ -1,0 +1,7 @@
+module	type	label	jer
+FruitUnnamed1988	Weigh-In	loose	{"ripeness":"ripe","ounces":12,"choice":{"loose":null}}
+FruitUnnamed1988	Weigh-In	bagged	{"ripeness":"overripe","ounces":255,"choice":{"bagged":null},"ounces2":3}
+FruitUnnamed1988	Stall-Pick	ounces	{"ounces":40}
+FruitUnnamed1988	Stall-Pick	ripeness	{"ripeness":"green"}
+FruitUnnamed1988	Stall-Pick	count	{"count":-1}
+FruitUnnamed1988	Shelf-Check	ripe	{"ripeness":"ripe","boolean":true}

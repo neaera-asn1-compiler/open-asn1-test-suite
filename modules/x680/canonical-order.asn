@@ -1,0 +1,26 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- Ranges of characters in permitted alphabets, taken in the canonical order of each string type.
+-- Tests X.680 43.1 to 43.8, 51.7; X.690 8.23; X.691 30.5.2 to 30.5.4, 30.5.7; X.696 27.
+
+FruitCanonicalOrder { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) canonical-order(43) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+-- SPACE then the digits (43.5): six characters.
+Stall-Phone ::= NumericString (FROM (" ".."4"))
+
+-- PrintableString has no ASTERISK, so the range holds eight characters, not nine (43.6).
+Tray-Marks ::= PrintableString (FROM ("'".."/"))
+
+-- PrintableString has no SEMICOLON, LESS-THAN SIGN, GREATER-THAN SIGN or COMMERCIAL AT, so the
+-- range holds six characters (43.6).
+Grade-Marks ::= PrintableString (FROM ("9".."B"))
+
+-- The last seven cells of VisibleString (43.7).
+Bracket-Marks ::= VisibleString (FROM ("x".."~"))
+
+-- An endpoint given as a Tuple (43.4): the cell of DELETE, the last of IA5String (43.8).
+Tail-Codes ::= IA5String (FROM ("}"..{7, 15}))
+
+END

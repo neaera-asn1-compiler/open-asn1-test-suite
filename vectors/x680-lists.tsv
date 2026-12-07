@@ -1,0 +1,551 @@
+module	type	label	encoding	octets	jer	clause
+FruitLists	Weights	five	uper	0501030101010401010105	[3,1,4,1,5]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10
+FruitLists	Weights	five	aper	0501030101010401010105	[3,1,4,1,5]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10
+FruitLists	Weights	five	oer	010501030101010401010105	[3,1,4,1,5]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10
+FruitLists	Weights	five	der	300F020103020101020104020101020105	[3,1,4,1,5]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10
+FruitLists	Weights	five	cxer	<Weights><INTEGER>3</INTEGER><INTEGER>1</INTEGER><INTEGER>4</INTEGER><INTEGER>1</INTEGER><INTEGER>5</INTEGER></Weights>	[3,1,4,1,5]	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Weights	empty	uper	00	[]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10
+FruitLists	Weights	empty	aper	00	[]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10
+FruitLists	Weights	empty	oer	0100	[]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10
+FruitLists	Weights	empty	der	3000	[]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10
+FruitLists	Weights	empty	cxer	<Weights/>	[]	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Labels	sorted-in-canonical	uper	02036669670470656172	["pear","fig"]	X.691 22.1; X.696 19, 31.7, 31.8; X.690 8.12, 11.6
+FruitLists	Labels	sorted-in-canonical	aper	02036669670470656172	["pear","fig"]	X.691 22.1; X.696 19, 31.7, 31.8; X.690 8.12, 11.6
+FruitLists	Labels	sorted-in-canonical	oer	0102036669670470656172	["pear","fig"]	X.691 22.1; X.696 19, 31.7, 31.8; X.690 8.12, 11.6
+FruitLists	Labels	sorted-in-canonical	der	310B0C036669670C0470656172	["pear","fig"]	X.691 22.1; X.696 19, 31.7, 31.8; X.690 8.12, 11.6
+FruitLists	Labels	sorted-in-canonical	cxer	<Labels><UTF8String>fig</UTF8String><UTF8String>pear</UTF8String></Labels>	["pear","fig"]	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Small-Basket	two	uper	40E3	[1,99]	X.691 20.5, 11.9.3.3, 11.5.7.2; X.696 17, 31.7; X.690 8.10
+FruitLists	Small-Basket	two	aper	40E3	[1,99]	X.691 20.5, 11.9.3.3, 11.5.7.2; X.696 17, 31.7; X.690 8.10
+FruitLists	Small-Basket	two	oer	01020163	[1,99]	X.691 20.5, 11.9.3.3, 11.5.7.2; X.696 17, 31.7; X.690 8.10
+FruitLists	Small-Basket	two	der	3006020101020163	[1,99]	X.691 20.5, 11.9.3.3, 11.5.7.2; X.696 17, 31.7; X.690 8.10
+FruitLists	Small-Basket	two	cxer	<Small-Basket><INTEGER>1</INTEGER><INTEGER>99</INTEGER></Small-Basket>	[1,99]	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Small-Basket-Too	upper-bound	uper	F1E3C78C	[99,99,99,99]	X.691 20.5, 11.9.3.3, 11.5.7.2; X.696 17, 31.7; X.690 8.10
+FruitLists	Small-Basket-Too	upper-bound	aper	F1E3C78C	[99,99,99,99]	X.691 20.5, 11.9.3.3, 11.5.7.2; X.696 17, 31.7; X.690 8.10
+FruitLists	Small-Basket-Too	upper-bound	oer	010463636363	[99,99,99,99]	X.691 20.5, 11.9.3.3, 11.5.7.2; X.696 17, 31.7; X.690 8.10
+FruitLists	Small-Basket-Too	upper-bound	der	300C020163020163020163020163	[99,99,99,99]	X.691 20.5, 11.9.3.3, 11.5.7.2; X.696 17, 31.7; X.690 8.10
+FruitLists	Small-Basket-Too	upper-bound	cxer	<Small-Basket-Too><INTEGER>99</INTEGER><INTEGER>99</INTEGER><INTEGER>99</INTEGER><INTEGER>99</INTEGER></Small-Basket-Too>	[99,99,99,99]	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Small-Bag	sorted-in-canonical	uper	90	[true,false]	X.691 22.1; X.696 19, 31.7, 31.8; X.690 8.12, 11.6; X.691 20.5
+FruitLists	Small-Bag	sorted-in-canonical	aper	90	[true,false]	X.691 22.1; X.696 19, 31.7, 31.8; X.690 8.12, 11.6; X.691 20.5
+FruitLists	Small-Bag	sorted-in-canonical	oer	010200FF	[true,false]	X.691 22.1; X.696 19, 31.7, 31.8; X.690 8.12, 11.6; X.691 20.5
+FruitLists	Small-Bag	sorted-in-canonical	der	31060101000101FF	[true,false]	X.691 22.1; X.696 19, 31.7, 31.8; X.690 8.12, 11.6; X.691 20.5
+FruitLists	Small-Bag	sorted-in-canonical	cxer	<Small-Bag><false/><true/></Small-Bag>	[true,false]	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Ripe-Scores	element-constraint	uper	0280	[5,1]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10; X.691 13.2.2
+FruitLists	Ripe-Scores	element-constraint	aper	0280	[5,1]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10; X.691 13.2.2
+FruitLists	Ripe-Scores	element-constraint	oer	01020501	[5,1]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10; X.691 13.2.2
+FruitLists	Ripe-Scores	element-constraint	der	3006020105020101	[5,1]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10; X.691 13.2.2
+FruitLists	Ripe-Scores	element-constraint	cxer	<Ripe-Scores><INTEGER>5</INTEGER><INTEGER>1</INTEGER></Ripe-Scores>	[5,1]	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Dozen	fixed-size	uper	FFF0	[true,true,true,true,true,true,true,true,true,true,true,true]	X.691 20.5; X.696 17.2; X.690 8.10
+FruitLists	Dozen	fixed-size	aper	FFF0	[true,true,true,true,true,true,true,true,true,true,true,true]	X.691 20.5; X.696 17.2; X.690 8.10
+FruitLists	Dozen	fixed-size	oer	010CFFFFFFFFFFFFFFFFFFFFFFFF	[true,true,true,true,true,true,true,true,true,true,true,true]	X.691 20.5; X.696 17.2; X.690 8.10
+FruitLists	Dozen	fixed-size	der	30240101FF0101FF0101FF0101FF0101FF0101FF0101FF0101FF0101FF0101FF0101FF0101FF	[true,true,true,true,true,true,true,true,true,true,true,true]	X.691 20.5; X.696 17.2; X.690 8.10
+FruitLists	Dozen	fixed-size	cxer	<Dozen><true/><true/><true/><true/><true/><true/><true/><true/><true/><true/><true/><true/></Dozen>	[true,true,true,true,true,true,true,true,true,true,true,true]	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	No-Fruit	empty	uper	00	[]	X.691 20.5, 11.9.3.3, 11.1.3.1; X.696 17; X.690 8.10
+FruitLists	No-Fruit	empty	aper	00	[]	X.691 20.5, 11.9.3.3, 11.1.3.1; X.696 17; X.690 8.10
+FruitLists	No-Fruit	empty	oer	0100	[]	X.691 20.5, 11.9.3.3, 11.1.3.1; X.696 17; X.690 8.10
+FruitLists	No-Fruit	empty	der	3000	[]	X.691 20.5, 11.9.3.3, 11.1.3.1; X.696 17; X.690 8.10
+FruitLists	No-Fruit	empty	cxer	<No-Fruit/>	[]	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Flexible-Tray	in-root	uper	2123	[1,2,3]	X.691 20.4, 20.5; X.696 8.2.1 c, 17; X.690 8.10
+FruitLists	Flexible-Tray	in-root	aper	2123	[1,2,3]	X.691 20.4, 20.5; X.696 8.2.1 c, 17; X.690 8.10
+FruitLists	Flexible-Tray	in-root	oer	0103010203	[1,2,3]	X.691 20.4, 20.5; X.696 8.2.1 c, 17; X.690 8.10
+FruitLists	Flexible-Tray	in-root	der	3009020101020102020103	[1,2,3]	X.691 20.4, 20.5; X.696 8.2.1 c, 17; X.690 8.10
+FruitLists	Flexible-Tray	in-root	cxer	<Flexible-Tray><INTEGER>1</INTEGER><INTEGER>2</INTEGER><INTEGER>3</INTEGER></Flexible-Tray>	[1,2,3]	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Flexible-Tray	outside-root	uper	838091A2B0	[0,1,2,3,4,5,6]	X.691 20.4, 20.6, 11.9.3.5; X.696 8.2.1 c, 17; X.690 8.10
+FruitLists	Flexible-Tray	outside-root	aper	800701234560	[0,1,2,3,4,5,6]	X.691 20.4, 20.6, 11.9.3.5; X.696 8.2.1 c, 17; X.690 8.10
+FruitLists	Flexible-Tray	outside-root	oer	010700010203040506	[0,1,2,3,4,5,6]	X.691 20.4, 20.6, 11.9.3.5; X.696 8.2.1 c, 17; X.690 8.10
+FruitLists	Flexible-Tray	outside-root	der	3015020100020101020102020103020104020105020106	[0,1,2,3,4,5,6]	X.691 20.4, 20.6, 11.9.3.5; X.696 8.2.1 c, 17; X.690 8.10
+FruitLists	Flexible-Tray	outside-root	cxer	<Flexible-Tray><INTEGER>0</INTEGER><INTEGER>1</INTEGER><INTEGER>2</INTEGER><INTEGER>3</INTEGER><INTEGER>4</INTEGER><INTEGER>5</INTEGER><INTEGER>6</INTEGER></Flexible-Tray>	[0,1,2,3,4,5,6]	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	At-Least-Two	lower-bound	uper	0201010102	[1,2]	X.691 20.6, 11.9.4.2; X.696 17; X.690 8.10
+FruitLists	At-Least-Two	lower-bound	aper	0201010102	[1,2]	X.691 20.6, 11.9.4.2; X.696 17; X.690 8.10
+FruitLists	At-Least-Two	lower-bound	oer	010201010102	[1,2]	X.691 20.6, 11.9.4.2; X.696 17; X.690 8.10
+FruitLists	At-Least-Two	lower-bound	der	3006020101020102	[1,2]	X.691 20.6, 11.9.4.2; X.696 17; X.690 8.10
+FruitLists	At-Least-Two	lower-bound	cxer	<At-Least-Two><INTEGER>1</INTEGER><INTEGER>2</INTEGER></At-Least-Two>	[1,2]	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Orchard-Rows	three	uper	03010101020103	[1,2,3]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10; X.680 26.1
+FruitLists	Orchard-Rows	three	aper	03010101020103	[1,2,3]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10; X.680 26.1
+FruitLists	Orchard-Rows	three	oer	0103010101020103	[1,2,3]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10; X.680 26.1
+FruitLists	Orchard-Rows	three	der	3009020101020102020103	[1,2,3]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10; X.680 26.1
+FruitLists	Orchard-Rows	three	cxer	<Orchard-Rows><row>1</row><row>2</row><row>3</row></Orchard-Rows>	[1,2,3]	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Fruit-Names	one	uper	01067175696E6365	["quince"]	X.691 22.1; X.696 19, 31.7, 31.8; X.690 8.12, 11.6; X.680 28.1
+FruitLists	Fruit-Names	one	aper	01067175696E6365	["quince"]	X.691 22.1; X.696 19, 31.7, 31.8; X.690 8.12, 11.6; X.680 28.1
+FruitLists	Fruit-Names	one	oer	0101067175696E6365	["quince"]	X.691 22.1; X.696 19, 31.7, 31.8; X.690 8.12, 11.6; X.680 28.1
+FruitLists	Fruit-Names	one	der	31080C067175696E6365	["quince"]	X.691 22.1; X.696 19, 31.7, 31.8; X.690 8.12, 11.6; X.680 28.1
+FruitLists	Fruit-Names	one	cxer	<Fruit-Names><name>quince</name></Fruit-Names>	["quince"]	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Crate-Grid	with-empty-row	uper	030212000130	[[1,2],[],[3]]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10
+FruitLists	Crate-Grid	with-empty-row	aper	030212000130	[[1,2],[],[3]]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10
+FruitLists	Crate-Grid	with-empty-row	oer	0103010201020100010103	[[1,2],[],[3]]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10
+FruitLists	Crate-Grid	with-empty-row	der	300F300602010102010230003003020103	[[1,2],[],[3]]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10
+FruitLists	Crate-Grid	with-empty-row	cxer	<Crate-Grid><SEQUENCE_OF><INTEGER>1</INTEGER><INTEGER>2</INTEGER></SEQUENCE_OF><SEQUENCE_OF/><SEQUENCE_OF><INTEGER>3</INTEGER></SEQUENCE_OF></Crate-Grid>	[[1,2],[],[3]]	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Mixed-Bag	both-alternatives	uper	020081E0	[{"apple":3},{"pear":true}]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10; X.691 23
+FruitLists	Mixed-Bag	both-alternatives	aper	02000103C0	[{"apple":3},{"pear":true}]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10; X.691 23
+FruitLists	Mixed-Bag	both-alternatives	oer	010280010381FF	[{"apple":3},{"pear":true}]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10; X.691 23
+FruitLists	Mixed-Bag	both-alternatives	der	30068001038101FF	[{"apple":3},{"pear":true}]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10; X.691 23
+FruitLists	Mixed-Bag	both-alternatives	cxer	<Mixed-Bag><apple>3</apple><pear><true/></pear></Mixed-Bag>	[{"apple":3},{"pear":true}]	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Price-List	two-octet-range	uper	01034669679C40	[{"item":"Fig","cents":10000}]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10; X.691 11.5.7.3; X.696 10.3 b
+FruitLists	Price-List	two-octet-range	aper	01034669672710	[{"item":"Fig","cents":10000}]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10; X.691 11.5.7.3; X.696 10.3 b
+FruitLists	Price-List	two-octet-range	oer	0101034669672710	[{"item":"Fig","cents":10000}]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10; X.691 11.5.7.3; X.696 10.3 b
+FruitLists	Price-List	two-octet-range	der	300B3009800346696781022710	[{"item":"Fig","cents":10000}]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10; X.691 11.5.7.3; X.696 10.3 b
+FruitLists	Price-List	two-octet-range	cxer	<Price-List><SEQUENCE><item>Fig</item><cents>10000</cents></SEQUENCE></Price-List>	[{"item":"Fig","cents":10000}]	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Non-Negative-Weights	inner-constraint	uper	02010002012C	[0,300]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10; X.680 51.8; X.696 8.2.2
+FruitLists	Non-Negative-Weights	inner-constraint	aper	02010002012C	[0,300]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10; X.680 51.8; X.696 8.2.2
+FruitLists	Non-Negative-Weights	inner-constraint	oer	0102010002012C	[0,300]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10; X.680 51.8; X.696 8.2.2
+FruitLists	Non-Negative-Weights	inner-constraint	der	30070201000202012C	[0,300]	X.691 20.6, 11.9.3.5; X.696 17, 31.7; X.690 8.10; X.680 51.8; X.696 8.2.2
+FruitLists	Non-Negative-Weights	inner-constraint	cxer	<Non-Negative-Weights><INTEGER>0</INTEGER><INTEGER>300</INTEGER></Non-Negative-Weights>	[0,300]	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Seed-Codes	sorted-in-canonical	uper	04000101020201020302	["0302","01","0201",""]	X.691 22.1; X.696 19, 31.7, 31.8; X.690 8.12, 11.6
+FruitLists	Seed-Codes	sorted-in-canonical	aper	04000101020201020302	["0302","01","0201",""]	X.691 22.1; X.696 19, 31.7, 31.8; X.690 8.12, 11.6
+FruitLists	Seed-Codes	sorted-in-canonical	oer	0104000101020201020302	["0302","01","0201",""]	X.691 22.1; X.696 19, 31.7, 31.8; X.690 8.12, 11.6
+FruitLists	Seed-Codes	sorted-in-canonical	der	310D04000401010402020104020302	["0302","01","0201",""]	X.691 22.1; X.696 19, 31.7, 31.8; X.690 8.12, 11.6
+FruitLists	Seed-Codes	sorted-in-canonical	cxer	<Seed-Codes><OCTET_STRING/><OCTET_STRING>01</OCTET_STRING><OCTET_STRING>0201</OCTET_STRING><OCTET_STRING>0302</OCTET_STRING></Seed-Codes>	["0302","01","0201",""]	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Packing-Slip	empty	uper	00	{}	X.691 19; X.696 16; X.690 8.9
+FruitLists	Packing-Slip	empty	aper	00	{}	X.691 19; X.696 16; X.690 8.9
+FruitLists	Packing-Slip	empty	oer	00	{}	X.691 19; X.696 16; X.690 8.9
+FruitLists	Packing-Slip	empty	der	3000	{}	X.691 19; X.696 16; X.690 8.9
+FruitLists	Packing-Slip	empty	cxer	<Packing-Slip><weights><INTEGER>1</INTEGER><INTEGER>2</INTEGER></weights><names/></Packing-Slip>	{}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Packing-Slip	tray-only	uper	20A0	{"tray":[5]}	X.691 19, 20.4; X.696 16, 17; X.690 8.9
+FruitLists	Packing-Slip	tray-only	aper	20A0	{"tray":[5]}	X.691 19, 20.4; X.696 16, 17; X.690 8.9
+FruitLists	Packing-Slip	tray-only	oer	20010105	{"tray":[5]}	X.691 19, 20.4; X.696 16, 17; X.690 8.9
+FruitLists	Packing-Slip	tray-only	der	3005A203020105	{"tray":[5]}	X.691 19, 20.4; X.696 16, 17; X.690 8.9
+FruitLists	Packing-Slip	tray-only	cxer	<Packing-Slip><weights><INTEGER>1</INTEGER><INTEGER>2</INTEGER></weights><names/><tray><INTEGER>5</INTEGER></tray></Packing-Slip>	{"tray":[5]}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Packing-Slip	defaults-given	uper	00	{"weights":[1,2],"names":[]}	X.691 19.5; X.696 31.9; X.690 11.5
+FruitLists	Packing-Slip	defaults-given	aper	00	{"weights":[1,2],"names":[]}	X.691 19.5; X.696 31.9; X.690 11.5
+FruitLists	Packing-Slip	defaults-given	oer	00	{"weights":[1,2],"names":[]}	X.691 19.5; X.696 31.9; X.690 11.5
+FruitLists	Packing-Slip	defaults-given	der	3000	{"weights":[1,2],"names":[]}	X.691 19.5; X.696 31.9; X.690 11.5
+FruitLists	Packing-Slip	defaults-given	cxer	<Packing-Slip><weights><INTEGER>1</INTEGER><INTEGER>2</INTEGER></weights><names/></Packing-Slip>	{"weights":[1,2],"names":[]}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Weights	sample-minimal	uper	00	[]	confirmed by independent implementations
+FruitLists	Weights	sample-minimal	aper	00	[]	confirmed by independent implementations
+FruitLists	Weights	sample-minimal	oer	0100	[]	confirmed by independent implementations
+FruitLists	Weights	sample-minimal	der	3000	[]	confirmed by independent implementations
+FruitLists	Weights	sample-minimal	cxer	<Weights/>	[]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Weights	sample-full	uper	03012A012A012A	[42,42,42]	confirmed by independent implementations
+FruitLists	Weights	sample-full	aper	03012A012A012A	[42,42,42]	confirmed by independent implementations
+FruitLists	Weights	sample-full	oer	0103012A012A012A	[42,42,42]	confirmed by independent implementations
+FruitLists	Weights	sample-full	der	300902012A02012A02012A	[42,42,42]	confirmed by independent implementations
+FruitLists	Weights	sample-full	cxer	<Weights><INTEGER>42</INTEGER><INTEGER>42</INTEGER><INTEGER>42</INTEGER></Weights>	[42,42,42]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Weights	sample-random-0	uper	0202019502FDBD	[405,-579]	confirmed by independent implementations
+FruitLists	Weights	sample-random-0	aper	0202019502FDBD	[405,-579]	confirmed by independent implementations
+FruitLists	Weights	sample-random-0	oer	010202019502FDBD	[405,-579]	confirmed by independent implementations
+FruitLists	Weights	sample-random-0	der	3008020201950202FDBD	[405,-579]	confirmed by independent implementations
+FruitLists	Weights	sample-random-0	cxer	<Weights><INTEGER>405</INTEGER><INTEGER>-579</INTEGER></Weights>	[405,-579]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Weights	sample-random-2	uper	0302015202FCC902FF31	[338,-823,-207]	confirmed by independent implementations
+FruitLists	Weights	sample-random-2	aper	0302015202FCC902FF31	[338,-823,-207]	confirmed by independent implementations
+FruitLists	Weights	sample-random-2	oer	010302015202FCC902FF31	[338,-823,-207]	confirmed by independent implementations
+FruitLists	Weights	sample-random-2	der	300C020201520202FCC90202FF31	[338,-823,-207]	confirmed by independent implementations
+FruitLists	Weights	sample-random-2	cxer	<Weights><INTEGER>338</INTEGER><INTEGER>-823</INTEGER><INTEGER>-207</INTEGER></Weights>	[338,-823,-207]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Weights	sample-random-3	uper	0202FEF902012F	[-263,303]	confirmed by independent implementations
+FruitLists	Weights	sample-random-3	aper	0202FEF902012F	[-263,303]	confirmed by independent implementations
+FruitLists	Weights	sample-random-3	oer	010202FEF902012F	[-263,303]	confirmed by independent implementations
+FruitLists	Weights	sample-random-3	der	30080202FEF90202012F	[-263,303]	confirmed by independent implementations
+FruitLists	Weights	sample-random-3	cxer	<Weights><INTEGER>-263</INTEGER><INTEGER>303</INTEGER></Weights>	[-263,303]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Labels	sample-minimal	uper	00	[]	confirmed by independent implementations
+FruitLists	Labels	sample-minimal	aper	00	[]	confirmed by independent implementations
+FruitLists	Labels	sample-minimal	der	3100	[]	confirmed by independent implementations
+FruitLists	Labels	sample-minimal	cxer	<Labels/>	[]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Labels	sample-full	uper	03086162636465666768086162636465666768086162636465666768	["abcdefgh","abcdefgh","abcdefgh"]	confirmed by independent implementations
+FruitLists	Labels	sample-full	aper	03086162636465666768086162636465666768086162636465666768	["abcdefgh","abcdefgh","abcdefgh"]	confirmed by independent implementations
+FruitLists	Labels	sample-full	der	311E0C0861626364656667680C0861626364656667680C086162636465666768	["abcdefgh","abcdefgh","abcdefgh"]	confirmed by independent implementations
+FruitLists	Labels	sample-full	cxer	<Labels><UTF8String>abcdefgh</UTF8String><UTF8String>abcdefgh</UTF8String><UTF8String>abcdefgh</UTF8String></Labels>	["abcdefgh","abcdefgh","abcdefgh"]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Labels	sample-random-0	uper	02016A05746677626F	["j","tfwbo"]	confirmed by independent implementations
+FruitLists	Labels	sample-random-0	aper	02016A05746677626F	["j","tfwbo"]	confirmed by independent implementations
+FruitLists	Labels	sample-random-0	der	310A0C016A0C05746677626F	["j","tfwbo"]	confirmed by independent implementations
+FruitLists	Labels	sample-random-0	cxer	<Labels><UTF8String>j</UTF8String><UTF8String>tfwbo</UTF8String></Labels>	["j","tfwbo"]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Labels	sample-random-2	uper	030000036A6870	["","jhp",""]	confirmed by independent implementations
+FruitLists	Labels	sample-random-2	aper	030000036A6870	["","jhp",""]	confirmed by independent implementations
+FruitLists	Labels	sample-random-2	der	31090C000C000C036A6870	["","jhp",""]	confirmed by independent implementations
+FruitLists	Labels	sample-random-2	cxer	<Labels><UTF8String/><UTF8String/><UTF8String>jhp</UTF8String></Labels>	["","jhp",""]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Labels	sample-random-3	uper	02026773056C6670646C	["gs","lfpdl"]	confirmed by independent implementations
+FruitLists	Labels	sample-random-3	aper	02026773056C6670646C	["gs","lfpdl"]	confirmed by independent implementations
+FruitLists	Labels	sample-random-3	der	310B0C0267730C056C6670646C	["gs","lfpdl"]	confirmed by independent implementations
+FruitLists	Labels	sample-random-3	cxer	<Labels><UTF8String>gs</UTF8String><UTF8String>lfpdl</UTF8String></Labels>	["gs","lfpdl"]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Small-Basket	sample-minimal	uper	0000	[0]	confirmed by independent implementations
+FruitLists	Small-Basket	sample-minimal	aper	0000	[0]	confirmed by independent implementations
+FruitLists	Small-Basket	sample-minimal	oer	010100	[0]	confirmed by independent implementations
+FruitLists	Small-Basket	sample-minimal	der	3003020100	[0]	confirmed by independent implementations
+FruitLists	Small-Basket	sample-minimal	cxer	<Small-Basket><INTEGER>0</INTEGER></Small-Basket>	[0]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Small-Basket	sample-full	uper	B1E3C6	[99,99,99]	confirmed by independent implementations
+FruitLists	Small-Basket	sample-full	aper	B1E3C6	[99,99,99]	confirmed by independent implementations
+FruitLists	Small-Basket	sample-full	oer	0103636363	[99,99,99]	confirmed by independent implementations
+FruitLists	Small-Basket	sample-full	der	3009020163020163020163	[99,99,99]	confirmed by independent implementations
+FruitLists	Small-Basket	sample-full	cxer	<Small-Basket><INTEGER>99</INTEGER><INTEGER>99</INTEGER><INTEGER>99</INTEGER></Small-Basket>	[99,99,99]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Small-Basket	sample-random-0	uper	1380	[39]	confirmed by independent implementations
+FruitLists	Small-Basket	sample-random-0	aper	1380	[39]	confirmed by independent implementations
+FruitLists	Small-Basket	sample-random-0	oer	010127	[39]	confirmed by independent implementations
+FruitLists	Small-Basket	sample-random-0	der	3003020127	[39]	confirmed by independent implementations
+FruitLists	Small-Basket	sample-random-0	cxer	<Small-Basket><INTEGER>39</INTEGER></Small-Basket>	[39]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Small-Basket	sample-random-1	uper	4F0B	[30,11]	confirmed by independent implementations
+FruitLists	Small-Basket	sample-random-1	aper	4F0B	[30,11]	confirmed by independent implementations
+FruitLists	Small-Basket	sample-random-1	oer	01021E0B	[30,11]	confirmed by independent implementations
+FruitLists	Small-Basket	sample-random-1	der	300602011E02010B	[30,11]	confirmed by independent implementations
+FruitLists	Small-Basket	sample-random-1	cxer	<Small-Basket><INTEGER>30</INTEGER><INTEGER>11</INTEGER></Small-Basket>	[30,11]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Small-Basket	sample-random-2	uper	2580	[75]	confirmed by independent implementations
+FruitLists	Small-Basket	sample-random-2	aper	2580	[75]	confirmed by independent implementations
+FruitLists	Small-Basket	sample-random-2	oer	01014B	[75]	confirmed by independent implementations
+FruitLists	Small-Basket	sample-random-2	der	300302014B	[75]	confirmed by independent implementations
+FruitLists	Small-Basket	sample-random-2	cxer	<Small-Basket><INTEGER>75</INTEGER></Small-Basket>	[75]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Small-Basket	sample-random-3	uper	2500	[74]	confirmed by independent implementations
+FruitLists	Small-Basket	sample-random-3	aper	2500	[74]	confirmed by independent implementations
+FruitLists	Small-Basket	sample-random-3	oer	01014A	[74]	confirmed by independent implementations
+FruitLists	Small-Basket	sample-random-3	der	300302014A	[74]	confirmed by independent implementations
+FruitLists	Small-Basket	sample-random-3	cxer	<Small-Basket><INTEGER>74</INTEGER></Small-Basket>	[74]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Small-Basket	sample-random-4	uper	B1D47C	[99,84,62]	confirmed by independent implementations
+FruitLists	Small-Basket	sample-random-4	aper	B1D47C	[99,84,62]	confirmed by independent implementations
+FruitLists	Small-Basket	sample-random-4	oer	010363543E	[99,84,62]	confirmed by independent implementations
+FruitLists	Small-Basket	sample-random-4	der	300902016302015402013E	[99,84,62]	confirmed by independent implementations
+FruitLists	Small-Basket	sample-random-4	cxer	<Small-Basket><INTEGER>99</INTEGER><INTEGER>84</INTEGER><INTEGER>62</INTEGER></Small-Basket>	[99,84,62]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Small-Basket-Too	sample-minimal	uper	0000	[0]	confirmed by independent implementations
+FruitLists	Small-Basket-Too	sample-minimal	aper	0000	[0]	confirmed by independent implementations
+FruitLists	Small-Basket-Too	sample-minimal	oer	010100	[0]	confirmed by independent implementations
+FruitLists	Small-Basket-Too	sample-minimal	der	3003020100	[0]	confirmed by independent implementations
+FruitLists	Small-Basket-Too	sample-minimal	cxer	<Small-Basket-Too><INTEGER>0</INTEGER></Small-Basket-Too>	[0]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Small-Basket-Too	sample-full	uper	B1E3C6	[99,99,99]	confirmed by independent implementations
+FruitLists	Small-Basket-Too	sample-full	aper	B1E3C6	[99,99,99]	confirmed by independent implementations
+FruitLists	Small-Basket-Too	sample-full	oer	0103636363	[99,99,99]	confirmed by independent implementations
+FruitLists	Small-Basket-Too	sample-full	der	3009020163020163020163	[99,99,99]	confirmed by independent implementations
+FruitLists	Small-Basket-Too	sample-full	cxer	<Small-Basket-Too><INTEGER>99</INTEGER><INTEGER>99</INTEGER><INTEGER>99</INTEGER></Small-Basket-Too>	[99,99,99]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Small-Basket-Too	sample-random-0	uper	1380	[39]	confirmed by independent implementations
+FruitLists	Small-Basket-Too	sample-random-0	aper	1380	[39]	confirmed by independent implementations
+FruitLists	Small-Basket-Too	sample-random-0	oer	010127	[39]	confirmed by independent implementations
+FruitLists	Small-Basket-Too	sample-random-0	der	3003020127	[39]	confirmed by independent implementations
+FruitLists	Small-Basket-Too	sample-random-0	cxer	<Small-Basket-Too><INTEGER>39</INTEGER></Small-Basket-Too>	[39]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Small-Basket-Too	sample-random-1	uper	4F0B	[30,11]	confirmed by independent implementations
+FruitLists	Small-Basket-Too	sample-random-1	aper	4F0B	[30,11]	confirmed by independent implementations
+FruitLists	Small-Basket-Too	sample-random-1	oer	01021E0B	[30,11]	confirmed by independent implementations
+FruitLists	Small-Basket-Too	sample-random-1	der	300602011E02010B	[30,11]	confirmed by independent implementations
+FruitLists	Small-Basket-Too	sample-random-1	cxer	<Small-Basket-Too><INTEGER>30</INTEGER><INTEGER>11</INTEGER></Small-Basket-Too>	[30,11]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Small-Basket-Too	sample-random-2	uper	2580	[75]	confirmed by independent implementations
+FruitLists	Small-Basket-Too	sample-random-2	aper	2580	[75]	confirmed by independent implementations
+FruitLists	Small-Basket-Too	sample-random-2	oer	01014B	[75]	confirmed by independent implementations
+FruitLists	Small-Basket-Too	sample-random-2	der	300302014B	[75]	confirmed by independent implementations
+FruitLists	Small-Basket-Too	sample-random-2	cxer	<Small-Basket-Too><INTEGER>75</INTEGER></Small-Basket-Too>	[75]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Small-Basket-Too	sample-random-3	uper	2500	[74]	confirmed by independent implementations
+FruitLists	Small-Basket-Too	sample-random-3	aper	2500	[74]	confirmed by independent implementations
+FruitLists	Small-Basket-Too	sample-random-3	oer	01014A	[74]	confirmed by independent implementations
+FruitLists	Small-Basket-Too	sample-random-3	der	300302014A	[74]	confirmed by independent implementations
+FruitLists	Small-Basket-Too	sample-random-3	cxer	<Small-Basket-Too><INTEGER>74</INTEGER></Small-Basket-Too>	[74]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Small-Basket-Too	sample-random-4	uper	B1D47C	[99,84,62]	confirmed by independent implementations
+FruitLists	Small-Basket-Too	sample-random-4	aper	B1D47C	[99,84,62]	confirmed by independent implementations
+FruitLists	Small-Basket-Too	sample-random-4	oer	010363543E	[99,84,62]	confirmed by independent implementations
+FruitLists	Small-Basket-Too	sample-random-4	der	300902016302015402013E	[99,84,62]	confirmed by independent implementations
+FruitLists	Small-Basket-Too	sample-random-4	cxer	<Small-Basket-Too><INTEGER>99</INTEGER><INTEGER>84</INTEGER><INTEGER>62</INTEGER></Small-Basket-Too>	[99,84,62]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Small-Bag	sample-minimal	uper	00	[]	confirmed by independent implementations
+FruitLists	Small-Bag	sample-minimal	der	3100	[]	confirmed by independent implementations
+FruitLists	Small-Bag	sample-minimal	cxer	<Small-Bag/>	[]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Small-Bag	sample-full	uper	F8	[true,true,true]	confirmed by independent implementations
+FruitLists	Small-Bag	sample-full	der	31090101FF0101FF0101FF	[true,true,true]	confirmed by independent implementations
+FruitLists	Small-Bag	sample-full	cxer	<Small-Bag><true/><true/><true/></Small-Bag>	[true,true,true]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Small-Bag	sample-random-0	uper	90	[false,true]	confirmed by independent implementations
+FruitLists	Small-Bag	sample-random-0	der	31060101000101FF	[false,true]	confirmed by independent implementations
+FruitLists	Small-Bag	sample-random-0	cxer	<Small-Bag><false/><true/></Small-Bag>	[false,true]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Small-Bag	sample-random-2	uper	C8	[false,true,false]	confirmed by independent implementations
+FruitLists	Small-Bag	sample-random-2	der	31090101000101000101FF	[false,true,false]	confirmed by independent implementations
+FruitLists	Small-Bag	sample-random-2	cxer	<Small-Bag><false/><false/><true/></Small-Bag>	[false,true,false]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Small-Bag	sample-random-3	uper	B0	[true,true]	confirmed by independent implementations
+FruitLists	Small-Bag	sample-random-3	der	31060101FF0101FF	[true,true]	confirmed by independent implementations
+FruitLists	Small-Bag	sample-random-3	cxer	<Small-Bag><true/><true/></Small-Bag>	[true,true]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Ripe-Scores	sample-minimal	uper	00	[]	confirmed by independent implementations
+FruitLists	Ripe-Scores	sample-minimal	aper	00	[]	confirmed by independent implementations
+FruitLists	Ripe-Scores	sample-minimal	oer	0100	[]	confirmed by independent implementations
+FruitLists	Ripe-Scores	sample-minimal	der	3000	[]	confirmed by independent implementations
+FruitLists	Ripe-Scores	sample-minimal	cxer	<Ripe-Scores/>	[]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Ripe-Scores	sample-full	uper	039200	[5,5,5]	confirmed by independent implementations
+FruitLists	Ripe-Scores	sample-full	aper	039200	[5,5,5]	confirmed by independent implementations
+FruitLists	Ripe-Scores	sample-full	oer	0103050505	[5,5,5]	confirmed by independent implementations
+FruitLists	Ripe-Scores	sample-full	der	3009020105020105020105	[5,5,5]	confirmed by independent implementations
+FruitLists	Ripe-Scores	sample-full	cxer	<Ripe-Scores><INTEGER>5</INTEGER><INTEGER>5</INTEGER><INTEGER>5</INTEGER></Ripe-Scores>	[5,5,5]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Ripe-Scores	sample-random-0	uper	0244	[3,2]	confirmed by independent implementations
+FruitLists	Ripe-Scores	sample-random-0	aper	0244	[3,2]	confirmed by independent implementations
+FruitLists	Ripe-Scores	sample-random-0	oer	01020302	[3,2]	confirmed by independent implementations
+FruitLists	Ripe-Scores	sample-random-0	der	3006020103020102	[3,2]	confirmed by independent implementations
+FruitLists	Ripe-Scores	sample-random-0	cxer	<Ripe-Scores><INTEGER>3</INTEGER><INTEGER>2</INTEGER></Ripe-Scores>	[3,2]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Ripe-Scores	sample-random-2	uper	032600	[2,2,5]	confirmed by independent implementations
+FruitLists	Ripe-Scores	sample-random-2	aper	032600	[2,2,5]	confirmed by independent implementations
+FruitLists	Ripe-Scores	sample-random-2	oer	0103020205	[2,2,5]	confirmed by independent implementations
+FruitLists	Ripe-Scores	sample-random-2	der	3009020102020102020105	[2,2,5]	confirmed by independent implementations
+FruitLists	Ripe-Scores	sample-random-2	cxer	<Ripe-Scores><INTEGER>2</INTEGER><INTEGER>2</INTEGER><INTEGER>5</INTEGER></Ripe-Scores>	[2,2,5]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Ripe-Scores	sample-random-3	uper	0204	[1,2]	confirmed by independent implementations
+FruitLists	Ripe-Scores	sample-random-3	aper	0204	[1,2]	confirmed by independent implementations
+FruitLists	Ripe-Scores	sample-random-3	oer	01020102	[1,2]	confirmed by independent implementations
+FruitLists	Ripe-Scores	sample-random-3	der	3006020101020102	[1,2]	confirmed by independent implementations
+FruitLists	Ripe-Scores	sample-random-3	cxer	<Ripe-Scores><INTEGER>1</INTEGER><INTEGER>2</INTEGER></Ripe-Scores>	[1,2]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Dozen	sample-minimal	uper	0000	[false,false,false,false,false,false,false,false,false,false,false,false]	confirmed by independent implementations
+FruitLists	Dozen	sample-minimal	aper	0000	[false,false,false,false,false,false,false,false,false,false,false,false]	confirmed by independent implementations
+FruitLists	Dozen	sample-minimal	oer	010C000000000000000000000000	[false,false,false,false,false,false,false,false,false,false,false,false]	confirmed by independent implementations
+FruitLists	Dozen	sample-minimal	der	3024010100010100010100010100010100010100010100010100010100010100010100010100	[false,false,false,false,false,false,false,false,false,false,false,false]	confirmed by independent implementations
+FruitLists	Dozen	sample-minimal	cxer	<Dozen><false/><false/><false/><false/><false/><false/><false/><false/><false/><false/><false/><false/></Dozen>	[false,false,false,false,false,false,false,false,false,false,false,false]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Dozen	sample-full	uper	FFF0	[true,true,true,true,true,true,true,true,true,true,true,true]	confirmed by independent implementations
+FruitLists	Dozen	sample-full	aper	FFF0	[true,true,true,true,true,true,true,true,true,true,true,true]	confirmed by independent implementations
+FruitLists	Dozen	sample-full	oer	010CFFFFFFFFFFFFFFFFFFFFFFFF	[true,true,true,true,true,true,true,true,true,true,true,true]	confirmed by independent implementations
+FruitLists	Dozen	sample-full	der	30240101FF0101FF0101FF0101FF0101FF0101FF0101FF0101FF0101FF0101FF0101FF0101FF	[true,true,true,true,true,true,true,true,true,true,true,true]	confirmed by independent implementations
+FruitLists	Dozen	sample-full	cxer	<Dozen><true/><true/><true/><true/><true/><true/><true/><true/><true/><true/><true/><true/></Dozen>	[true,true,true,true,true,true,true,true,true,true,true,true]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Dozen	sample-random-0	uper	B840	[true,false,true,true,true,false,false,false,false,true,false,false]	confirmed by independent implementations
+FruitLists	Dozen	sample-random-0	aper	B840	[true,false,true,true,true,false,false,false,false,true,false,false]	confirmed by independent implementations
+FruitLists	Dozen	sample-random-0	oer	010CFF00FFFFFF00000000FF0000	[true,false,true,true,true,false,false,false,false,true,false,false]	confirmed by independent implementations
+FruitLists	Dozen	sample-random-0	der	30240101FF0101000101FF0101FF0101FF0101000101000101000101000101FF010100010100	[true,false,true,true,true,false,false,false,false,true,false,false]	confirmed by independent implementations
+FruitLists	Dozen	sample-random-0	cxer	<Dozen><true/><false/><true/><true/><true/><false/><false/><false/><false/><true/><false/><false/></Dozen>	[true,false,true,true,true,false,false,false,false,true,false,false]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Dozen	sample-random-1	uper	7B10	[false,true,true,true,true,false,true,true,false,false,false,true]	confirmed by independent implementations
+FruitLists	Dozen	sample-random-1	aper	7B10	[false,true,true,true,true,false,true,true,false,false,false,true]	confirmed by independent implementations
+FruitLists	Dozen	sample-random-1	oer	010C00FFFFFFFF00FFFF000000FF	[false,true,true,true,true,false,true,true,false,false,false,true]	confirmed by independent implementations
+FruitLists	Dozen	sample-random-1	der	30240101000101FF0101FF0101FF0101FF0101000101FF0101FF0101000101000101000101FF	[false,true,true,true,true,false,true,true,false,false,false,true]	confirmed by independent implementations
+FruitLists	Dozen	sample-random-1	cxer	<Dozen><false/><true/><true/><true/><true/><false/><true/><true/><false/><false/><false/><true/></Dozen>	[false,true,true,true,true,false,true,true,false,false,false,true]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Dozen	sample-random-2	uper	A4E0	[true,false,true,false,false,true,false,false,true,true,true,false]	confirmed by independent implementations
+FruitLists	Dozen	sample-random-2	aper	A4E0	[true,false,true,false,false,true,false,false,true,true,true,false]	confirmed by independent implementations
+FruitLists	Dozen	sample-random-2	oer	010CFF00FF0000FF0000FFFFFF00	[true,false,true,false,false,true,false,false,true,true,true,false]	confirmed by independent implementations
+FruitLists	Dozen	sample-random-2	der	30240101FF0101000101FF0101000101000101FF0101000101000101FF0101FF0101FF010100	[true,false,true,false,false,true,false,false,true,true,true,false]	confirmed by independent implementations
+FruitLists	Dozen	sample-random-2	cxer	<Dozen><true/><false/><true/><false/><false/><true/><false/><false/><true/><true/><true/><false/></Dozen>	[true,false,true,false,false,true,false,false,true,true,true,false]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Dozen	sample-random-3	uper	F7B0	[true,true,true,true,false,true,true,true,true,false,true,true]	confirmed by independent implementations
+FruitLists	Dozen	sample-random-3	aper	F7B0	[true,true,true,true,false,true,true,true,true,false,true,true]	confirmed by independent implementations
+FruitLists	Dozen	sample-random-3	oer	010CFFFFFFFF00FFFFFFFF00FFFF	[true,true,true,true,false,true,true,true,true,false,true,true]	confirmed by independent implementations
+FruitLists	Dozen	sample-random-3	der	30240101FF0101FF0101FF0101FF0101000101FF0101FF0101FF0101FF0101000101FF0101FF	[true,true,true,true,false,true,true,true,true,false,true,true]	confirmed by independent implementations
+FruitLists	Dozen	sample-random-3	cxer	<Dozen><true/><true/><true/><true/><false/><true/><true/><true/><true/><false/><true/><true/></Dozen>	[true,true,true,true,false,true,true,true,true,false,true,true]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Dozen	sample-random-4	uper	28B0	[false,false,true,false,true,false,false,false,true,false,true,true]	confirmed by independent implementations
+FruitLists	Dozen	sample-random-4	aper	28B0	[false,false,true,false,true,false,false,false,true,false,true,true]	confirmed by independent implementations
+FruitLists	Dozen	sample-random-4	oer	010C0000FF00FF000000FF00FFFF	[false,false,true,false,true,false,false,false,true,false,true,true]	confirmed by independent implementations
+FruitLists	Dozen	sample-random-4	der	30240101000101000101FF0101000101FF0101000101000101000101FF0101000101FF0101FF	[false,false,true,false,true,false,false,false,true,false,true,true]	confirmed by independent implementations
+FruitLists	Dozen	sample-random-4	cxer	<Dozen><false/><false/><true/><false/><true/><false/><false/><false/><true/><false/><true/><true/></Dozen>	[false,false,true,false,true,false,false,false,true,false,true,true]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	No-Fruit	sample-minimal	uper	00	[]	confirmed by independent implementations
+FruitLists	No-Fruit	sample-minimal	aper	00	[]	confirmed by independent implementations
+FruitLists	No-Fruit	sample-minimal	oer	0100	[]	confirmed by independent implementations
+FruitLists	No-Fruit	sample-minimal	der	3000	[]	confirmed by independent implementations
+FruitLists	No-Fruit	sample-minimal	cxer	<No-Fruit/>	[]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Flexible-Tray	sample-minimal	uper	00	[0]	confirmed by independent implementations
+FruitLists	Flexible-Tray	sample-minimal	aper	00	[0]	confirmed by independent implementations
+FruitLists	Flexible-Tray	sample-minimal	oer	010100	[0]	confirmed by independent implementations
+FruitLists	Flexible-Tray	sample-minimal	der	3003020100	[0]	confirmed by independent implementations
+FruitLists	Flexible-Tray	sample-minimal	cxer	<Flexible-Tray><INTEGER>0</INTEGER></Flexible-Tray>	[0]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Flexible-Tray	sample-full	uper	2999	[9,9,9]	confirmed by independent implementations
+FruitLists	Flexible-Tray	sample-full	aper	2999	[9,9,9]	confirmed by independent implementations
+FruitLists	Flexible-Tray	sample-full	oer	0103090909	[9,9,9]	confirmed by independent implementations
+FruitLists	Flexible-Tray	sample-full	der	3009020109020109020109	[9,9,9]	confirmed by independent implementations
+FruitLists	Flexible-Tray	sample-full	cxer	<Flexible-Tray><INTEGER>9</INTEGER><INTEGER>9</INTEGER><INTEGER>9</INTEGER></Flexible-Tray>	[9,9,9]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Flexible-Tray	sample-random-0	uper	09	[9]	confirmed by independent implementations
+FruitLists	Flexible-Tray	sample-random-0	aper	09	[9]	confirmed by independent implementations
+FruitLists	Flexible-Tray	sample-random-0	oer	010109	[9]	confirmed by independent implementations
+FruitLists	Flexible-Tray	sample-random-0	der	3003020109	[9]	confirmed by independent implementations
+FruitLists	Flexible-Tray	sample-random-0	cxer	<Flexible-Tray><INTEGER>9</INTEGER></Flexible-Tray>	[9]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Flexible-Tray	sample-random-1	uper	1010	[0,1]	confirmed by independent implementations
+FruitLists	Flexible-Tray	sample-random-1	aper	1010	[0,1]	confirmed by independent implementations
+FruitLists	Flexible-Tray	sample-random-1	oer	01020001	[0,1]	confirmed by independent implementations
+FruitLists	Flexible-Tray	sample-random-1	der	3006020100020101	[0,1]	confirmed by independent implementations
+FruitLists	Flexible-Tray	sample-random-1	cxer	<Flexible-Tray><INTEGER>0</INTEGER><INTEGER>1</INTEGER></Flexible-Tray>	[0,1]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Flexible-Tray	sample-random-2	uper	05	[5]	confirmed by independent implementations
+FruitLists	Flexible-Tray	sample-random-2	aper	05	[5]	confirmed by independent implementations
+FruitLists	Flexible-Tray	sample-random-2	oer	010105	[5]	confirmed by independent implementations
+FruitLists	Flexible-Tray	sample-random-2	der	3003020105	[5]	confirmed by independent implementations
+FruitLists	Flexible-Tray	sample-random-2	cxer	<Flexible-Tray><INTEGER>5</INTEGER></Flexible-Tray>	[5]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Flexible-Tray	sample-random-3	uper	04	[4]	confirmed by independent implementations
+FruitLists	Flexible-Tray	sample-random-3	aper	04	[4]	confirmed by independent implementations
+FruitLists	Flexible-Tray	sample-random-3	oer	010104	[4]	confirmed by independent implementations
+FruitLists	Flexible-Tray	sample-random-3	der	3003020104	[4]	confirmed by independent implementations
+FruitLists	Flexible-Tray	sample-random-3	cxer	<Flexible-Tray><INTEGER>4</INTEGER></Flexible-Tray>	[4]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Flexible-Tray	sample-random-4	uper	2942	[9,4,2]	confirmed by independent implementations
+FruitLists	Flexible-Tray	sample-random-4	aper	2942	[9,4,2]	confirmed by independent implementations
+FruitLists	Flexible-Tray	sample-random-4	oer	0103090402	[9,4,2]	confirmed by independent implementations
+FruitLists	Flexible-Tray	sample-random-4	der	3009020109020104020102	[9,4,2]	confirmed by independent implementations
+FruitLists	Flexible-Tray	sample-random-4	cxer	<Flexible-Tray><INTEGER>9</INTEGER><INTEGER>4</INTEGER><INTEGER>2</INTEGER></Flexible-Tray>	[9,4,2]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	At-Least-Two	sample-minimal	uper	0201000100	[0,0]	confirmed by independent implementations
+FruitLists	At-Least-Two	sample-minimal	aper	0201000100	[0,0]	confirmed by independent implementations
+FruitLists	At-Least-Two	sample-minimal	oer	010201000100	[0,0]	confirmed by independent implementations
+FruitLists	At-Least-Two	sample-minimal	der	3006020100020100	[0,0]	confirmed by independent implementations
+FruitLists	At-Least-Two	sample-minimal	cxer	<At-Least-Two><INTEGER>0</INTEGER><INTEGER>0</INTEGER></At-Least-Two>	[0,0]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	At-Least-Two	sample-full	uper	03012A012A012A	[42,42,42]	confirmed by independent implementations
+FruitLists	At-Least-Two	sample-full	aper	03012A012A012A	[42,42,42]	confirmed by independent implementations
+FruitLists	At-Least-Two	sample-full	oer	0103012A012A012A	[42,42,42]	confirmed by independent implementations
+FruitLists	At-Least-Two	sample-full	der	300902012A02012A02012A	[42,42,42]	confirmed by independent implementations
+FruitLists	At-Least-Two	sample-full	cxer	<At-Least-Two><INTEGER>42</INTEGER><INTEGER>42</INTEGER><INTEGER>42</INTEGER></At-Least-Two>	[42,42,42]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	At-Least-Two	sample-random-0	uper	0302019502FDBD02035D	[405,-579,861]	confirmed by independent implementations
+FruitLists	At-Least-Two	sample-random-0	aper	0302019502FDBD02035D	[405,-579,861]	confirmed by independent implementations
+FruitLists	At-Least-Two	sample-random-0	oer	010302019502FDBD02035D	[405,-579,861]	confirmed by independent implementations
+FruitLists	At-Least-Two	sample-random-0	der	300C020201950202FDBD0202035D	[405,-579,861]	confirmed by independent implementations
+FruitLists	At-Least-Two	sample-random-0	cxer	<At-Least-Two><INTEGER>405</INTEGER><INTEGER>-579</INTEGER><INTEGER>861</INTEGER></At-Least-Two>	[405,-579,861]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	At-Least-Two	sample-random-1	uper	0202FE6902FD86	[-407,-634]	confirmed by independent implementations
+FruitLists	At-Least-Two	sample-random-1	aper	0202FE6902FD86	[-407,-634]	confirmed by independent implementations
+FruitLists	At-Least-Two	sample-random-1	oer	010202FE6902FD86	[-407,-634]	confirmed by independent implementations
+FruitLists	At-Least-Two	sample-random-1	der	30080202FE690202FD86	[-407,-634]	confirmed by independent implementations
+FruitLists	At-Least-Two	sample-random-1	cxer	<At-Least-Two><INTEGER>-407</INTEGER><INTEGER>-634</INTEGER></At-Least-Two>	[-407,-634]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	At-Least-Two	sample-random-2	uper	0302015202FCC902FF31	[338,-823,-207]	confirmed by independent implementations
+FruitLists	At-Least-Two	sample-random-2	aper	0302015202FCC902FF31	[338,-823,-207]	confirmed by independent implementations
+FruitLists	At-Least-Two	sample-random-2	oer	010302015202FCC902FF31	[338,-823,-207]	confirmed by independent implementations
+FruitLists	At-Least-Two	sample-random-2	der	300C020201520202FCC90202FF31	[338,-823,-207]	confirmed by independent implementations
+FruitLists	At-Least-Two	sample-random-2	cxer	<At-Least-Two><INTEGER>338</INTEGER><INTEGER>-823</INTEGER><INTEGER>-207</INTEGER></At-Least-Two>	[338,-823,-207]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	At-Least-Two	sample-random-3	uper	0302FEF902012F0202DA	[-263,303,730]	confirmed by independent implementations
+FruitLists	At-Least-Two	sample-random-3	aper	0302FEF902012F0202DA	[-263,303,730]	confirmed by independent implementations
+FruitLists	At-Least-Two	sample-random-3	oer	010302FEF902012F0202DA	[-263,303,730]	confirmed by independent implementations
+FruitLists	At-Least-Two	sample-random-3	der	300C0202FEF90202012F020202DA	[-263,303,730]	confirmed by independent implementations
+FruitLists	At-Least-Two	sample-random-3	cxer	<At-Least-Two><INTEGER>-263</INTEGER><INTEGER>303</INTEGER><INTEGER>730</INTEGER></At-Least-Two>	[-263,303,730]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	At-Least-Two	sample-random-4	uper	0202FEC50200D1	[-315,209]	confirmed by independent implementations
+FruitLists	At-Least-Two	sample-random-4	aper	0202FEC50200D1	[-315,209]	confirmed by independent implementations
+FruitLists	At-Least-Two	sample-random-4	oer	010202FEC50200D1	[-315,209]	confirmed by independent implementations
+FruitLists	At-Least-Two	sample-random-4	der	30080202FEC5020200D1	[-315,209]	confirmed by independent implementations
+FruitLists	At-Least-Two	sample-random-4	cxer	<At-Least-Two><INTEGER>-315</INTEGER><INTEGER>209</INTEGER></At-Least-Two>	[-315,209]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Orchard-Rows	sample-minimal	uper	00	[]	confirmed by independent implementations
+FruitLists	Orchard-Rows	sample-minimal	aper	00	[]	confirmed by independent implementations
+FruitLists	Orchard-Rows	sample-minimal	oer	0100	[]	confirmed by independent implementations
+FruitLists	Orchard-Rows	sample-minimal	der	3000	[]	confirmed by independent implementations
+FruitLists	Orchard-Rows	sample-minimal	cxer	<Orchard-Rows/>	[]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Orchard-Rows	sample-full	uper	03012A012A012A	[42,42,42]	confirmed by independent implementations
+FruitLists	Orchard-Rows	sample-full	aper	03012A012A012A	[42,42,42]	confirmed by independent implementations
+FruitLists	Orchard-Rows	sample-full	oer	0103012A012A012A	[42,42,42]	confirmed by independent implementations
+FruitLists	Orchard-Rows	sample-full	der	300902012A02012A02012A	[42,42,42]	confirmed by independent implementations
+FruitLists	Orchard-Rows	sample-full	cxer	<Orchard-Rows><row>42</row><row>42</row><row>42</row></Orchard-Rows>	[42,42,42]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Orchard-Rows	sample-random-0	uper	0202019502FDBD	[405,-579]	confirmed by independent implementations
+FruitLists	Orchard-Rows	sample-random-0	aper	0202019502FDBD	[405,-579]	confirmed by independent implementations
+FruitLists	Orchard-Rows	sample-random-0	oer	010202019502FDBD	[405,-579]	confirmed by independent implementations
+FruitLists	Orchard-Rows	sample-random-0	der	3008020201950202FDBD	[405,-579]	confirmed by independent implementations
+FruitLists	Orchard-Rows	sample-random-0	cxer	<Orchard-Rows><row>405</row><row>-579</row></Orchard-Rows>	[405,-579]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Orchard-Rows	sample-random-2	uper	0302015202FCC902FF31	[338,-823,-207]	confirmed by independent implementations
+FruitLists	Orchard-Rows	sample-random-2	aper	0302015202FCC902FF31	[338,-823,-207]	confirmed by independent implementations
+FruitLists	Orchard-Rows	sample-random-2	oer	010302015202FCC902FF31	[338,-823,-207]	confirmed by independent implementations
+FruitLists	Orchard-Rows	sample-random-2	der	300C020201520202FCC90202FF31	[338,-823,-207]	confirmed by independent implementations
+FruitLists	Orchard-Rows	sample-random-2	cxer	<Orchard-Rows><row>338</row><row>-823</row><row>-207</row></Orchard-Rows>	[338,-823,-207]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Orchard-Rows	sample-random-3	uper	0202FEF902012F	[-263,303]	confirmed by independent implementations
+FruitLists	Orchard-Rows	sample-random-3	aper	0202FEF902012F	[-263,303]	confirmed by independent implementations
+FruitLists	Orchard-Rows	sample-random-3	oer	010202FEF902012F	[-263,303]	confirmed by independent implementations
+FruitLists	Orchard-Rows	sample-random-3	der	30080202FEF90202012F	[-263,303]	confirmed by independent implementations
+FruitLists	Orchard-Rows	sample-random-3	cxer	<Orchard-Rows><row>-263</row><row>303</row></Orchard-Rows>	[-263,303]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Fruit-Names	sample-minimal	uper	00	[]	confirmed by independent implementations
+FruitLists	Fruit-Names	sample-minimal	aper	00	[]	confirmed by independent implementations
+FruitLists	Fruit-Names	sample-minimal	der	3100	[]	confirmed by independent implementations
+FruitLists	Fruit-Names	sample-minimal	cxer	<Fruit-Names/>	[]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Fruit-Names	sample-full	uper	03086162636465666768086162636465666768086162636465666768	["abcdefgh","abcdefgh","abcdefgh"]	confirmed by independent implementations
+FruitLists	Fruit-Names	sample-full	aper	03086162636465666768086162636465666768086162636465666768	["abcdefgh","abcdefgh","abcdefgh"]	confirmed by independent implementations
+FruitLists	Fruit-Names	sample-full	der	311E0C0861626364656667680C0861626364656667680C086162636465666768	["abcdefgh","abcdefgh","abcdefgh"]	confirmed by independent implementations
+FruitLists	Fruit-Names	sample-full	cxer	<Fruit-Names><name>abcdefgh</name><name>abcdefgh</name><name>abcdefgh</name></Fruit-Names>	["abcdefgh","abcdefgh","abcdefgh"]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Fruit-Names	sample-random-0	uper	02016A05746677626F	["j","tfwbo"]	confirmed by independent implementations
+FruitLists	Fruit-Names	sample-random-0	aper	02016A05746677626F	["j","tfwbo"]	confirmed by independent implementations
+FruitLists	Fruit-Names	sample-random-0	der	310A0C016A0C05746677626F	["j","tfwbo"]	confirmed by independent implementations
+FruitLists	Fruit-Names	sample-random-0	cxer	<Fruit-Names><name>j</name><name>tfwbo</name></Fruit-Names>	["j","tfwbo"]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Fruit-Names	sample-random-2	uper	030000036A6870	["","jhp",""]	confirmed by independent implementations
+FruitLists	Fruit-Names	sample-random-2	aper	030000036A6870	["","jhp",""]	confirmed by independent implementations
+FruitLists	Fruit-Names	sample-random-2	der	31090C000C000C036A6870	["","jhp",""]	confirmed by independent implementations
+FruitLists	Fruit-Names	sample-random-2	cxer	<Fruit-Names><name/><name/><name>jhp</name></Fruit-Names>	["","jhp",""]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Fruit-Names	sample-random-3	uper	02026773056C6670646C	["gs","lfpdl"]	confirmed by independent implementations
+FruitLists	Fruit-Names	sample-random-3	aper	02026773056C6670646C	["gs","lfpdl"]	confirmed by independent implementations
+FruitLists	Fruit-Names	sample-random-3	der	310B0C0267730C056C6670646C	["gs","lfpdl"]	confirmed by independent implementations
+FruitLists	Fruit-Names	sample-random-3	cxer	<Fruit-Names><name>gs</name><name>lfpdl</name></Fruit-Names>	["gs","lfpdl"]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Crate-Grid	sample-minimal	uper	00	[]	confirmed by independent implementations
+FruitLists	Crate-Grid	sample-minimal	aper	00	[]	confirmed by independent implementations
+FruitLists	Crate-Grid	sample-minimal	oer	0100	[]	confirmed by independent implementations
+FruitLists	Crate-Grid	sample-minimal	der	3000	[]	confirmed by independent implementations
+FruitLists	Crate-Grid	sample-minimal	cxer	<Crate-Grid/>	[]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Crate-Grid	sample-full	uper	030399903999039990	[[9,9,9],[9,9,9],[9,9,9]]	confirmed by independent implementations
+FruitLists	Crate-Grid	sample-full	aper	03039990039990039990	[[9,9,9],[9,9,9],[9,9,9]]	confirmed by independent implementations
+FruitLists	Crate-Grid	sample-full	oer	0103010309090901030909090103090909	[[9,9,9],[9,9,9],[9,9,9]]	confirmed by independent implementations
+FruitLists	Crate-Grid	sample-full	der	3021300902010902010902010930090201090201090201093009020109020109020109	[[9,9,9],[9,9,9],[9,9,9]]	confirmed by independent implementations
+FruitLists	Crate-Grid	sample-full	cxer	<Crate-Grid><SEQUENCE_OF><INTEGER>9</INTEGER><INTEGER>9</INTEGER><INTEGER>9</INTEGER></SEQUENCE_OF><SEQUENCE_OF><INTEGER>9</INTEGER><INTEGER>9</INTEGER><INTEGER>9</INTEGER></SEQUENCE_OF><SEQUENCE_OF><INTEGER>9</INTEGER><INTEGER>9</INTEGER><INTEGER>9</INTEGER></SEQUENCE_OF></Crate-Grid>	[[9,9,9],[9,9,9],[9,9,9]]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Crate-Grid	sample-random-0	uper	0201902140	[[9],[1,4]]	confirmed by independent implementations
+FruitLists	Crate-Grid	sample-random-0	aper	0201900214	[[9],[1,4]]	confirmed by independent implementations
+FruitLists	Crate-Grid	sample-random-0	oer	010201010901020104	[[9],[1,4]]	confirmed by independent implementations
+FruitLists	Crate-Grid	sample-random-0	der	300D30030201093006020101020104	[[9],[1,4]]	confirmed by independent implementations
+FruitLists	Crate-Grid	sample-random-0	cxer	<Crate-Grid><SEQUENCE_OF><INTEGER>9</INTEGER></SEQUENCE_OF><SEQUENCE_OF><INTEGER>1</INTEGER><INTEGER>4</INTEGER></SEQUENCE_OF></Crate-Grid>	[[9],[1,4]]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Crate-Grid	sample-random-2	uper	030150003516	[[5],[],[5,1,6]]	confirmed by independent implementations
+FruitLists	Crate-Grid	sample-random-2	aper	03015000035160	[[5],[],[5,1,6]]	confirmed by independent implementations
+FruitLists	Crate-Grid	sample-random-2	oer	010301010501000103050106	[[5],[],[5,1,6]]	confirmed by independent implementations
+FruitLists	Crate-Grid	sample-random-2	der	3012300302010530003009020105020101020106	[[5],[],[5,1,6]]	confirmed by independent implementations
+FruitLists	Crate-Grid	sample-random-2	cxer	<Crate-Grid><SEQUENCE_OF><INTEGER>5</INTEGER></SEQUENCE_OF><SEQUENCE_OF/><SEQUENCE_OF><INTEGER>5</INTEGER><INTEGER>1</INTEGER><INTEGER>6</INTEGER></SEQUENCE_OF></Crate-Grid>	[[5],[],[5,1,6]]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Crate-Grid	sample-random-3	uper	020249035950	[[4,9],[5,9,5]]	confirmed by independent implementations
+FruitLists	Crate-Grid	sample-random-3	aper	020249035950	[[4,9],[5,9,5]]	confirmed by independent implementations
+FruitLists	Crate-Grid	sample-random-3	oer	0102010204090103050905	[[4,9],[5,9,5]]	confirmed by independent implementations
+FruitLists	Crate-Grid	sample-random-3	der	301330060201040201093009020105020109020105	[[4,9],[5,9,5]]	confirmed by independent implementations
+FruitLists	Crate-Grid	sample-random-3	cxer	<Crate-Grid><SEQUENCE_OF><INTEGER>4</INTEGER><INTEGER>9</INTEGER></SEQUENCE_OF><SEQUENCE_OF><INTEGER>5</INTEGER><INTEGER>9</INTEGER><INTEGER>5</INTEGER></SEQUENCE_OF></Crate-Grid>	[[4,9],[5,9,5]]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Mixed-Bag	sample-minimal	uper	00	[]	confirmed by independent implementations
+FruitLists	Mixed-Bag	sample-minimal	aper	00	[]	confirmed by independent implementations
+FruitLists	Mixed-Bag	sample-minimal	oer	0100	[]	confirmed by independent implementations
+FruitLists	Mixed-Bag	sample-minimal	der	3000	[]	confirmed by independent implementations
+FruitLists	Mixed-Bag	sample-minimal	cxer	<Mixed-Bag/>	[]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Mixed-Bag	sample-full	uper	030095004A802540	[{"apple":42},{"apple":42},{"apple":42}]	confirmed by independent implementations
+FruitLists	Mixed-Bag	sample-full	aper	0300012A00012A00012A	[{"apple":42},{"apple":42},{"apple":42}]	confirmed by independent implementations
+FruitLists	Mixed-Bag	sample-full	oer	010380012A80012A80012A	[{"apple":42},{"apple":42},{"apple":42}]	confirmed by independent implementations
+FruitLists	Mixed-Bag	sample-full	der	300980012A80012A80012A	[{"apple":42},{"apple":42},{"apple":42}]	confirmed by independent implementations
+FruitLists	Mixed-Bag	sample-full	cxer	<Mixed-Bag><apple>42</apple><apple>42</apple><apple>42</apple></Mixed-Bag>	[{"apple":42},{"apple":42},{"apple":42}]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Mixed-Bag	sample-random-0	uper	02C0404E80	[{"pear":true},{"apple":628}]	confirmed by independent implementations
+FruitLists	Mixed-Bag	sample-random-0	aper	02C0020274	[{"pear":true},{"apple":628}]	confirmed by independent implementations
+FruitLists	Mixed-Bag	sample-random-0	oer	010281FF80020274	[{"pear":true},{"apple":628}]	confirmed by independent implementations
+FruitLists	Mixed-Bag	sample-random-0	der	30078101FF80020274	[{"pear":true},{"apple":628}]	confirmed by independent implementations
+FruitLists	Mixed-Bag	sample-random-0	cxer	<Mixed-Bag><pear><true/></pear><apple>628</apple></Mixed-Bag>	[{"pear":true},{"apple":628}]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Mixed-Bag	sample-random-2	uper	03E00EE0	[{"pear":true},{"pear":false},{"apple":-36}]	confirmed by independent implementations
+FruitLists	Mixed-Bag	sample-random-2	aper	03E001DC	[{"pear":true},{"pear":false},{"apple":-36}]	confirmed by independent implementations
+FruitLists	Mixed-Bag	sample-random-2	oer	010381FF81008001DC	[{"pear":true},{"pear":false},{"apple":-36}]	confirmed by independent implementations
+FruitLists	Mixed-Bag	sample-random-2	der	30098101FF8101008001DC	[{"pear":true},{"pear":false},{"apple":-36}]	confirmed by independent implementations
+FruitLists	Mixed-Bag	sample-random-2	cxer	<Mixed-Bag><pear><true/></pear><pear><false/></pear><apple>-36</apple></Mixed-Bag>	[{"pear":true},{"pear":false},{"apple":-36}]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Mixed-Bag	sample-random-3	uper	020101E660	[{"apple":972},{"pear":true}]	confirmed by independent implementations
+FruitLists	Mixed-Bag	sample-random-3	aper	02000203CCC0	[{"apple":972},{"pear":true}]	confirmed by independent implementations
+FruitLists	Mixed-Bag	sample-random-3	oer	0102800203CC81FF	[{"apple":972},{"pear":true}]	confirmed by independent implementations
+FruitLists	Mixed-Bag	sample-random-3	der	3007800203CC8101FF	[{"apple":972},{"pear":true}]	confirmed by independent implementations
+FruitLists	Mixed-Bag	sample-random-3	cxer	<Mixed-Bag><apple>972</apple><pear><true/></pear></Mixed-Bag>	[{"apple":972},{"pear":true}]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Price-List	sample-minimal	uper	00	[]	confirmed by independent implementations
+FruitLists	Price-List	sample-minimal	aper	00	[]	confirmed by independent implementations
+FruitLists	Price-List	sample-minimal	oer	0100	[]	confirmed by independent implementations
+FruitLists	Price-List	sample-minimal	der	3000	[]	confirmed by independent implementations
+FruitLists	Price-List	sample-minimal	cxer	<Price-List/>	[]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Price-List	sample-full	uper	030861626364656667689C402185898D9195999DA27100861626364656667689C400	[{"item":"abcdefgh","cents":10000},{"item":"abcdefgh","cents":10000},{"item":"abcdefgh","cents":10000}]	confirmed by independent implementations
+FruitLists	Price-List	sample-full	aper	03086162636465666768271008616263646566676827100861626364656667682710	[{"item":"abcdefgh","cents":10000},{"item":"abcdefgh","cents":10000},{"item":"abcdefgh","cents":10000}]	confirmed by independent implementations
+FruitLists	Price-List	sample-full	oer	0103086162636465666768271008616263646566676827100861626364656667682710	[{"item":"abcdefgh","cents":10000},{"item":"abcdefgh","cents":10000},{"item":"abcdefgh","cents":10000}]	confirmed by independent implementations
+FruitLists	Price-List	sample-full	der	3030300E8008616263646566676881022710300E8008616263646566676881022710300E8008616263646566676881022710	[{"item":"abcdefgh","cents":10000},{"item":"abcdefgh","cents":10000},{"item":"abcdefgh","cents":10000}]	confirmed by independent implementations
+FruitLists	Price-List	sample-full	cxer	<Price-List><SEQUENCE><item>abcdefgh</item><cents>10000</cents></SEQUENCE><SEQUENCE><item>abcdefgh</item><cents>10000</cents></SEQUENCE><SEQUENCE><item>abcdefgh</item><cents>10000</cents></SEQUENCE></Price-List>	[{"item":"abcdefgh","cents":10000},{"item":"abcdefgh","cents":10000},{"item":"abcdefgh","cents":10000}]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Price-List	sample-random-0	uper	02016A130419DD89BD9DE5BCC120	[{"item":"j","cents":1217},{"item":"wbogyo","cents":3090}]	confirmed by independent implementations
+FruitLists	Price-List	sample-random-0	aper	02016A04C10677626F67796F0C12	[{"item":"j","cents":1217},{"item":"wbogyo","cents":3090}]	confirmed by independent implementations
+FruitLists	Price-List	sample-random-0	oer	0102016A04C10677626F67796F0C12	[{"item":"j","cents":1217},{"item":"wbogyo","cents":3090}]	confirmed by independent implementations
+FruitLists	Price-List	sample-random-0	der	3017300780016A810204C1300C800677626F67796F81020C12	[{"item":"j","cents":1217},{"item":"wbogyo","cents":3090}]	confirmed by independent implementations
+FruitLists	Price-List	sample-random-0	cxer	<Price-List><SEQUENCE><item>j</item><cents>1217</cents></SEQUENCE><SEQUENCE><item>wbogyo</item><cents>3090</cents></SEQUENCE></Price-List>	[{"item":"j","cents":1217},{"item":"wbogyo","cents":3090}]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Price-List	sample-random-2	uper	0300823005C1361076C656F686A6C7A6E480	[{"item":"","cents":8332},{"item":"p","cents":4961},{"item":"leohjlz","cents":7058}]	confirmed by independent implementations
+FruitLists	Price-List	sample-random-2	aper	0300208C01701361076C656F686A6C7A1B92	[{"item":"","cents":8332},{"item":"p","cents":4961},{"item":"leohjlz","cents":7058}]	confirmed by independent implementations
+FruitLists	Price-List	sample-random-2	oer	010300208C01701361076C656F686A6C7A1B92	[{"item":"","cents":8332},{"item":"p","cents":4961},{"item":"leohjlz","cents":7058}]	confirmed by independent implementations
+FruitLists	Price-List	sample-random-2	der	3020300680008102208C300780017081021361300D80076C656F686A6C7A81021B92	[{"item":"","cents":8332},{"item":"p","cents":4961},{"item":"leohjlz","cents":7058}]	confirmed by independent implementations
+FruitLists	Price-List	sample-random-2	cxer	<Price-List><SEQUENCE><item/><cents>8332</cents></SEQUENCE><SEQUENCE><item>p</item><cents>4961</cents></SEQUENCE><SEQUENCE><item>leohjlz</item><cents>7058</cents></SEQUENCE></Price-List>	[{"item":"","cents":8332},{"item":"p","cents":4961},{"item":"leohjlz","cents":7058}]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Price-List	sample-random-3	uper	0202677397B00DC191B062A0	[{"item":"gs","cents":9708},{"item":"pdl","cents":1578}]	confirmed by independent implementations
+FruitLists	Price-List	sample-random-3	aper	0202677325EC0370646C062A	[{"item":"gs","cents":9708},{"item":"pdl","cents":1578}]	confirmed by independent implementations
+FruitLists	Price-List	sample-random-3	oer	010202677325EC0370646C062A	[{"item":"gs","cents":9708},{"item":"pdl","cents":1578}]	confirmed by independent implementations
+FruitLists	Price-List	sample-random-3	der	3015300880026773810225EC3009800370646C8102062A	[{"item":"gs","cents":9708},{"item":"pdl","cents":1578}]	confirmed by independent implementations
+FruitLists	Price-List	sample-random-3	cxer	<Price-List><SEQUENCE><item>gs</item><cents>9708</cents></SEQUENCE><SEQUENCE><item>pdl</item><cents>1578</cents></SEQUENCE></Price-List>	[{"item":"gs","cents":9708},{"item":"pdl","cents":1578}]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Non-Negative-Weights	sample-minimal	uper	00	[]	confirmed by independent implementations
+FruitLists	Non-Negative-Weights	sample-minimal	aper	00	[]	confirmed by independent implementations
+FruitLists	Non-Negative-Weights	sample-minimal	oer	0100	[]	confirmed by independent implementations
+FruitLists	Non-Negative-Weights	sample-minimal	der	3000	[]	confirmed by independent implementations
+FruitLists	Non-Negative-Weights	sample-minimal	cxer	<Non-Negative-Weights/>	[]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Non-Negative-Weights	sample-full	uper	03012A012A012A	[42,42,42]	confirmed by independent implementations
+FruitLists	Non-Negative-Weights	sample-full	aper	03012A012A012A	[42,42,42]	confirmed by independent implementations
+FruitLists	Non-Negative-Weights	sample-full	oer	0103012A012A012A	[42,42,42]	confirmed by independent implementations
+FruitLists	Non-Negative-Weights	sample-full	der	300902012A02012A02012A	[42,42,42]	confirmed by independent implementations
+FruitLists	Non-Negative-Weights	sample-full	cxer	<Non-Negative-Weights><INTEGER>42</INTEGER><INTEGER>42</INTEGER><INTEGER>42</INTEGER></Non-Negative-Weights>	[42,42,42]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Non-Negative-Weights	sample-random-0	uper	0202057D0201A5	[1405,421]	confirmed by independent implementations
+FruitLists	Non-Negative-Weights	sample-random-0	aper	0202057D0201A5	[1405,421]	confirmed by independent implementations
+FruitLists	Non-Negative-Weights	sample-random-0	oer	010202057D0201A5	[1405,421]	confirmed by independent implementations
+FruitLists	Non-Negative-Weights	sample-random-0	der	30080202057D020201A5	[1405,421]	confirmed by independent implementations
+FruitLists	Non-Negative-Weights	sample-random-0	cxer	<Non-Negative-Weights><INTEGER>1405</INTEGER><INTEGER>421</INTEGER></Non-Negative-Weights>	[1405,421]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Non-Negative-Weights	sample-random-2	uper	0302053A0200B1020319	[1338,177,793]	confirmed by independent implementations
+FruitLists	Non-Negative-Weights	sample-random-2	aper	0302053A0200B1020319	[1338,177,793]	confirmed by independent implementations
+FruitLists	Non-Negative-Weights	sample-random-2	oer	010302053A0200B1020319	[1338,177,793]	confirmed by independent implementations
+FruitLists	Non-Negative-Weights	sample-random-2	der	300C0202053A020200B102020319	[1338,177,793]	confirmed by independent implementations
+FruitLists	Non-Negative-Weights	sample-random-2	cxer	<Non-Negative-Weights><INTEGER>1338</INTEGER><INTEGER>177</INTEGER><INTEGER>793</INTEGER></Non-Negative-Weights>	[1338,177,793]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Non-Negative-Weights	sample-random-3	uper	020202E1020517	[737,1303]	confirmed by independent implementations
+FruitLists	Non-Negative-Weights	sample-random-3	aper	020202E1020517	[737,1303]	confirmed by independent implementations
+FruitLists	Non-Negative-Weights	sample-random-3	oer	01020202E1020517	[737,1303]	confirmed by independent implementations
+FruitLists	Non-Negative-Weights	sample-random-3	der	3008020202E102020517	[737,1303]	confirmed by independent implementations
+FruitLists	Non-Negative-Weights	sample-random-3	cxer	<Non-Negative-Weights><INTEGER>737</INTEGER><INTEGER>1303</INTEGER></Non-Negative-Weights>	[737,1303]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Seed-Codes	sample-minimal	uper	00	[]	confirmed by independent implementations
+FruitLists	Seed-Codes	sample-minimal	aper	00	[]	confirmed by independent implementations
+FruitLists	Seed-Codes	sample-minimal	der	3100	[]	confirmed by independent implementations
+FruitLists	Seed-Codes	sample-minimal	cxer	<Seed-Codes/>	[]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Seed-Codes	sample-full	uper	03080102030405060708080102030405060708080102030405060708	["0102030405060708","0102030405060708","0102030405060708"]	confirmed by independent implementations
+FruitLists	Seed-Codes	sample-full	aper	03080102030405060708080102030405060708080102030405060708	["0102030405060708","0102030405060708","0102030405060708"]	confirmed by independent implementations
+FruitLists	Seed-Codes	sample-full	der	311E040801020304050607080408010203040506070804080102030405060708	["0102030405060708","0102030405060708","0102030405060708"]	confirmed by independent implementations
+FruitLists	Seed-Codes	sample-full	cxer	<Seed-Codes><OCTET_STRING>0102030405060708</OCTET_STRING><OCTET_STRING>0102030405060708</OCTET_STRING><OCTET_STRING>0102030405060708</OCTET_STRING></Seed-Codes>	["0102030405060708","0102030405060708","0102030405060708"]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Seed-Codes	sample-random-0	uper	0201A905537F0B0230	["A9","537F0B0230"]	confirmed by independent implementations
+FruitLists	Seed-Codes	sample-random-0	aper	0201A905537F0B0230	["A9","537F0B0230"]	confirmed by independent implementations
+FruitLists	Seed-Codes	sample-random-0	der	310A0401A90405537F0B0230	["A9","537F0B0230"]	confirmed by independent implementations
+FruitLists	Seed-Codes	sample-random-0	cxer	<Seed-Codes><OCTET_STRING>537F0B0230</OCTET_STRING><OCTET_STRING>A9</OCTET_STRING></Seed-Codes>	["A9","537F0B0230"]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Seed-Codes	sample-random-2	uper	0300000727EC6A04D12250	["","27EC6A04D12250",""]	confirmed by independent implementations
+FruitLists	Seed-Codes	sample-random-2	aper	0300000727EC6A04D12250	["","27EC6A04D12250",""]	confirmed by independent implementations
+FruitLists	Seed-Codes	sample-random-2	der	310D04000400040727EC6A04D12250	["","27EC6A04D12250",""]	confirmed by independent implementations
+FruitLists	Seed-Codes	sample-random-2	cxer	<Seed-Codes><OCTET_STRING/><OCTET_STRING/><OCTET_STRING>27EC6A04D12250</OCTET_STRING></Seed-Codes>	["","27EC6A04D12250",""]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Seed-Codes	sample-random-3	uper	020212C90887946FF81E6627E7	["12C9","87946FF81E6627E7"]	confirmed by independent implementations
+FruitLists	Seed-Codes	sample-random-3	aper	020212C90887946FF81E6627E7	["12C9","87946FF81E6627E7"]	confirmed by independent implementations
+FruitLists	Seed-Codes	sample-random-3	der	310E040212C9040887946FF81E6627E7	["12C9","87946FF81E6627E7"]	confirmed by independent implementations
+FruitLists	Seed-Codes	sample-random-3	cxer	<Seed-Codes><OCTET_STRING>12C9</OCTET_STRING><OCTET_STRING>87946FF81E6627E7</OCTET_STRING></Seed-Codes>	["12C9","87946FF81E6627E7"]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Packing-Slip	sample-minimal	cxer	<Packing-Slip><weights><INTEGER>1</INTEGER><INTEGER>2</INTEGER></weights><names/></Packing-Slip>	{}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Packing-Slip	sample-full	der	3036A00902012A02012A02012AA11E0C0861626364656667680C0861626364656667680C086162636465666768A209020109020109020109	{"weights":[42,42,42],"names":["abcdefgh","abcdefgh","abcdefgh"],"tray":[9,9,9]}	confirmed by independent implementations
+FruitLists	Packing-Slip	sample-full	cxer	<Packing-Slip><weights><INTEGER>42</INTEGER><INTEGER>42</INTEGER><INTEGER>42</INTEGER></weights><names><name>abcdefgh</name><name>abcdefgh</name><name>abcdefgh</name></names><tray><INTEGER>9</INTEGER><INTEGER>9</INTEGER><INTEGER>9</INTEGER></tray></Packing-Slip>	{"weights":[42,42,42],"names":["abcdefgh","abcdefgh","abcdefgh"],"tray":[9,9,9]}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Packing-Slip	sample-random-0	der	3006A004020202DB	{"weights":[731],"names":[]}	confirmed by independent implementations
+FruitLists	Packing-Slip	sample-random-0	cxer	<Packing-Slip><weights><INTEGER>731</INTEGER></weights><names/></Packing-Slip>	{"weights":[731],"names":[]}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Packing-Slip	sample-random-1	cxer	<Packing-Slip><weights><INTEGER>1</INTEGER><INTEGER>2</INTEGER></weights><names><name>gvf</name><name>nrjetv</name><name>rgfocrj</name></names><tray><INTEGER>9</INTEGER><INTEGER>9</INTEGER></tray></Packing-Slip>	{"names":["nrjetv","rgfocrj","gvf"],"tray":[9,9]}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Packing-Slip	sample-random-2	cxer	<Packing-Slip><weights><INTEGER>-730</INTEGER></weights><names/><tray><INTEGER>1</INTEGER><INTEGER>6</INTEGER></tray></Packing-Slip>	{"weights":[-730],"tray":[1,6]}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Packing-Slip	sample-random-3	der	3029A007020203CC0201E6A1130C02646C0C05726D7679620C066F6F6F6E7962A209020103020106020102	{"weights":[972,-26],"names":["dl","rmvyb","ooonyb"],"tray":[3,6,2]}	confirmed by independent implementations
+FruitLists	Packing-Slip	sample-random-3	cxer	<Packing-Slip><weights><INTEGER>972</INTEGER><INTEGER>-26</INTEGER></weights><names><name>dl</name><name>ooonyb</name><name>rmvyb</name></names><tray><INTEGER>3</INTEGER><INTEGER>6</INTEGER><INTEGER>2</INTEGER></tray></Packing-Slip>	{"weights":[972,-26],"names":["dl","rmvyb","ooonyb"],"tray":[3,6,2]}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLists	Packing-Slip	sample-random-4	cxer	<Packing-Slip><weights><INTEGER>1</INTEGER><INTEGER>2</INTEGER></weights><names/><tray><INTEGER>4</INTEGER></tray></Packing-Slip>	{"tray":[4]}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type

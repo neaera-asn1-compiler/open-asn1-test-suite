@@ -1,0 +1,38 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- Value set fields of a fixed and of a variable type, and a value field whose type is a type field
+-- of the same object, taken from an object as a type and as a default.
+-- Tests X.681 clauses 7.6, 9.8 to 9.10, 11.7, 15 (Table 1); X.691 10.3; X.696 8.2.2.
+
+FruitValueSetFields { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) value-set-fields(910) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+GRADING ::= CLASS {
+   &id      INTEGER (0..7) UNIQUE,
+   &Sizes   INTEGER (0..15),
+   &Kind,
+   &usual   &Kind,
+   &Allowed &Kind
+}
+
+apple-grading GRADING ::= {
+   &id 1,
+   &Sizes {1..5 | 9},
+   &Kind IA5String (SIZE (1..8)),
+   &usual "fair",
+   &Allowed {"fair" | "fine" | "prime"}
+}
+
+-- The values of a fixed-type value set field: a range of 1..9 in PER.
+Apple-Size ::= apple-grading.&Sizes
+
+-- The values of a variable-type value set field, of the type in &Kind; PER sees only its size.
+Apple-Word ::= apple-grading.&Allowed
+
+Apple-Rating ::= SEQUENCE {
+   size Apple-Size,
+   word Apple-Word DEFAULT apple-grading.&usual
+}
+
+END

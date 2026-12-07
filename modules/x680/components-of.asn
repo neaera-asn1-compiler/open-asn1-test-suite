@@ -1,0 +1,65 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- COMPONENTS OF.
+-- Tests X.680 25.5, 25.8 and 27.2: COMPONENTS OF copies the root components of a SEQUENCE or SET,
+-- without its extension marker, its additions or its constraints.  Automatic tags are given after
+-- the copy.
+
+FruitComponentsOf { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) components-of(25) automatic(1) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+IMPORTS Tagged-Header FROM FruitComponentsOfTagged;
+
+Header ::= SEQUENCE {
+   farm UTF8String,
+   lot INTEGER (0..9999) OPTIONAL
+}
+
+-- At the start, in the middle and at the end.  The components are tagged 0, 1, 2, ... after the copy (25.8).
+Start ::= SEQUENCE { COMPONENTS OF Header, weight INTEGER }
+Middle ::= SEQUENCE { weight INTEGER, COMPONENTS OF Header, grade BOOLEAN }
+End ::= SEQUENCE { weight INTEGER, COMPONENTS OF Header }
+
+-- Twice, from two types.
+Footer ::= SEQUENCE { signed BOOLEAN }
+Both ::= SEQUENCE { COMPONENTS OF Header, COMPONENTS OF Footer }
+
+-- The extension marker and additions of the source are not copied (25.5).
+Growing-Header ::= SEQUENCE {
+   farm UTF8String,
+   ...,
+   region UTF8String OPTIONAL
+}
+Fixed-Record ::= SEQUENCE { COMPONENTS OF Growing-Header, count INTEGER }
+
+-- A constraint on the source is not copied (25.5).
+Restricted-Header ::= Header (WITH COMPONENTS { ..., lot ABSENT })
+Free-Record ::= SEQUENCE { COMPONENTS OF Restricted-Header, count INTEGER }
+
+-- COMPONENTS OF in the additions of an extensible type.
+Extended-Record ::= SEQUENCE {
+   count INTEGER,
+   ...,
+   COMPONENTS OF Footer
+}
+
+-- COMPONENTS OF a SET in a SET (27.2).
+Set-Header ::= SET { farm UTF8String, organic BOOLEAN }
+Set-Record ::= SET { COMPONENTS OF Set-Header, count INTEGER }
+
+-- COMPONENTS OF a type from a module with written tags.  The copied tags stay, so automatic tagging
+-- is off for the list (25.3).
+Imported-Record ::= SEQUENCE { COMPONENTS OF Tagged-Header, count [9] INTEGER }
+
+END
+
+FruitComponentsOfTagged { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) components-of(25) tagged(2) }
+DEFINITIONS IMPLICIT TAGS ::= BEGIN
+
+Tagged-Header ::= SEQUENCE {
+   farm [0] UTF8String,
+   lot [1] INTEGER OPTIONAL
+}
+
+END

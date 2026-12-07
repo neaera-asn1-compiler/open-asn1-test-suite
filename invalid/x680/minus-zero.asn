@@ -1,0 +1,15 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A signed number of minus zero.
+-- A compiler must reject it.
+-- Breaks X.680 clause 19.2.
+
+FruitInvalidMinusZero { joint-iso-itu-t example(999) asn1-test-suite(1) invalid(2) x680(680) minus-zero(5) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+Temperature ::= INTEGER (-40..40)
+
+freezing Temperature ::= -0
+
+END

@@ -1,0 +1,15 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A dummy reference whose governor is constrained by the dummy reference itself.
+-- A compiler must reject it.
+-- Breaks X.683 clause 8.11.
+
+FruitInvalidGovernorNeedsDummy { joint-iso-itu-t example(999) asn1-test-suite(1) invalid(2) x683(683) governor-needs-dummy(9) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+Scale {INTEGER (0..top):top} ::= INTEGER (0..top)
+
+Pear-Scale ::= Scale {10}
+
+END

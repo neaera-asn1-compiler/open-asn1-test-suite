@@ -1,0 +1,4 @@
+module	type	label	jer
+FruitObjectsWithoutTypes	Crate	empty	{"code":4}
+FruitObjectsWithoutTypes	Crate	apples	{"code":1,"contents":42}
+FruitObjectsWithoutTypes	Crate	apples-left-out	{"code":1}

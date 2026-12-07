@@ -1,0 +1,4 @@
+module	type	label	jer
+FruitSeveralReferences	Market-Lot	home-bruised	{"market":0,"grade":1,"detail":12}
+FruitSeveralReferences	Market-Lot	home-sized	{"market":0,"grade":2,"detail":"medium"}
+FruitSeveralReferences	Market-Lot	export-bruised	{"market":1,"grade":1,"detail":"Gala"}

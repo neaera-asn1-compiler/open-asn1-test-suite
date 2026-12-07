@@ -1,0 +1,15 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A parameterized type whose right side is only its dummy reference.
+-- A compiler must reject it.
+-- Breaks X.683 clause 8.10.
+
+FruitInvalidDummyAlone { joint-iso-itu-t example(999) asn1-test-suite(1) invalid(2) x683(683) dummy-alone(8) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+Same {Item} ::= Item
+
+Kiwi-Count ::= Same {INTEGER}
+
+END

@@ -1,0 +1,151 @@
+module	type	label	encoding	octets	jer	clause
+FruitDummyTags	Count-Tray	forty-two	uper	3540	{"slot":3,"item":42}	X.680 25.3, 31.2.7 c; X.683 9.7; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.14, 8.3
+FruitDummyTags	Count-Tray	forty-two	aper	3540	{"slot":3,"item":42}	X.680 25.3, 31.2.7 c; X.683 9.7; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.14, 8.3
+FruitDummyTags	Count-Tray	forty-two	oer	032A	{"slot":3,"item":42}	X.680 25.3, 31.2.7 c; X.683 9.7; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.14, 8.3
+FruitDummyTags	Count-Tray	forty-two	der	3008800103A10302012A	{"slot":3,"item":42}	X.680 25.3, 31.2.7 c; X.683 9.7; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.14, 8.3
+FruitDummyTags	Count-Tray	forty-two	cxer	<Count-Tray><slot>3</slot><item>42</item></Count-Tray>	{"slot":3,"item":42}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitDummyTags	Count-Tray	top	uper	FC60	{"slot":15,"item":99}	X.680 25.3, 31.2.7 c; X.683 9.7; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.14, 8.3
+FruitDummyTags	Count-Tray	top	aper	FC60	{"slot":15,"item":99}	X.680 25.3, 31.2.7 c; X.683 9.7; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.14, 8.3
+FruitDummyTags	Count-Tray	top	oer	0F63	{"slot":15,"item":99}	X.680 25.3, 31.2.7 c; X.683 9.7; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.14, 8.3
+FruitDummyTags	Count-Tray	top	der	300880010FA103020163	{"slot":15,"item":99}	X.680 25.3, 31.2.7 c; X.683 9.7; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.14, 8.3
+FruitDummyTags	Count-Tray	top	cxer	<Count-Tray><slot>15</slot><item>99</item></Count-Tray>	{"slot":15,"item":99}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitDummyTags	Grower-Tray	plum	uper	0743675DA0	{"slot":0,"item":"Plum"}	X.680 25.3, 31.2.7 c; X.683 9.7; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.14, 8.3; X.691 30.5, 11.9.3.3; X.696 27; X.690 8.23
+FruitDummyTags	Grower-Tray	plum	aper	06506C756D	{"slot":0,"item":"Plum"}	X.680 25.3, 31.2.7 c; X.683 9.7; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.14, 8.3; X.691 30.5, 11.9.3.3; X.696 27; X.690 8.23
+FruitDummyTags	Grower-Tray	plum	oer	0004506C756D	{"slot":0,"item":"Plum"}	X.680 25.3, 31.2.7 c; X.683 9.7; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.14, 8.3; X.691 30.5, 11.9.3.3; X.696 27; X.690 8.23
+FruitDummyTags	Grower-Tray	plum	der	300B800100A1061A04506C756D	{"slot":0,"item":"Plum"}	X.680 25.3, 31.2.7 c; X.683 9.7; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.14, 8.3; X.691 30.5, 11.9.3.3; X.696 27; X.690 8.23
+FruitDummyTags	Grower-Tray	plum	cxer	<Grower-Tray><slot>0</slot><item>Plum</item></Grower-Tray>	{"slot":0,"item":"Plum"}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitDummyTags	Marked-Flag	marked	uper	D0	{"mark":true,"count":5}	X.680 25.3, 31.2.7 c; X.683 9.7; X.691 19, 12, 13.2.5, 11.5.7.1; X.696 16, 9, 10.3 a; X.690 8.9, 8.14, 8.2, 8.3
+FruitDummyTags	Marked-Flag	marked	aper	D0	{"mark":true,"count":5}	X.680 25.3, 31.2.7 c; X.683 9.7; X.691 19, 12, 13.2.5, 11.5.7.1; X.696 16, 9, 10.3 a; X.690 8.9, 8.14, 8.2, 8.3
+FruitDummyTags	Marked-Flag	marked	oer	FF05	{"mark":true,"count":5}	X.680 25.3, 31.2.7 c; X.683 9.7; X.691 19, 12, 13.2.5, 11.5.7.1; X.696 16, 9, 10.3 a; X.690 8.9, 8.14, 8.2, 8.3
+FruitDummyTags	Marked-Flag	marked	der	3008A5030101FF020105	{"mark":true,"count":5}	X.680 25.3, 31.2.7 c; X.683 9.7; X.691 19, 12, 13.2.5, 11.5.7.1; X.696 16, 9, 10.3 a; X.690 8.9, 8.14, 8.2, 8.3
+FruitDummyTags	Marked-Flag	marked	cxer	<Marked-Flag><mark><true/></mark><count>5</count></Marked-Flag>	{"mark":true,"count":5}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitDummyTags	Marked-Flag	unmarked	uper	00	{"mark":false,"count":0}	X.680 25.3, 31.2.7 c; X.683 9.7; X.691 19, 12, 13.2.5, 11.5.7.1; X.696 16, 9, 10.3 a; X.690 8.9, 8.14, 8.2, 8.3
+FruitDummyTags	Marked-Flag	unmarked	aper	00	{"mark":false,"count":0}	X.680 25.3, 31.2.7 c; X.683 9.7; X.691 19, 12, 13.2.5, 11.5.7.1; X.696 16, 9, 10.3 a; X.690 8.9, 8.14, 8.2, 8.3
+FruitDummyTags	Marked-Flag	unmarked	oer	0000	{"mark":false,"count":0}	X.680 25.3, 31.2.7 c; X.683 9.7; X.691 19, 12, 13.2.5, 11.5.7.1; X.696 16, 9, 10.3 a; X.690 8.9, 8.14, 8.2, 8.3
+FruitDummyTags	Marked-Flag	unmarked	der	3008A503010100020100	{"mark":false,"count":0}	X.680 25.3, 31.2.7 c; X.683 9.7; X.691 19, 12, 13.2.5, 11.5.7.1; X.696 16, 9, 10.3 a; X.690 8.9, 8.14, 8.2, 8.3
+FruitDummyTags	Marked-Flag	unmarked	cxer	<Marked-Flag><mark><false/></mark><count>0</count></Marked-Flag>	{"mark":false,"count":0}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitDummyTags	Grower	sample-minimal	uper	0C00	"0"	confirmed by independent implementations
+FruitDummyTags	Grower	sample-minimal	aper	0030	"0"	confirmed by independent implementations
+FruitDummyTags	Grower	sample-minimal	oer	0130	"0"	confirmed by independent implementations
+FruitDummyTags	Grower	sample-minimal	der	1A0130	"0"	confirmed by independent implementations
+FruitDummyTags	Grower	sample-minimal	cxer	<Grower>0</Grower>	"0"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitDummyTags	Grower	sample-full	uper	EC18B266D1AB66E0	"01234567"	confirmed by independent implementations
+FruitDummyTags	Grower	sample-full	aper	E03031323334353637	"01234567"	confirmed by independent implementations
+FruitDummyTags	Grower	sample-full	oer	083031323334353637	"01234567"	confirmed by independent implementations
+FruitDummyTags	Grower	sample-full	der	1A083031323334353637	"01234567"	confirmed by independent implementations
+FruitDummyTags	Grower	sample-full	cxer	<Grower>01234567</Grower>	"01234567"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitDummyTags	Grower	sample-random-0	uper	99E94464E4	"gRD29"	confirmed by independent implementations
+FruitDummyTags	Grower	sample-random-0	aper	806752443239	"gRD29"	confirmed by independent implementations
+FruitDummyTags	Grower	sample-random-0	oer	056752443239	"gRD29"	confirmed by independent implementations
+FruitDummyTags	Grower	sample-random-0	der	1A056752443239	"gRD29"	confirmed by independent implementations
+FruitDummyTags	Grower	sample-random-0	cxer	<Grower>gRD29</Grower>	"gRD29"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitDummyTags	Grower	sample-random-1	uper	31E180	"GC"	confirmed by independent implementations
+FruitDummyTags	Grower	sample-random-1	aper	204743	"GC"	confirmed by independent implementations
+FruitDummyTags	Grower	sample-random-1	oer	024743	"GC"	confirmed by independent implementations
+FruitDummyTags	Grower	sample-random-1	der	1A024743	"GC"	confirmed by independent implementations
+FruitDummyTags	Grower	sample-random-1	cxer	<Grower>GC</Grower>	"GC"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitDummyTags	Grower	sample-random-2	uper	D1B5E8C4C764A0	"Fkhb1lJ"	confirmed by independent implementations
+FruitDummyTags	Grower	sample-random-2	aper	C0466B6862316C4A	"Fkhb1lJ"	confirmed by independent implementations
+FruitDummyTags	Grower	sample-random-2	oer	07466B6862316C4A	"Fkhb1lJ"	confirmed by independent implementations
+FruitDummyTags	Grower	sample-random-2	der	1A07466B6862316C4A	"Fkhb1lJ"	confirmed by independent implementations
+FruitDummyTags	Grower	sample-random-2	cxer	<Grower>Fkhb1lJ</Grower>	"Fkhb1lJ"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitDummyTags	Grower	sample-random-3	uper	932379DB68	"LFymZ"	confirmed by independent implementations
+FruitDummyTags	Grower	sample-random-3	aper	804C46796D5A	"LFymZ"	confirmed by independent implementations
+FruitDummyTags	Grower	sample-random-3	oer	054C46796D5A	"LFymZ"	confirmed by independent implementations
+FruitDummyTags	Grower	sample-random-3	der	1A054C46796D5A	"LFymZ"	confirmed by independent implementations
+FruitDummyTags	Grower	sample-random-3	cxer	<Grower>LFymZ</Grower>	"LFymZ"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitDummyTags	Grower	sample-random-4	uper	0C80	"2"	confirmed by independent implementations
+FruitDummyTags	Grower	sample-random-4	aper	0032	"2"	confirmed by independent implementations
+FruitDummyTags	Grower	sample-random-4	oer	0132	"2"	confirmed by independent implementations
+FruitDummyTags	Grower	sample-random-4	der	1A0132	"2"	confirmed by independent implementations
+FruitDummyTags	Grower	sample-random-4	cxer	<Grower>2</Grower>	"2"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitDummyTags	Count-Tray	sample-minimal	uper	0000	{"slot":0,"item":0}	confirmed by independent implementations
+FruitDummyTags	Count-Tray	sample-minimal	aper	0000	{"slot":0,"item":0}	confirmed by independent implementations
+FruitDummyTags	Count-Tray	sample-minimal	oer	0000	{"slot":0,"item":0}	confirmed by independent implementations
+FruitDummyTags	Count-Tray	sample-minimal	der	3008800100A103020100	{"slot":0,"item":0}	confirmed by independent implementations
+FruitDummyTags	Count-Tray	sample-minimal	cxer	<Count-Tray><slot>0</slot><item>0</item></Count-Tray>	{"slot":0,"item":0}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitDummyTags	Count-Tray	sample-full	uper	FC60	{"slot":15,"item":99}	confirmed by independent implementations
+FruitDummyTags	Count-Tray	sample-full	aper	FC60	{"slot":15,"item":99}	confirmed by independent implementations
+FruitDummyTags	Count-Tray	sample-full	oer	0F63	{"slot":15,"item":99}	confirmed by independent implementations
+FruitDummyTags	Count-Tray	sample-full	der	300880010FA103020163	{"slot":15,"item":99}	confirmed by independent implementations
+FruitDummyTags	Count-Tray	sample-full	cxer	<Count-Tray><slot>15</slot><item>99</item></Count-Tray>	{"slot":15,"item":99}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitDummyTags	Count-Tray	sample-random-0	uper	8220	{"slot":8,"item":17}	confirmed by independent implementations
+FruitDummyTags	Count-Tray	sample-random-0	aper	8220	{"slot":8,"item":17}	confirmed by independent implementations
+FruitDummyTags	Count-Tray	sample-random-0	oer	0811	{"slot":8,"item":17}	confirmed by independent implementations
+FruitDummyTags	Count-Tray	sample-random-0	der	3008800108A103020111	{"slot":8,"item":17}	confirmed by independent implementations
+FruitDummyTags	Count-Tray	sample-random-0	cxer	<Count-Tray><slot>8</slot><item>17</item></Count-Tray>	{"slot":8,"item":17}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitDummyTags	Count-Tray	sample-random-1	uper	2000	{"slot":2,"item":0}	confirmed by independent implementations
+FruitDummyTags	Count-Tray	sample-random-1	aper	2000	{"slot":2,"item":0}	confirmed by independent implementations
+FruitDummyTags	Count-Tray	sample-random-1	oer	0200	{"slot":2,"item":0}	confirmed by independent implementations
+FruitDummyTags	Count-Tray	sample-random-1	der	3008800102A103020100	{"slot":2,"item":0}	confirmed by independent implementations
+FruitDummyTags	Count-Tray	sample-random-1	cxer	<Count-Tray><slot>2</slot><item>0</item></Count-Tray>	{"slot":2,"item":0}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitDummyTags	Count-Tray	sample-random-2	uper	D0C0	{"slot":13,"item":6}	confirmed by independent implementations
+FruitDummyTags	Count-Tray	sample-random-2	aper	D0C0	{"slot":13,"item":6}	confirmed by independent implementations
+FruitDummyTags	Count-Tray	sample-random-2	oer	0D06	{"slot":13,"item":6}	confirmed by independent implementations
+FruitDummyTags	Count-Tray	sample-random-2	der	300880010DA103020106	{"slot":13,"item":6}	confirmed by independent implementations
+FruitDummyTags	Count-Tray	sample-random-2	cxer	<Count-Tray><slot>13</slot><item>6</item></Count-Tray>	{"slot":13,"item":6}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitDummyTags	Count-Tray	sample-random-3	uper	8960	{"slot":8,"item":75}	confirmed by independent implementations
+FruitDummyTags	Count-Tray	sample-random-3	aper	8960	{"slot":8,"item":75}	confirmed by independent implementations
+FruitDummyTags	Count-Tray	sample-random-3	oer	084B	{"slot":8,"item":75}	confirmed by independent implementations
+FruitDummyTags	Count-Tray	sample-random-3	der	3008800108A10302014B	{"slot":8,"item":75}	confirmed by independent implementations
+FruitDummyTags	Count-Tray	sample-random-3	cxer	<Count-Tray><slot>8</slot><item>75</item></Count-Tray>	{"slot":8,"item":75}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitDummyTags	Count-Tray	sample-random-4	uper	0120	{"slot":0,"item":9}	confirmed by independent implementations
+FruitDummyTags	Count-Tray	sample-random-4	aper	0120	{"slot":0,"item":9}	confirmed by independent implementations
+FruitDummyTags	Count-Tray	sample-random-4	oer	0009	{"slot":0,"item":9}	confirmed by independent implementations
+FruitDummyTags	Count-Tray	sample-random-4	der	3008800100A103020109	{"slot":0,"item":9}	confirmed by independent implementations
+FruitDummyTags	Count-Tray	sample-random-4	cxer	<Count-Tray><slot>0</slot><item>9</item></Count-Tray>	{"slot":0,"item":9}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitDummyTags	Grower-Tray	sample-minimal	uper	00C0	{"slot":0,"item":"0"}	confirmed by independent implementations
+FruitDummyTags	Grower-Tray	sample-minimal	aper	0030	{"slot":0,"item":"0"}	confirmed by independent implementations
+FruitDummyTags	Grower-Tray	sample-minimal	oer	000130	{"slot":0,"item":"0"}	confirmed by independent implementations
+FruitDummyTags	Grower-Tray	sample-minimal	der	3008800100A1031A0130	{"slot":0,"item":"0"}	confirmed by independent implementations
+FruitDummyTags	Grower-Tray	sample-minimal	cxer	<Grower-Tray><slot>0</slot><item>0</item></Grower-Tray>	{"slot":0,"item":"0"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitDummyTags	Grower-Tray	sample-full	uper	FEC18B266D1AB66E	{"slot":15,"item":"01234567"}	confirmed by independent implementations
+FruitDummyTags	Grower-Tray	sample-full	aper	FE3031323334353637	{"slot":15,"item":"01234567"}	confirmed by independent implementations
+FruitDummyTags	Grower-Tray	sample-full	oer	0F083031323334353637	{"slot":15,"item":"01234567"}	confirmed by independent implementations
+FruitDummyTags	Grower-Tray	sample-full	der	300F80010FA10A1A083031323334353637	{"slot":15,"item":"01234567"}	confirmed by independent implementations
+FruitDummyTags	Grower-Tray	sample-full	cxer	<Grower-Tray><slot>15</slot><item>01234567</item></Grower-Tray>	{"slot":15,"item":"01234567"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitDummyTags	Grower-Tray	sample-random-0	uper	854A2320	{"slot":8,"item":"RD2"}	confirmed by independent implementations
+FruitDummyTags	Grower-Tray	sample-random-0	aper	84524432	{"slot":8,"item":"RD2"}	confirmed by independent implementations
+FruitDummyTags	Grower-Tray	sample-random-0	oer	0803524432	{"slot":8,"item":"RD2"}	confirmed by independent implementations
+FruitDummyTags	Grower-Tray	sample-random-0	der	300A800108A1051A03524432	{"slot":8,"item":"RD2"}	confirmed by independent implementations
+FruitDummyTags	Grower-Tray	sample-random-0	cxer	<Grower-Tray><slot>8</slot><item>RD2</item></Grower-Tray>	{"slot":8,"item":"RD2"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitDummyTags	Grower-Tray	sample-random-1	uper	2B0F5C8E1A3A00	{"slot":2,"item":"CkHpht"}	confirmed by independent implementations
+FruitDummyTags	Grower-Tray	sample-random-1	aper	2A436B48706874	{"slot":2,"item":"CkHpht"}	confirmed by independent implementations
+FruitDummyTags	Grower-Tray	sample-random-1	oer	0206436B48706874	{"slot":2,"item":"CkHpht"}	confirmed by independent implementations
+FruitDummyTags	Grower-Tray	sample-random-1	der	300D800102A1081A06436B48706874	{"slot":2,"item":"CkHpht"}	confirmed by independent implementations
+FruitDummyTags	Grower-Tray	sample-random-1	cxer	<Grower-Tray><slot>2</slot><item>CkHpht</item></Grower-Tray>	{"slot":2,"item":"CkHpht"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitDummyTags	Grower-Tray	sample-random-2	uper	D5AF4620	{"slot":13,"item":"khb"}	confirmed by independent implementations
+FruitDummyTags	Grower-Tray	sample-random-2	aper	D46B6862	{"slot":13,"item":"khb"}	confirmed by independent implementations
+FruitDummyTags	Grower-Tray	sample-random-2	oer	0D036B6862	{"slot":13,"item":"khb"}	confirmed by independent implementations
+FruitDummyTags	Grower-Tray	sample-random-2	der	300A80010DA1051A036B6862	{"slot":13,"item":"khb"}	confirmed by independent implementations
+FruitDummyTags	Grower-Tray	sample-random-2	cxer	<Grower-Tray><slot>13</slot><item>khb</item></Grower-Tray>	{"slot":13,"item":"khb"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitDummyTags	Grower-Tray	sample-random-3	uper	8B1BCEDB5DB600	{"slot":8,"item":"FymZvl"}	confirmed by independent implementations
+FruitDummyTags	Grower-Tray	sample-random-3	aper	8A46796D5A766C	{"slot":8,"item":"FymZvl"}	confirmed by independent implementations
+FruitDummyTags	Grower-Tray	sample-random-3	oer	080646796D5A766C	{"slot":8,"item":"FymZvl"}	confirmed by independent implementations
+FruitDummyTags	Grower-Tray	sample-random-3	der	300D800108A1081A0646796D5A766C	{"slot":8,"item":"FymZvl"}	confirmed by independent implementations
+FruitDummyTags	Grower-Tray	sample-random-3	cxer	<Grower-Tray><slot>8</slot><item>FymZvl</item></Grower-Tray>	{"slot":8,"item":"FymZvl"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitDummyTags	Grower-Tray	sample-random-4	uper	01B8	{"slot":0,"item":"n"}	confirmed by independent implementations
+FruitDummyTags	Grower-Tray	sample-random-4	aper	006E	{"slot":0,"item":"n"}	confirmed by independent implementations
+FruitDummyTags	Grower-Tray	sample-random-4	oer	00016E	{"slot":0,"item":"n"}	confirmed by independent implementations
+FruitDummyTags	Grower-Tray	sample-random-4	der	3008800100A1031A016E	{"slot":0,"item":"n"}	confirmed by independent implementations
+FruitDummyTags	Grower-Tray	sample-random-4	cxer	<Grower-Tray><slot>0</slot><item>n</item></Grower-Tray>	{"slot":0,"item":"n"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitDummyTags	Marked-Flag	sample-minimal	uper	00	{"mark":false,"count":0}	confirmed by independent implementations
+FruitDummyTags	Marked-Flag	sample-minimal	aper	00	{"mark":false,"count":0}	confirmed by independent implementations
+FruitDummyTags	Marked-Flag	sample-minimal	oer	0000	{"mark":false,"count":0}	confirmed by independent implementations
+FruitDummyTags	Marked-Flag	sample-minimal	cxer	<Marked-Flag><mark><false/></mark><count>0</count></Marked-Flag>	{"mark":false,"count":0}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitDummyTags	Marked-Flag	sample-full	uper	F0	{"mark":true,"count":7}	confirmed by independent implementations
+FruitDummyTags	Marked-Flag	sample-full	aper	F0	{"mark":true,"count":7}	confirmed by independent implementations
+FruitDummyTags	Marked-Flag	sample-full	oer	FF07	{"mark":true,"count":7}	confirmed by independent implementations
+FruitDummyTags	Marked-Flag	sample-full	cxer	<Marked-Flag><mark><true/></mark><count>7</count></Marked-Flag>	{"mark":true,"count":7}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitDummyTags	Marked-Flag	sample-random-0	uper	A0	{"mark":true,"count":2}	confirmed by independent implementations
+FruitDummyTags	Marked-Flag	sample-random-0	aper	A0	{"mark":true,"count":2}	confirmed by independent implementations
+FruitDummyTags	Marked-Flag	sample-random-0	oer	FF02	{"mark":true,"count":2}	confirmed by independent implementations
+FruitDummyTags	Marked-Flag	sample-random-0	cxer	<Marked-Flag><mark><true/></mark><count>2</count></Marked-Flag>	{"mark":true,"count":2}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitDummyTags	Marked-Flag	sample-random-1	uper	50	{"mark":false,"count":5}	confirmed by independent implementations
+FruitDummyTags	Marked-Flag	sample-random-1	aper	50	{"mark":false,"count":5}	confirmed by independent implementations
+FruitDummyTags	Marked-Flag	sample-random-1	oer	0005	{"mark":false,"count":5}	confirmed by independent implementations
+FruitDummyTags	Marked-Flag	sample-random-1	cxer	<Marked-Flag><mark><false/></mark><count>5</count></Marked-Flag>	{"mark":false,"count":5}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitDummyTags	Marked-Flag	sample-random-3	uper	D0	{"mark":true,"count":5}	confirmed by independent implementations
+FruitDummyTags	Marked-Flag	sample-random-3	aper	D0	{"mark":true,"count":5}	confirmed by independent implementations
+FruitDummyTags	Marked-Flag	sample-random-3	oer	FF05	{"mark":true,"count":5}	confirmed by independent implementations
+FruitDummyTags	Marked-Flag	sample-random-3	cxer	<Marked-Flag><mark><true/></mark><count>5</count></Marked-Flag>	{"mark":true,"count":5}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type

@@ -1,0 +1,19 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A parameterized type with a value set parameter used as a constraint: a union of ranges, a
+-- set that names a value set, and one value.
+-- Tests X.683 clauses 8.3 b, 9.5 to 9.7; X.680 16.7, 51.3.
+
+FruitValueSetParameters { joint-iso-itu-t example(999) asn1-test-suite(1) x683(683) value-set-parameters(832) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+Spread{INTEGER:Allowed} ::= INTEGER (Allowed)
+
+Low-Grades INTEGER ::= { 7 | 8 | 9 }
+
+Ripe-Days ::= Spread{{0..3 | 10..13}}
+Low-Days ::= Spread{{Low-Grades}}
+One-Day ::= Spread{{12}}
+
+END

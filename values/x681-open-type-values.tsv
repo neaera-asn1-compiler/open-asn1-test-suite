@@ -1,0 +1,3 @@
+module	type	label	jer
+FruitOpenTypeValues	Shelf	defaults	{"row":2}
+FruitOpenTypeValues	Shelf	fig-on-top	{"top":{"code":3,"contents":"Fig"},"row":7}

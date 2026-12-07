@@ -1,0 +1,6 @@
+module	type	label	jer
+FruitDummyTags	Count-Tray	forty-two	{"slot":3,"item":42}
+FruitDummyTags	Count-Tray	top	{"slot":15,"item":99}
+FruitDummyTags	Grower-Tray	plum	{"slot":0,"item":"Plum"}
+FruitDummyTags	Marked-Flag	marked	{"mark":true,"count":5}
+FruitDummyTags	Marked-Flag	unmarked	{"mark":false,"count":0}

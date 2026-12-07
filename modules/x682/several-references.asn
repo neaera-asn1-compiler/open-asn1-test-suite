@@ -1,0 +1,35 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A component relation constraint with two referenced components, neither of them UNIQUE, that
+-- together select one object.
+-- Tests X.682 clauses 10.7, 10.19 and 10.21.
+
+FruitSeveralReferences { joint-iso-itu-t example(999) asn1-test-suite(1) x682(682) component-relations(10) several-references(2) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+MARKET-GRADE ::= CLASS {
+   &market INTEGER (0..3),
+   &grade INTEGER (0..7),
+   &Detail
+}
+
+Bruise-Count ::= INTEGER (0..15)
+Fruit-Size ::= ENUMERATED { small, medium, large }
+Export-Note ::= VisibleString (SIZE (1..8))
+
+home-bruised MARKET-GRADE ::= { &market 0, &grade 1, &Detail Bruise-Count }
+home-sized MARKET-GRADE ::= { &market 0, &grade 2, &Detail Fruit-Size }
+export-bruised MARKET-GRADE ::= { &market 1, &grade 1, &Detail Export-Note }
+
+Market-Grades MARKET-GRADE ::= { home-bruised | home-sized | export-bruised }
+
+-- The row is the one whose &market and &grade are market and grade (10.19 a, 10.21); grade 1
+-- selects two objects alone.
+Market-Lot ::= SEQUENCE {
+   market MARKET-GRADE.&market ({Market-Grades}),
+   grade MARKET-GRADE.&grade ({Market-Grades}),
+   detail MARKET-GRADE.&Detail ({Market-Grades}{@market, @grade})
+}
+
+END

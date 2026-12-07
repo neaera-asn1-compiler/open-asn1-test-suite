@@ -1,0 +1,16 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A type reference that nothing defines or imports.
+-- A compiler must reject it.
+-- Breaks X.680 clause 14.4.
+
+FruitInvalidUndefinedReference { joint-iso-itu-t example(999) asn1-test-suite(1) invalid(2) x680(680) undefined-reference(7) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+Basket ::= SEQUENCE {
+   count INTEGER,
+   item Fruit-Item
+}
+
+END

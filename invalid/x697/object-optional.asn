@@ -1,0 +1,16 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- An OBJECT instruction on a set-of whose pairs have an OPTIONAL value.
+-- A compiler must reject it.
+-- Breaks X.697 clause 17.2.
+
+FruitInvalidObjectOptional { joint-iso-itu-t example(999) asn1-test-suite(1) invalid(2) x697(697) object-optional(6) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+Berry-Map ::= [JER:OBJECT] SET OF SEQUENCE {
+   berry UTF8String,
+   count INTEGER (0..99) OPTIONAL
+}
+
+END

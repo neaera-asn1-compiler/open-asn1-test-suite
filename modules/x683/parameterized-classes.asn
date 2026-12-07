@@ -1,0 +1,31 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A parameterized class whose type parameter is the type of its identifier field, with objects, an
+-- object set and the fields of an instance of it.
+-- Tests X.683 clauses 8.2, 9.2, 9.7; X.681 9, 14; X.682 10.
+
+FruitParameterizedClasses { joint-iso-itu-t example(999) asn1-test-suite(1) x683(683) parameterized-classes(84) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+LABEL{Code} ::= CLASS {
+   &code Code UNIQUE,
+   &Text
+}
+
+Fruit-Code ::= INTEGER (0..31)
+Short-Text ::= VisibleString (SIZE (1..8))
+Wide-Text ::= UTF8String (SIZE (1..16))
+
+apple-label LABEL{Fruit-Code} ::= { &code 1, &Text Short-Text }
+pear-label LABEL{Fruit-Code} ::= { &code 17, &Text Wide-Text }
+
+Labels LABEL{Fruit-Code} ::= { apple-label | pear-label }
+
+-- code is Fruit-Code (X.681 14.3), 5 bits in PER.
+Labeled ::= SEQUENCE {
+   code LABEL{Fruit-Code}.&code ({Labels}),
+   text LABEL{Fruit-Code}.&Text ({Labels}{@code})
+}
+
+END

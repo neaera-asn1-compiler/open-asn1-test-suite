@@ -1,0 +1,6 @@
+module	type	label	jer
+FruitTypeParameters	Weight-Tray	heavy	{"slot":3,"item":200}
+FruitTypeParameters	Weight-Tray	empty	{"slot":0,"item":0}
+FruitTypeParameters	Flag-Tray	last-slot	{"slot":15,"item":true}
+FruitTypeParameters	Grower-Weight	hill	{"first":"Hill","second":7}
+FruitTypeParameters	Shipment	two-trays	{"trays":[{"slot":1,"item":5},{"slot":2,"item":6}],"pair":{"first":false,"second":"Fig"}}

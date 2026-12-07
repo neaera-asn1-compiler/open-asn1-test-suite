@@ -1,0 +1,5 @@
+module	type	label	jer
+FruitConstrainedParameter	Short-Label	fig	{"label":"Fig","count":2}
+FruitConstrainedParameter	Short-Label	four	{"label":"Plum","count":7}
+FruitConstrainedParameter	Weight-Measure	top	{"reading":100}
+FruitConstrainedParameter	Weight-Measure	zero	{"reading":0}

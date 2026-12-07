@@ -1,0 +1,13 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A DECIMAL instruction in a module with no GLOBAL-DEFAULTS MODIFIED-ENCODINGS.
+-- A compiler must reject it.
+-- Breaks X.693 clause 22.2.3.
+
+FruitInvalidDecimalUnmodified { joint-iso-itu-t example(999) asn1-test-suite(1) invalid(2) x693(693) decimal-unmodified(2) }
+DEFINITIONS XER INSTRUCTIONS AUTOMATIC TAGS ::= BEGIN
+
+Juice-Level ::= [DECIMAL] REAL (WITH COMPONENTS { ..., base (10) } ^ (1..100))
+
+END

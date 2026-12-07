@@ -1,0 +1,4 @@
+module	type	label	jer
+FruitObjectSetFields	Lot-Crate	apples	{"code":1,"contents":42}
+FruitObjectSetFields	Lot-Crate	pears	{"code":2,"contents":200}
+FruitObjectSetFields	Paper-Crate	note	{"code":1,"contents":"Hill"}

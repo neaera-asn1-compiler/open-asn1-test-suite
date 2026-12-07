@@ -1,0 +1,28 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- Parameterized types that refer to themselves.
+-- Tests X.683 8.7, 8.8, 9.7; X.680 31.2.7 c.
+
+FruitRecursiveInstances { joint-iso-itu-t example(999) asn1-test-suite(1) x683(683) recursive-instances(808) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+-- An instance of Chain inside Chain, whose actual parameter is the dummy reference alone (8.7),
+-- and which is OPTIONAL, so a value can end (8.8).
+Chain {Link} ::= SEQUENCE {
+   link Link,
+   next Chain {Link} OPTIONAL
+}
+
+Pear-Chain ::= Chain {IA5String (SIZE (1..4))}
+
+-- A reference to Branching inside Branching through a CHOICE, whose alternative leaf is not
+-- circular (8.8).
+Branching {Leaf} ::= CHOICE {
+   leaf Leaf,
+   fork SEQUENCE (SIZE (2)) OF Branching {Leaf}
+}
+
+Fig-Branching ::= Branching {BOOLEAN}
+
+END

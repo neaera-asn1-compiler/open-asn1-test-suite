@@ -1,0 +1,14 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- Type names that differ only in case.
+-- Tests X.680 clause 12.2: case counts in a typereference, so these are three names.
+
+FruitCaseNames { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) lexical(12) case-names(1) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+Lime ::= INTEGER (0..10)
+LIME ::= BOOLEAN
+LiMe ::= NULL
+
+END

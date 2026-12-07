@@ -1,0 +1,106 @@
+module	type	label	encoding	octets	jer	clause
+FruitObjectSetInstances	Orchard-Code	apples	uper	10	1	X.683 9.2, 9.7; X.681 14.3; X.682 10.3; X.691 10.3.4, 13.2.5, 11.5.7.1; X.696 8.2.2 d, 10.3 a; X.690 8.3
+FruitObjectSetInstances	Orchard-Code	apples	aper	10	1	X.683 9.2, 9.7; X.681 14.3; X.682 10.3; X.691 10.3.4, 13.2.5, 11.5.7.1; X.696 8.2.2 d, 10.3 a; X.690 8.3
+FruitObjectSetInstances	Orchard-Code	apples	oer	01	1	X.683 9.2, 9.7; X.681 14.3; X.682 10.3; X.691 10.3.4, 13.2.5, 11.5.7.1; X.696 8.2.2 d, 10.3 a; X.690 8.3
+FruitObjectSetInstances	Orchard-Code	apples	der	020101	1	X.683 9.2, 9.7; X.681 14.3; X.682 10.3; X.691 10.3.4, 13.2.5, 11.5.7.1; X.696 8.2.2 d, 10.3 a; X.690 8.3
+FruitObjectSetInstances	Orchard-Code	apples	cxer	<Orchard-Code>1</Orchard-Code>	1	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitObjectSetInstances	Orchard-Code	pears	uper	20	2	X.683 9.2, 9.7; X.681 14.3; X.682 10.3; X.691 10.3.4, 13.2.5, 11.5.7.1; X.696 8.2.2 d, 10.3 a; X.690 8.3
+FruitObjectSetInstances	Orchard-Code	pears	aper	20	2	X.683 9.2, 9.7; X.681 14.3; X.682 10.3; X.691 10.3.4, 13.2.5, 11.5.7.1; X.696 8.2.2 d, 10.3 a; X.690 8.3
+FruitObjectSetInstances	Orchard-Code	pears	oer	02	2	X.683 9.2, 9.7; X.681 14.3; X.682 10.3; X.691 10.3.4, 13.2.5, 11.5.7.1; X.696 8.2.2 d, 10.3 a; X.690 8.3
+FruitObjectSetInstances	Orchard-Code	pears	der	020102	2	X.683 9.2, 9.7; X.681 14.3; X.682 10.3; X.691 10.3.4, 13.2.5, 11.5.7.1; X.696 8.2.2 d, 10.3 a; X.690 8.3
+FruitObjectSetInstances	Orchard-Code	pears	cxer	<Orchard-Code>2</Orchard-Code>	2	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitObjectSetInstances	Apple-Count	sample-minimal	uper	00	0	confirmed by independent implementations
+FruitObjectSetInstances	Apple-Count	sample-minimal	aper	00	0	confirmed by independent implementations
+FruitObjectSetInstances	Apple-Count	sample-minimal	oer	00	0	confirmed by independent implementations
+FruitObjectSetInstances	Apple-Count	sample-minimal	der	020100	0	confirmed by independent implementations
+FruitObjectSetInstances	Apple-Count	sample-minimal	cxer	<Apple-Count>0</Apple-Count>	0	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitObjectSetInstances	Apple-Count	sample-full	uper	FC	63	confirmed by independent implementations
+FruitObjectSetInstances	Apple-Count	sample-full	aper	FC	63	confirmed by independent implementations
+FruitObjectSetInstances	Apple-Count	sample-full	oer	3F	63	confirmed by independent implementations
+FruitObjectSetInstances	Apple-Count	sample-full	der	02013F	63	confirmed by independent implementations
+FruitObjectSetInstances	Apple-Count	sample-full	cxer	<Apple-Count>63</Apple-Count>	63	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitObjectSetInstances	Apple-Count	sample-random-0	uper	8C	35	confirmed by independent implementations
+FruitObjectSetInstances	Apple-Count	sample-random-0	aper	8C	35	confirmed by independent implementations
+FruitObjectSetInstances	Apple-Count	sample-random-0	oer	23	35	confirmed by independent implementations
+FruitObjectSetInstances	Apple-Count	sample-random-0	der	020123	35	confirmed by independent implementations
+FruitObjectSetInstances	Apple-Count	sample-random-0	cxer	<Apple-Count>35</Apple-Count>	35	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitObjectSetInstances	Apple-Count	sample-random-1	uper	20	8	confirmed by independent implementations
+FruitObjectSetInstances	Apple-Count	sample-random-1	aper	20	8	confirmed by independent implementations
+FruitObjectSetInstances	Apple-Count	sample-random-1	oer	08	8	confirmed by independent implementations
+FruitObjectSetInstances	Apple-Count	sample-random-1	der	020108	8	confirmed by independent implementations
+FruitObjectSetInstances	Apple-Count	sample-random-1	cxer	<Apple-Count>8</Apple-Count>	8	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitObjectSetInstances	Apple-Count	sample-random-2	uper	D8	54	confirmed by independent implementations
+FruitObjectSetInstances	Apple-Count	sample-random-2	aper	D8	54	confirmed by independent implementations
+FruitObjectSetInstances	Apple-Count	sample-random-2	oer	36	54	confirmed by independent implementations
+FruitObjectSetInstances	Apple-Count	sample-random-2	der	020136	54	confirmed by independent implementations
+FruitObjectSetInstances	Apple-Count	sample-random-2	cxer	<Apple-Count>54</Apple-Count>	54	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitObjectSetInstances	Apple-Count	sample-random-3	uper	80	32	confirmed by independent implementations
+FruitObjectSetInstances	Apple-Count	sample-random-3	aper	80	32	confirmed by independent implementations
+FruitObjectSetInstances	Apple-Count	sample-random-3	oer	20	32	confirmed by independent implementations
+FruitObjectSetInstances	Apple-Count	sample-random-3	der	020120	32	confirmed by independent implementations
+FruitObjectSetInstances	Apple-Count	sample-random-3	cxer	<Apple-Count>32</Apple-Count>	32	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitObjectSetInstances	Apple-Count	sample-random-4	uper	08	2	confirmed by independent implementations
+FruitObjectSetInstances	Apple-Count	sample-random-4	aper	08	2	confirmed by independent implementations
+FruitObjectSetInstances	Apple-Count	sample-random-4	oer	02	2	confirmed by independent implementations
+FruitObjectSetInstances	Apple-Count	sample-random-4	der	020102	2	confirmed by independent implementations
+FruitObjectSetInstances	Apple-Count	sample-random-4	cxer	<Apple-Count>2</Apple-Count>	2	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitObjectSetInstances	Pear-Count	sample-minimal	uper	00	0	confirmed by independent implementations
+FruitObjectSetInstances	Pear-Count	sample-minimal	aper	00	0	confirmed by independent implementations
+FruitObjectSetInstances	Pear-Count	sample-minimal	oer	00	0	confirmed by independent implementations
+FruitObjectSetInstances	Pear-Count	sample-minimal	der	020100	0	confirmed by independent implementations
+FruitObjectSetInstances	Pear-Count	sample-minimal	cxer	<Pear-Count>0</Pear-Count>	0	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitObjectSetInstances	Pear-Count	sample-full	uper	FF	255	confirmed by independent implementations
+FruitObjectSetInstances	Pear-Count	sample-full	aper	FF	255	confirmed by independent implementations
+FruitObjectSetInstances	Pear-Count	sample-full	oer	FF	255	confirmed by independent implementations
+FruitObjectSetInstances	Pear-Count	sample-full	der	020200FF	255	confirmed by independent implementations
+FruitObjectSetInstances	Pear-Count	sample-full	cxer	<Pear-Count>255</Pear-Count>	255	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitObjectSetInstances	Pear-Count	sample-random-0	uper	8C	140	confirmed by independent implementations
+FruitObjectSetInstances	Pear-Count	sample-random-0	aper	8C	140	confirmed by independent implementations
+FruitObjectSetInstances	Pear-Count	sample-random-0	oer	8C	140	confirmed by independent implementations
+FruitObjectSetInstances	Pear-Count	sample-random-0	der	0202008C	140	confirmed by independent implementations
+FruitObjectSetInstances	Pear-Count	sample-random-0	cxer	<Pear-Count>140</Pear-Count>	140	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitObjectSetInstances	Pear-Count	sample-random-1	uper	23	35	confirmed by independent implementations
+FruitObjectSetInstances	Pear-Count	sample-random-1	aper	23	35	confirmed by independent implementations
+FruitObjectSetInstances	Pear-Count	sample-random-1	oer	23	35	confirmed by independent implementations
+FruitObjectSetInstances	Pear-Count	sample-random-1	der	020123	35	confirmed by independent implementations
+FruitObjectSetInstances	Pear-Count	sample-random-1	cxer	<Pear-Count>35</Pear-Count>	35	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitObjectSetInstances	Pear-Count	sample-random-2	uper	D8	216	confirmed by independent implementations
+FruitObjectSetInstances	Pear-Count	sample-random-2	aper	D8	216	confirmed by independent implementations
+FruitObjectSetInstances	Pear-Count	sample-random-2	oer	D8	216	confirmed by independent implementations
+FruitObjectSetInstances	Pear-Count	sample-random-2	der	020200D8	216	confirmed by independent implementations
+FruitObjectSetInstances	Pear-Count	sample-random-2	cxer	<Pear-Count>216</Pear-Count>	216	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitObjectSetInstances	Pear-Count	sample-random-3	uper	81	129	confirmed by independent implementations
+FruitObjectSetInstances	Pear-Count	sample-random-3	aper	81	129	confirmed by independent implementations
+FruitObjectSetInstances	Pear-Count	sample-random-3	oer	81	129	confirmed by independent implementations
+FruitObjectSetInstances	Pear-Count	sample-random-3	der	02020081	129	confirmed by independent implementations
+FruitObjectSetInstances	Pear-Count	sample-random-3	cxer	<Pear-Count>129</Pear-Count>	129	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitObjectSetInstances	Pear-Count	sample-random-4	uper	08	8	confirmed by independent implementations
+FruitObjectSetInstances	Pear-Count	sample-random-4	aper	08	8	confirmed by independent implementations
+FruitObjectSetInstances	Pear-Count	sample-random-4	oer	08	8	confirmed by independent implementations
+FruitObjectSetInstances	Pear-Count	sample-random-4	der	020108	8	confirmed by independent implementations
+FruitObjectSetInstances	Pear-Count	sample-random-4	cxer	<Pear-Count>8</Pear-Count>	8	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitObjectSetInstances	Orchard-Code	sample-minimal	uper	00	0	confirmed by independent implementations
+FruitObjectSetInstances	Orchard-Code	sample-minimal	aper	00	0	confirmed by independent implementations
+FruitObjectSetInstances	Orchard-Code	sample-minimal	oer	00	0	confirmed by independent implementations
+FruitObjectSetInstances	Orchard-Code	sample-minimal	der	020100	0	confirmed by independent implementations
+FruitObjectSetInstances	Orchard-Code	sample-minimal	cxer	<Orchard-Code>0</Orchard-Code>	0	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitObjectSetInstances	Orchard-Code	sample-full	uper	F0	15	confirmed by independent implementations
+FruitObjectSetInstances	Orchard-Code	sample-full	aper	F0	15	confirmed by independent implementations
+FruitObjectSetInstances	Orchard-Code	sample-full	oer	0F	15	confirmed by independent implementations
+FruitObjectSetInstances	Orchard-Code	sample-full	der	02010F	15	confirmed by independent implementations
+FruitObjectSetInstances	Orchard-Code	sample-full	cxer	<Orchard-Code>15</Orchard-Code>	15	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitObjectSetInstances	Orchard-Code	sample-random-0	uper	80	8	confirmed by independent implementations
+FruitObjectSetInstances	Orchard-Code	sample-random-0	aper	80	8	confirmed by independent implementations
+FruitObjectSetInstances	Orchard-Code	sample-random-0	oer	08	8	confirmed by independent implementations
+FruitObjectSetInstances	Orchard-Code	sample-random-0	der	020108	8	confirmed by independent implementations
+FruitObjectSetInstances	Orchard-Code	sample-random-0	cxer	<Orchard-Code>8</Orchard-Code>	8	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitObjectSetInstances	Orchard-Code	sample-random-1	uper	20	2	confirmed by independent implementations
+FruitObjectSetInstances	Orchard-Code	sample-random-1	aper	20	2	confirmed by independent implementations
+FruitObjectSetInstances	Orchard-Code	sample-random-1	oer	02	2	confirmed by independent implementations
+FruitObjectSetInstances	Orchard-Code	sample-random-1	der	020102	2	confirmed by independent implementations
+FruitObjectSetInstances	Orchard-Code	sample-random-1	cxer	<Orchard-Code>2</Orchard-Code>	2	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitObjectSetInstances	Orchard-Code	sample-random-2	uper	D0	13	confirmed by independent implementations
+FruitObjectSetInstances	Orchard-Code	sample-random-2	aper	D0	13	confirmed by independent implementations
+FruitObjectSetInstances	Orchard-Code	sample-random-2	oer	0D	13	confirmed by independent implementations
+FruitObjectSetInstances	Orchard-Code	sample-random-2	der	02010D	13	confirmed by independent implementations
+FruitObjectSetInstances	Orchard-Code	sample-random-2	cxer	<Orchard-Code>13</Orchard-Code>	13	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type

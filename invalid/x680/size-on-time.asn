@@ -1,0 +1,13 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A size constraint on GeneralizedTime, which table 11 does not allow.
+-- A compiler must reject it.
+-- Breaks X.680 clause 51.1.
+
+FruitInvalidSizeOnTime { joint-iso-itu-t example(999) asn1-test-suite(1) invalid(2) x680(680) size-on-time(20) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+Picked-At ::= GeneralizedTime (SIZE (15))
+
+END

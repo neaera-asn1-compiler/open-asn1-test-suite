@@ -1,0 +1,13 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A module with no IMPORTS that instantiates a parameterized type of another module, and gives it
+-- an actual parameter of that module, each by the module's name.
+-- Tests X.683 9.4; X.680 13.17, 14.6.
+
+FruitTrayOutside { joint-iso-itu-t example(999) asn1-test-suite(1) x683(683) imports(9) outside(3) }
+DEFINITIONS ::= BEGIN
+
+Pit-Tray ::= FruitTrayBase.Tray{FruitTrayBase.Apple-Count}
+
+END

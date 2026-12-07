@@ -1,0 +1,26 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- The tags that OER writes for the alternatives of a CHOICE.
+-- Tests X.696 8.7, 20.1; X.680 8.6, 31.2; X.691 23.2, 23.6; X.690 8.1.2, 8.14.
+
+FruitChoiceTagsOer { joint-iso-itu-t example(999) asn1-test-suite(1) x696(696) choice-tags(20) }
+DEFINITIONS EXPLICIT TAGS ::= BEGIN
+
+-- OER writes the outermost tag of the chosen alternative: the class in two bits and a number below
+-- 63 in six (8.7.2.1, 8.7.2.2), or 63 and up in seven-bit groups after six one bits (8.7.2.3).  An
+-- explicit tag hides the tag of its type, which OER doesn't write (20.1 note 2) and DER does.  PER
+-- numbers the alternatives in the canonical order of their tags: universal, application, context,
+-- private (X.691 23.2; X.680 8.6).
+Market-Stall ::= CHOICE {
+   app [APPLICATION 1] INTEGER,
+   priv [PRIVATE 62] BOOLEAN,
+   ctx [63] NULL,
+   wide [127] IA5String,
+   wider [128] OCTET STRING,
+   widest [16384] UTF8String,
+   plain INTEGER (0..9),
+   boxed [5] CHOICE { loose [0] NULL, packed [1] NULL }
+}
+
+END

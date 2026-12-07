@@ -1,0 +1,56 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- Recursive types.
+-- Tests X.680 clause 16 and 5.7: a type may refer to itself, directly or through other types, as
+-- long as every value is finite.
+
+FruitRecursion { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) recursion(16) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+-- A tree through SEQUENCE OF.
+Branch ::= SEQUENCE {
+   fruit-count INTEGER (0..50),
+   twigs SEQUENCE OF Branch
+}
+branch Branch ::= { fruit-count 2, twigs { { fruit-count 1, twigs {} }, { fruit-count 0, twigs {} } } }
+
+-- A list through an OPTIONAL component.
+Vine ::= SEQUENCE {
+   grape UTF8String,
+   next Vine OPTIONAL
+}
+vine Vine ::= { grape "red", next { grape "green" } }
+
+-- Recursion through a CHOICE.
+Recipe ::= CHOICE {
+   fruit UTF8String,
+   blend SEQUENCE (SIZE (2..4)) OF Recipe,
+   chilled Recipe
+}
+recipe Recipe ::= blend : { fruit : "mango", chilled : fruit : "lime" }
+
+-- Two types that refer to each other.
+Orchard ::= SEQUENCE {
+   name UTF8String,
+   groves SET OF Grove
+}
+Grove ::= SEQUENCE {
+   trees INTEGER (0..1000),
+   sub-orchard Orchard OPTIONAL
+}
+
+-- Three types in a cycle, through a CHOICE, a SEQUENCE and a SEQUENCE OF.
+Stall ::= CHOICE { empty NULL, shelf Shelf }
+Shelf ::= SEQUENCE { label UTF8String, boxes Boxes }
+Boxes ::= SEQUENCE OF Stall
+
+-- A recursive type with an extension marker.
+Menu ::= SEQUENCE {
+   dish UTF8String,
+   courses SEQUENCE OF Menu OPTIONAL,
+   ...,
+   pairing Menu OPTIONAL
+}
+
+END

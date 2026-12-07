@@ -1,0 +1,3 @@
+module	type	label	jer
+FruitObjectsInPlace	Crate	apples	{"code":1,"contents":42}
+FruitObjectsInPlace	Crate	in-place	{"code":2,"contents":200}

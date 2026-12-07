@@ -1,0 +1,11 @@
+module	type	label	encoding	octets	jer	clause
+FruitExerModified	Delivery	truck	cxer	<Delivery><crate-id>7</crate-id><cold><true/></cold><grade><fancy/></grade><checks><true/><false/></checks><by><truck>TX12</truck></by></Delivery>	{"crate-id":7,"cold":true,"grade":"fancy","checks":[true,false],"by":{"truck":"TX12"}}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitExerModified	Delivery	bike	cxer	<Delivery><crate-id>12</crate-id><cold><false/></cold><grade><choice/></grade><checks><false/></checks><by><bike/></by></Delivery>	{"crate-id":12,"cold":false,"grade":"choice","checks":[false],"by":{"bike":null}}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitExerModified	Price-Tag	fraction	cxer	<Price-Tag><currency>EUR</currency><amount>2.5E0</amount></Price-Tag>	{"currency":"EUR","amount":2.5}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitExerModified	Price-Tag	upper-bound	cxer	<Price-Tag><currency>USD</currency><amount>1.0E3</amount></Price-Tag>	{"currency":"USD","amount":1000}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitExerModified	Orchard	two-trees	cxer	<Orchard><name>Hill</name><trees><tree>12</tree><tree>40</tree></trees></Orchard>	{"name":"Hill","trees":[12,40]}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitExerModified	Box	medium	cxer	<Box><size>medium</size></Box>	{"size":"medium"}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitExerModified	Box	large	cxer	<Box><size>large</size></Box>	{"size":"large"}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitExerModified	Basket	no-fruit	cxer	<Basket><owner>Ann</owner></Basket>	{"owner":"Ann"}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitExerModified	Basket	fig	cxer	<Basket><owner>Ann</owner><fruit>Fig</fruit></Basket>	{"owner":"Ann","fruit":"Fig"}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitExerModified	Ripeness	ripe	cxer	<Ripeness><ripe/></Ripeness>	"ripe"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type

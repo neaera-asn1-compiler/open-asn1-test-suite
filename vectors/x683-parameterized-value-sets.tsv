@@ -1,0 +1,33 @@
+module	type	label	encoding	octets	jer	clause
+FruitParameterizedValueSets	Picking-Days	first	uper	00	3	X.683 9.2, 9.7; X.680 16.7; X.691 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3
+FruitParameterizedValueSets	Picking-Days	first	aper	00	3	X.683 9.2, 9.7; X.680 16.7; X.691 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3
+FruitParameterizedValueSets	Picking-Days	first	oer	03	3	X.683 9.2, 9.7; X.680 16.7; X.691 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3
+FruitParameterizedValueSets	Picking-Days	first	der	020103	3	X.683 9.2, 9.7; X.680 16.7; X.691 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3
+FruitParameterizedValueSets	Picking-Days	first	cxer	<Picking-Days>3</Picking-Days>	3	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedValueSets	Picking-Days	last	uper	C0	9	X.683 9.2, 9.7; X.680 16.7; X.691 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3
+FruitParameterizedValueSets	Picking-Days	last	aper	C0	9	X.683 9.2, 9.7; X.680 16.7; X.691 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3
+FruitParameterizedValueSets	Picking-Days	last	oer	09	9	X.683 9.2, 9.7; X.680 16.7; X.691 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3
+FruitParameterizedValueSets	Picking-Days	last	der	020109	9	X.683 9.2, 9.7; X.680 16.7; X.691 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3
+FruitParameterizedValueSets	Picking-Days	last	cxer	<Picking-Days>9</Picking-Days>	9	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedValueSets	Harvest	late	uper	EF80	{"day":30,"crates":15}	X.683 9.2, 9.7; X.680 16.7; X.691 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3; X.691 19; X.696 16; X.690 8.9
+FruitParameterizedValueSets	Harvest	late	aper	EF80	{"day":30,"crates":15}	X.683 9.2, 9.7; X.680 16.7; X.691 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3; X.691 19; X.696 16; X.690 8.9
+FruitParameterizedValueSets	Harvest	late	oer	1E0F	{"day":30,"crates":15}	X.683 9.2, 9.7; X.680 16.7; X.691 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3; X.691 19; X.696 16; X.690 8.9
+FruitParameterizedValueSets	Harvest	late	der	300680011E81010F	{"day":30,"crates":15}	X.683 9.2, 9.7; X.680 16.7; X.691 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3; X.691 19; X.696 16; X.690 8.9
+FruitParameterizedValueSets	Harvest	late	cxer	<Harvest><day>30</day><crates>15</crates></Harvest>	{"day":30,"crates":15}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedValueSets	Harvest	early	uper	0000	{"day":1,"crates":0}	X.683 9.2, 9.7; X.680 16.7; X.691 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3; X.691 19; X.696 16; X.690 8.9
+FruitParameterizedValueSets	Harvest	early	aper	0000	{"day":1,"crates":0}	X.683 9.2, 9.7; X.680 16.7; X.691 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3; X.691 19; X.696 16; X.690 8.9
+FruitParameterizedValueSets	Harvest	early	oer	0100	{"day":1,"crates":0}	X.683 9.2, 9.7; X.680 16.7; X.691 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3; X.691 19; X.696 16; X.690 8.9
+FruitParameterizedValueSets	Harvest	early	der	3006800101810100	{"day":1,"crates":0}	X.683 9.2, 9.7; X.680 16.7; X.691 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3; X.691 19; X.696 16; X.690 8.9
+FruitParameterizedValueSets	Harvest	early	cxer	<Harvest><day>1</day><crates>0</crates></Harvest>	{"day":1,"crates":0}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedValueSets	Harvest	sample-minimal	cxer	<Harvest><day>1</day><crates>0</crates></Harvest>	{"day":1,"crates":0}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedValueSets	Harvest	sample-full	cxer	<Harvest><day>30</day><crates>15</crates></Harvest>	{"day":30,"crates":15}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedValueSets	Harvest	sample-random-0	cxer	<Harvest><day>13</day><crates>13</crates></Harvest>	{"day":13,"crates":13}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedValueSets	Harvest	sample-random-1	cxer	<Harvest><day>29</day><crates>14</crates></Harvest>	{"day":29,"crates":14}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedValueSets	Harvest	sample-random-2	cxer	<Harvest><day>22</day><crates>14</crates></Harvest>	{"day":22,"crates":14}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedValueSets	Harvest	sample-random-3	cxer	<Harvest><day>16</day><crates>15</crates></Harvest>	{"day":16,"crates":15}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedValueSets	Harvest	sample-random-4	cxer	<Harvest><day>3</day><crates>11</crates></Harvest>	{"day":3,"crates":11}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedValueSets	Picking-Days	sample-minimal	cxer	<Picking-Days>3</Picking-Days>	3	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedValueSets	Picking-Days	sample-full	cxer	<Picking-Days>9</Picking-Days>	9	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedValueSets	Picking-Days	sample-random-0	cxer	<Picking-Days>5</Picking-Days>	5	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedValueSets	Picking-Days	sample-random-1	cxer	<Picking-Days>8</Picking-Days>	8	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedValueSets	Picking-Days	sample-random-2	cxer	<Picking-Days>7</Picking-Days>	7	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type

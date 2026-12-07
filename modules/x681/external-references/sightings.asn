@@ -1,0 +1,28 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A module with no IMPORTS that names a class, an object and an object set of another module by
+-- that module's name.
+-- Tests X.681 clauses 8.1, 8.3; X.680 13.17; X.682 10.
+
+FruitPestSightings { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) external-references(83) use(2) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+-- An ExternalObjectClassReference as the governor of an object and of an object set.
+beetle FruitPestBase.PEST ::= { CODE 3 REPORT INTEGER (0..99) }
+
+-- An ExternalObjectReference among the objects of a set.
+Watched FruitPestBase.PEST ::= { FruitPestBase.aphid | beetle }
+
+Sighting ::= SEQUENCE {
+   code   FruitPestBase.PEST.&code ({Watched}),
+   report FruitPestBase.PEST.&Report ({Watched}{@code})
+}
+
+-- An ExternalObjectSetReference in a table constraint.
+Any-Pest ::= SEQUENCE {
+   code   FruitPestBase.PEST.&code ({FruitPestBase.Pests}),
+   report FruitPestBase.PEST.&Report ({FruitPestBase.Pests}{@code})
+}
+
+END

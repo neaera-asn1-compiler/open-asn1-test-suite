@@ -1,0 +1,7 @@
+module	type	label	encoding	octets	jer	clause
+FruitSequence	Smoothie	default-size-written	oer	8002	{}	X.696 16.2.3, 31.9, 10.3 a
+FruitSequence	Smoothie	default-cup-written	uper	06	{}	X.691 19.5, 19.2, 3.7.25
+FruitSequence	Smoothie	default-cup-written	aper	06	{}	X.691 19.5, 19.2, 3.7.25
+FruitSequence	Smoothie	default-extras-written	uper	0800	{}	X.691 19.5, 19.2, 3.7.25, 20.6, 11.9.3.6
+FruitSequence	Smoothie	default-size-written	ber	3003800102	{}	X.690 8.9.3
+FruitSequence	Smoothie	default-cup-written	ber	3008A5068001FF810100	{}	X.690 8.9.3

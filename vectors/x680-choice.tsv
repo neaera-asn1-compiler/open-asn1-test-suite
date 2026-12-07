@@ -1,0 +1,462 @@
+module	type	label	encoding	octets	jer	clause
+FruitChoice	Snack	constrained-alternative	uper	2C	{"apple-slices":12}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13
+FruitChoice	Snack	constrained-alternative	aper	2C	{"apple-slices":12}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13
+FruitChoice	Snack	constrained-alternative	oer	800C	{"apple-slices":12}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13
+FruitChoice	Snack	constrained-alternative	der	80010C	{"apple-slices":12}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13
+FruitChoice	Snack	constrained-alternative	cxer	<Snack><apple-slices>12</apple-slices></Snack>	{"apple-slices":12}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Snack	boolean-alternative	uper	60	{"raisins":true}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13
+FruitChoice	Snack	boolean-alternative	aper	60	{"raisins":true}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13
+FruitChoice	Snack	boolean-alternative	oer	81FF	{"raisins":true}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13
+FruitChoice	Snack	boolean-alternative	der	8101FF	{"raisins":true}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13
+FruitChoice	Snack	boolean-alternative	cxer	<Snack><raisins><true/></raisins></Snack>	{"raisins":true}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Snack	string-alternative	uper	80D19A59C0	{"juice":"Fig"}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.691 11.9.3.5
+FruitChoice	Snack	string-alternative	aper	8003466967	{"juice":"Fig"}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.691 11.9.3.5
+FruitChoice	Snack	string-alternative	oer	8203466967	{"juice":"Fig"}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.691 11.9.3.5
+FruitChoice	Snack	string-alternative	der	8203466967	{"juice":"Fig"}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.691 11.9.3.5
+FruitChoice	Snack	string-alternative	cxer	<Snack><juice>Fig</juice></Snack>	{"juice":"Fig"}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Snack	last-alternative	uper	C0	{"nothing":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13
+FruitChoice	Snack	last-alternative	aper	C0	{"nothing":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13
+FruitChoice	Snack	last-alternative	oer	83	{"nothing":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13
+FruitChoice	Snack	last-alternative	der	8300	{"nothing":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13
+FruitChoice	Snack	last-alternative	cxer	<Snack><nothing/></Snack>	{"nothing":null}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Only-Plum	no-index	uper	A0	{"plum":5}	X.691 23.4; X.696 20.1; X.690 8.13
+FruitChoice	Only-Plum	no-index	aper	A0	{"plum":5}	X.691 23.4; X.696 20.1; X.690 8.13
+FruitChoice	Only-Plum	no-index	oer	8005	{"plum":5}	X.691 23.4; X.696 20.1; X.690 8.13
+FruitChoice	Only-Plum	no-index	der	800105	{"plum":5}	X.691 23.4; X.696 20.1; X.690 8.13
+FruitChoice	Only-Plum	no-index	cxer	<Only-Plum><plum>5</plum></Only-Plum>	{"plum":5}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Dessert	nested-choice	uper	00	{"pie":{"cherry":null}}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.680 31.2.7; X.696 20.1 note 3
+FruitChoice	Dessert	nested-choice	aper	00	{"pie":{"cherry":null}}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.680 31.2.7; X.696 20.1 note 3
+FruitChoice	Dessert	nested-choice	oer	8080	{"pie":{"cherry":null}}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.680 31.2.7; X.696 20.1 note 3
+FruitChoice	Dessert	nested-choice	der	A0028000	{"pie":{"cherry":null}}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.680 31.2.7; X.696 20.1 note 3
+FruitChoice	Dessert	nested-choice	cxer	<Dessert><pie><cherry/></pie></Dessert>	{"pie":{"cherry":null}}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Dessert	choice-by-reference	uper	58	{"fresh":{"raisins":true}}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.680 31.2.7
+FruitChoice	Dessert	choice-by-reference	aper	58	{"fresh":{"raisins":true}}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.680 31.2.7
+FruitChoice	Dessert	choice-by-reference	oer	8181FF	{"fresh":{"raisins":true}}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.680 31.2.7
+FruitChoice	Dessert	choice-by-reference	der	A1038101FF	{"fresh":{"raisins":true}}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.680 31.2.7
+FruitChoice	Dessert	choice-by-reference	cxer	<Dessert><fresh><raisins><true/></raisins></fresh></Dessert>	{"fresh":{"raisins":true}}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Dessert	null-alternative	uper	80	{"none":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13
+FruitChoice	Dessert	null-alternative	aper	80	{"none":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13
+FruitChoice	Dessert	null-alternative	oer	82	{"none":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13
+FruitChoice	Dessert	null-alternative	der	8200	{"none":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13
+FruitChoice	Dessert	null-alternative	cxer	<Dessert><none/></Dessert>	{"none":null}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Lunch-Box	main-only	uper	30	{"main":{"nothing":null}}	X.691 19, 23; X.696 16, 20; X.690 8.9; X.680 31.2.7
+FruitChoice	Lunch-Box	main-only	aper	30	{"main":{"nothing":null}}	X.691 19, 23; X.696 16, 20; X.690 8.9; X.680 31.2.7
+FruitChoice	Lunch-Box	main-only	oer	0083	{"main":{"nothing":null}}	X.691 19, 23; X.696 16, 20; X.690 8.9; X.680 31.2.7
+FruitChoice	Lunch-Box	main-only	der	3004A0028300	{"main":{"nothing":null}}	X.691 19, 23; X.696 16, 20; X.690 8.9; X.680 31.2.7
+FruitChoice	Lunch-Box	main-only	cxer	<Lunch-Box><main><nothing/></main><treat><none/></treat></Lunch-Box>	{"main":{"nothing":null}}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Lunch-Box	default-given	uper	30	{"main":{"nothing":null},"treat":{"none":null}}	X.691 19.5; X.696 31.9; X.690 11.5
+FruitChoice	Lunch-Box	default-given	aper	30	{"main":{"nothing":null},"treat":{"none":null}}	X.691 19.5; X.696 31.9; X.690 11.5
+FruitChoice	Lunch-Box	default-given	oer	0083	{"main":{"nothing":null},"treat":{"none":null}}	X.691 19.5; X.696 31.9; X.690 11.5
+FruitChoice	Lunch-Box	default-given	der	3004A0028300	{"main":{"nothing":null},"treat":{"none":null}}	X.691 19.5; X.696 31.9; X.690 11.5
+FruitChoice	Lunch-Box	default-given	cxer	<Lunch-Box><main><nothing/></main><treat><none/></treat></Lunch-Box>	{"main":{"nothing":null},"treat":{"none":null}}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Lunch-Box	all-given	uper	C044	{"main":{"apple-slices":1},"side":{"raisins":false},"treat":{"pie":{"apple":null}}}	X.691 19, 23; X.696 16, 20; X.690 8.9, 8.13
+FruitChoice	Lunch-Box	all-given	aper	C044	{"main":{"apple-slices":1},"side":{"raisins":false},"treat":{"pie":{"apple":null}}}	X.691 19, 23; X.696 16, 20; X.690 8.9, 8.13
+FruitChoice	Lunch-Box	all-given	oer	C0800181008081	{"main":{"apple-slices":1},"side":{"raisins":false},"treat":{"pie":{"apple":null}}}	X.691 19, 23; X.696 16, 20; X.690 8.9, 8.13
+FruitChoice	Lunch-Box	all-given	der	3010A003800101A103810100A204A0028100	{"main":{"apple-slices":1},"side":{"raisins":false},"treat":{"pie":{"apple":null}}}	X.691 19, 23; X.696 16, 20; X.690 8.9, 8.13
+FruitChoice	Lunch-Box	all-given	cxer	<Lunch-Box><main><apple-slices>1</apple-slices></main><side><raisins><false/></raisins></side><treat><pie><apple/></pie></treat></Lunch-Box>	{"main":{"apple-slices":1},"side":{"raisins":false},"treat":{"pie":{"apple":null}}}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Topping	root	uper	40	{"yogurt":null}	X.691 23.5, 23.7; X.696 20.1; X.690 8.13
+FruitChoice	Topping	root	aper	40	{"yogurt":null}	X.691 23.5, 23.7; X.696 20.1; X.690 8.13
+FruitChoice	Topping	root	oer	81	{"yogurt":null}	X.691 23.5, 23.7; X.696 20.1; X.690 8.13
+FruitChoice	Topping	root	der	8100	{"yogurt":null}	X.691 23.5, 23.7; X.696 20.1; X.690 8.13
+FruitChoice	Topping	root	cxer	<Topping><yogurt/></Topping>	{"yogurt":null}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Spread	root	uper	30	{"jam":3}	X.691 23.5, 23.7; X.696 20.1; X.690 8.13
+FruitChoice	Spread	root	aper	30	{"jam":3}	X.691 23.5, 23.7; X.696 20.1; X.690 8.13
+FruitChoice	Spread	root	oer	8003	{"jam":3}	X.691 23.5, 23.7; X.696 20.1; X.690 8.13
+FruitChoice	Spread	root	der	800103	{"jam":3}	X.691 23.5, 23.7; X.696 20.1; X.690 8.13
+FruitChoice	Spread	root	cxer	<Spread><jam>3</jam></Spread>	{"jam":3}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Spread	string-addition	uper	8005044C696D65	{"marmalade":"Lime"}	X.691 23.5, 23.8, 11.6.1, 11.2; X.696 20.2, 8.7; X.690 8.13
+FruitChoice	Spread	string-addition	aper	8005044C696D65	{"marmalade":"Lime"}	X.691 23.5, 23.8, 11.6.1, 11.2; X.696 20.2, 8.7; X.690 8.13
+FruitChoice	Spread	string-addition	oer	8205044C696D65	{"marmalade":"Lime"}	X.691 23.5, 23.8, 11.6.1, 11.2; X.696 20.2, 8.7; X.690 8.13
+FruitChoice	Spread	string-addition	der	82044C696D65	{"marmalade":"Lime"}	X.691 23.5, 23.8, 11.6.1, 11.2; X.696 20.2, 8.7; X.690 8.13
+FruitChoice	Spread	string-addition	cxer	<Spread><marmalade>Lime</marmalade></Spread>	{"marmalade":"Lime"}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Spread	integer-addition	uper	81020104	{"curd":4}	X.691 23.5, 23.8, 11.6.1, 11.2; X.696 20.2, 8.7; X.690 8.13
+FruitChoice	Spread	integer-addition	aper	81020104	{"curd":4}	X.691 23.5, 23.8, 11.6.1, 11.2; X.696 20.2, 8.7; X.690 8.13
+FruitChoice	Spread	integer-addition	oer	83020104	{"curd":4}	X.691 23.5, 23.8, 11.6.1, 11.2; X.696 20.2, 8.7; X.690 8.13
+FruitChoice	Spread	integer-addition	der	830104	{"curd":4}	X.691 23.5, 23.8, 11.6.1, 11.2; X.696 20.2, 8.7; X.690 8.13
+FruitChoice	Spread	integer-addition	cxer	<Spread><curd>4</curd></Spread>	{"curd":4}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Fruit-Code	first	uper	00	{"c1":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13
+FruitChoice	Fruit-Code	first	aper	00	{"c1":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13
+FruitChoice	Fruit-Code	first	oer	80	{"c1":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13
+FruitChoice	Fruit-Code	first	der	8000	{"c1":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13
+FruitChoice	Fruit-Code	first	cxer	<Fruit-Code><c1/></Fruit-Code>	{"c1":null}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Fruit-Code	low-tag-top	uper	3C	{"c31":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.690 8.1.2.2
+FruitChoice	Fruit-Code	low-tag-top	aper	3C	{"c31":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.690 8.1.2.2
+FruitChoice	Fruit-Code	low-tag-top	oer	9E	{"c31":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.690 8.1.2.2
+FruitChoice	Fruit-Code	low-tag-top	der	9E00	{"c31":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.690 8.1.2.2
+FruitChoice	Fruit-Code	low-tag-top	cxer	<Fruit-Code><c31/></Fruit-Code>	{"c31":null}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Fruit-Code	high-tag-first	uper	3E	{"c32":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.690 8.1.2.4
+FruitChoice	Fruit-Code	high-tag-first	aper	3E	{"c32":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.690 8.1.2.4
+FruitChoice	Fruit-Code	high-tag-first	oer	9F	{"c32":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.690 8.1.2.4
+FruitChoice	Fruit-Code	high-tag-first	der	9F1F00	{"c32":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.690 8.1.2.4
+FruitChoice	Fruit-Code	high-tag-first	cxer	<Fruit-Code><c32/></Fruit-Code>	{"c32":null}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Fruit-Code	oer-short-tag-top	uper	7C	{"c63":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.696 8.7.2.2
+FruitChoice	Fruit-Code	oer-short-tag-top	aper	7C	{"c63":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.696 8.7.2.2
+FruitChoice	Fruit-Code	oer-short-tag-top	oer	BE	{"c63":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.696 8.7.2.2
+FruitChoice	Fruit-Code	oer-short-tag-top	der	9F3E00	{"c63":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.696 8.7.2.2
+FruitChoice	Fruit-Code	oer-short-tag-top	cxer	<Fruit-Code><c63/></Fruit-Code>	{"c63":null}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Fruit-Code	oer-long-tag-first	uper	7E	{"c64":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.696 8.7.2.3
+FruitChoice	Fruit-Code	oer-long-tag-first	aper	7E	{"c64":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.696 8.7.2.3
+FruitChoice	Fruit-Code	oer-long-tag-first	oer	BF3F	{"c64":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.696 8.7.2.3
+FruitChoice	Fruit-Code	oer-long-tag-first	der	9F3F00	{"c64":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13; X.696 8.7.2.3
+FruitChoice	Fruit-Code	oer-long-tag-first	cxer	<Fruit-Code><c64/></Fruit-Code>	{"c64":null}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Fruit-Code	last	uper	82	{"c66":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13
+FruitChoice	Fruit-Code	last	aper	82	{"c66":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13
+FruitChoice	Fruit-Code	last	oer	BF41	{"c66":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13
+FruitChoice	Fruit-Code	last	der	9F4100	{"c66":null}	X.691 23.2, 23.6; X.696 20.1, 8.7; X.690 8.13
+FruitChoice	Fruit-Code	last	cxer	<Fruit-Code><c66/></Fruit-Code>	{"c66":null}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Fruit-Code-Extended	root	uper	00	{"root":null}	X.691 23.4, 23.7; X.696 20.1; X.690 8.13
+FruitChoice	Fruit-Code-Extended	root	aper	00	{"root":null}	X.691 23.4, 23.7; X.696 20.1; X.690 8.13
+FruitChoice	Fruit-Code-Extended	root	oer	80	{"root":null}	X.691 23.4, 23.7; X.696 20.1; X.690 8.13
+FruitChoice	Fruit-Code-Extended	root	der	8000	{"root":null}	X.691 23.4, 23.7; X.696 20.1; X.690 8.13
+FruitChoice	Fruit-Code-Extended	root	cxer	<Fruit-Code-Extended><root/></Fruit-Code-Extended>	{"root":null}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Fruit-Code-Extended	first-addition	uper	800100	{"e1":null}	X.691 23.5, 23.8, 11.6.1, 11.2; X.696 20.2, 8.7; X.690 8.13
+FruitChoice	Fruit-Code-Extended	first-addition	aper	800100	{"e1":null}	X.691 23.5, 23.8, 11.6.1, 11.2; X.696 20.2, 8.7; X.690 8.13
+FruitChoice	Fruit-Code-Extended	first-addition	oer	8100	{"e1":null}	X.691 23.5, 23.8, 11.6.1, 11.2; X.696 20.2, 8.7; X.690 8.13
+FruitChoice	Fruit-Code-Extended	first-addition	der	8100	{"e1":null}	X.691 23.5, 23.8, 11.6.1, 11.2; X.696 20.2, 8.7; X.690 8.13
+FruitChoice	Fruit-Code-Extended	first-addition	cxer	<Fruit-Code-Extended><e1/></Fruit-Code-Extended>	{"e1":null}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Fruit-Code-Extended	last-small-index	uper	BF0100	{"e64":null}	X.691 23.5, 23.8, 11.6.1, 11.2; X.696 20.2, 8.7; X.690 8.13
+FruitChoice	Fruit-Code-Extended	last-small-index	aper	BF0100	{"e64":null}	X.691 23.5, 23.8, 11.6.1, 11.2; X.696 20.2, 8.7; X.690 8.13
+FruitChoice	Fruit-Code-Extended	last-small-index	oer	BF4000	{"e64":null}	X.691 23.5, 23.8, 11.6.1, 11.2; X.696 20.2, 8.7; X.690 8.13
+FruitChoice	Fruit-Code-Extended	last-small-index	der	9F4000	{"e64":null}	X.691 23.5, 23.8, 11.6.1, 11.2; X.696 20.2, 8.7; X.690 8.13
+FruitChoice	Fruit-Code-Extended	last-small-index	cxer	<Fruit-Code-Extended><e64/></Fruit-Code-Extended>	{"e64":null}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Fruit-Code-Extended	first-long-index	uper	C050004000	{"e65":null}	X.691 23.8, 11.6.2, 11.7, 11.2; X.696 20.2, 8.7.2.3; X.690 8.13
+FruitChoice	Fruit-Code-Extended	first-long-index	aper	C001400100	{"e65":null}	X.691 23.8, 11.6.2, 11.7, 11.2; X.696 20.2, 8.7.2.3; X.690 8.13
+FruitChoice	Fruit-Code-Extended	first-long-index	oer	BF4100	{"e65":null}	X.691 23.8, 11.6.2, 11.7, 11.2; X.696 20.2, 8.7.2.3; X.690 8.13
+FruitChoice	Fruit-Code-Extended	first-long-index	der	9F4100	{"e65":null}	X.691 23.8, 11.6.2, 11.7, 11.2; X.696 20.2, 8.7.2.3; X.690 8.13
+FruitChoice	Fruit-Code-Extended	first-long-index	cxer	<Fruit-Code-Extended><e65/></Fruit-Code-Extended>	{"e65":null}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Fruit-Code-Extended	last-addition	uper	C050404000	{"e66":null}	X.691 23.8, 11.6.2, 11.7, 11.2; X.696 20.2, 8.7.2.3; X.690 8.13
+FruitChoice	Fruit-Code-Extended	last-addition	aper	C001410100	{"e66":null}	X.691 23.8, 11.6.2, 11.7, 11.2; X.696 20.2, 8.7.2.3; X.690 8.13
+FruitChoice	Fruit-Code-Extended	last-addition	oer	BF4200	{"e66":null}	X.691 23.8, 11.6.2, 11.7, 11.2; X.696 20.2, 8.7.2.3; X.690 8.13
+FruitChoice	Fruit-Code-Extended	last-addition	der	9F4200	{"e66":null}	X.691 23.8, 11.6.2, 11.7, 11.2; X.696 20.2, 8.7.2.3; X.690 8.13
+FruitChoice	Fruit-Code-Extended	last-addition	cxer	<Fruit-Code-Extended><e66/></Fruit-Code-Extended>	{"e66":null}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoiceTags	Tagged-Snack	highest-tag	uper	8041C0	{"fig":7}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+FruitChoiceTags	Tagged-Snack	highest-tag	aper	800107	{"fig":7}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+FruitChoiceTags	Tagged-Snack	highest-tag	oer	820107	{"fig":7}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+FruitChoiceTags	Tagged-Snack	highest-tag	der	820107	{"fig":7}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+FruitChoiceTags	Tagged-Snack	highest-tag	cxer	<Tagged-Snack><fig>7</fig></Tagged-Snack>	{"fig":7}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoiceTags	Tagged-Snack	lowest-tag	uper	20	{"kiwi":true}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+FruitChoiceTags	Tagged-Snack	lowest-tag	aper	20	{"kiwi":true}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+FruitChoiceTags	Tagged-Snack	lowest-tag	oer	80FF	{"kiwi":true}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+FruitChoiceTags	Tagged-Snack	lowest-tag	der	8001FF	{"kiwi":true}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+FruitChoiceTags	Tagged-Snack	lowest-tag	cxer	<Tagged-Snack><kiwi><true/></kiwi></Tagged-Snack>	{"kiwi":true}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoiceTags	Tagged-Snack	middle-tag	uper	40	{"lime":null}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+FruitChoiceTags	Tagged-Snack	middle-tag	aper	40	{"lime":null}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+FruitChoiceTags	Tagged-Snack	middle-tag	oer	81	{"lime":null}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+FruitChoiceTags	Tagged-Snack	middle-tag	der	8100	{"lime":null}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+FruitChoiceTags	Tagged-Snack	middle-tag	cxer	<Tagged-Snack><lime/></Tagged-Snack>	{"lime":null}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoiceTags	Untagged-Snack	ia5-last	uper	C0E369CE	{"name":"Fig"}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13; X.691 30.5
+FruitChoiceTags	Untagged-Snack	ia5-last	aper	C003466967	{"name":"Fig"}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13; X.691 30.5
+FruitChoiceTags	Untagged-Snack	ia5-last	oer	1603466967	{"name":"Fig"}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13; X.691 30.5
+FruitChoiceTags	Untagged-Snack	ia5-last	der	1603466967	{"name":"Fig"}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13; X.691 30.5
+FruitChoiceTags	Untagged-Snack	ia5-last	cxer	<Untagged-Snack><name>Fig</name></Untagged-Snack>	{"name":"Fig"}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoiceTags	Untagged-Snack	boolean-first	uper	00	{"ripe":false}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+FruitChoiceTags	Untagged-Snack	boolean-first	aper	00	{"ripe":false}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+FruitChoiceTags	Untagged-Snack	boolean-first	oer	0100	{"ripe":false}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+FruitChoiceTags	Untagged-Snack	boolean-first	der	010100	{"ripe":false}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+FruitChoiceTags	Untagged-Snack	boolean-first	cxer	<Untagged-Snack><ripe><false/></ripe></Untagged-Snack>	{"ripe":false}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoiceTags	Untagged-Snack	integer-second	uper	40804B00	{"count":300}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+FruitChoiceTags	Untagged-Snack	integer-second	aper	4002012C	{"count":300}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+FruitChoiceTags	Untagged-Snack	integer-second	oer	0202012C	{"count":300}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+FruitChoiceTags	Untagged-Snack	integer-second	der	0202012C	{"count":300}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+FruitChoiceTags	Untagged-Snack	integer-second	cxer	<Untagged-Snack><count>300</count></Untagged-Snack>	{"count":300}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoiceTags	Untagged-Snack	octets-third	uper	80AFBBC0	{"code":"BEEF"}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+FruitChoiceTags	Untagged-Snack	octets-third	aper	8002BEEF	{"code":"BEEF"}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+FruitChoiceTags	Untagged-Snack	octets-third	oer	0402BEEF	{"code":"BEEF"}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+FruitChoiceTags	Untagged-Snack	octets-third	der	0402BEEF	{"code":"BEEF"}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+FruitChoiceTags	Untagged-Snack	octets-third	cxer	<Untagged-Snack><code>BEEF</code></Untagged-Snack>	{"code":"BEEF"}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoiceTags	Nested-Snack	inner-lowest-tag	uper	00	{"cut":{"quarter":null}}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13; X.696 20.1 note 3
+FruitChoiceTags	Nested-Snack	inner-lowest-tag	aper	00	{"cut":{"quarter":null}}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13; X.696 20.1 note 3
+FruitChoiceTags	Nested-Snack	inner-lowest-tag	oer	8181	{"cut":{"quarter":null}}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13; X.696 20.1 note 3
+FruitChoiceTags	Nested-Snack	inner-lowest-tag	der	8100	{"cut":{"quarter":null}}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13; X.696 20.1 note 3
+FruitChoiceTags	Nested-Snack	inner-lowest-tag	cxer	<Nested-Snack><cut><quarter/></cut></Nested-Snack>	{"cut":{"quarter":null}}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoiceTags	Nested-Snack	inner-higher-tag	uper	20	{"cut":{"half":null}}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13; X.696 20.1 note 3
+FruitChoiceTags	Nested-Snack	inner-higher-tag	aper	20	{"cut":{"half":null}}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13; X.696 20.1 note 3
+FruitChoiceTags	Nested-Snack	inner-higher-tag	oer	8585	{"cut":{"half":null}}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13; X.696 20.1 note 3
+FruitChoiceTags	Nested-Snack	inner-higher-tag	der	8500	{"cut":{"half":null}}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13; X.696 20.1 note 3
+FruitChoiceTags	Nested-Snack	inner-higher-tag	cxer	<Nested-Snack><cut><half/></cut></Nested-Snack>	{"cut":{"half":null}}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoiceTags	Nested-Snack	after-nested	uper	40	{"juice":null}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+FruitChoiceTags	Nested-Snack	after-nested	aper	40	{"juice":null}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+FruitChoiceTags	Nested-Snack	after-nested	oer	82	{"juice":null}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+FruitChoiceTags	Nested-Snack	after-nested	der	8200	{"juice":null}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+FruitChoiceTags	Nested-Snack	after-nested	cxer	<Nested-Snack><juice/></Nested-Snack>	{"juice":null}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoiceTags	Nested-Snack	highest-tag	uper	804140	{"whole":5}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+FruitChoiceTags	Nested-Snack	highest-tag	aper	800105	{"whole":5}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+FruitChoiceTags	Nested-Snack	highest-tag	oer	830105	{"whole":5}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+FruitChoiceTags	Nested-Snack	highest-tag	der	830105	{"whole":5}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13
+FruitChoiceTags	Nested-Snack	highest-tag	cxer	<Nested-Snack><whole>5</whole></Nested-Snack>	{"whole":5}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoiceTags	Tagged-Spread	root-lowest-tag	uper	00	{"honey":null}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13; X.691 23.7
+FruitChoiceTags	Tagged-Spread	root-lowest-tag	aper	00	{"honey":null}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13; X.691 23.7
+FruitChoiceTags	Tagged-Spread	root-lowest-tag	oer	80	{"honey":null}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13; X.691 23.7
+FruitChoiceTags	Tagged-Spread	root-lowest-tag	der	8000	{"honey":null}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13; X.691 23.7
+FruitChoiceTags	Tagged-Spread	root-lowest-tag	cxer	<Tagged-Spread><honey/></Tagged-Spread>	{"honey":null}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoiceTags	Tagged-Spread	root-higher-tag	uper	404080	{"jam":2}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13; X.691 23.7
+FruitChoiceTags	Tagged-Spread	root-higher-tag	aper	400102	{"jam":2}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13; X.691 23.7
+FruitChoiceTags	Tagged-Spread	root-higher-tag	oer	810102	{"jam":2}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13; X.691 23.7
+FruitChoiceTags	Tagged-Spread	root-higher-tag	der	810102	{"jam":2}	X.691 23.2, 23.3; X.680 8.6; X.696 20.1; X.690 8.13; X.691 23.7
+FruitChoiceTags	Tagged-Spread	root-higher-tag	cxer	<Tagged-Spread><jam>2</jam></Tagged-Spread>	{"jam":2}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoiceTags	Tagged-Spread	second-addition	uper	810100	{"ghee":null}	X.691 23.5, 23.8, 11.6.1, 11.2; X.696 20.2, 8.7; X.690 8.13
+FruitChoiceTags	Tagged-Spread	second-addition	aper	810100	{"ghee":null}	X.691 23.5, 23.8, 11.6.1, 11.2; X.696 20.2, 8.7; X.690 8.13
+FruitChoiceTags	Tagged-Spread	second-addition	oer	8600	{"ghee":null}	X.691 23.5, 23.8, 11.6.1, 11.2; X.696 20.2, 8.7; X.690 8.13
+FruitChoiceTags	Tagged-Spread	second-addition	der	8600	{"ghee":null}	X.691 23.5, 23.8, 11.6.1, 11.2; X.696 20.2, 8.7; X.690 8.13
+FruitChoiceTags	Tagged-Spread	second-addition	cxer	<Tagged-Spread><ghee/></Tagged-Spread>	{"ghee":null}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Snack	sample-minimal	uper	00	{"apple-slices":1}	confirmed by independent implementations
+FruitChoice	Snack	sample-minimal	aper	00	{"apple-slices":1}	confirmed by independent implementations
+FruitChoice	Snack	sample-minimal	oer	8001	{"apple-slices":1}	confirmed by independent implementations
+FruitChoice	Snack	sample-minimal	der	800101	{"apple-slices":1}	confirmed by independent implementations
+FruitChoice	Snack	sample-minimal	cxer	<Snack><apple-slices>1</apple-slices></Snack>	{"apple-slices":1}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Snack	sample-full	uper	2C	{"apple-slices":12}	confirmed by independent implementations
+FruitChoice	Snack	sample-full	aper	2C	{"apple-slices":12}	confirmed by independent implementations
+FruitChoice	Snack	sample-full	oer	800C	{"apple-slices":12}	confirmed by independent implementations
+FruitChoice	Snack	sample-full	der	80010C	{"apple-slices":12}	confirmed by independent implementations
+FruitChoice	Snack	sample-full	cxer	<Snack><apple-slices>12</apple-slices></Snack>	{"apple-slices":12}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Snack	sample-random-0	uper	C0	{"nothing":null}	confirmed by independent implementations
+FruitChoice	Snack	sample-random-0	aper	C0	{"nothing":null}	confirmed by independent implementations
+FruitChoice	Snack	sample-random-0	oer	83	{"nothing":null}	confirmed by independent implementations
+FruitChoice	Snack	sample-random-0	der	8300	{"nothing":null}	confirmed by independent implementations
+FruitChoice	Snack	sample-random-0	cxer	<Snack><nothing/></Snack>	{"nothing":null}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Snack	sample-random-1	uper	819B9C9A995D1D80	{"juice":"nrjetv"}	confirmed by independent implementations
+FruitChoice	Snack	sample-random-1	aper	80066E726A657476	{"juice":"nrjetv"}	confirmed by independent implementations
+FruitChoice	Snack	sample-random-1	oer	82066E726A657476	{"juice":"nrjetv"}	confirmed by independent implementations
+FruitChoice	Snack	sample-random-1	der	82066E726A657476	{"juice":"nrjetv"}	confirmed by independent implementations
+FruitChoice	Snack	sample-random-1	cxer	<Snack><juice>nrjetv</juice></Snack>	{"juice":"nrjetv"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Snack	sample-random-2	uper	80DA9A1C00	{"juice":"jhp"}	confirmed by independent implementations
+FruitChoice	Snack	sample-random-2	aper	80036A6870	{"juice":"jhp"}	confirmed by independent implementations
+FruitChoice	Snack	sample-random-2	oer	82036A6870	{"juice":"jhp"}	confirmed by independent implementations
+FruitChoice	Snack	sample-random-2	der	82036A6870	{"juice":"jhp"}	confirmed by independent implementations
+FruitChoice	Snack	sample-random-2	cxer	<Snack><juice>jhp</juice></Snack>	{"juice":"jhp"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Snack	sample-random-4	uper	81995958DB9C9C40	{"juice":"eecnrq"}	confirmed by independent implementations
+FruitChoice	Snack	sample-random-4	aper	80066565636E7271	{"juice":"eecnrq"}	confirmed by independent implementations
+FruitChoice	Snack	sample-random-4	oer	82066565636E7271	{"juice":"eecnrq"}	confirmed by independent implementations
+FruitChoice	Snack	sample-random-4	der	82066565636E7271	{"juice":"eecnrq"}	confirmed by independent implementations
+FruitChoice	Snack	sample-random-4	cxer	<Snack><juice>eecnrq</juice></Snack>	{"juice":"eecnrq"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Only-Plum	sample-minimal	uper	00	{"plum":0}	confirmed by independent implementations
+FruitChoice	Only-Plum	sample-minimal	aper	00	{"plum":0}	confirmed by independent implementations
+FruitChoice	Only-Plum	sample-minimal	oer	8000	{"plum":0}	confirmed by independent implementations
+FruitChoice	Only-Plum	sample-minimal	der	800100	{"plum":0}	confirmed by independent implementations
+FruitChoice	Only-Plum	sample-minimal	cxer	<Only-Plum><plum>0</plum></Only-Plum>	{"plum":0}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Only-Plum	sample-full	uper	E0	{"plum":7}	confirmed by independent implementations
+FruitChoice	Only-Plum	sample-full	aper	E0	{"plum":7}	confirmed by independent implementations
+FruitChoice	Only-Plum	sample-full	oer	8007	{"plum":7}	confirmed by independent implementations
+FruitChoice	Only-Plum	sample-full	der	800107	{"plum":7}	confirmed by independent implementations
+FruitChoice	Only-Plum	sample-full	cxer	<Only-Plum><plum>7</plum></Only-Plum>	{"plum":7}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Only-Plum	sample-random-0	uper	80	{"plum":4}	confirmed by independent implementations
+FruitChoice	Only-Plum	sample-random-0	aper	80	{"plum":4}	confirmed by independent implementations
+FruitChoice	Only-Plum	sample-random-0	oer	8004	{"plum":4}	confirmed by independent implementations
+FruitChoice	Only-Plum	sample-random-0	der	800104	{"plum":4}	confirmed by independent implementations
+FruitChoice	Only-Plum	sample-random-0	cxer	<Only-Plum><plum>4</plum></Only-Plum>	{"plum":4}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Only-Plum	sample-random-1	uper	20	{"plum":1}	confirmed by independent implementations
+FruitChoice	Only-Plum	sample-random-1	aper	20	{"plum":1}	confirmed by independent implementations
+FruitChoice	Only-Plum	sample-random-1	oer	8001	{"plum":1}	confirmed by independent implementations
+FruitChoice	Only-Plum	sample-random-1	der	800101	{"plum":1}	confirmed by independent implementations
+FruitChoice	Only-Plum	sample-random-1	cxer	<Only-Plum><plum>1</plum></Only-Plum>	{"plum":1}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Only-Plum	sample-random-2	uper	C0	{"plum":6}	confirmed by independent implementations
+FruitChoice	Only-Plum	sample-random-2	aper	C0	{"plum":6}	confirmed by independent implementations
+FruitChoice	Only-Plum	sample-random-2	oer	8006	{"plum":6}	confirmed by independent implementations
+FruitChoice	Only-Plum	sample-random-2	der	800106	{"plum":6}	confirmed by independent implementations
+FruitChoice	Only-Plum	sample-random-2	cxer	<Only-Plum><plum>6</plum></Only-Plum>	{"plum":6}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Dessert	sample-minimal	uper	00	{"pie":{"cherry":null}}	confirmed by independent implementations
+FruitChoice	Dessert	sample-minimal	aper	00	{"pie":{"cherry":null}}	confirmed by independent implementations
+FruitChoice	Dessert	sample-minimal	oer	8080	{"pie":{"cherry":null}}	confirmed by independent implementations
+FruitChoice	Dessert	sample-minimal	der	A0028000	{"pie":{"cherry":null}}	confirmed by independent implementations
+FruitChoice	Dessert	sample-minimal	cxer	<Dessert><pie><cherry/></pie></Dessert>	{"pie":{"cherry":null}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Dessert	sample-random-0	uper	601660	{"fresh":{"juice":"f"}}	confirmed by independent implementations
+FruitChoice	Dessert	sample-random-0	aper	600166	{"fresh":{"juice":"f"}}	confirmed by independent implementations
+FruitChoice	Dessert	sample-random-0	oer	81820166	{"fresh":{"juice":"f"}}	confirmed by independent implementations
+FruitChoice	Dessert	sample-random-0	der	A103820166	{"fresh":{"juice":"f"}}	confirmed by independent implementations
+FruitChoice	Dessert	sample-random-0	cxer	<Dessert><fresh><juice>f</juice></fresh></Dessert>	{"fresh":{"juice":"f"}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Dessert	sample-random-1	uper	80	{"none":null}	confirmed by independent implementations
+FruitChoice	Dessert	sample-random-1	aper	80	{"none":null}	confirmed by independent implementations
+FruitChoice	Dessert	sample-random-1	oer	82	{"none":null}	confirmed by independent implementations
+FruitChoice	Dessert	sample-random-1	der	8200	{"none":null}	confirmed by independent implementations
+FruitChoice	Dessert	sample-random-1	cxer	<Dessert><none/></Dessert>	{"none":null}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Dessert	sample-random-4	uper	70	{"fresh":{"nothing":null}}	confirmed by independent implementations
+FruitChoice	Dessert	sample-random-4	aper	70	{"fresh":{"nothing":null}}	confirmed by independent implementations
+FruitChoice	Dessert	sample-random-4	oer	8183	{"fresh":{"nothing":null}}	confirmed by independent implementations
+FruitChoice	Dessert	sample-random-4	der	A1028300	{"fresh":{"nothing":null}}	confirmed by independent implementations
+FruitChoice	Dessert	sample-random-4	cxer	<Dessert><fresh><nothing/></fresh></Dessert>	{"fresh":{"nothing":null}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Lunch-Box	sample-minimal	uper	00	{"main":{"apple-slices":1}}	confirmed by independent implementations
+FruitChoice	Lunch-Box	sample-minimal	aper	00	{"main":{"apple-slices":1}}	confirmed by independent implementations
+FruitChoice	Lunch-Box	sample-minimal	der	3005A003800101	{"main":{"apple-slices":1}}	confirmed by independent implementations
+FruitChoice	Lunch-Box	sample-minimal	cxer	<Lunch-Box><main><apple-slices>1</apple-slices></main><treat><none/></treat></Lunch-Box>	{"main":{"apple-slices":1}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Lunch-Box	sample-full	uper	CB2C00	{"main":{"apple-slices":12},"side":{"apple-slices":12},"treat":{"pie":{"cherry":null}}}	confirmed by independent implementations
+FruitChoice	Lunch-Box	sample-full	aper	CB2C00	{"main":{"apple-slices":12},"side":{"apple-slices":12},"treat":{"pie":{"cherry":null}}}	confirmed by independent implementations
+FruitChoice	Lunch-Box	sample-full	der	3010A00380010CA10380010CA204A0028000	{"main":{"apple-slices":12},"side":{"apple-slices":12},"treat":{"pie":{"cherry":null}}}	confirmed by independent implementations
+FruitChoice	Lunch-Box	sample-full	cxer	<Lunch-Box><main><apple-slices>12</apple-slices></main><side><apple-slices>12</apple-slices></side><treat><pie><cherry/></pie></treat></Lunch-Box>	{"main":{"apple-slices":12},"side":{"apple-slices":12},"treat":{"pie":{"cherry":null}}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Lunch-Box	sample-random-0	uper	B4	{"main":{"nothing":null},"side":{"raisins":false}}	confirmed by independent implementations
+FruitChoice	Lunch-Box	sample-random-0	aper	B4	{"main":{"nothing":null},"side":{"raisins":false}}	confirmed by independent implementations
+FruitChoice	Lunch-Box	sample-random-0	der	3009A0028300A103810100	{"main":{"nothing":null},"side":{"raisins":false}}	confirmed by independent implementations
+FruitChoice	Lunch-Box	sample-random-0	cxer	<Lunch-Box><main><nothing/></main><side><raisins><false/></raisins></side><treat><none/></treat></Lunch-Box>	{"main":{"nothing":null},"side":{"raisins":false}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Lunch-Box	sample-random-1	uper	E066E726A657476000	{"main":{"juice":"nrjetv"},"side":{"apple-slices":1},"treat":{"pie":{"cherry":null}}}	confirmed by independent implementations
+FruitChoice	Lunch-Box	sample-random-1	aper	E0066E726A6574760000	{"main":{"juice":"nrjetv"},"side":{"apple-slices":1},"treat":{"pie":{"cherry":null}}}	confirmed by independent implementations
+FruitChoice	Lunch-Box	sample-random-1	der	3015A00882066E726A657476A103800101A204A0028000	{"main":{"juice":"nrjetv"},"side":{"apple-slices":1},"treat":{"pie":{"cherry":null}}}	confirmed by independent implementations
+FruitChoice	Lunch-Box	sample-random-1	cxer	<Lunch-Box><main><juice>nrjetv</juice></main><side><apple-slices>1</apple-slices></side><treat><pie><cherry/></pie></treat></Lunch-Box>	{"main":{"juice":"nrjetv"},"side":{"apple-slices":1},"treat":{"pie":{"cherry":null}}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Lunch-Box	sample-random-2	uper	A036A68704	{"main":{"juice":"jhp"},"side":{"raisins":false}}	confirmed by independent implementations
+FruitChoice	Lunch-Box	sample-random-2	aper	A0036A687040	{"main":{"juice":"jhp"},"side":{"raisins":false}}	confirmed by independent implementations
+FruitChoice	Lunch-Box	sample-random-2	der	300CA00582036A6870A103810100	{"main":{"juice":"jhp"},"side":{"raisins":false}}	confirmed by independent implementations
+FruitChoice	Lunch-Box	sample-random-2	cxer	<Lunch-Box><main><juice>jhp</juice></main><side><raisins><false/></raisins></side><treat><none/></treat></Lunch-Box>	{"main":{"juice":"jhp"},"side":{"raisins":false}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Lunch-Box	sample-random-3	uper	B0C0	{"main":{"nothing":null},"side":{"apple-slices":4}}	confirmed by independent implementations
+FruitChoice	Lunch-Box	sample-random-3	aper	B0C0	{"main":{"nothing":null},"side":{"apple-slices":4}}	confirmed by independent implementations
+FruitChoice	Lunch-Box	sample-random-3	der	3009A0028300A103800104	{"main":{"nothing":null},"side":{"apple-slices":4}}	confirmed by independent implementations
+FruitChoice	Lunch-Box	sample-random-3	cxer	<Lunch-Box><main><nothing/></main><side><apple-slices>4</apple-slices></side><treat><none/></treat></Lunch-Box>	{"main":{"nothing":null},"side":{"apple-slices":4}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Lunch-Box	sample-random-4	uper	A066565636E72714	{"main":{"juice":"eecnrq"},"side":{"raisins":false}}	confirmed by independent implementations
+FruitChoice	Lunch-Box	sample-random-4	aper	A0066565636E727140	{"main":{"juice":"eecnrq"},"side":{"raisins":false}}	confirmed by independent implementations
+FruitChoice	Lunch-Box	sample-random-4	der	300FA00882066565636E7271A103810100	{"main":{"juice":"eecnrq"},"side":{"raisins":false}}	confirmed by independent implementations
+FruitChoice	Lunch-Box	sample-random-4	cxer	<Lunch-Box><main><juice>eecnrq</juice></main><side><raisins><false/></raisins></side><treat><none/></treat></Lunch-Box>	{"main":{"juice":"eecnrq"},"side":{"raisins":false}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Topping	sample-minimal	uper	00	{"honey":null}	confirmed by independent implementations
+FruitChoice	Topping	sample-minimal	aper	00	{"honey":null}	confirmed by independent implementations
+FruitChoice	Topping	sample-minimal	oer	80	{"honey":null}	confirmed by independent implementations
+FruitChoice	Topping	sample-minimal	der	8000	{"honey":null}	confirmed by independent implementations
+FruitChoice	Topping	sample-minimal	cxer	<Topping><honey/></Topping>	{"honey":null}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Topping	sample-random-1	uper	40	{"yogurt":null}	confirmed by independent implementations
+FruitChoice	Topping	sample-random-1	aper	40	{"yogurt":null}	confirmed by independent implementations
+FruitChoice	Topping	sample-random-1	oer	81	{"yogurt":null}	confirmed by independent implementations
+FruitChoice	Topping	sample-random-1	der	8100	{"yogurt":null}	confirmed by independent implementations
+FruitChoice	Topping	sample-random-1	cxer	<Topping><yogurt/></Topping>	{"yogurt":null}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Spread	sample-minimal	uper	00	{"jam":0}	confirmed by independent implementations
+FruitChoice	Spread	sample-minimal	aper	00	{"jam":0}	confirmed by independent implementations
+FruitChoice	Spread	sample-minimal	oer	8000	{"jam":0}	confirmed by independent implementations
+FruitChoice	Spread	sample-minimal	der	800100	{"jam":0}	confirmed by independent implementations
+FruitChoice	Spread	sample-minimal	cxer	<Spread><jam>0</jam></Spread>	{"jam":0}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Spread	sample-full	uper	30	{"jam":3}	confirmed by independent implementations
+FruitChoice	Spread	sample-full	aper	30	{"jam":3}	confirmed by independent implementations
+FruitChoice	Spread	sample-full	oer	8003	{"jam":3}	confirmed by independent implementations
+FruitChoice	Spread	sample-full	der	800103	{"jam":3}	confirmed by independent implementations
+FruitChoice	Spread	sample-full	cxer	<Spread><jam>3</jam></Spread>	{"jam":3}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Spread	sample-random-0	uper	10	{"jam":1}	confirmed by independent implementations
+FruitChoice	Spread	sample-random-0	aper	10	{"jam":1}	confirmed by independent implementations
+FruitChoice	Spread	sample-random-0	oer	8001	{"jam":1}	confirmed by independent implementations
+FruitChoice	Spread	sample-random-0	der	800101	{"jam":1}	confirmed by independent implementations
+FruitChoice	Spread	sample-random-0	cxer	<Spread><jam>1</jam></Spread>	{"jam":1}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Spread	sample-random-1	uper	60	{"butter":true}	confirmed by independent implementations
+FruitChoice	Spread	sample-random-1	aper	60	{"butter":true}	confirmed by independent implementations
+FruitChoice	Spread	sample-random-1	oer	81FF	{"butter":true}	confirmed by independent implementations
+FruitChoice	Spread	sample-random-1	der	8101FF	{"butter":true}	confirmed by independent implementations
+FruitChoice	Spread	sample-random-1	cxer	<Spread><butter><true/></butter></Spread>	{"butter":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Spread	sample-random-3	uper	20	{"jam":2}	confirmed by independent implementations
+FruitChoice	Spread	sample-random-3	aper	20	{"jam":2}	confirmed by independent implementations
+FruitChoice	Spread	sample-random-3	oer	8002	{"jam":2}	confirmed by independent implementations
+FruitChoice	Spread	sample-random-3	der	800102	{"jam":2}	confirmed by independent implementations
+FruitChoice	Spread	sample-random-3	cxer	<Spread><jam>2</jam></Spread>	{"jam":2}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Spread	sample-random-4	uper	40	{"butter":false}	confirmed by independent implementations
+FruitChoice	Spread	sample-random-4	aper	40	{"butter":false}	confirmed by independent implementations
+FruitChoice	Spread	sample-random-4	oer	8100	{"butter":false}	confirmed by independent implementations
+FruitChoice	Spread	sample-random-4	der	810100	{"butter":false}	confirmed by independent implementations
+FruitChoice	Spread	sample-random-4	cxer	<Spread><butter><false/></butter></Spread>	{"butter":false}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Fruit-Code	sample-minimal	uper	00	{"c1":null}	confirmed by independent implementations
+FruitChoice	Fruit-Code	sample-minimal	aper	00	{"c1":null}	confirmed by independent implementations
+FruitChoice	Fruit-Code	sample-minimal	oer	80	{"c1":null}	confirmed by independent implementations
+FruitChoice	Fruit-Code	sample-minimal	der	8000	{"c1":null}	confirmed by independent implementations
+FruitChoice	Fruit-Code	sample-minimal	cxer	<Fruit-Code><c1/></Fruit-Code>	{"c1":null}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Fruit-Code	sample-random-0	uper	40	{"c33":null}	confirmed by independent implementations
+FruitChoice	Fruit-Code	sample-random-0	aper	40	{"c33":null}	confirmed by independent implementations
+FruitChoice	Fruit-Code	sample-random-0	oer	A0	{"c33":null}	confirmed by independent implementations
+FruitChoice	Fruit-Code	sample-random-0	der	9F2000	{"c33":null}	confirmed by independent implementations
+FruitChoice	Fruit-Code	sample-random-0	cxer	<Fruit-Code><c33/></Fruit-Code>	{"c33":null}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Fruit-Code	sample-random-1	uper	82	{"c66":null}	confirmed by independent implementations
+FruitChoice	Fruit-Code	sample-random-1	aper	82	{"c66":null}	confirmed by independent implementations
+FruitChoice	Fruit-Code	sample-random-1	oer	BF41	{"c66":null}	confirmed by independent implementations
+FruitChoice	Fruit-Code	sample-random-1	der	9F4100	{"c66":null}	confirmed by independent implementations
+FruitChoice	Fruit-Code	sample-random-1	cxer	<Fruit-Code><c66/></Fruit-Code>	{"c66":null}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Fruit-Code	sample-random-2	uper	1A	{"c14":null}	confirmed by independent implementations
+FruitChoice	Fruit-Code	sample-random-2	aper	1A	{"c14":null}	confirmed by independent implementations
+FruitChoice	Fruit-Code	sample-random-2	oer	8D	{"c14":null}	confirmed by independent implementations
+FruitChoice	Fruit-Code	sample-random-2	der	8D00	{"c14":null}	confirmed by independent implementations
+FruitChoice	Fruit-Code	sample-random-2	cxer	<Fruit-Code><c14/></Fruit-Code>	{"c14":null}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Fruit-Code	sample-random-3	uper	18	{"c13":null}	confirmed by independent implementations
+FruitChoice	Fruit-Code	sample-random-3	aper	18	{"c13":null}	confirmed by independent implementations
+FruitChoice	Fruit-Code	sample-random-3	oer	8C	{"c13":null}	confirmed by independent implementations
+FruitChoice	Fruit-Code	sample-random-3	der	8C00	{"c13":null}	confirmed by independent implementations
+FruitChoice	Fruit-Code	sample-random-3	cxer	<Fruit-Code><c13/></Fruit-Code>	{"c13":null}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Fruit-Code	sample-random-4	uper	3A	{"c30":null}	confirmed by independent implementations
+FruitChoice	Fruit-Code	sample-random-4	aper	3A	{"c30":null}	confirmed by independent implementations
+FruitChoice	Fruit-Code	sample-random-4	oer	9D	{"c30":null}	confirmed by independent implementations
+FruitChoice	Fruit-Code	sample-random-4	der	9D00	{"c30":null}	confirmed by independent implementations
+FruitChoice	Fruit-Code	sample-random-4	cxer	<Fruit-Code><c30/></Fruit-Code>	{"c30":null}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoice	Fruit-Code-Extended	sample-minimal	uper	00	{"root":null}	confirmed by independent implementations
+FruitChoice	Fruit-Code-Extended	sample-minimal	aper	00	{"root":null}	confirmed by independent implementations
+FruitChoice	Fruit-Code-Extended	sample-minimal	oer	80	{"root":null}	confirmed by independent implementations
+FruitChoice	Fruit-Code-Extended	sample-minimal	der	8000	{"root":null}	confirmed by independent implementations
+FruitChoice	Fruit-Code-Extended	sample-minimal	cxer	<Fruit-Code-Extended><root/></Fruit-Code-Extended>	{"root":null}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoiceTags	Tagged-Snack	sample-minimal	oer	820100	{"fig":0}	confirmed by independent implementations
+FruitChoiceTags	Tagged-Snack	sample-minimal	der	820100	{"fig":0}	confirmed by independent implementations
+FruitChoiceTags	Tagged-Snack	sample-minimal	cxer	<Tagged-Snack><fig>0</fig></Tagged-Snack>	{"fig":0}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoiceTags	Tagged-Snack	sample-full	oer	82012A	{"fig":42}	confirmed by independent implementations
+FruitChoiceTags	Tagged-Snack	sample-full	der	82012A	{"fig":42}	confirmed by independent implementations
+FruitChoiceTags	Tagged-Snack	sample-full	cxer	<Tagged-Snack><fig>42</fig></Tagged-Snack>	{"fig":42}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoiceTags	Tagged-Snack	sample-random-0	oer	80FF	{"kiwi":true}	confirmed by independent implementations
+FruitChoiceTags	Tagged-Snack	sample-random-0	der	8001FF	{"kiwi":true}	confirmed by independent implementations
+FruitChoiceTags	Tagged-Snack	sample-random-0	cxer	<Tagged-Snack><kiwi><true/></kiwi></Tagged-Snack>	{"kiwi":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoiceTags	Tagged-Snack	sample-random-1	oer	81	{"lime":null}	confirmed by independent implementations
+FruitChoiceTags	Tagged-Snack	sample-random-1	der	8100	{"lime":null}	confirmed by independent implementations
+FruitChoiceTags	Tagged-Snack	sample-random-1	cxer	<Tagged-Snack><lime/></Tagged-Snack>	{"lime":null}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoiceTags	Untagged-Snack	sample-minimal	uper	C000	{"name":""}	confirmed by independent implementations
+FruitChoiceTags	Untagged-Snack	sample-minimal	aper	C000	{"name":""}	confirmed by independent implementations
+FruitChoiceTags	Untagged-Snack	sample-minimal	oer	1600	{"name":""}	confirmed by independent implementations
+FruitChoiceTags	Untagged-Snack	sample-minimal	der	1600	{"name":""}	confirmed by independent implementations
+FruitChoiceTags	Untagged-Snack	sample-minimal	cxer	<Untagged-Snack><name/></Untagged-Snack>	{"name":""}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoiceTags	Untagged-Snack	sample-full	uper	C2183164CDA356CDC0	{"name":"01234567"}	confirmed by independent implementations
+FruitChoiceTags	Untagged-Snack	sample-full	aper	C0083031323334353637	{"name":"01234567"}	confirmed by independent implementations
+FruitChoiceTags	Untagged-Snack	sample-full	oer	16083031323334353637	{"name":"01234567"}	confirmed by independent implementations
+FruitChoiceTags	Untagged-Snack	sample-full	der	16083031323334353637	{"name":"01234567"}	confirmed by independent implementations
+FruitChoiceTags	Untagged-Snack	sample-full	cxer	<Untagged-Snack><name>01234567</name></Untagged-Snack>	{"name":"01234567"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoiceTags	Untagged-Snack	sample-random-0	uper	20	{"ripe":true}	confirmed by independent implementations
+FruitChoiceTags	Untagged-Snack	sample-random-0	aper	20	{"ripe":true}	confirmed by independent implementations
+FruitChoiceTags	Untagged-Snack	sample-random-0	oer	01FF	{"ripe":true}	confirmed by independent implementations
+FruitChoiceTags	Untagged-Snack	sample-random-0	der	0101FF	{"ripe":true}	confirmed by independent implementations
+FruitChoiceTags	Untagged-Snack	sample-random-0	cxer	<Untagged-Snack><ripe><true/></ripe></Untagged-Snack>	{"ripe":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoiceTags	Untagged-Snack	sample-random-1	uper	819FC90B1103BD80	{"code":"7F242C440EF6"}	confirmed by independent implementations
+FruitChoiceTags	Untagged-Snack	sample-random-1	aper	80067F242C440EF6	{"code":"7F242C440EF6"}	confirmed by independent implementations
+FruitChoiceTags	Untagged-Snack	sample-random-1	oer	04067F242C440EF6	{"code":"7F242C440EF6"}	confirmed by independent implementations
+FruitChoiceTags	Untagged-Snack	sample-random-1	der	04067F242C440EF6	{"code":"7F242C440EF6"}	confirmed by independent implementations
+FruitChoiceTags	Untagged-Snack	sample-random-1	cxer	<Untagged-Snack><code>7F242C440EF6</code></Untagged-Snack>	{"code":"7F242C440EF6"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoiceTags	Untagged-Snack	sample-random-2	uper	80FDCF3500	{"code":"F73CD4"}	confirmed by independent implementations
+FruitChoiceTags	Untagged-Snack	sample-random-2	aper	8003F73CD4	{"code":"F73CD4"}	confirmed by independent implementations
+FruitChoiceTags	Untagged-Snack	sample-random-2	oer	0403F73CD4	{"code":"F73CD4"}	confirmed by independent implementations
+FruitChoiceTags	Untagged-Snack	sample-random-2	der	0403F73CD4	{"code":"F73CD4"}	confirmed by independent implementations
+FruitChoiceTags	Untagged-Snack	sample-random-2	cxer	<Untagged-Snack><code>F73CD4</code></Untagged-Snack>	{"code":"F73CD4"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoiceTags	Untagged-Snack	sample-random-4	uper	81B822D509268A80	{"code":"E08B54249A2A"}	confirmed by independent implementations
+FruitChoiceTags	Untagged-Snack	sample-random-4	aper	8006E08B54249A2A	{"code":"E08B54249A2A"}	confirmed by independent implementations
+FruitChoiceTags	Untagged-Snack	sample-random-4	oer	0406E08B54249A2A	{"code":"E08B54249A2A"}	confirmed by independent implementations
+FruitChoiceTags	Untagged-Snack	sample-random-4	der	0406E08B54249A2A	{"code":"E08B54249A2A"}	confirmed by independent implementations
+FruitChoiceTags	Untagged-Snack	sample-random-4	cxer	<Untagged-Snack><code>E08B54249A2A</code></Untagged-Snack>	{"code":"E08B54249A2A"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoiceTags	Nested-Snack	sample-minimal	oer	830100	{"whole":0}	confirmed by independent implementations
+FruitChoiceTags	Nested-Snack	sample-minimal	der	830100	{"whole":0}	confirmed by independent implementations
+FruitChoiceTags	Nested-Snack	sample-minimal	cxer	<Nested-Snack><whole>0</whole></Nested-Snack>	{"whole":0}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoiceTags	Nested-Snack	sample-full	oer	83012A	{"whole":42}	confirmed by independent implementations
+FruitChoiceTags	Nested-Snack	sample-full	der	83012A	{"whole":42}	confirmed by independent implementations
+FruitChoiceTags	Nested-Snack	sample-full	cxer	<Nested-Snack><whole>42</whole></Nested-Snack>	{"whole":42}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoiceTags	Nested-Snack	sample-random-0	der	8500	{"cut":{"half":null}}	confirmed by independent implementations
+FruitChoiceTags	Nested-Snack	sample-random-0	cxer	<Nested-Snack><cut><half/></cut></Nested-Snack>	{"cut":{"half":null}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoiceTags	Nested-Snack	sample-random-1	oer	82	{"juice":null}	confirmed by independent implementations
+FruitChoiceTags	Nested-Snack	sample-random-1	der	8200	{"juice":null}	confirmed by independent implementations
+FruitChoiceTags	Nested-Snack	sample-random-1	cxer	<Nested-Snack><juice/></Nested-Snack>	{"juice":null}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoiceTags	Tagged-Spread	sample-minimal	uper	404000	{"jam":0}	confirmed by independent implementations
+FruitChoiceTags	Tagged-Spread	sample-minimal	aper	400100	{"jam":0}	confirmed by independent implementations
+FruitChoiceTags	Tagged-Spread	sample-minimal	oer	810100	{"jam":0}	confirmed by independent implementations
+FruitChoiceTags	Tagged-Spread	sample-minimal	der	810100	{"jam":0}	confirmed by independent implementations
+FruitChoiceTags	Tagged-Spread	sample-minimal	cxer	<Tagged-Spread><jam>0</jam></Tagged-Spread>	{"jam":0}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoiceTags	Tagged-Spread	sample-full	uper	404A80	{"jam":42}	confirmed by independent implementations
+FruitChoiceTags	Tagged-Spread	sample-full	aper	40012A	{"jam":42}	confirmed by independent implementations
+FruitChoiceTags	Tagged-Spread	sample-full	oer	81012A	{"jam":42}	confirmed by independent implementations
+FruitChoiceTags	Tagged-Spread	sample-full	der	81012A	{"jam":42}	confirmed by independent implementations
+FruitChoiceTags	Tagged-Spread	sample-full	cxer	<Tagged-Spread><jam>42</jam></Tagged-Spread>	{"jam":42}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoiceTags	Tagged-Spread	sample-random-0	uper	40806540	{"jam":405}	confirmed by independent implementations
+FruitChoiceTags	Tagged-Spread	sample-random-0	aper	40020195	{"jam":405}	confirmed by independent implementations
+FruitChoiceTags	Tagged-Spread	sample-random-0	oer	81020195	{"jam":405}	confirmed by independent implementations
+FruitChoiceTags	Tagged-Spread	sample-random-0	der	81020195	{"jam":405}	confirmed by independent implementations
+FruitChoiceTags	Tagged-Spread	sample-random-0	cxer	<Tagged-Spread><jam>405</jam></Tagged-Spread>	{"jam":405}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoiceTags	Tagged-Spread	sample-random-1	uper	00	{"honey":null}	confirmed by independent implementations
+FruitChoiceTags	Tagged-Spread	sample-random-1	aper	00	{"honey":null}	confirmed by independent implementations
+FruitChoiceTags	Tagged-Spread	sample-random-1	oer	80	{"honey":null}	confirmed by independent implementations
+FruitChoiceTags	Tagged-Spread	sample-random-1	der	8000	{"honey":null}	confirmed by independent implementations
+FruitChoiceTags	Tagged-Spread	sample-random-1	cxer	<Tagged-Spread><honey/></Tagged-Spread>	{"honey":null}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoiceTags	Tagged-Spread	sample-random-2	uper	40805480	{"jam":338}	confirmed by independent implementations
+FruitChoiceTags	Tagged-Spread	sample-random-2	aper	40020152	{"jam":338}	confirmed by independent implementations
+FruitChoiceTags	Tagged-Spread	sample-random-2	oer	81020152	{"jam":338}	confirmed by independent implementations
+FruitChoiceTags	Tagged-Spread	sample-random-2	der	81020152	{"jam":338}	confirmed by independent implementations
+FruitChoiceTags	Tagged-Spread	sample-random-2	cxer	<Tagged-Spread><jam>338</jam></Tagged-Spread>	{"jam":338}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitChoiceTags	Tagged-Spread	sample-random-3	uper	40BFBE40	{"jam":-263}	confirmed by independent implementations
+FruitChoiceTags	Tagged-Spread	sample-random-3	aper	4002FEF9	{"jam":-263}	confirmed by independent implementations
+FruitChoiceTags	Tagged-Spread	sample-random-3	oer	8102FEF9	{"jam":-263}	confirmed by independent implementations
+FruitChoiceTags	Tagged-Spread	sample-random-3	der	8102FEF9	{"jam":-263}	confirmed by independent implementations
+FruitChoiceTags	Tagged-Spread	sample-random-3	cxer	<Tagged-Spread><jam>-263</jam></Tagged-Spread>	{"jam":-263}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type

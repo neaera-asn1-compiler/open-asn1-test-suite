@@ -1,0 +1,836 @@
+module	type	label	encoding	octets	jer	clause
+FruitLibraryNames	Math	upper-bound	uper	FA00	1000	X.680 12; X.691 13.2.2, 11.5.6, 11.5.7.3; X.696 10.3 b; X.690 8.3
+FruitLibraryNames	Math	upper-bound	aper	03E8	1000	X.680 12; X.691 13.2.2, 11.5.6, 11.5.7.3; X.696 10.3 b; X.690 8.3
+FruitLibraryNames	Math	upper-bound	oer	03E8	1000	X.680 12; X.691 13.2.2, 11.5.6, 11.5.7.3; X.696 10.3 b; X.690 8.3
+FruitLibraryNames	Math	upper-bound	der	020203E8	1000	X.680 12; X.691 13.2.2, 11.5.6, 11.5.7.3; X.696 10.3 b; X.690 8.3
+FruitLibraryNames	Math	upper-bound	cxer	<Math>1000</Math>	1000	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Double	two	uper	37	[3,7]	X.691 20.6, 13.2.5; X.696 17, 10.3 a; X.690 8.10
+FruitLibraryNames	Double	two	aper	37	[3,7]	X.691 20.6, 13.2.5; X.696 17, 10.3 a; X.690 8.10
+FruitLibraryNames	Double	two	oer	01020307	[3,7]	X.691 20.6, 13.2.5; X.696 17, 10.3 a; X.690 8.10
+FruitLibraryNames	Double	two	der	3006020103020107	[3,7]	X.691 20.6, 13.2.5; X.696 17, 10.3 a; X.690 8.10
+FruitLibraryNames	Double	two	cxer	<Double><INTEGER>3</INTEGER><INTEGER>7</INTEGER></Double>	[3,7]	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Exception	last-item	uper	80	"missing"	X.691 14.2; X.696 11; X.690 8.4
+FruitLibraryNames	Exception	last-item	aper	80	"missing"	X.691 14.2; X.696 11; X.690 8.4
+FruitLibraryNames	Exception	last-item	oer	02	"missing"	X.691 14.2; X.696 11; X.690 8.4
+FruitLibraryNames	Exception	last-item	der	0A0102	"missing"	X.691 14.2; X.696 11; X.690 8.4
+FruitLibraryNames	Exception	last-item	cxer	<Exception><missing/></Exception>	"missing"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Record	fig	uper	036669670E	{"fruit":"fig","count":7}	X.691 19, 30.3, 11.9.3.6, 13.2.5; X.696 16, 27, 10.3 a; X.690 8.9, 8.23, 8.3
+FruitLibraryNames	Record	fig	aper	036669670E	{"fruit":"fig","count":7}	X.691 19, 30.3, 11.9.3.6, 13.2.5; X.696 16, 27, 10.3 a; X.690 8.9, 8.23, 8.3
+FruitLibraryNames	Record	fig	oer	0366696707	{"fruit":"fig","count":7}	X.691 19, 30.3, 11.9.3.6, 13.2.5; X.696 16, 27, 10.3 a; X.690 8.9, 8.23, 8.3
+FruitLibraryNames	Record	fig	der	30088003666967810107	{"fruit":"fig","count":7}	X.691 19, 30.3, 11.9.3.6, 13.2.5; X.696 16, 27, 10.3 a; X.690 8.9, 8.23, 8.3
+FruitLibraryNames	Record	fig	cxer	<Record><fruit>fig</fruit><count>7</count></Record>	{"fruit":"fig","count":7}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Int	lower-bound	uper	00	-128	X.680 12; X.691 13.2.2, 11.5.6, 11.5.7.2; X.696 10.4 a; X.690 8.3
+FruitLibraryNames	Int	lower-bound	aper	00	-128	X.680 12; X.691 13.2.2, 11.5.6, 11.5.7.2; X.696 10.4 a; X.690 8.3
+FruitLibraryNames	Int	lower-bound	oer	80	-128	X.680 12; X.691 13.2.2, 11.5.6, 11.5.7.2; X.696 10.4 a; X.690 8.3
+FruitLibraryNames	Int	lower-bound	der	020180	-128	X.680 12; X.691 13.2.2, 11.5.6, 11.5.7.2; X.696 10.4 a; X.690 8.3
+FruitLibraryNames	Int	lower-bound	cxer	<Int>-128</Int>	-128	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Function	second-alternative	uper	F0	{"slice":8}	X.691 23, 13.2.5; X.696 20, 10.3 a; X.690 8.13, 8.3
+FruitLibraryNames	Function	second-alternative	aper	F0	{"slice":8}	X.691 23, 13.2.5; X.696 20, 10.3 a; X.690 8.13, 8.3
+FruitLibraryNames	Function	second-alternative	oer	8108	{"slice":8}	X.691 23, 13.2.5; X.696 20, 10.3 a; X.690 8.13, 8.3
+FruitLibraryNames	Function	second-alternative	der	810108	{"slice":8}	X.691 23, 13.2.5; X.696 20, 10.3 a; X.690 8.13, 8.3
+FruitLibraryNames	Function	second-alternative	cxer	<Function><slice>8</slice></Function>	{"slice":8}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Uint8Array	empty	uper	00	""	X.691 17.8, 11.9.4.1; X.696 14; X.690 8.7
+FruitLibraryNames	Uint8Array	empty	aper	00	""	X.691 17.8, 11.9.4.1; X.696 14; X.690 8.7
+FruitLibraryNames	Uint8Array	empty	oer	00	""	X.691 17.8, 11.9.4.1; X.696 14; X.690 8.7
+FruitLibraryNames	Uint8Array	empty	der	0400	""	X.691 17.8, 11.9.4.1; X.696 14; X.690 8.7
+FruitLibraryNames	Uint8Array	empty	cxer	<Uint8Array/>	""	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	ERROR	second-item	uper	80	"spoiled"	X.691 14.2; X.696 11; X.690 8.4
+FruitLibraryNames	ERROR	second-item	aper	80	"spoiled"	X.691 14.2; X.696 11; X.690 8.4
+FruitLibraryNames	ERROR	second-item	oer	01	"spoiled"	X.691 14.2; X.696 11; X.690 8.4
+FruitLibraryNames	ERROR	second-item	der	0A0101	"spoiled"	X.691 14.2; X.696 11; X.690 8.4
+FruitLibraryNames	ERROR	second-item	cxer	<ERROR><spoiled/></ERROR>	"spoiled"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	CHAR	fixed-one	uper	F0	"x"	X.691 30.5.3, 30.5.6; X.696 27.1; X.690 8.23
+FruitLibraryNames	CHAR	fixed-one	aper	78	"x"	X.691 30.5.3, 30.5.6; X.696 27.1; X.690 8.23
+FruitLibraryNames	CHAR	fixed-one	oer	78	"x"	X.691 30.5.3, 30.5.6; X.696 27.1; X.690 8.23
+FruitLibraryNames	CHAR	fixed-one	der	1A0178	"x"	X.691 30.5.3, 30.5.6; X.696 27.1; X.690 8.23
+FruitLibraryNames	CHAR	fixed-one	cxer	<CHAR>x</CHAR>	"x"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Date	december-first	uper	B000	{"month":12,"day":1}	X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.3
+FruitLibraryNames	Date	december-first	aper	B000	{"month":12,"day":1}	X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.3
+FruitLibraryNames	Date	december-first	oer	0C01	{"month":12,"day":1}	X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.3
+FruitLibraryNames	Date	december-first	der	300680010C810101	{"month":12,"day":1}	X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.3
+FruitLibraryNames	Date	december-first	cxer	<Date><month>12</month><day>1</day></Date>	{"month":12,"day":1}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	System	sample-minimal	uper	0000	{"name":"","active":false}	confirmed by independent implementations
+FruitLibraryNames	System	sample-minimal	aper	0000	{"name":"","active":false}	confirmed by independent implementations
+FruitLibraryNames	System	sample-minimal	oer	0000	{"name":"","active":false}	confirmed by independent implementations
+FruitLibraryNames	System	sample-minimal	der	30058000810100	{"name":"","active":false}	confirmed by independent implementations
+FruitLibraryNames	System	sample-minimal	cxer	<System><name/><active><false/></active></System>	{"name":"","active":false}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	System	sample-full	uper	08616263646566676880	{"name":"abcdefgh","active":true}	confirmed by independent implementations
+FruitLibraryNames	System	sample-full	aper	08616263646566676880	{"name":"abcdefgh","active":true}	confirmed by independent implementations
+FruitLibraryNames	System	sample-full	oer	086162636465666768FF	{"name":"abcdefgh","active":true}	confirmed by independent implementations
+FruitLibraryNames	System	sample-full	der	300D800861626364656667688101FF	{"name":"abcdefgh","active":true}	confirmed by independent implementations
+FruitLibraryNames	System	sample-full	cxer	<System><name>abcdefgh</name><active><true/></active></System>	{"name":"abcdefgh","active":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	System	sample-random-0	uper	03746A6100	{"name":"tja","active":false}	confirmed by independent implementations
+FruitLibraryNames	System	sample-random-0	aper	03746A6100	{"name":"tja","active":false}	confirmed by independent implementations
+FruitLibraryNames	System	sample-random-0	oer	03746A6100	{"name":"tja","active":false}	confirmed by independent implementations
+FruitLibraryNames	System	sample-random-0	der	30088003746A61810100	{"name":"tja","active":false}	confirmed by independent implementations
+FruitLibraryNames	System	sample-random-0	cxer	<System><name>tja</name><active><false/></active></System>	{"name":"tja","active":false}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	System	sample-random-1	uper	047767766E80	{"name":"wgvn","active":true}	confirmed by independent implementations
+FruitLibraryNames	System	sample-random-1	aper	047767766E80	{"name":"wgvn","active":true}	confirmed by independent implementations
+FruitLibraryNames	System	sample-random-1	oer	047767766EFF	{"name":"wgvn","active":true}	confirmed by independent implementations
+FruitLibraryNames	System	sample-random-1	der	300980047767766E8101FF	{"name":"wgvn","active":true}	confirmed by independent implementations
+FruitLibraryNames	System	sample-random-1	cxer	<System><name>wgvn</name><active><true/></active></System>	{"name":"wgvn","active":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	System	sample-random-2	uper	0080	{"name":"","active":true}	confirmed by independent implementations
+FruitLibraryNames	System	sample-random-2	aper	0080	{"name":"","active":true}	confirmed by independent implementations
+FruitLibraryNames	System	sample-random-2	oer	00FF	{"name":"","active":true}	confirmed by independent implementations
+FruitLibraryNames	System	sample-random-2	der	300580008101FF	{"name":"","active":true}	confirmed by independent implementations
+FruitLibraryNames	System	sample-random-2	cxer	<System><name/><active><true/></active></System>	{"name":"","active":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	System	sample-random-3	uper	066A677362646C80	{"name":"jgsbdl","active":true}	confirmed by independent implementations
+FruitLibraryNames	System	sample-random-3	aper	066A677362646C80	{"name":"jgsbdl","active":true}	confirmed by independent implementations
+FruitLibraryNames	System	sample-random-3	oer	066A677362646CFF	{"name":"jgsbdl","active":true}	confirmed by independent implementations
+FruitLibraryNames	System	sample-random-3	der	300B80066A677362646C8101FF	{"name":"jgsbdl","active":true}	confirmed by independent implementations
+FruitLibraryNames	System	sample-random-3	cxer	<System><name>jgsbdl</name><active><true/></active></System>	{"name":"jgsbdl","active":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	System	sample-random-4	uper	02767080	{"name":"vp","active":true}	confirmed by independent implementations
+FruitLibraryNames	System	sample-random-4	aper	02767080	{"name":"vp","active":true}	confirmed by independent implementations
+FruitLibraryNames	System	sample-random-4	oer	027670FF	{"name":"vp","active":true}	confirmed by independent implementations
+FruitLibraryNames	System	sample-random-4	der	3007800276708101FF	{"name":"vp","active":true}	confirmed by independent implementations
+FruitLibraryNames	System	sample-random-4	cxer	<System><name>vp</name><active><true/></active></System>	{"name":"vp","active":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Math	sample-minimal	uper	0000	0	confirmed by independent implementations
+FruitLibraryNames	Math	sample-minimal	aper	0000	0	confirmed by independent implementations
+FruitLibraryNames	Math	sample-minimal	oer	0000	0	confirmed by independent implementations
+FruitLibraryNames	Math	sample-minimal	der	020100	0	confirmed by independent implementations
+FruitLibraryNames	Math	sample-minimal	cxer	<Math>0</Math>	0	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Math	sample-full	uper	FA00	1000	confirmed by independent implementations
+FruitLibraryNames	Math	sample-full	aper	03E8	1000	confirmed by independent implementations
+FruitLibraryNames	Math	sample-full	oer	03E8	1000	confirmed by independent implementations
+FruitLibraryNames	Math	sample-full	der	020203E8	1000	confirmed by independent implementations
+FruitLibraryNames	Math	sample-full	cxer	<Math>1000</Math>	1000	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Math	sample-random-0	uper	3500	212	confirmed by independent implementations
+FruitLibraryNames	Math	sample-random-0	aper	00D4	212	confirmed by independent implementations
+FruitLibraryNames	Math	sample-random-0	oer	00D4	212	confirmed by independent implementations
+FruitLibraryNames	Math	sample-random-0	der	020200D4	212	confirmed by independent implementations
+FruitLibraryNames	Math	sample-random-0	cxer	<Math>212</Math>	212	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Math	sample-random-1	uper	A240	649	confirmed by independent implementations
+FruitLibraryNames	Math	sample-random-1	aper	0289	649	confirmed by independent implementations
+FruitLibraryNames	Math	sample-random-1	oer	0289	649	confirmed by independent implementations
+FruitLibraryNames	Math	sample-random-1	der	02020289	649	confirmed by independent implementations
+FruitLibraryNames	Math	sample-random-1	cxer	<Math>649</Math>	649	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Math	sample-random-2	uper	CDC0	823	confirmed by independent implementations
+FruitLibraryNames	Math	sample-random-2	aper	0337	823	confirmed by independent implementations
+FruitLibraryNames	Math	sample-random-2	oer	0337	823	confirmed by independent implementations
+FruitLibraryNames	Math	sample-random-2	der	02020337	823	confirmed by independent implementations
+FruitLibraryNames	Math	sample-random-2	cxer	<Math>823</Math>	823	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Math	sample-random-3	uper	ED40	949	confirmed by independent implementations
+FruitLibraryNames	Math	sample-random-3	aper	03B5	949	confirmed by independent implementations
+FruitLibraryNames	Math	sample-random-3	oer	03B5	949	confirmed by independent implementations
+FruitLibraryNames	Math	sample-random-3	der	020203B5	949	confirmed by independent implementations
+FruitLibraryNames	Math	sample-random-3	cxer	<Math>949</Math>	949	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Math	sample-random-4	uper	84C0	531	confirmed by independent implementations
+FruitLibraryNames	Math	sample-random-4	aper	0213	531	confirmed by independent implementations
+FruitLibraryNames	Math	sample-random-4	oer	0213	531	confirmed by independent implementations
+FruitLibraryNames	Math	sample-random-4	der	02020213	531	confirmed by independent implementations
+FruitLibraryNames	Math	sample-random-4	cxer	<Math>531</Math>	531	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Long	sample-minimal	uper	0100	0	confirmed by independent implementations
+FruitLibraryNames	Long	sample-minimal	aper	0100	0	confirmed by independent implementations
+FruitLibraryNames	Long	sample-minimal	oer	0100	0	confirmed by independent implementations
+FruitLibraryNames	Long	sample-minimal	der	020100	0	confirmed by independent implementations
+FruitLibraryNames	Long	sample-minimal	cxer	<Long>0</Long>	0	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Long	sample-full	uper	012A	42	confirmed by independent implementations
+FruitLibraryNames	Long	sample-full	aper	012A	42	confirmed by independent implementations
+FruitLibraryNames	Long	sample-full	oer	012A	42	confirmed by independent implementations
+FruitLibraryNames	Long	sample-full	der	02012A	42	confirmed by independent implementations
+FruitLibraryNames	Long	sample-full	cxer	<Long>42</Long>	42	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Long	sample-random-0	uper	0200F2	242	confirmed by independent implementations
+FruitLibraryNames	Long	sample-random-0	aper	0200F2	242	confirmed by independent implementations
+FruitLibraryNames	Long	sample-random-0	oer	0200F2	242	confirmed by independent implementations
+FruitLibraryNames	Long	sample-random-0	der	020200F2	242	confirmed by independent implementations
+FruitLibraryNames	Long	sample-random-0	cxer	<Long>242</Long>	242	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Long	sample-random-1	uper	0201E3	483	confirmed by independent implementations
+FruitLibraryNames	Long	sample-random-1	aper	0201E3	483	confirmed by independent implementations
+FruitLibraryNames	Long	sample-random-1	oer	0201E3	483	confirmed by independent implementations
+FruitLibraryNames	Long	sample-random-1	der	020201E3	483	confirmed by independent implementations
+FruitLibraryNames	Long	sample-random-1	cxer	<Long>483</Long>	483	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Long	sample-random-2	uper	02FF27	-217	confirmed by independent implementations
+FruitLibraryNames	Long	sample-random-2	aper	02FF27	-217	confirmed by independent implementations
+FruitLibraryNames	Long	sample-random-2	oer	02FF27	-217	confirmed by independent implementations
+FruitLibraryNames	Long	sample-random-2	der	0202FF27	-217	confirmed by independent implementations
+FruitLibraryNames	Long	sample-random-2	cxer	<Long>-217</Long>	-217	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Long	sample-random-3	uper	02FDD4	-556	confirmed by independent implementations
+FruitLibraryNames	Long	sample-random-3	aper	02FDD4	-556	confirmed by independent implementations
+FruitLibraryNames	Long	sample-random-3	oer	02FDD4	-556	confirmed by independent implementations
+FruitLibraryNames	Long	sample-random-3	der	0202FDD4	-556	confirmed by independent implementations
+FruitLibraryNames	Long	sample-random-3	cxer	<Long>-556</Long>	-556	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Long	sample-random-4	uper	0161	97	confirmed by independent implementations
+FruitLibraryNames	Long	sample-random-4	aper	0161	97	confirmed by independent implementations
+FruitLibraryNames	Long	sample-random-4	oer	0161	97	confirmed by independent implementations
+FruitLibraryNames	Long	sample-random-4	der	020161	97	confirmed by independent implementations
+FruitLibraryNames	Long	sample-random-4	cxer	<Long>97</Long>	97	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Double	sample-minimal	uper	00	[0,0]	confirmed by independent implementations
+FruitLibraryNames	Double	sample-minimal	aper	00	[0,0]	confirmed by independent implementations
+FruitLibraryNames	Double	sample-minimal	oer	01020000	[0,0]	confirmed by independent implementations
+FruitLibraryNames	Double	sample-minimal	der	3006020100020100	[0,0]	confirmed by independent implementations
+FruitLibraryNames	Double	sample-minimal	cxer	<Double><INTEGER>0</INTEGER><INTEGER>0</INTEGER></Double>	[0,0]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Double	sample-full	uper	99	[9,9]	confirmed by independent implementations
+FruitLibraryNames	Double	sample-full	aper	99	[9,9]	confirmed by independent implementations
+FruitLibraryNames	Double	sample-full	oer	01020909	[9,9]	confirmed by independent implementations
+FruitLibraryNames	Double	sample-full	der	3006020109020109	[9,9]	confirmed by independent implementations
+FruitLibraryNames	Double	sample-full	cxer	<Double><INTEGER>9</INTEGER><INTEGER>9</INTEGER></Double>	[9,9]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Double	sample-random-0	uper	29	[2,9]	confirmed by independent implementations
+FruitLibraryNames	Double	sample-random-0	aper	29	[2,9]	confirmed by independent implementations
+FruitLibraryNames	Double	sample-random-0	oer	01020209	[2,9]	confirmed by independent implementations
+FruitLibraryNames	Double	sample-random-0	der	3006020102020109	[2,9]	confirmed by independent implementations
+FruitLibraryNames	Double	sample-random-0	cxer	<Double><INTEGER>2</INTEGER><INTEGER>9</INTEGER></Double>	[2,9]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Double	sample-random-1	uper	80	[8,0]	confirmed by independent implementations
+FruitLibraryNames	Double	sample-random-1	aper	80	[8,0]	confirmed by independent implementations
+FruitLibraryNames	Double	sample-random-1	oer	01020800	[8,0]	confirmed by independent implementations
+FruitLibraryNames	Double	sample-random-1	der	3006020108020100	[8,0]	confirmed by independent implementations
+FruitLibraryNames	Double	sample-random-1	cxer	<Double><INTEGER>8</INTEGER><INTEGER>0</INTEGER></Double>	[8,0]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Double	sample-random-2	uper	15	[1,5]	confirmed by independent implementations
+FruitLibraryNames	Double	sample-random-2	aper	15	[1,5]	confirmed by independent implementations
+FruitLibraryNames	Double	sample-random-2	oer	01020105	[1,5]	confirmed by independent implementations
+FruitLibraryNames	Double	sample-random-2	der	3006020101020105	[1,5]	confirmed by independent implementations
+FruitLibraryNames	Double	sample-random-2	cxer	<Double><INTEGER>1</INTEGER><INTEGER>5</INTEGER></Double>	[1,5]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Double	sample-random-3	uper	54	[5,4]	confirmed by independent implementations
+FruitLibraryNames	Double	sample-random-3	aper	54	[5,4]	confirmed by independent implementations
+FruitLibraryNames	Double	sample-random-3	oer	01020504	[5,4]	confirmed by independent implementations
+FruitLibraryNames	Double	sample-random-3	der	3006020105020104	[5,4]	confirmed by independent implementations
+FruitLibraryNames	Double	sample-random-3	cxer	<Double><INTEGER>5</INTEGER><INTEGER>4</INTEGER></Double>	[5,4]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Character	sample-minimal	uper	0161	"a"	confirmed by independent implementations
+FruitLibraryNames	Character	sample-minimal	aper	0161	"a"	confirmed by independent implementations
+FruitLibraryNames	Character	sample-minimal	oer	0161	"a"	confirmed by independent implementations
+FruitLibraryNames	Character	sample-minimal	der	0C0161	"a"	confirmed by independent implementations
+FruitLibraryNames	Character	sample-minimal	cxer	<Character>a</Character>	"a"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Character	sample-random-1	uper	0176	"v"	confirmed by independent implementations
+FruitLibraryNames	Character	sample-random-1	aper	0176	"v"	confirmed by independent implementations
+FruitLibraryNames	Character	sample-random-1	oer	0176	"v"	confirmed by independent implementations
+FruitLibraryNames	Character	sample-random-1	der	0C0176	"v"	confirmed by independent implementations
+FruitLibraryNames	Character	sample-random-1	cxer	<Character>v</Character>	"v"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Character	sample-random-2	uper	017A	"z"	confirmed by independent implementations
+FruitLibraryNames	Character	sample-random-2	aper	017A	"z"	confirmed by independent implementations
+FruitLibraryNames	Character	sample-random-2	oer	017A	"z"	confirmed by independent implementations
+FruitLibraryNames	Character	sample-random-2	der	0C017A	"z"	confirmed by independent implementations
+FruitLibraryNames	Character	sample-random-2	cxer	<Character>z</Character>	"z"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Character	sample-random-3	uper	0167	"g"	confirmed by independent implementations
+FruitLibraryNames	Character	sample-random-3	aper	0167	"g"	confirmed by independent implementations
+FruitLibraryNames	Character	sample-random-3	oer	0167	"g"	confirmed by independent implementations
+FruitLibraryNames	Character	sample-random-3	der	0C0167	"g"	confirmed by independent implementations
+FruitLibraryNames	Character	sample-random-3	cxer	<Character>g</Character>	"g"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Character	sample-random-4	uper	0173	"s"	confirmed by independent implementations
+FruitLibraryNames	Character	sample-random-4	aper	0173	"s"	confirmed by independent implementations
+FruitLibraryNames	Character	sample-random-4	oer	0173	"s"	confirmed by independent implementations
+FruitLibraryNames	Character	sample-random-4	der	0C0173	"s"	confirmed by independent implementations
+FruitLibraryNames	Character	sample-random-4	cxer	<Character>s</Character>	"s"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Exception	sample-minimal	uper	00	"bruised"	confirmed by independent implementations
+FruitLibraryNames	Exception	sample-minimal	aper	00	"bruised"	confirmed by independent implementations
+FruitLibraryNames	Exception	sample-minimal	oer	00	"bruised"	confirmed by independent implementations
+FruitLibraryNames	Exception	sample-minimal	der	0A0100	"bruised"	confirmed by independent implementations
+FruitLibraryNames	Exception	sample-minimal	cxer	<Exception><bruised/></Exception>	"bruised"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Exception	sample-full	uper	80	"missing"	confirmed by independent implementations
+FruitLibraryNames	Exception	sample-full	aper	80	"missing"	confirmed by independent implementations
+FruitLibraryNames	Exception	sample-full	oer	02	"missing"	confirmed by independent implementations
+FruitLibraryNames	Exception	sample-full	der	0A0102	"missing"	confirmed by independent implementations
+FruitLibraryNames	Exception	sample-full	cxer	<Exception><missing/></Exception>	"missing"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Exception	sample-random-2	uper	40	"rotten"	confirmed by independent implementations
+FruitLibraryNames	Exception	sample-random-2	aper	40	"rotten"	confirmed by independent implementations
+FruitLibraryNames	Exception	sample-random-2	oer	01	"rotten"	confirmed by independent implementations
+FruitLibraryNames	Exception	sample-random-2	der	0A0101	"rotten"	confirmed by independent implementations
+FruitLibraryNames	Exception	sample-random-2	cxer	<Exception><rotten/></Exception>	"rotten"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Override	sample-minimal	uper	00	false	confirmed by independent implementations
+FruitLibraryNames	Override	sample-minimal	aper	00	false	confirmed by independent implementations
+FruitLibraryNames	Override	sample-minimal	oer	00	false	confirmed by independent implementations
+FruitLibraryNames	Override	sample-minimal	der	010100	false	confirmed by independent implementations
+FruitLibraryNames	Override	sample-minimal	cxer	<Override><false/></Override>	false	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Override	sample-full	uper	80	true	confirmed by independent implementations
+FruitLibraryNames	Override	sample-full	aper	80	true	confirmed by independent implementations
+FruitLibraryNames	Override	sample-full	oer	FF	true	confirmed by independent implementations
+FruitLibraryNames	Override	sample-full	der	0101FF	true	confirmed by independent implementations
+FruitLibraryNames	Override	sample-full	cxer	<Override><true/></Override>	true	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Enum	sample-minimal	uper	00	"apple"	confirmed by independent implementations
+FruitLibraryNames	Enum	sample-minimal	aper	00	"apple"	confirmed by independent implementations
+FruitLibraryNames	Enum	sample-minimal	oer	00	"apple"	confirmed by independent implementations
+FruitLibraryNames	Enum	sample-minimal	der	0A0100	"apple"	confirmed by independent implementations
+FruitLibraryNames	Enum	sample-minimal	cxer	<Enum><apple/></Enum>	"apple"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Enum	sample-full	uper	80	"pear"	confirmed by independent implementations
+FruitLibraryNames	Enum	sample-full	aper	80	"pear"	confirmed by independent implementations
+FruitLibraryNames	Enum	sample-full	oer	01	"pear"	confirmed by independent implementations
+FruitLibraryNames	Enum	sample-full	der	0A0101	"pear"	confirmed by independent implementations
+FruitLibraryNames	Enum	sample-full	cxer	<Enum><pear/></Enum>	"pear"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Record	sample-minimal	uper	0000	{"fruit":"","count":0}	confirmed by independent implementations
+FruitLibraryNames	Record	sample-minimal	aper	0000	{"fruit":"","count":0}	confirmed by independent implementations
+FruitLibraryNames	Record	sample-minimal	oer	0000	{"fruit":"","count":0}	confirmed by independent implementations
+FruitLibraryNames	Record	sample-minimal	der	30058000810100	{"fruit":"","count":0}	confirmed by independent implementations
+FruitLibraryNames	Record	sample-minimal	cxer	<Record><fruit/><count>0</count></Record>	{"fruit":"","count":0}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Record	sample-full	uper	086162636465666768C6	{"fruit":"abcdefgh","count":99}	confirmed by independent implementations
+FruitLibraryNames	Record	sample-full	aper	086162636465666768C6	{"fruit":"abcdefgh","count":99}	confirmed by independent implementations
+FruitLibraryNames	Record	sample-full	oer	08616263646566676863	{"fruit":"abcdefgh","count":99}	confirmed by independent implementations
+FruitLibraryNames	Record	sample-full	der	300D80086162636465666768810163	{"fruit":"abcdefgh","count":99}	confirmed by independent implementations
+FruitLibraryNames	Record	sample-full	cxer	<Record><fruit>abcdefgh</fruit><count>99</count></Record>	{"fruit":"abcdefgh","count":99}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Record	sample-random-0	uper	03746A61A2	{"fruit":"tja","count":81}	confirmed by independent implementations
+FruitLibraryNames	Record	sample-random-0	aper	03746A61A2	{"fruit":"tja","count":81}	confirmed by independent implementations
+FruitLibraryNames	Record	sample-random-0	oer	03746A6151	{"fruit":"tja","count":81}	confirmed by independent implementations
+FruitLibraryNames	Record	sample-random-0	der	30088003746A61810151	{"fruit":"tja","count":81}	confirmed by independent implementations
+FruitLibraryNames	Record	sample-random-0	cxer	<Record><fruit>tja</fruit><count>81</count></Record>	{"fruit":"tja","count":81}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Record	sample-random-1	uper	047767766E1A	{"fruit":"wgvn","count":13}	confirmed by independent implementations
+FruitLibraryNames	Record	sample-random-1	aper	047767766E1A	{"fruit":"wgvn","count":13}	confirmed by independent implementations
+FruitLibraryNames	Record	sample-random-1	oer	047767766E0D	{"fruit":"wgvn","count":13}	confirmed by independent implementations
+FruitLibraryNames	Record	sample-random-1	der	300980047767766E81010D	{"fruit":"wgvn","count":13}	confirmed by independent implementations
+FruitLibraryNames	Record	sample-random-1	cxer	<Record><fruit>wgvn</fruit><count>13</count></Record>	{"fruit":"wgvn","count":13}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Record	sample-random-2	uper	0096	{"fruit":"","count":75}	confirmed by independent implementations
+FruitLibraryNames	Record	sample-random-2	aper	0096	{"fruit":"","count":75}	confirmed by independent implementations
+FruitLibraryNames	Record	sample-random-2	oer	004B	{"fruit":"","count":75}	confirmed by independent implementations
+FruitLibraryNames	Record	sample-random-2	der	3005800081014B	{"fruit":"","count":75}	confirmed by independent implementations
+FruitLibraryNames	Record	sample-random-2	cxer	<Record><fruit/><count>75</count></Record>	{"fruit":"","count":75}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Record	sample-random-3	uper	066A677362646C66	{"fruit":"jgsbdl","count":51}	confirmed by independent implementations
+FruitLibraryNames	Record	sample-random-3	aper	066A677362646C66	{"fruit":"jgsbdl","count":51}	confirmed by independent implementations
+FruitLibraryNames	Record	sample-random-3	oer	066A677362646C33	{"fruit":"jgsbdl","count":51}	confirmed by independent implementations
+FruitLibraryNames	Record	sample-random-3	der	300B80066A677362646C810133	{"fruit":"jgsbdl","count":51}	confirmed by independent implementations
+FruitLibraryNames	Record	sample-random-3	cxer	<Record><fruit>jgsbdl</fruit><count>51</count></Record>	{"fruit":"jgsbdl","count":51}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Record	sample-random-4	uper	027670A8	{"fruit":"vp","count":84}	confirmed by independent implementations
+FruitLibraryNames	Record	sample-random-4	aper	027670A8	{"fruit":"vp","count":84}	confirmed by independent implementations
+FruitLibraryNames	Record	sample-random-4	oer	02767054	{"fruit":"vp","count":84}	confirmed by independent implementations
+FruitLibraryNames	Record	sample-random-4	der	300780027670810154	{"fruit":"vp","count":84}	confirmed by independent implementations
+FruitLibraryNames	Record	sample-random-4	cxer	<Record><fruit>vp</fruit><count>84</count></Record>	{"fruit":"vp","count":84}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Iterable	sample-minimal	uper	00	[]	confirmed by independent implementations
+FruitLibraryNames	Iterable	sample-minimal	aper	00	[]	confirmed by independent implementations
+FruitLibraryNames	Iterable	sample-minimal	oer	0100	[]	confirmed by independent implementations
+FruitLibraryNames	Iterable	sample-minimal	der	3000	[]	confirmed by independent implementations
+FruitLibraryNames	Iterable	sample-minimal	cxer	<Iterable/>	[]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Iterable	sample-full	uper	03086162636465666768C610C2C4C6C8CACCCED18C2185898D9195999DA318	[{"fruit":"abcdefgh","count":99},{"fruit":"abcdefgh","count":99},{"fruit":"abcdefgh","count":99}]	confirmed by independent implementations
+FruitLibraryNames	Iterable	sample-full	aper	03086162636465666768C6086162636465666768C6086162636465666768C6	[{"fruit":"abcdefgh","count":99},{"fruit":"abcdefgh","count":99},{"fruit":"abcdefgh","count":99}]	confirmed by independent implementations
+FruitLibraryNames	Iterable	sample-full	oer	0103086162636465666768630861626364656667686308616263646566676863	[{"fruit":"abcdefgh","count":99},{"fruit":"abcdefgh","count":99},{"fruit":"abcdefgh","count":99}]	confirmed by independent implementations
+FruitLibraryNames	Iterable	sample-full	der	302D300D80086162636465666768810163300D80086162636465666768810163300D80086162636465666768810163	[{"fruit":"abcdefgh","count":99},{"fruit":"abcdefgh","count":99},{"fruit":"abcdefgh","count":99}]	confirmed by independent implementations
+FruitLibraryNames	Iterable	sample-full	cxer	<Iterable><Record><fruit>abcdefgh</fruit><count>99</count></Record><Record><fruit>abcdefgh</fruit><count>99</count></Record><Record><fruit>abcdefgh</fruit><count>99</count></Record></Iterable>	[{"fruit":"abcdefgh","count":99},{"fruit":"abcdefgh","count":99},{"fruit":"abcdefgh","count":99}]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Iterable	sample-random-0	uper	02016A9E0CEEC4DECEF2DF00	[{"fruit":"j","count":79},{"fruit":"wbogyo","count":64}]	confirmed by independent implementations
+FruitLibraryNames	Iterable	sample-random-0	aper	02016A9E0677626F67796F80	[{"fruit":"j","count":79},{"fruit":"wbogyo","count":64}]	confirmed by independent implementations
+FruitLibraryNames	Iterable	sample-random-0	oer	0102016A4F0677626F67796F40	[{"fruit":"j","count":79},{"fruit":"wbogyo","count":64}]	confirmed by independent implementations
+FruitLibraryNames	Iterable	sample-random-0	der	3015300680016A81014F300B800677626F67796F810140	[{"fruit":"j","count":79},{"fruit":"wbogyo","count":64}]	confirmed by independent implementations
+FruitLibraryNames	Iterable	sample-random-0	cxer	<Iterable><Record><fruit>j</fruit><count>79</count></Record><Record><fruit>wbogyo</fruit><count>64</count></Record></Iterable>	[{"fruit":"j","count":79},{"fruit":"wbogyo","count":64}]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Iterable	sample-random-2	uper	03008E02E0041DB195BDA1A9B1E970	[{"fruit":"","count":71},{"fruit":"p","count":1},{"fruit":"leohjlz","count":46}]	confirmed by independent implementations
+FruitLibraryNames	Iterable	sample-random-2	aper	03008E017002076C656F686A6C7A5C	[{"fruit":"","count":71},{"fruit":"p","count":1},{"fruit":"leohjlz","count":46}]	confirmed by independent implementations
+FruitLibraryNames	Iterable	sample-random-2	oer	01030047017001076C656F686A6C7A2E	[{"fruit":"","count":71},{"fruit":"p","count":1},{"fruit":"leohjlz","count":46}]	confirmed by independent implementations
+FruitLibraryNames	Iterable	sample-random-2	der	301D300580008101473006800170810101300C80076C656F686A6C7A81012E	[{"fruit":"","count":71},{"fruit":"p","count":1},{"fruit":"leohjlz","count":46}]	confirmed by independent implementations
+FruitLibraryNames	Iterable	sample-random-2	cxer	<Iterable><Record><fruit/><count>71</count></Record><Record><fruit>p</fruit><count>1</count></Record><Record><fruit>leohjlz</fruit><count>46</count></Record></Iterable>	[{"fruit":"","count":71},{"fruit":"p","count":1},{"fruit":"leohjlz","count":46}]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Iterable	sample-random-3	uper	02026773AE06E0C8D8FC	[{"fruit":"gs","count":87},{"fruit":"pdl","count":63}]	confirmed by independent implementations
+FruitLibraryNames	Iterable	sample-random-3	aper	02026773AE0370646C7E	[{"fruit":"gs","count":87},{"fruit":"pdl","count":63}]	confirmed by independent implementations
+FruitLibraryNames	Iterable	sample-random-3	oer	0102026773570370646C3F	[{"fruit":"gs","count":87},{"fruit":"pdl","count":63}]	confirmed by independent implementations
+FruitLibraryNames	Iterable	sample-random-3	der	30133007800267738101573008800370646C81013F	[{"fruit":"gs","count":87},{"fruit":"pdl","count":63}]	confirmed by independent implementations
+FruitLibraryNames	Iterable	sample-random-3	cxer	<Iterable><Record><fruit>gs</fruit><count>87</count></Record><Record><fruit>pdl</fruit><count>63</count></Record></Iterable>	[{"fruit":"gs","count":87},{"fruit":"pdl","count":63}]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Int	sample-minimal	uper	00	-128	confirmed by independent implementations
+FruitLibraryNames	Int	sample-minimal	aper	00	-128	confirmed by independent implementations
+FruitLibraryNames	Int	sample-minimal	oer	80	-128	confirmed by independent implementations
+FruitLibraryNames	Int	sample-minimal	der	020180	-128	confirmed by independent implementations
+FruitLibraryNames	Int	sample-minimal	cxer	<Int>-128</Int>	-128	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Int	sample-full	uper	FF	127	confirmed by independent implementations
+FruitLibraryNames	Int	sample-full	aper	FF	127	confirmed by independent implementations
+FruitLibraryNames	Int	sample-full	oer	7F	127	confirmed by independent implementations
+FruitLibraryNames	Int	sample-full	der	02017F	127	confirmed by independent implementations
+FruitLibraryNames	Int	sample-full	cxer	<Int>127</Int>	127	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Int	sample-random-0	uper	8C	12	confirmed by independent implementations
+FruitLibraryNames	Int	sample-random-0	aper	8C	12	confirmed by independent implementations
+FruitLibraryNames	Int	sample-random-0	oer	0C	12	confirmed by independent implementations
+FruitLibraryNames	Int	sample-random-0	der	02010C	12	confirmed by independent implementations
+FruitLibraryNames	Int	sample-random-0	cxer	<Int>12</Int>	12	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Int	sample-random-1	uper	23	-93	confirmed by independent implementations
+FruitLibraryNames	Int	sample-random-1	aper	23	-93	confirmed by independent implementations
+FruitLibraryNames	Int	sample-random-1	oer	A3	-93	confirmed by independent implementations
+FruitLibraryNames	Int	sample-random-1	der	0201A3	-93	confirmed by independent implementations
+FruitLibraryNames	Int	sample-random-1	cxer	<Int>-93</Int>	-93	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Int	sample-random-2	uper	D8	88	confirmed by independent implementations
+FruitLibraryNames	Int	sample-random-2	aper	D8	88	confirmed by independent implementations
+FruitLibraryNames	Int	sample-random-2	oer	58	88	confirmed by independent implementations
+FruitLibraryNames	Int	sample-random-2	der	020158	88	confirmed by independent implementations
+FruitLibraryNames	Int	sample-random-2	cxer	<Int>88</Int>	88	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Int	sample-random-3	uper	81	1	confirmed by independent implementations
+FruitLibraryNames	Int	sample-random-3	aper	81	1	confirmed by independent implementations
+FruitLibraryNames	Int	sample-random-3	oer	01	1	confirmed by independent implementations
+FruitLibraryNames	Int	sample-random-3	der	020101	1	confirmed by independent implementations
+FruitLibraryNames	Int	sample-random-3	cxer	<Int>1</Int>	1	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Int	sample-random-4	uper	08	-120	confirmed by independent implementations
+FruitLibraryNames	Int	sample-random-4	aper	08	-120	confirmed by independent implementations
+FruitLibraryNames	Int	sample-random-4	oer	88	-120	confirmed by independent implementations
+FruitLibraryNames	Int	sample-random-4	der	020188	-120	confirmed by independent implementations
+FruitLibraryNames	Int	sample-random-4	cxer	<Int>-120</Int>	-120	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Array	sample-minimal	uper	00	[]	confirmed by independent implementations
+FruitLibraryNames	Array	sample-minimal	aper	00	[]	confirmed by independent implementations
+FruitLibraryNames	Array	sample-minimal	oer	0100	[]	confirmed by independent implementations
+FruitLibraryNames	Array	sample-minimal	der	3000	[]	confirmed by independent implementations
+FruitLibraryNames	Array	sample-minimal	cxer	<Array/>	[]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Array	sample-full	uper	03FFFFFF	[127,127,127]	confirmed by independent implementations
+FruitLibraryNames	Array	sample-full	aper	03FFFFFF	[127,127,127]	confirmed by independent implementations
+FruitLibraryNames	Array	sample-full	oer	01037F7F7F	[127,127,127]	confirmed by independent implementations
+FruitLibraryNames	Array	sample-full	der	300902017F02017F02017F	[127,127,127]	confirmed by independent implementations
+FruitLibraryNames	Array	sample-full	cxer	<Array><Int>127</Int><Int>127</Int><Int>127</Int></Array>	[127,127,127]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Array	sample-random-0	uper	0253D9	[-45,89]	confirmed by independent implementations
+FruitLibraryNames	Array	sample-random-0	aper	0253D9	[-45,89]	confirmed by independent implementations
+FruitLibraryNames	Array	sample-random-0	oer	0102D359	[-45,89]	confirmed by independent implementations
+FruitLibraryNames	Array	sample-random-0	der	30060201D3020159	[-45,89]	confirmed by independent implementations
+FruitLibraryNames	Array	sample-random-0	cxer	<Array><Int>-45</Int><Int>89</Int></Array>	[-45,89]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Array	sample-random-2	uper	0348E900	[-56,105,-128]	confirmed by independent implementations
+FruitLibraryNames	Array	sample-random-2	aper	0348E900	[-56,105,-128]	confirmed by independent implementations
+FruitLibraryNames	Array	sample-random-2	oer	0103C86980	[-56,105,-128]	confirmed by independent implementations
+FruitLibraryNames	Array	sample-random-2	der	30090201C8020169020180	[-56,105,-128]	confirmed by independent implementations
+FruitLibraryNames	Array	sample-random-2	cxer	<Array><Int>-56</Int><Int>105</Int><Int>-128</Int></Array>	[-56,105,-128]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Array	sample-random-3	uper	02B8F0	[56,112]	confirmed by independent implementations
+FruitLibraryNames	Array	sample-random-3	aper	02B8F0	[56,112]	confirmed by independent implementations
+FruitLibraryNames	Array	sample-random-3	oer	01023870	[56,112]	confirmed by independent implementations
+FruitLibraryNames	Array	sample-random-3	der	3006020138020170	[56,112]	confirmed by independent implementations
+FruitLibraryNames	Array	sample-random-3	cxer	<Array><Int>56</Int><Int>112</Int></Array>	[56,112]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Set	sample-minimal	uper	00	[]	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitLibraryNames	Set	sample-minimal	aper	00	[]	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitLibraryNames	Set	sample-minimal	der	3100	[]	confirmed by independent implementations
+FruitLibraryNames	Set	sample-minimal	cxer	<Set/>	[]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Set	sample-full	uper	03FFFFFF	[127,127,127]	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitLibraryNames	Set	sample-full	aper	03FFFFFF	[127,127,127]	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitLibraryNames	Set	sample-full	der	310902017F02017F02017F	[127,127,127]	confirmed by independent implementations
+FruitLibraryNames	Set	sample-full	cxer	<Set><Int>127</Int><Int>127</Int><Int>127</Int></Set>	[127,127,127]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Set	sample-random-0	uper	0253D9	[-45,89]	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitLibraryNames	Set	sample-random-0	aper	0253D9	[-45,89]	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitLibraryNames	Set	sample-random-0	der	31060201590201D3	[-45,89]	confirmed by independent implementations
+FruitLibraryNames	Set	sample-random-0	cxer	<Set><Int>-45</Int><Int>89</Int></Set>	[-45,89]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Set	sample-random-2	uper	030048E9	[-56,105,-128]	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitLibraryNames	Set	sample-random-2	aper	030048E9	[-56,105,-128]	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitLibraryNames	Set	sample-random-2	der	31090201690201800201C8	[-56,105,-128]	confirmed by independent implementations
+FruitLibraryNames	Set	sample-random-2	cxer	<Set><Int>-128</Int><Int>-56</Int><Int>105</Int></Set>	[-56,105,-128]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Set	sample-random-3	uper	02B8F0	[56,112]	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitLibraryNames	Set	sample-random-3	aper	02B8F0	[56,112]	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitLibraryNames	Set	sample-random-3	der	3106020138020170	[56,112]	confirmed by independent implementations
+FruitLibraryNames	Set	sample-random-3	cxer	<Set><Int>112</Int><Int>56</Int></Set>	[56,112]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Sequence	sample-minimal	uper	0000	{"first":-128,"rest":[]}	confirmed by independent implementations
+FruitLibraryNames	Sequence	sample-minimal	aper	0000	{"first":-128,"rest":[]}	confirmed by independent implementations
+FruitLibraryNames	Sequence	sample-minimal	oer	800100	{"first":-128,"rest":[]}	confirmed by independent implementations
+FruitLibraryNames	Sequence	sample-minimal	der	3005800180A100	{"first":-128,"rest":[]}	confirmed by independent implementations
+FruitLibraryNames	Sequence	sample-minimal	cxer	<Sequence><first>-128</first><rest/></Sequence>	{"first":-128,"rest":[]}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Sequence	sample-full	uper	FF03FFFFFF	{"first":127,"rest":[127,127,127]}	confirmed by independent implementations
+FruitLibraryNames	Sequence	sample-full	aper	FF03FFFFFF	{"first":127,"rest":[127,127,127]}	confirmed by independent implementations
+FruitLibraryNames	Sequence	sample-full	oer	7F01037F7F7F	{"first":127,"rest":[127,127,127]}	confirmed by independent implementations
+FruitLibraryNames	Sequence	sample-full	der	300E80017FA10902017F02017F02017F	{"first":127,"rest":[127,127,127]}	confirmed by independent implementations
+FruitLibraryNames	Sequence	sample-full	cxer	<Sequence><first>127</first><rest><Int>127</Int><Int>127</Int><Int>127</Int></rest></Sequence>	{"first":127,"rest":[127,127,127]}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Sequence	sample-random-0	uper	8C01D9	{"first":12,"rest":[89]}	confirmed by independent implementations
+FruitLibraryNames	Sequence	sample-random-0	aper	8C01D9	{"first":12,"rest":[89]}	confirmed by independent implementations
+FruitLibraryNames	Sequence	sample-random-0	oer	0C010159	{"first":12,"rest":[89]}	confirmed by independent implementations
+FruitLibraryNames	Sequence	sample-random-0	der	300880010CA103020159	{"first":12,"rest":[89]}	confirmed by independent implementations
+FruitLibraryNames	Sequence	sample-random-0	cxer	<Sequence><first>12</first><rest><Int>89</Int></rest></Sequence>	{"first":12,"rest":[89]}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Sequence	sample-random-1	uper	2302E0A0	{"first":-93,"rest":[96,32]}	confirmed by independent implementations
+FruitLibraryNames	Sequence	sample-random-1	aper	2302E0A0	{"first":-93,"rest":[96,32]}	confirmed by independent implementations
+FruitLibraryNames	Sequence	sample-random-1	oer	A301026020	{"first":-93,"rest":[96,32]}	confirmed by independent implementations
+FruitLibraryNames	Sequence	sample-random-1	der	300B8001A3A106020160020120	{"first":-93,"rest":[96,32]}	confirmed by independent implementations
+FruitLibraryNames	Sequence	sample-random-1	cxer	<Sequence><first>-93</first><rest><Int>96</Int><Int>32</Int></rest></Sequence>	{"first":-93,"rest":[96,32]}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Sequence	sample-random-2	uper	D801E9	{"first":88,"rest":[105]}	confirmed by independent implementations
+FruitLibraryNames	Sequence	sample-random-2	aper	D801E9	{"first":88,"rest":[105]}	confirmed by independent implementations
+FruitLibraryNames	Sequence	sample-random-2	oer	58010169	{"first":88,"rest":[105]}	confirmed by independent implementations
+FruitLibraryNames	Sequence	sample-random-2	der	3008800158A103020169	{"first":88,"rest":[105]}	confirmed by independent implementations
+FruitLibraryNames	Sequence	sample-random-2	cxer	<Sequence><first>88</first><rest><Int>105</Int></rest></Sequence>	{"first":88,"rest":[105]}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Sequence	sample-random-3	uper	8102F0C9	{"first":1,"rest":[112,73]}	confirmed by independent implementations
+FruitLibraryNames	Sequence	sample-random-3	aper	8102F0C9	{"first":1,"rest":[112,73]}	confirmed by independent implementations
+FruitLibraryNames	Sequence	sample-random-3	oer	0101027049	{"first":1,"rest":[112,73]}	confirmed by independent implementations
+FruitLibraryNames	Sequence	sample-random-3	der	300B800101A106020170020149	{"first":1,"rest":[112,73]}	confirmed by independent implementations
+FruitLibraryNames	Sequence	sample-random-3	cxer	<Sequence><first>1</first><rest><Int>112</Int><Int>73</Int></rest></Sequence>	{"first":1,"rest":[112,73]}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Sequence	sample-random-4	uper	0800	{"first":-120,"rest":[]}	confirmed by independent implementations
+FruitLibraryNames	Sequence	sample-random-4	aper	0800	{"first":-120,"rest":[]}	confirmed by independent implementations
+FruitLibraryNames	Sequence	sample-random-4	oer	880100	{"first":-120,"rest":[]}	confirmed by independent implementations
+FruitLibraryNames	Sequence	sample-random-4	der	3005800188A100	{"first":-120,"rest":[]}	confirmed by independent implementations
+FruitLibraryNames	Sequence	sample-random-4	cxer	<Sequence><first>-120</first><rest/></Sequence>	{"first":-120,"rest":[]}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Function	sample-minimal	uper	00	{"peel":null}	confirmed by independent implementations
+FruitLibraryNames	Function	sample-minimal	aper	00	{"peel":null}	confirmed by independent implementations
+FruitLibraryNames	Function	sample-minimal	oer	80	{"peel":null}	confirmed by independent implementations
+FruitLibraryNames	Function	sample-minimal	der	8000	{"peel":null}	confirmed by independent implementations
+FruitLibraryNames	Function	sample-minimal	cxer	<Function><peel/></Function>	{"peel":null}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Function	sample-random-1	uper	D0	{"slice":6}	confirmed by independent implementations
+FruitLibraryNames	Function	sample-random-1	aper	D0	{"slice":6}	confirmed by independent implementations
+FruitLibraryNames	Function	sample-random-1	oer	8106	{"slice":6}	confirmed by independent implementations
+FruitLibraryNames	Function	sample-random-1	der	810106	{"slice":6}	confirmed by independent implementations
+FruitLibraryNames	Function	sample-random-1	cxer	<Function><slice>6</slice></Function>	{"slice":6}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Function	sample-random-4	uper	80	{"slice":1}	confirmed by independent implementations
+FruitLibraryNames	Function	sample-random-4	aper	80	{"slice":1}	confirmed by independent implementations
+FruitLibraryNames	Function	sample-random-4	oer	8101	{"slice":1}	confirmed by independent implementations
+FruitLibraryNames	Function	sample-random-4	der	810101	{"slice":1}	confirmed by independent implementations
+FruitLibraryNames	Function	sample-random-4	cxer	<Function><slice>1</slice></Function>	{"slice":1}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Date	sample-minimal	uper	0000	{"month":1,"day":1}	confirmed by independent implementations
+FruitLibraryNames	Date	sample-minimal	aper	0000	{"month":1,"day":1}	confirmed by independent implementations
+FruitLibraryNames	Date	sample-minimal	oer	0101	{"month":1,"day":1}	confirmed by independent implementations
+FruitLibraryNames	Date	sample-minimal	der	3006800101810101	{"month":1,"day":1}	confirmed by independent implementations
+FruitLibraryNames	Date	sample-minimal	cxer	<Date><month>1</month><day>1</day></Date>	{"month":1,"day":1}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Date	sample-full	uper	BF00	{"month":12,"day":31}	confirmed by independent implementations
+FruitLibraryNames	Date	sample-full	aper	BF00	{"month":12,"day":31}	confirmed by independent implementations
+FruitLibraryNames	Date	sample-full	oer	0C1F	{"month":12,"day":31}	confirmed by independent implementations
+FruitLibraryNames	Date	sample-full	der	300680010C81011F	{"month":12,"day":31}	confirmed by independent implementations
+FruitLibraryNames	Date	sample-full	cxer	<Date><month>12</month><day>31</day></Date>	{"month":12,"day":31}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Date	sample-random-0	uper	0E00	{"month":1,"day":29}	confirmed by independent implementations
+FruitLibraryNames	Date	sample-random-0	aper	0E00	{"month":1,"day":29}	confirmed by independent implementations
+FruitLibraryNames	Date	sample-random-0	oer	011D	{"month":1,"day":29}	confirmed by independent implementations
+FruitLibraryNames	Date	sample-random-0	der	300680010181011D	{"month":1,"day":29}	confirmed by independent implementations
+FruitLibraryNames	Date	sample-random-0	cxer	<Date><month>1</month><day>29</day></Date>	{"month":1,"day":29}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Date	sample-random-1	uper	4080	{"month":5,"day":2}	confirmed by independent implementations
+FruitLibraryNames	Date	sample-random-1	aper	4080	{"month":5,"day":2}	confirmed by independent implementations
+FruitLibraryNames	Date	sample-random-1	oer	0502	{"month":5,"day":2}	confirmed by independent implementations
+FruitLibraryNames	Date	sample-random-1	der	3006800105810102	{"month":5,"day":2}	confirmed by independent implementations
+FruitLibraryNames	Date	sample-random-1	cxer	<Date><month>5</month><day>2</day></Date>	{"month":5,"day":2}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Date	sample-random-2	uper	3600	{"month":4,"day":13}	confirmed by independent implementations
+FruitLibraryNames	Date	sample-random-2	aper	3600	{"month":4,"day":13}	confirmed by independent implementations
+FruitLibraryNames	Date	sample-random-2	oer	040D	{"month":4,"day":13}	confirmed by independent implementations
+FruitLibraryNames	Date	sample-random-2	der	300680010481010D	{"month":4,"day":13}	confirmed by independent implementations
+FruitLibraryNames	Date	sample-random-2	cxer	<Date><month>4</month><day>13</day></Date>	{"month":4,"day":13}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Date	sample-random-3	uper	3D80	{"month":4,"day":28}	confirmed by independent implementations
+FruitLibraryNames	Date	sample-random-3	aper	3D80	{"month":4,"day":28}	confirmed by independent implementations
+FruitLibraryNames	Date	sample-random-3	oer	041C	{"month":4,"day":28}	confirmed by independent implementations
+FruitLibraryNames	Date	sample-random-3	der	300680010481011C	{"month":4,"day":28}	confirmed by independent implementations
+FruitLibraryNames	Date	sample-random-3	cxer	<Date><month>4</month><day>28</day></Date>	{"month":4,"day":28}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Date	sample-random-4	uper	2000	{"month":3,"day":1}	confirmed by independent implementations
+FruitLibraryNames	Date	sample-random-4	aper	2000	{"month":3,"day":1}	confirmed by independent implementations
+FruitLibraryNames	Date	sample-random-4	oer	0301	{"month":3,"day":1}	confirmed by independent implementations
+FruitLibraryNames	Date	sample-random-4	der	3006800103810101	{"month":3,"day":1}	confirmed by independent implementations
+FruitLibraryNames	Date	sample-random-4	cxer	<Date><month>3</month><day>1</day></Date>	{"month":3,"day":1}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Promise	sample-minimal	uper	0000	{"fruit":""}	confirmed by independent implementations
+FruitLibraryNames	Promise	sample-minimal	aper	0000	{"fruit":""}	confirmed by independent implementations
+FruitLibraryNames	Promise	sample-minimal	oer	0000	{"fruit":""}	confirmed by independent implementations
+FruitLibraryNames	Promise	sample-minimal	der	30028000	{"fruit":""}	confirmed by independent implementations
+FruitLibraryNames	Promise	sample-minimal	cxer	<Promise><fruit/></Promise>	{"fruit":""}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Promise	sample-full	uper	8430B131B232B333B45F80	{"fruit":"abcdefgh","due":{"month":12,"day":31}}	confirmed by independent implementations
+FruitLibraryNames	Promise	sample-full	aper	80086162636465666768BF00	{"fruit":"abcdefgh","due":{"month":12,"day":31}}	confirmed by independent implementations
+FruitLibraryNames	Promise	sample-full	oer	800861626364656667680C1F	{"fruit":"abcdefgh","due":{"month":12,"day":31}}	confirmed by independent implementations
+FruitLibraryNames	Promise	sample-full	der	301280086162636465666768A10680010C81011F	{"fruit":"abcdefgh","due":{"month":12,"day":31}}	confirmed by independent implementations
+FruitLibraryNames	Promise	sample-full	cxer	<Promise><fruit>abcdefgh</fruit><due><month>12</month><day>31</day></due></Promise>	{"fruit":"abcdefgh","due":{"month":12,"day":31}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Promise	sample-random-0	uper	01BA353080	{"fruit":"tja"}	confirmed by independent implementations
+FruitLibraryNames	Promise	sample-random-0	aper	0003746A61	{"fruit":"tja"}	confirmed by independent implementations
+FruitLibraryNames	Promise	sample-random-0	oer	0003746A61	{"fruit":"tja"}	confirmed by independent implementations
+FruitLibraryNames	Promise	sample-random-0	der	30058003746A61	{"fruit":"tja"}	confirmed by independent implementations
+FruitLibraryNames	Promise	sample-random-0	cxer	<Promise><fruit>tja</fruit></Promise>	{"fruit":"tja"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Promise	sample-random-1	uper	823BB3BB374480	{"fruit":"wgvn","due":{"month":9,"day":19}}	confirmed by independent implementations
+FruitLibraryNames	Promise	sample-random-1	aper	80047767766E8900	{"fruit":"wgvn","due":{"month":9,"day":19}}	confirmed by independent implementations
+FruitLibraryNames	Promise	sample-random-1	oer	80047767766E0913	{"fruit":"wgvn","due":{"month":9,"day":19}}	confirmed by independent implementations
+FruitLibraryNames	Promise	sample-random-1	der	300E80047767766EA106800109810113	{"fruit":"wgvn","due":{"month":9,"day":19}}	confirmed by independent implementations
+FruitLibraryNames	Promise	sample-random-1	cxer	<Promise><fruit>wgvn</fruit><due><month>9</month><day>19</day></due></Promise>	{"fruit":"wgvn","due":{"month":9,"day":19}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Promise	sample-random-2	uper	801D80	{"fruit":"","due":{"month":4,"day":23}}	confirmed by independent implementations
+FruitLibraryNames	Promise	sample-random-2	aper	80003B00	{"fruit":"","due":{"month":4,"day":23}}	confirmed by independent implementations
+FruitLibraryNames	Promise	sample-random-2	oer	80000417	{"fruit":"","due":{"month":4,"day":23}}	confirmed by independent implementations
+FruitLibraryNames	Promise	sample-random-2	der	300A8000A106800104810117	{"fruit":"","due":{"month":4,"day":23}}	confirmed by independent implementations
+FruitLibraryNames	Promise	sample-random-2	cxer	<Promise><fruit/><due><month>4</month><day>23</day></due></Promise>	{"fruit":"","due":{"month":4,"day":23}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Promise	sample-random-3	uper	833533B9B132363CC0	{"fruit":"jgsbdl","due":{"month":8,"day":20}}	confirmed by independent implementations
+FruitLibraryNames	Promise	sample-random-3	aper	80066A677362646C7980	{"fruit":"jgsbdl","due":{"month":8,"day":20}}	confirmed by independent implementations
+FruitLibraryNames	Promise	sample-random-3	oer	80066A677362646C0814	{"fruit":"jgsbdl","due":{"month":8,"day":20}}	confirmed by independent implementations
+FruitLibraryNames	Promise	sample-random-3	der	301080066A677362646CA106800108810114	{"fruit":"jgsbdl","due":{"month":8,"day":20}}	confirmed by independent implementations
+FruitLibraryNames	Promise	sample-random-3	cxer	<Promise><fruit>jgsbdl</fruit><due><month>8</month><day>20</day></due></Promise>	{"fruit":"jgsbdl","due":{"month":8,"day":20}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Promise	sample-random-4	uper	813B3813C0	{"fruit":"vp","due":{"month":3,"day":16}}	confirmed by independent implementations
+FruitLibraryNames	Promise	sample-random-4	aper	800276702780	{"fruit":"vp","due":{"month":3,"day":16}}	confirmed by independent implementations
+FruitLibraryNames	Promise	sample-random-4	oer	800276700310	{"fruit":"vp","due":{"month":3,"day":16}}	confirmed by independent implementations
+FruitLibraryNames	Promise	sample-random-4	der	300C80027670A106800103810110	{"fruit":"vp","due":{"month":3,"day":16}}	confirmed by independent implementations
+FruitLibraryNames	Promise	sample-random-4	cxer	<Promise><fruit>vp</fruit><due><month>3</month><day>16</day></due></Promise>	{"fruit":"vp","due":{"month":3,"day":16}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Symbol	sample-minimal	uper	1800	"0"	confirmed by independent implementations
+FruitLibraryNames	Symbol	sample-minimal	aper	0030	"0"	confirmed by independent implementations
+FruitLibraryNames	Symbol	sample-minimal	oer	0130	"0"	confirmed by independent implementations
+FruitLibraryNames	Symbol	sample-minimal	der	130130	"0"	confirmed by independent implementations
+FruitLibraryNames	Symbol	sample-minimal	cxer	<Symbol>0</Symbol>	"0"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Symbol	sample-full	uper	D83164CC	"0123"	confirmed by independent implementations
+FruitLibraryNames	Symbol	sample-full	aper	C030313233	"0123"	confirmed by independent implementations
+FruitLibraryNames	Symbol	sample-full	oer	0430313233	"0123"	confirmed by independent implementations
+FruitLibraryNames	Symbol	sample-full	der	130430313233	"0123"	confirmed by independent implementations
+FruitLibraryNames	Symbol	sample-full	cxer	<Symbol>0123</Symbol>	"0123"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Symbol	sample-random-0	uper	B3D288	"gRD"	confirmed by independent implementations
+FruitLibraryNames	Symbol	sample-random-0	aper	80675244	"gRD"	confirmed by independent implementations
+FruitLibraryNames	Symbol	sample-random-0	oer	03675244	"gRD"	confirmed by independent implementations
+FruitLibraryNames	Symbol	sample-random-0	der	1303675244	"gRD"	confirmed by independent implementations
+FruitLibraryNames	Symbol	sample-random-0	cxer	<Symbol>gRD</Symbol>	"gRD"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Symbol	sample-random-1	uper	2380	"G"	confirmed by independent implementations
+FruitLibraryNames	Symbol	sample-random-1	aper	0047	"G"	confirmed by independent implementations
+FruitLibraryNames	Symbol	sample-random-1	oer	0147	"G"	confirmed by independent implementations
+FruitLibraryNames	Symbol	sample-random-1	der	130147	"G"	confirmed by independent implementations
+FruitLibraryNames	Symbol	sample-random-1	cxer	<Symbol>G</Symbol>	"G"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Symbol	sample-random-2	uper	E36BD188	"Fkhb"	confirmed by independent implementations
+FruitLibraryNames	Symbol	sample-random-2	aper	C0466B6862	"Fkhb"	confirmed by independent implementations
+FruitLibraryNames	Symbol	sample-random-2	oer	04466B6862	"Fkhb"	confirmed by independent implementations
+FruitLibraryNames	Symbol	sample-random-2	der	1304466B6862	"Fkhb"	confirmed by independent implementations
+FruitLibraryNames	Symbol	sample-random-2	cxer	<Symbol>Fkhb</Symbol>	"Fkhb"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Symbol	sample-random-3	uper	A646F2	"LFy"	confirmed by independent implementations
+FruitLibraryNames	Symbol	sample-random-3	aper	804C4679	"LFy"	confirmed by independent implementations
+FruitLibraryNames	Symbol	sample-random-3	oer	034C4679	"LFy"	confirmed by independent implementations
+FruitLibraryNames	Symbol	sample-random-3	der	13034C4679	"LFy"	confirmed by independent implementations
+FruitLibraryNames	Symbol	sample-random-3	cxer	<Symbol>LFy</Symbol>	"LFy"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Symbol	sample-random-4	uper	1900	"2"	confirmed by independent implementations
+FruitLibraryNames	Symbol	sample-random-4	aper	0032	"2"	confirmed by independent implementations
+FruitLibraryNames	Symbol	sample-random-4	oer	0132	"2"	confirmed by independent implementations
+FruitLibraryNames	Symbol	sample-random-4	der	130132	"2"	confirmed by independent implementations
+FruitLibraryNames	Symbol	sample-random-4	cxer	<Symbol>2</Symbol>	"2"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	BigInt	sample-minimal	uper	0100	0	confirmed by independent implementations
+FruitLibraryNames	BigInt	sample-minimal	aper	0100	0	confirmed by independent implementations
+FruitLibraryNames	BigInt	sample-minimal	oer	0100	0	confirmed by independent implementations
+FruitLibraryNames	BigInt	sample-minimal	der	020100	0	confirmed by independent implementations
+FruitLibraryNames	BigInt	sample-minimal	cxer	<BigInt>0</BigInt>	0	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	BigInt	sample-full	uper	012A	42	confirmed by independent implementations
+FruitLibraryNames	BigInt	sample-full	aper	012A	42	confirmed by independent implementations
+FruitLibraryNames	BigInt	sample-full	oer	012A	42	confirmed by independent implementations
+FruitLibraryNames	BigInt	sample-full	der	02012A	42	confirmed by independent implementations
+FruitLibraryNames	BigInt	sample-full	cxer	<BigInt>42</BigInt>	42	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	BigInt	sample-random-0	uper	0200F2	242	confirmed by independent implementations
+FruitLibraryNames	BigInt	sample-random-0	aper	0200F2	242	confirmed by independent implementations
+FruitLibraryNames	BigInt	sample-random-0	oer	0200F2	242	confirmed by independent implementations
+FruitLibraryNames	BigInt	sample-random-0	der	020200F2	242	confirmed by independent implementations
+FruitLibraryNames	BigInt	sample-random-0	cxer	<BigInt>242</BigInt>	242	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	BigInt	sample-random-1	uper	0201E3	483	confirmed by independent implementations
+FruitLibraryNames	BigInt	sample-random-1	aper	0201E3	483	confirmed by independent implementations
+FruitLibraryNames	BigInt	sample-random-1	oer	0201E3	483	confirmed by independent implementations
+FruitLibraryNames	BigInt	sample-random-1	der	020201E3	483	confirmed by independent implementations
+FruitLibraryNames	BigInt	sample-random-1	cxer	<BigInt>483</BigInt>	483	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	BigInt	sample-random-2	uper	02FF27	-217	confirmed by independent implementations
+FruitLibraryNames	BigInt	sample-random-2	aper	02FF27	-217	confirmed by independent implementations
+FruitLibraryNames	BigInt	sample-random-2	oer	02FF27	-217	confirmed by independent implementations
+FruitLibraryNames	BigInt	sample-random-2	der	0202FF27	-217	confirmed by independent implementations
+FruitLibraryNames	BigInt	sample-random-2	cxer	<BigInt>-217</BigInt>	-217	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	BigInt	sample-random-3	uper	02FDD4	-556	confirmed by independent implementations
+FruitLibraryNames	BigInt	sample-random-3	aper	02FDD4	-556	confirmed by independent implementations
+FruitLibraryNames	BigInt	sample-random-3	oer	02FDD4	-556	confirmed by independent implementations
+FruitLibraryNames	BigInt	sample-random-3	der	0202FDD4	-556	confirmed by independent implementations
+FruitLibraryNames	BigInt	sample-random-3	cxer	<BigInt>-556</BigInt>	-556	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	BigInt	sample-random-4	uper	0161	97	confirmed by independent implementations
+FruitLibraryNames	BigInt	sample-random-4	aper	0161	97	confirmed by independent implementations
+FruitLibraryNames	BigInt	sample-random-4	oer	0161	97	confirmed by independent implementations
+FruitLibraryNames	BigInt	sample-random-4	der	020161	97	confirmed by independent implementations
+FruitLibraryNames	BigInt	sample-random-4	cxer	<BigInt>97</BigInt>	97	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Uint8Array	sample-minimal	uper	00	""	confirmed by independent implementations
+FruitLibraryNames	Uint8Array	sample-minimal	aper	00	""	confirmed by independent implementations
+FruitLibraryNames	Uint8Array	sample-minimal	oer	00	""	confirmed by independent implementations
+FruitLibraryNames	Uint8Array	sample-minimal	der	0400	""	confirmed by independent implementations
+FruitLibraryNames	Uint8Array	sample-minimal	cxer	<Uint8Array/>	""	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Uint8Array	sample-full	uper	801020304050607080	"0102030405060708"	confirmed by independent implementations
+FruitLibraryNames	Uint8Array	sample-full	aper	800102030405060708	"0102030405060708"	confirmed by independent implementations
+FruitLibraryNames	Uint8Array	sample-full	oer	080102030405060708	"0102030405060708"	confirmed by independent implementations
+FruitLibraryNames	Uint8Array	sample-full	der	04080102030405060708	"0102030405060708"	confirmed by independent implementations
+FruitLibraryNames	Uint8Array	sample-full	cxer	<Uint8Array>0102030405060708</Uint8Array>	"0102030405060708"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Uint8Array	sample-random-0	uper	3974ED90	"974ED9"	confirmed by independent implementations
+FruitLibraryNames	Uint8Array	sample-random-0	aper	30974ED9	"974ED9"	confirmed by independent implementations
+FruitLibraryNames	Uint8Array	sample-random-0	oer	03974ED9	"974ED9"	confirmed by independent implementations
+FruitLibraryNames	Uint8Array	sample-random-0	der	0403974ED9	"974ED9"	confirmed by independent implementations
+FruitLibraryNames	Uint8Array	sample-random-0	cxer	<Uint8Array>974ED9</Uint8Array>	"974ED9"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Uint8Array	sample-random-1	uper	4614893E00	"614893E0"	confirmed by independent implementations
+FruitLibraryNames	Uint8Array	sample-random-1	aper	40614893E0	"614893E0"	confirmed by independent implementations
+FruitLibraryNames	Uint8Array	sample-random-1	oer	04614893E0	"614893E0"	confirmed by independent implementations
+FruitLibraryNames	Uint8Array	sample-random-1	der	0404614893E0	"614893E0"	confirmed by independent implementations
+FruitLibraryNames	Uint8Array	sample-random-1	cxer	<Uint8Array>614893E0</Uint8Array>	"614893E0"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Uint8Array	sample-random-3	uper	6E7F9B1F012C90	"E7F9B1F012C9"	confirmed by independent implementations
+FruitLibraryNames	Uint8Array	sample-random-3	aper	60E7F9B1F012C9	"E7F9B1F012C9"	confirmed by independent implementations
+FruitLibraryNames	Uint8Array	sample-random-3	oer	06E7F9B1F012C9	"E7F9B1F012C9"	confirmed by independent implementations
+FruitLibraryNames	Uint8Array	sample-random-3	der	0406E7F9B1F012C9	"E7F9B1F012C9"	confirmed by independent implementations
+FruitLibraryNames	Uint8Array	sample-random-3	cxer	<Uint8Array>E7F9B1F012C9</Uint8Array>	"E7F9B1F012C9"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Uint8Array	sample-random-4	uper	2A8B30	"A8B3"	confirmed by independent implementations
+FruitLibraryNames	Uint8Array	sample-random-4	aper	20A8B3	"A8B3"	confirmed by independent implementations
+FruitLibraryNames	Uint8Array	sample-random-4	oer	02A8B3	"A8B3"	confirmed by independent implementations
+FruitLibraryNames	Uint8Array	sample-random-4	der	0402A8B3	"A8B3"	confirmed by independent implementations
+FruitLibraryNames	Uint8Array	sample-random-4	cxer	<Uint8Array>A8B3</Uint8Array>	"A8B3"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Future	sample-minimal	uper	0000	{"ready":{"fruit":"","count":0}}	confirmed by independent implementations
+FruitLibraryNames	Future	sample-minimal	aper	000000	{"ready":{"fruit":"","count":0}}	confirmed by independent implementations
+FruitLibraryNames	Future	sample-minimal	oer	800000	{"ready":{"fruit":"","count":0}}	confirmed by independent implementations
+FruitLibraryNames	Future	sample-minimal	der	A0058000810100	{"ready":{"fruit":"","count":0}}	confirmed by independent implementations
+FruitLibraryNames	Future	sample-minimal	cxer	<Future><ready><fruit/><count>0</count></ready></Future>	{"ready":{"fruit":"","count":0}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Future	sample-full	uper	0430B131B232B333B463	{"ready":{"fruit":"abcdefgh","count":99}}	confirmed by independent implementations
+FruitLibraryNames	Future	sample-full	aper	00086162636465666768C6	{"ready":{"fruit":"abcdefgh","count":99}}	confirmed by independent implementations
+FruitLibraryNames	Future	sample-full	oer	8008616263646566676863	{"ready":{"fruit":"abcdefgh","count":99}}	confirmed by independent implementations
+FruitLibraryNames	Future	sample-full	der	A00D80086162636465666768810163	{"ready":{"fruit":"abcdefgh","count":99}}	confirmed by independent implementations
+FruitLibraryNames	Future	sample-full	cxer	<Future><ready><fruit>abcdefgh</fruit><count>99</count></ready></Future>	{"ready":{"fruit":"abcdefgh","count":99}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Future	sample-random-0	uper	00B54F	{"ready":{"fruit":"j","count":79}}	confirmed by independent implementations
+FruitLibraryNames	Future	sample-random-0	aper	00016A9E	{"ready":{"fruit":"j","count":79}}	confirmed by independent implementations
+FruitLibraryNames	Future	sample-random-0	oer	80016A4F	{"ready":{"fruit":"j","count":79}}	confirmed by independent implementations
+FruitLibraryNames	Future	sample-random-0	der	A00680016A81014F	{"ready":{"fruit":"j","count":79}}	confirmed by independent implementations
+FruitLibraryNames	Future	sample-random-0	cxer	<Future><ready><fruit>j</fruit><count>79</count></ready></Future>	{"ready":{"fruit":"j","count":79}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Future	sample-random-1	uper	80	{"pending":null}	confirmed by independent implementations
+FruitLibraryNames	Future	sample-random-1	aper	80	{"pending":null}	confirmed by independent implementations
+FruitLibraryNames	Future	sample-random-1	oer	81	{"pending":null}	confirmed by independent implementations
+FruitLibraryNames	Future	sample-random-1	der	8100	{"pending":null}	confirmed by independent implementations
+FruitLibraryNames	Future	sample-random-1	cxer	<Future><pending/></Future>	{"pending":null}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Future	sample-random-2	uper	0047	{"ready":{"fruit":"","count":71}}	confirmed by independent implementations
+FruitLibraryNames	Future	sample-random-2	aper	00008E	{"ready":{"fruit":"","count":71}}	confirmed by independent implementations
+FruitLibraryNames	Future	sample-random-2	oer	800047	{"ready":{"fruit":"","count":71}}	confirmed by independent implementations
+FruitLibraryNames	Future	sample-random-2	der	A0058000810147	{"ready":{"fruit":"","count":71}}	confirmed by independent implementations
+FruitLibraryNames	Future	sample-random-2	cxer	<Future><ready><fruit/><count>71</count></ready></Future>	{"ready":{"fruit":"","count":71}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Future	sample-random-3	uper	0133B9D7	{"ready":{"fruit":"gs","count":87}}	confirmed by independent implementations
+FruitLibraryNames	Future	sample-random-3	aper	00026773AE	{"ready":{"fruit":"gs","count":87}}	confirmed by independent implementations
+FruitLibraryNames	Future	sample-random-3	oer	8002677357	{"ready":{"fruit":"gs","count":87}}	confirmed by independent implementations
+FruitLibraryNames	Future	sample-random-3	der	A00780026773810157	{"ready":{"fruit":"gs","count":87}}	confirmed by independent implementations
+FruitLibraryNames	Future	sample-random-3	cxer	<Future><ready><fruit>gs</fruit><count>87</count></ready></Future>	{"ready":{"fruit":"gs","count":87}}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Duration	sample-minimal	uper	0000	0	confirmed by independent implementations
+FruitLibraryNames	Duration	sample-minimal	aper	0000	0	confirmed by independent implementations
+FruitLibraryNames	Duration	sample-minimal	oer	0000	0	confirmed by independent implementations
+FruitLibraryNames	Duration	sample-minimal	der	020100	0	confirmed by independent implementations
+FruitLibraryNames	Duration	sample-minimal	cxer	<Duration>0</Duration>	0	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Duration	sample-full	uper	E100	3600	confirmed by independent implementations
+FruitLibraryNames	Duration	sample-full	aper	0E10	3600	confirmed by independent implementations
+FruitLibraryNames	Duration	sample-full	oer	0E10	3600	confirmed by independent implementations
+FruitLibraryNames	Duration	sample-full	der	02020E10	3600	confirmed by independent implementations
+FruitLibraryNames	Duration	sample-full	cxer	<Duration>3600</Duration>	3600	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Duration	sample-random-0	uper	1630	355	confirmed by independent implementations
+FruitLibraryNames	Duration	sample-random-0	aper	0163	355	confirmed by independent implementations
+FruitLibraryNames	Duration	sample-random-0	oer	0163	355	confirmed by independent implementations
+FruitLibraryNames	Duration	sample-random-0	der	02020163	355	confirmed by independent implementations
+FruitLibraryNames	Duration	sample-random-0	cxer	<Duration>355</Duration>	355	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Duration	sample-random-1	uper	C080	3080	confirmed by independent implementations
+FruitLibraryNames	Duration	sample-random-1	aper	0C08	3080	confirmed by independent implementations
+FruitLibraryNames	Duration	sample-random-1	oer	0C08	3080	confirmed by independent implementations
+FruitLibraryNames	Duration	sample-random-1	der	02020C08	3080	confirmed by independent implementations
+FruitLibraryNames	Duration	sample-random-1	cxer	<Duration>3080</Duration>	3080	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Duration	sample-random-2	uper	7610	1889	confirmed by independent implementations
+FruitLibraryNames	Duration	sample-random-2	aper	0761	1889	confirmed by independent implementations
+FruitLibraryNames	Duration	sample-random-2	oer	0761	1889	confirmed by independent implementations
+FruitLibraryNames	Duration	sample-random-2	der	02020761	1889	confirmed by independent implementations
+FruitLibraryNames	Duration	sample-random-2	cxer	<Duration>1889</Duration>	1889	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Duration	sample-random-3	uper	DDD0	3549	confirmed by independent implementations
+FruitLibraryNames	Duration	sample-random-3	aper	0DDD	3549	confirmed by independent implementations
+FruitLibraryNames	Duration	sample-random-3	oer	0DDD	3549	confirmed by independent implementations
+FruitLibraryNames	Duration	sample-random-3	der	02020DDD	3549	confirmed by independent implementations
+FruitLibraryNames	Duration	sample-random-3	cxer	<Duration>3549</Duration>	3549	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	Duration	sample-random-4	uper	BD30	3027	confirmed by independent implementations
+FruitLibraryNames	Duration	sample-random-4	aper	0BD3	3027	confirmed by independent implementations
+FruitLibraryNames	Duration	sample-random-4	oer	0BD3	3027	confirmed by independent implementations
+FruitLibraryNames	Duration	sample-random-4	der	02020BD3	3027	confirmed by independent implementations
+FruitLibraryNames	Duration	sample-random-4	cxer	<Duration>3027</Duration>	3027	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	DateTime	sample-minimal	uper	0000	{"date":{"month":1,"day":1},"hour":0}	confirmed by independent implementations
+FruitLibraryNames	DateTime	sample-minimal	aper	0000	{"date":{"month":1,"day":1},"hour":0}	confirmed by independent implementations
+FruitLibraryNames	DateTime	sample-minimal	oer	010100	{"date":{"month":1,"day":1},"hour":0}	confirmed by independent implementations
+FruitLibraryNames	DateTime	sample-minimal	der	300BA006800101810101810100	{"date":{"month":1,"day":1},"hour":0}	confirmed by independent implementations
+FruitLibraryNames	DateTime	sample-minimal	cxer	<DateTime><date><month>1</month><day>1</day></date><hour>0</hour></DateTime>	{"date":{"month":1,"day":1},"hour":0}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	DateTime	sample-full	uper	BF5C	{"date":{"month":12,"day":31},"hour":23}	confirmed by independent implementations
+FruitLibraryNames	DateTime	sample-full	aper	BF5C	{"date":{"month":12,"day":31},"hour":23}	confirmed by independent implementations
+FruitLibraryNames	DateTime	sample-full	oer	0C1F17	{"date":{"month":12,"day":31},"hour":23}	confirmed by independent implementations
+FruitLibraryNames	DateTime	sample-full	der	300BA00680010C81011F810117	{"date":{"month":12,"day":31},"hour":23}	confirmed by independent implementations
+FruitLibraryNames	DateTime	sample-full	cxer	<DateTime><date><month>12</month><day>31</day></date><hour>23</hour></DateTime>	{"date":{"month":12,"day":31},"hour":23}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	DateTime	sample-random-0	uper	0E2C	{"date":{"month":1,"day":29},"hour":11}	confirmed by independent implementations
+FruitLibraryNames	DateTime	sample-random-0	aper	0E2C	{"date":{"month":1,"day":29},"hour":11}	confirmed by independent implementations
+FruitLibraryNames	DateTime	sample-random-0	oer	011D0B	{"date":{"month":1,"day":29},"hour":11}	confirmed by independent implementations
+FruitLibraryNames	DateTime	sample-random-0	der	300BA00680010181011D81010B	{"date":{"month":1,"day":29},"hour":11}	confirmed by independent implementations
+FruitLibraryNames	DateTime	sample-random-0	cxer	<DateTime><date><month>1</month><day>29</day></date><hour>11</hour></DateTime>	{"date":{"month":1,"day":29},"hour":11}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	DateTime	sample-random-1	uper	40DC	{"date":{"month":5,"day":2},"hour":23}	confirmed by independent implementations
+FruitLibraryNames	DateTime	sample-random-1	aper	40DC	{"date":{"month":5,"day":2},"hour":23}	confirmed by independent implementations
+FruitLibraryNames	DateTime	sample-random-1	oer	050217	{"date":{"month":5,"day":2},"hour":23}	confirmed by independent implementations
+FruitLibraryNames	DateTime	sample-random-1	der	300BA006800105810102810117	{"date":{"month":5,"day":2},"hour":23}	confirmed by independent implementations
+FruitLibraryNames	DateTime	sample-random-1	cxer	<DateTime><date><month>5</month><day>2</day></date><hour>23</hour></DateTime>	{"date":{"month":5,"day":2},"hour":23}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	DateTime	sample-random-2	uper	361C	{"date":{"month":4,"day":13},"hour":7}	confirmed by independent implementations
+FruitLibraryNames	DateTime	sample-random-2	aper	361C	{"date":{"month":4,"day":13},"hour":7}	confirmed by independent implementations
+FruitLibraryNames	DateTime	sample-random-2	oer	040D07	{"date":{"month":4,"day":13},"hour":7}	confirmed by independent implementations
+FruitLibraryNames	DateTime	sample-random-2	der	300BA00680010481010D810107	{"date":{"month":4,"day":13},"hour":7}	confirmed by independent implementations
+FruitLibraryNames	DateTime	sample-random-2	cxer	<DateTime><date><month>4</month><day>13</day></date><hour>7</hour></DateTime>	{"date":{"month":4,"day":13},"hour":7}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	DateTime	sample-random-3	uper	3DAC	{"date":{"month":4,"day":28},"hour":11}	confirmed by independent implementations
+FruitLibraryNames	DateTime	sample-random-3	aper	3DAC	{"date":{"month":4,"day":28},"hour":11}	confirmed by independent implementations
+FruitLibraryNames	DateTime	sample-random-3	oer	041C0B	{"date":{"month":4,"day":28},"hour":11}	confirmed by independent implementations
+FruitLibraryNames	DateTime	sample-random-3	der	300BA00680010481011C81010B	{"date":{"month":4,"day":28},"hour":11}	confirmed by independent implementations
+FruitLibraryNames	DateTime	sample-random-3	cxer	<DateTime><date><month>4</month><day>28</day></date><hour>11</hour></DateTime>	{"date":{"month":4,"day":28},"hour":11}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	DateTime	sample-random-4	uper	2000	{"date":{"month":3,"day":1},"hour":0}	confirmed by independent implementations
+FruitLibraryNames	DateTime	sample-random-4	aper	2000	{"date":{"month":3,"day":1},"hour":0}	confirmed by independent implementations
+FruitLibraryNames	DateTime	sample-random-4	oer	030100	{"date":{"month":3,"day":1},"hour":0}	confirmed by independent implementations
+FruitLibraryNames	DateTime	sample-random-4	der	300BA006800103810101810100	{"date":{"month":3,"day":1},"hour":0}	confirmed by independent implementations
+FruitLibraryNames	DateTime	sample-random-4	cxer	<DateTime><date><month>3</month><day>1</day></date><hour>0</hour></DateTime>	{"date":{"month":3,"day":1},"hour":0}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	ERROR	sample-minimal	uper	00	"none"	confirmed by independent implementations
+FruitLibraryNames	ERROR	sample-minimal	aper	00	"none"	confirmed by independent implementations
+FruitLibraryNames	ERROR	sample-minimal	oer	00	"none"	confirmed by independent implementations
+FruitLibraryNames	ERROR	sample-minimal	der	0A0100	"none"	confirmed by independent implementations
+FruitLibraryNames	ERROR	sample-minimal	cxer	<ERROR><none/></ERROR>	"none"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	ERROR	sample-full	uper	80	"spoiled"	confirmed by independent implementations
+FruitLibraryNames	ERROR	sample-full	aper	80	"spoiled"	confirmed by independent implementations
+FruitLibraryNames	ERROR	sample-full	oer	01	"spoiled"	confirmed by independent implementations
+FruitLibraryNames	ERROR	sample-full	der	0A0101	"spoiled"	confirmed by independent implementations
+FruitLibraryNames	ERROR	sample-full	cxer	<ERROR><spoiled/></ERROR>	"spoiled"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	BYTE	sample-minimal	uper	00	"00"	confirmed by independent implementations
+FruitLibraryNames	BYTE	sample-minimal	aper	00	"00"	confirmed by independent implementations
+FruitLibraryNames	BYTE	sample-minimal	oer	00	"00"	confirmed by independent implementations
+FruitLibraryNames	BYTE	sample-minimal	der	040100	"00"	confirmed by independent implementations
+FruitLibraryNames	BYTE	sample-minimal	cxer	<BYTE>00</BYTE>	"00"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	BYTE	sample-full	uper	01	"01"	confirmed by independent implementations
+FruitLibraryNames	BYTE	sample-full	aper	01	"01"	confirmed by independent implementations
+FruitLibraryNames	BYTE	sample-full	oer	01	"01"	confirmed by independent implementations
+FruitLibraryNames	BYTE	sample-full	der	040101	"01"	confirmed by independent implementations
+FruitLibraryNames	BYTE	sample-full	cxer	<BYTE>01</BYTE>	"01"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	BYTE	sample-random-0	uper	8C	"8C"	confirmed by independent implementations
+FruitLibraryNames	BYTE	sample-random-0	aper	8C	"8C"	confirmed by independent implementations
+FruitLibraryNames	BYTE	sample-random-0	oer	8C	"8C"	confirmed by independent implementations
+FruitLibraryNames	BYTE	sample-random-0	der	04018C	"8C"	confirmed by independent implementations
+FruitLibraryNames	BYTE	sample-random-0	cxer	<BYTE>8C</BYTE>	"8C"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	BYTE	sample-random-1	uper	23	"23"	confirmed by independent implementations
+FruitLibraryNames	BYTE	sample-random-1	aper	23	"23"	confirmed by independent implementations
+FruitLibraryNames	BYTE	sample-random-1	oer	23	"23"	confirmed by independent implementations
+FruitLibraryNames	BYTE	sample-random-1	der	040123	"23"	confirmed by independent implementations
+FruitLibraryNames	BYTE	sample-random-1	cxer	<BYTE>23</BYTE>	"23"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	BYTE	sample-random-2	uper	D8	"D8"	confirmed by independent implementations
+FruitLibraryNames	BYTE	sample-random-2	aper	D8	"D8"	confirmed by independent implementations
+FruitLibraryNames	BYTE	sample-random-2	oer	D8	"D8"	confirmed by independent implementations
+FruitLibraryNames	BYTE	sample-random-2	der	0401D8	"D8"	confirmed by independent implementations
+FruitLibraryNames	BYTE	sample-random-2	cxer	<BYTE>D8</BYTE>	"D8"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	BYTE	sample-random-3	uper	81	"81"	confirmed by independent implementations
+FruitLibraryNames	BYTE	sample-random-3	aper	81	"81"	confirmed by independent implementations
+FruitLibraryNames	BYTE	sample-random-3	oer	81	"81"	confirmed by independent implementations
+FruitLibraryNames	BYTE	sample-random-3	der	040181	"81"	confirmed by independent implementations
+FruitLibraryNames	BYTE	sample-random-3	cxer	<BYTE>81</BYTE>	"81"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	BYTE	sample-random-4	uper	08	"08"	confirmed by independent implementations
+FruitLibraryNames	BYTE	sample-random-4	aper	08	"08"	confirmed by independent implementations
+FruitLibraryNames	BYTE	sample-random-4	oer	08	"08"	confirmed by independent implementations
+FruitLibraryNames	BYTE	sample-random-4	der	040108	"08"	confirmed by independent implementations
+FruitLibraryNames	BYTE	sample-random-4	cxer	<BYTE>08</BYTE>	"08"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	CHAR	sample-minimal	uper	60	"0"	confirmed by independent implementations
+FruitLibraryNames	CHAR	sample-minimal	aper	30	"0"	confirmed by independent implementations
+FruitLibraryNames	CHAR	sample-minimal	oer	30	"0"	confirmed by independent implementations
+FruitLibraryNames	CHAR	sample-minimal	der	1A0130	"0"	confirmed by independent implementations
+FruitLibraryNames	CHAR	sample-minimal	cxer	<CHAR>0</CHAR>	"0"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	CHAR	sample-random-0	uper	E2	"q"	confirmed by independent implementations
+FruitLibraryNames	CHAR	sample-random-0	aper	71	"q"	confirmed by independent implementations
+FruitLibraryNames	CHAR	sample-random-0	oer	71	"q"	confirmed by independent implementations
+FruitLibraryNames	CHAR	sample-random-0	der	1A0171	"q"	confirmed by independent implementations
+FruitLibraryNames	CHAR	sample-random-0	cxer	<CHAR>q</CHAR>	"q"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	CHAR	sample-random-1	uper	6E	"7"	confirmed by independent implementations
+FruitLibraryNames	CHAR	sample-random-1	aper	37	"7"	confirmed by independent implementations
+FruitLibraryNames	CHAR	sample-random-1	oer	37	"7"	confirmed by independent implementations
+FruitLibraryNames	CHAR	sample-random-1	der	1A0137	"7"	confirmed by independent implementations
+FruitLibraryNames	CHAR	sample-random-1	cxer	<CHAR>7</CHAR>	"7"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	CHAR	sample-random-2	uper	66	"3"	confirmed by independent implementations
+FruitLibraryNames	CHAR	sample-random-2	aper	33	"3"	confirmed by independent implementations
+FruitLibraryNames	CHAR	sample-random-2	oer	33	"3"	confirmed by independent implementations
+FruitLibraryNames	CHAR	sample-random-2	der	1A0133	"3"	confirmed by independent implementations
+FruitLibraryNames	CHAR	sample-random-2	cxer	<CHAR>3</CHAR>	"3"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	CHAR	sample-random-3	uper	70	"8"	confirmed by independent implementations
+FruitLibraryNames	CHAR	sample-random-3	aper	38	"8"	confirmed by independent implementations
+FruitLibraryNames	CHAR	sample-random-3	oer	38	"8"	confirmed by independent implementations
+FruitLibraryNames	CHAR	sample-random-3	der	1A0138	"8"	confirmed by independent implementations
+FruitLibraryNames	CHAR	sample-random-3	cxer	<CHAR>8</CHAR>	"8"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	CHAR	sample-random-4	uper	9A	"M"	confirmed by independent implementations
+FruitLibraryNames	CHAR	sample-random-4	aper	4D	"M"	confirmed by independent implementations
+FruitLibraryNames	CHAR	sample-random-4	oer	4D	"M"	confirmed by independent implementations
+FruitLibraryNames	CHAR	sample-random-4	der	1A014D	"M"	confirmed by independent implementations
+FruitLibraryNames	CHAR	sample-random-4	cxer	<CHAR>M</CHAR>	"M"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	VOID	sample-minimal	uper	00	null	confirmed by independent implementations
+FruitLibraryNames	VOID	sample-minimal	aper	00	null	confirmed by independent implementations
+FruitLibraryNames	VOID	sample-minimal	oer		null	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitLibraryNames	VOID	sample-minimal	der	0500	null	confirmed by independent implementations
+FruitLibraryNames	VOID	sample-minimal	cxer	<VOID/>	null	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	DELETE	sample-minimal	uper	00	false	confirmed by independent implementations
+FruitLibraryNames	DELETE	sample-minimal	aper	00	false	confirmed by independent implementations
+FruitLibraryNames	DELETE	sample-minimal	oer	00	false	confirmed by independent implementations
+FruitLibraryNames	DELETE	sample-minimal	der	010100	false	confirmed by independent implementations
+FruitLibraryNames	DELETE	sample-minimal	cxer	<DELETE><false/></DELETE>	false	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	DELETE	sample-full	uper	80	true	confirmed by independent implementations
+FruitLibraryNames	DELETE	sample-full	aper	80	true	confirmed by independent implementations
+FruitLibraryNames	DELETE	sample-full	oer	FF	true	confirmed by independent implementations
+FruitLibraryNames	DELETE	sample-full	der	0101FF	true	confirmed by independent implementations
+FruitLibraryNames	DELETE	sample-full	cxer	<DELETE><true/></DELETE>	true	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	IN	sample-minimal	uper	00	0	confirmed by independent implementations
+FruitLibraryNames	IN	sample-minimal	aper	00	0	confirmed by independent implementations
+FruitLibraryNames	IN	sample-minimal	oer	00	0	confirmed by independent implementations
+FruitLibraryNames	IN	sample-minimal	der	020100	0	confirmed by independent implementations
+FruitLibraryNames	IN	sample-minimal	cxer	<IN>0</IN>	0	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	IN	sample-full	uper	A0	10	confirmed by independent implementations
+FruitLibraryNames	IN	sample-full	aper	A0	10	confirmed by independent implementations
+FruitLibraryNames	IN	sample-full	oer	0A	10	confirmed by independent implementations
+FruitLibraryNames	IN	sample-full	der	02010A	10	confirmed by independent implementations
+FruitLibraryNames	IN	sample-full	cxer	<IN>10</IN>	10	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	IN	sample-random-0	uper	30	3	confirmed by independent implementations
+FruitLibraryNames	IN	sample-random-0	aper	30	3	confirmed by independent implementations
+FruitLibraryNames	IN	sample-random-0	oer	03	3	confirmed by independent implementations
+FruitLibraryNames	IN	sample-random-0	der	020103	3	confirmed by independent implementations
+FruitLibraryNames	IN	sample-random-0	cxer	<IN>3</IN>	3	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	IN	sample-random-2	uper	90	9	confirmed by independent implementations
+FruitLibraryNames	IN	sample-random-2	aper	90	9	confirmed by independent implementations
+FruitLibraryNames	IN	sample-random-2	oer	09	9	confirmed by independent implementations
+FruitLibraryNames	IN	sample-random-2	der	020109	9	confirmed by independent implementations
+FruitLibraryNames	IN	sample-random-2	cxer	<IN>9</IN>	9	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	OUT	sample-minimal	uper	00	0	confirmed by independent implementations
+FruitLibraryNames	OUT	sample-minimal	aper	00	0	confirmed by independent implementations
+FruitLibraryNames	OUT	sample-minimal	oer	00	0	confirmed by independent implementations
+FruitLibraryNames	OUT	sample-minimal	der	020100	0	confirmed by independent implementations
+FruitLibraryNames	OUT	sample-minimal	cxer	<OUT>0</OUT>	0	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	OUT	sample-full	uper	A0	10	confirmed by independent implementations
+FruitLibraryNames	OUT	sample-full	aper	A0	10	confirmed by independent implementations
+FruitLibraryNames	OUT	sample-full	oer	0A	10	confirmed by independent implementations
+FruitLibraryNames	OUT	sample-full	der	02010A	10	confirmed by independent implementations
+FruitLibraryNames	OUT	sample-full	cxer	<OUT>10</OUT>	10	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	OUT	sample-random-0	uper	30	3	confirmed by independent implementations
+FruitLibraryNames	OUT	sample-random-0	aper	30	3	confirmed by independent implementations
+FruitLibraryNames	OUT	sample-random-0	oer	03	3	confirmed by independent implementations
+FruitLibraryNames	OUT	sample-random-0	der	020103	3	confirmed by independent implementations
+FruitLibraryNames	OUT	sample-random-0	cxer	<OUT>3</OUT>	3	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitLibraryNames	OUT	sample-random-2	uper	90	9	confirmed by independent implementations
+FruitLibraryNames	OUT	sample-random-2	aper	90	9	confirmed by independent implementations
+FruitLibraryNames	OUT	sample-random-2	oer	09	9	confirmed by independent implementations
+FruitLibraryNames	OUT	sample-random-2	der	020109	9	confirmed by independent implementations
+FruitLibraryNames	OUT	sample-random-2	cxer	<OUT>9</OUT>	9	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type

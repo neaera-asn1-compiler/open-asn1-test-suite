@@ -1,0 +1,41 @@
+module	type	label	encoding	octets	jer	clause
+FruitNamedCharacters	Crate-Label	tab-inside	uper	0452D3C3289CDA7380	{"text":"Ripe\tfig"}	X.680 42.1.1, 42.1.2, 41.8, C.5.2; X.691 30.5.4, 30.5.7, 19.5; X.696 27, 31.9; X.690 8.23, 11.5
+FruitNamedCharacters	Crate-Label	tab-inside	aper	00085269706509666967	{"text":"Ripe\tfig"}	X.680 42.1.1, 42.1.2, 41.8, C.5.2; X.691 30.5.4, 30.5.7, 19.5; X.696 27, 31.9; X.690 8.23, 11.5
+FruitNamedCharacters	Crate-Label	tab-inside	oer	00085269706509666967	{"text":"Ripe\tfig"}	X.680 42.1.1, 42.1.2, 41.8, C.5.2; X.691 30.5.4, 30.5.7, 19.5; X.696 27, 31.9; X.690 8.23, 11.5
+FruitNamedCharacters	Crate-Label	tab-inside	der	300A80085269706509666967	{"text":"Ripe\tfig"}	X.680 42.1.1, 42.1.2, 41.8, C.5.2; X.691 30.5.4, 30.5.7, 19.5; X.696 27, 31.9; X.690 8.23, 11.5
+FruitNamedCharacters	Crate-Label	other-ending	uper	8141FC2868	{"text":"A~","ending":"\n\r"}	X.680 42.1.1, 42.1.2, 41.8, C.5.2; X.691 30.5.4, 30.5.7, 19.5; X.696 27, 31.9; X.690 8.23, 11.5
+FruitNamedCharacters	Crate-Label	other-ending	aper	8002417E0A0D	{"text":"A~","ending":"\n\r"}	X.680 42.1.1, 42.1.2, 41.8, C.5.2; X.691 30.5.4, 30.5.7, 19.5; X.696 27, 31.9; X.690 8.23, 11.5
+FruitNamedCharacters	Crate-Label	other-ending	oer	8002417E0A0D	{"text":"A~","ending":"\n\r"}	X.680 42.1.1, 42.1.2, 41.8, C.5.2; X.691 30.5.4, 30.5.7, 19.5; X.696 27, 31.9; X.690 8.23, 11.5
+FruitNamedCharacters	Crate-Label	other-ending	der	30088002417E81020A0D	{"text":"A~","ending":"\n\r"}	X.680 42.1.1, 42.1.2, 41.8, C.5.2; X.691 30.5.4, 30.5.7, 19.5; X.696 27, 31.9; X.690 8.23, 11.5
+FruitNamedCharacters	Crate-Label	default-ending	uper	0250CB8790	{"text":"Pear","ending":"\r\n"}	X.680 42.1.1, 42.1.2, 41.8, C.5.2; X.691 30.5.4, 30.5.7, 19.5; X.696 27, 31.9; X.690 8.23, 11.5
+FruitNamedCharacters	Crate-Label	default-ending	aper	000450656172	{"text":"Pear","ending":"\r\n"}	X.680 42.1.1, 42.1.2, 41.8, C.5.2; X.691 30.5.4, 30.5.7, 19.5; X.696 27, 31.9; X.690 8.23, 11.5
+FruitNamedCharacters	Crate-Label	default-ending	oer	000450656172	{"text":"Pear","ending":"\r\n"}	X.680 42.1.1, 42.1.2, 41.8, C.5.2; X.691 30.5.4, 30.5.7, 19.5; X.696 27, 31.9; X.690 8.23, 11.5
+FruitNamedCharacters	Crate-Label	default-ending	der	3006800450656172	{"text":"Pear","ending":"\r\n"}	X.680 42.1.1, 42.1.2, 41.8, C.5.2; X.691 30.5.4, 30.5.7, 19.5; X.696 27, 31.9; X.690 8.23, 11.5
+FruitNamedCharacters	Shelf-Sign	words	uper	88DA73A0A7D30EEC80	"Fig Stand"	X.680 42.1.3, 42.1.8; X.691 30.5.4, 30.5.7, 11.9.4.1; X.696 27; X.690 8.23
+FruitNamedCharacters	Shelf-Sign	words	aper	80466967205374616E64	"Fig Stand"	X.680 42.1.3, 42.1.8; X.691 30.5.4, 30.5.7, 11.9.4.1; X.696 27; X.690 8.23
+FruitNamedCharacters	Shelf-Sign	words	oer	120046006900670020005300740061006E0064	"Fig Stand"	X.680 42.1.3, 42.1.8; X.691 30.5.4, 30.5.7, 11.9.4.1; X.696 27; X.690 8.23
+FruitNamedCharacters	Shelf-Sign	words	der	1E120046006900670020005300740061006E0064	"Fig Stand"	X.680 42.1.3, 42.1.8; X.691 30.5.4, 30.5.7, 11.9.4.1; X.696 27; X.690 8.23
+FruitNamedCharacters	Shelf-Sign	last	uper	0FC0	"~"	X.680 42.1.3, 42.1.8; X.691 30.5.4, 30.5.7, 11.9.4.1; X.696 27; X.690 8.23
+FruitNamedCharacters	Shelf-Sign	last	aper	007E	"~"	X.680 42.1.3, 42.1.8; X.691 30.5.4, 30.5.7, 11.9.4.1; X.696 27; X.690 8.23
+FruitNamedCharacters	Shelf-Sign	last	oer	02007E	"~"	X.680 42.1.3, 42.1.8; X.691 30.5.4, 30.5.7, 11.9.4.1; X.696 27; X.690 8.23
+FruitNamedCharacters	Shelf-Sign	last	der	1E02007E	"~"	X.680 42.1.3, 42.1.8; X.691 30.5.4, 30.5.7, 11.9.4.1; X.696 27; X.690 8.23
+FruitNamedCharacters	Stall-Sign	words	uper	88DA73A0A7D30EEC80	"Fig Stand"	X.680 42.1.3, 42.1.8; X.691 30.5.4, 30.5.7, 11.9.4.1; X.696 27; X.690 8.23
+FruitNamedCharacters	Stall-Sign	words	aper	80466967205374616E64	"Fig Stand"	X.680 42.1.3, 42.1.8; X.691 30.5.4, 30.5.7, 11.9.4.1; X.696 27; X.690 8.23
+FruitNamedCharacters	Stall-Sign	words	oer	120046006900670020005300740061006E0064	"Fig Stand"	X.680 42.1.3, 42.1.8; X.691 30.5.4, 30.5.7, 11.9.4.1; X.696 27; X.690 8.23
+FruitNamedCharacters	Stall-Sign	words	der	1E120046006900670020005300740061006E0064	"Fig Stand"	X.680 42.1.3, 42.1.8; X.691 30.5.4, 30.5.7, 11.9.4.1; X.696 27; X.690 8.23
+FruitNamedCharacters	Stall-Sign	words	cxer	<Stall-Sign>Fig Stand</Stall-Sign>	"Fig Stand"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitNamedCharacters	Stall-Sign	last	uper	0FC0	"~"	X.680 42.1.3, 42.1.8; X.691 30.5.4, 30.5.7, 11.9.4.1; X.696 27; X.690 8.23
+FruitNamedCharacters	Stall-Sign	last	aper	007E	"~"	X.680 42.1.3, 42.1.8; X.691 30.5.4, 30.5.7, 11.9.4.1; X.696 27; X.690 8.23
+FruitNamedCharacters	Stall-Sign	last	oer	02007E	"~"	X.680 42.1.3, 42.1.8; X.691 30.5.4, 30.5.7, 11.9.4.1; X.696 27; X.690 8.23
+FruitNamedCharacters	Stall-Sign	last	der	1E02007E	"~"	X.680 42.1.3, 42.1.8; X.691 30.5.4, 30.5.7, 11.9.4.1; X.696 27; X.690 8.23
+FruitNamedCharacters	Stall-Sign	last	cxer	<Stall-Sign>~</Stall-Sign>	"~"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitNamedCharacters	Grade-Letter	mixed	uper	0340	"A\u03a3A"	X.680 42.1.2, 51.7; X.691 30.5.4 b, 30.5.7; X.696 27; X.690 8.23
+FruitNamedCharacters	Grade-Letter	mixed	aper	0340	"A\u03a3A"	X.680 42.1.2, 51.7; X.691 30.5.4 b, 30.5.7; X.696 27; X.690 8.23
+FruitNamedCharacters	Grade-Letter	mixed	oer	06004103A30041	"A\u03a3A"	X.680 42.1.2, 51.7; X.691 30.5.4 b, 30.5.7; X.696 27; X.690 8.23
+FruitNamedCharacters	Grade-Letter	mixed	der	1E06004103A30041	"A\u03a3A"	X.680 42.1.2, 51.7; X.691 30.5.4 b, 30.5.7; X.696 27; X.690 8.23
+FruitNamedCharacters	Grade-Letter	mixed	cxer	<Grade-Letter>AΣA</Grade-Letter>	"A\u03a3A"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitNamedCharacters	Grade-Letter	sigma	uper	0180	"\u03a3"	X.680 42.1.2, 51.7; X.691 30.5.4 b, 30.5.7; X.696 27; X.690 8.23
+FruitNamedCharacters	Grade-Letter	sigma	aper	0180	"\u03a3"	X.680 42.1.2, 51.7; X.691 30.5.4 b, 30.5.7; X.696 27; X.690 8.23
+FruitNamedCharacters	Grade-Letter	sigma	oer	0203A3	"\u03a3"	X.680 42.1.2, 51.7; X.691 30.5.4 b, 30.5.7; X.696 27; X.690 8.23
+FruitNamedCharacters	Grade-Letter	sigma	der	1E0203A3	"\u03a3"	X.680 42.1.2, 51.7; X.691 30.5.4 b, 30.5.7; X.696 27; X.690 8.23
+FruitNamedCharacters	Grade-Letter	sigma	cxer	<Grade-Letter>Σ</Grade-Letter>	"\u03a3"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type

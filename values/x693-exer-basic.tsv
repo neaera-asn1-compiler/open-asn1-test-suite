@@ -1,0 +1,2 @@
+module	type	label	jer
+FruitExerBasic	Crate	every-kind	{"lot":12,"size":2,"ripe":true,"flavors":{"value":"C0","length":2},"note":"","bins":[3,4]}

@@ -1,0 +1,21 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A parameter of an abstract syntax that is used only as the default of a component, not in a
+-- constraint.
+-- A compiler must reject it.
+-- Breaks X.683 clause 10.2.
+
+FruitInvalidAbstractSyntaxParameterDefault { joint-iso-itu-t example(999) asn1-test-suite(1) invalid(2) x683(683) abstract-syntax-parameter-default(12) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+Bin-Pdu {INTEGER:usual} ::= SEQUENCE {
+   count INTEGER (0..15) DEFAULT usual
+}
+
+bin-syntax {INTEGER:usual} ABSTRACT-SYNTAX ::= {
+   Bin-Pdu {usual}
+   IDENTIFIED BY { joint-iso-itu-t example(999) asn1-test-suite(1) invalid(2) x683(683) abstract-syntax-parameter-default(12) bin(1) }
+}
+
+END

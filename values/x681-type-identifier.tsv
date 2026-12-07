@@ -1,0 +1,5 @@
+module	type	label	jer
+FruitTypeIdentifier	Measure	ripe	{"id":"2.999.1.681.1.1","value":"ripe"}
+FruitTypeIdentifier	Measure	weight	{"id":"2.999.1.681.1.2","value":250}
+FruitTypeIdentifier	Syntax-Use	measure	{"syntax":"2.999.1.681.1.3","data":{"id":"2.999.1.681.1.1","value":"green"}}
+FruitTypeIdentifier	Syntax-Use	weight	{"syntax":"2.999.1.681.1.4","data":1000}

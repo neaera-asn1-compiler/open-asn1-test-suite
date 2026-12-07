@@ -1,0 +1,56 @@
+module	type	label	encoding	octets	jer	clause
+FruitEmptyObjectSets	Bin-Note	pick-day	uper	201680	{"id":2,"value":14}	X.681 12.3, 12.7, 12.9, 14.1; X.682 10.3, 10.7; X.683 9.5, 9.7; X.691 11.2, 13.2.5, 11.5.7.1; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 31.2.7 c
+FruitEmptyObjectSets	Bin-Note	pick-day	aper	200168	{"id":2,"value":14}	X.681 12.3, 12.7, 12.9, 14.1; X.682 10.3, 10.7; X.683 9.5, 9.7; X.691 11.2, 13.2.5, 11.5.7.1; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 31.2.7 c
+FruitEmptyObjectSets	Bin-Note	pick-day	oer	02010E	{"id":2,"value":14}	X.681 12.3, 12.7, 12.9, 14.1; X.682 10.3, 10.7; X.683 9.5, 9.7; X.691 11.2, 13.2.5, 11.5.7.1; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 31.2.7 c
+FruitEmptyObjectSets	Bin-Note	pick-day	der	3008800102A10302010E	{"id":2,"value":14}	X.681 12.3, 12.7, 12.9, 14.1; X.682 10.3, 10.7; X.683 9.5, 9.7; X.691 11.2, 13.2.5, 11.5.7.1; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 31.2.7 c
+FruitEmptyObjectSets	Bin-Note	pick-day	cxer	<Bin-Note><id>2</id><value><INTEGER>14</INTEGER></value></Bin-Note>	{"id":2,"value":14}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEmptyObjectSets	Bin-Note	bruised	uper	501800	{"id":5,"value":true}	X.681 12.3, 12.7, 12.9, 14.1; X.682 10.3, 10.7; X.683 9.5, 9.7; X.691 11.2, 13.2.5, 11.5.7.1; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 31.2.7 c
+FruitEmptyObjectSets	Bin-Note	bruised	aper	500180	{"id":5,"value":true}	X.681 12.3, 12.7, 12.9, 14.1; X.682 10.3, 10.7; X.683 9.5, 9.7; X.691 11.2, 13.2.5, 11.5.7.1; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 31.2.7 c
+FruitEmptyObjectSets	Bin-Note	bruised	oer	0501FF	{"id":5,"value":true}	X.681 12.3, 12.7, 12.9, 14.1; X.682 10.3, 10.7; X.683 9.5, 9.7; X.691 11.2, 13.2.5, 11.5.7.1; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 31.2.7 c
+FruitEmptyObjectSets	Bin-Note	bruised	der	3008800105A1030101FF	{"id":5,"value":true}	X.681 12.3, 12.7, 12.9, 14.1; X.682 10.3, 10.7; X.683 9.5, 9.7; X.691 11.2, 13.2.5, 11.5.7.1; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 31.2.7 c
+FruitEmptyObjectSets	Bin-Note	bruised	cxer	<Bin-Note><id>5</id><value><BOOLEAN><true/></BOOLEAN></value></Bin-Note>	{"id":5,"value":true}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEmptyObjectSets	Tray-Note	unbruised	uper	501000	{"id":5,"value":false}	X.681 12.3, 12.7, 12.9, 14.1; X.682 10.3, 10.7; X.683 9.5, 9.7; X.691 11.2, 13.2.5, 11.5.7.1; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 31.2.7 c
+FruitEmptyObjectSets	Tray-Note	unbruised	aper	500100	{"id":5,"value":false}	X.681 12.3, 12.7, 12.9, 14.1; X.682 10.3, 10.7; X.683 9.5, 9.7; X.691 11.2, 13.2.5, 11.5.7.1; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 31.2.7 c
+FruitEmptyObjectSets	Tray-Note	unbruised	oer	050100	{"id":5,"value":false}	X.681 12.3, 12.7, 12.9, 14.1; X.682 10.3, 10.7; X.683 9.5, 9.7; X.691 11.2, 13.2.5, 11.5.7.1; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 31.2.7 c
+FruitEmptyObjectSets	Tray-Note	unbruised	der	3008800105A103010100	{"id":5,"value":false}	X.681 12.3, 12.7, 12.9, 14.1; X.682 10.3, 10.7; X.683 9.5, 9.7; X.691 11.2, 13.2.5, 11.5.7.1; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 31.2.7 c
+FruitEmptyObjectSets	Tray-Note	unbruised	cxer	<Tray-Note><id>5</id><value><BOOLEAN><false/></BOOLEAN></value></Tray-Note>	{"id":5,"value":false}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEmptyObjectSets	Bin	no-spare	uper	0600	{"count":12}	X.691 19.2, 13.2.5, 11.5.7.2; X.696 16.2, 10.3 a; X.690 8.9; X.681 12.3
+FruitEmptyObjectSets	Bin	no-spare	aper	000C	{"count":12}	X.691 19.2, 13.2.5, 11.5.7.2; X.696 16.2, 10.3 a; X.690 8.9; X.681 12.3
+FruitEmptyObjectSets	Bin	no-spare	oer	000C	{"count":12}	X.691 19.2, 13.2.5, 11.5.7.2; X.696 16.2, 10.3 a; X.690 8.9; X.681 12.3
+FruitEmptyObjectSets	Bin	no-spare	der	300380010C	{"count":12}	X.691 19.2, 13.2.5, 11.5.7.2; X.696 16.2, 10.3 a; X.690 8.9; X.681 12.3
+FruitEmptyObjectSets	Bin	no-spare	cxer	<Bin><count>12</count></Bin>	{"count":12}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEmptyObjectSets	Bin	sample-minimal	uper	0000	{"count":0}	confirmed by independent implementations
+FruitEmptyObjectSets	Bin	sample-minimal	aper	0000	{"count":0}	confirmed by independent implementations
+FruitEmptyObjectSets	Bin	sample-minimal	oer	0000	{"count":0}	confirmed by independent implementations
+FruitEmptyObjectSets	Bin	sample-minimal	der	3003800100	{"count":0}	confirmed by independent implementations
+FruitEmptyObjectSets	Bin	sample-minimal	cxer	<Bin><count>0</count></Bin>	{"count":0}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEmptyObjectSets	Bin	sample-full	uper	7F80	{"count":255}	confirmed by independent implementations
+FruitEmptyObjectSets	Bin	sample-full	aper	00FF	{"count":255}	confirmed by independent implementations
+FruitEmptyObjectSets	Bin	sample-full	oer	00FF	{"count":255}	confirmed by independent implementations
+FruitEmptyObjectSets	Bin	sample-full	der	3004800200FF	{"count":255}	confirmed by independent implementations
+FruitEmptyObjectSets	Bin	sample-full	cxer	<Bin><count>255</count></Bin>	{"count":255}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEmptyObjectSets	Bin	sample-random-0	uper	4600	{"count":140}	confirmed by independent implementations
+FruitEmptyObjectSets	Bin	sample-random-0	aper	008C	{"count":140}	confirmed by independent implementations
+FruitEmptyObjectSets	Bin	sample-random-0	oer	008C	{"count":140}	confirmed by independent implementations
+FruitEmptyObjectSets	Bin	sample-random-0	der	30048002008C	{"count":140}	confirmed by independent implementations
+FruitEmptyObjectSets	Bin	sample-random-0	cxer	<Bin><count>140</count></Bin>	{"count":140}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEmptyObjectSets	Bin	sample-random-1	uper	1180	{"count":35}	confirmed by independent implementations
+FruitEmptyObjectSets	Bin	sample-random-1	aper	0023	{"count":35}	confirmed by independent implementations
+FruitEmptyObjectSets	Bin	sample-random-1	oer	0023	{"count":35}	confirmed by independent implementations
+FruitEmptyObjectSets	Bin	sample-random-1	der	3003800123	{"count":35}	confirmed by independent implementations
+FruitEmptyObjectSets	Bin	sample-random-1	cxer	<Bin><count>35</count></Bin>	{"count":35}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEmptyObjectSets	Bin	sample-random-2	uper	6C00	{"count":216}	confirmed by independent implementations
+FruitEmptyObjectSets	Bin	sample-random-2	aper	00D8	{"count":216}	confirmed by independent implementations
+FruitEmptyObjectSets	Bin	sample-random-2	oer	00D8	{"count":216}	confirmed by independent implementations
+FruitEmptyObjectSets	Bin	sample-random-2	der	3004800200D8	{"count":216}	confirmed by independent implementations
+FruitEmptyObjectSets	Bin	sample-random-2	cxer	<Bin><count>216</count></Bin>	{"count":216}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEmptyObjectSets	Bin	sample-random-3	uper	4080	{"count":129}	confirmed by independent implementations
+FruitEmptyObjectSets	Bin	sample-random-3	aper	0081	{"count":129}	confirmed by independent implementations
+FruitEmptyObjectSets	Bin	sample-random-3	oer	0081	{"count":129}	confirmed by independent implementations
+FruitEmptyObjectSets	Bin	sample-random-3	der	300480020081	{"count":129}	confirmed by independent implementations
+FruitEmptyObjectSets	Bin	sample-random-3	cxer	<Bin><count>129</count></Bin>	{"count":129}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEmptyObjectSets	Bin	sample-random-4	uper	0400	{"count":8}	confirmed by independent implementations
+FruitEmptyObjectSets	Bin	sample-random-4	aper	0008	{"count":8}	confirmed by independent implementations
+FruitEmptyObjectSets	Bin	sample-random-4	oer	0008	{"count":8}	confirmed by independent implementations
+FruitEmptyObjectSets	Bin	sample-random-4	der	3003800108	{"count":8}	confirmed by independent implementations
+FruitEmptyObjectSets	Bin	sample-random-4	cxer	<Bin><count>8</count></Bin>	{"count":8}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type

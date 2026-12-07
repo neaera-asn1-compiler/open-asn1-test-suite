@@ -1,0 +1,191 @@
+module	type	label	encoding	octets	jer	clause
+FruitTrayUse	Count-Tray	full	uper	2FC0	{"slot":2,"item":63}	X.683 9.1, 9.7; X.680 13; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.3
+FruitTrayUse	Count-Tray	full	aper	2FC0	{"slot":2,"item":63}	X.683 9.1, 9.7; X.680 13; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.3
+FruitTrayUse	Count-Tray	full	oer	023F	{"slot":2,"item":63}	X.683 9.1, 9.7; X.680 13; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.3
+FruitTrayUse	Count-Tray	full	der	300602010202013F	{"slot":2,"item":63}	X.683 9.1, 9.7; X.680 13; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.3
+FruitTrayUse	Count-Tray	full	cxer	<Count-Tray><slot>2</slot><item>63</item></Count-Tray>	{"slot":2,"item":63}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTrayUse	Grower-Tray	hill	uper	17234ECD80	{"slot":1,"item":"Hill"}	X.683 9.1, 9.7; X.680 13; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.3; X.691 30.5; X.696 27; X.690 8.23
+FruitTrayUse	Grower-Tray	hill	aper	1648696C6C	{"slot":1,"item":"Hill"}	X.683 9.1, 9.7; X.680 13; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.3; X.691 30.5; X.696 27; X.690 8.23
+FruitTrayUse	Grower-Tray	hill	oer	010448696C6C	{"slot":1,"item":"Hill"}	X.683 9.1, 9.7; X.680 13; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.3; X.691 30.5; X.696 27; X.690 8.23
+FruitTrayUse	Grower-Tray	hill	der	30090201011A0448696C6C	{"slot":1,"item":"Hill"}	X.683 9.1, 9.7; X.680 13; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.3; X.691 30.5; X.696 27; X.690 8.23
+FruitTrayUse	Grower-Tray	hill	cxer	<Grower-Tray><slot>1</slot><item>Hill</item></Grower-Tray>	{"slot":1,"item":"Hill"}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTrayOutside	Pit-Tray	by-module-name	uper	F1C0	{"slot":15,"item":7}	X.683 9.4; X.680 13.17, 14.6; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.3
+FruitTrayOutside	Pit-Tray	by-module-name	aper	F1C0	{"slot":15,"item":7}	X.683 9.4; X.680 13.17, 14.6; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.3
+FruitTrayOutside	Pit-Tray	by-module-name	oer	0F07	{"slot":15,"item":7}	X.683 9.4; X.680 13.17, 14.6; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.3
+FruitTrayOutside	Pit-Tray	by-module-name	der	300602010F020107	{"slot":15,"item":7}	X.683 9.4; X.680 13.17, 14.6; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.3
+FruitTrayOutside	Pit-Tray	by-module-name	cxer	<Pit-Tray><slot>15</slot><item>7</item></Pit-Tray>	{"slot":15,"item":7}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTrayBase	Apple-Count	sample-minimal	uper	00	0	confirmed by independent implementations
+FruitTrayBase	Apple-Count	sample-minimal	aper	00	0	confirmed by independent implementations
+FruitTrayBase	Apple-Count	sample-minimal	oer	00	0	confirmed by independent implementations
+FruitTrayBase	Apple-Count	sample-minimal	der	020100	0	confirmed by independent implementations
+FruitTrayBase	Apple-Count	sample-minimal	cxer	<Apple-Count>0</Apple-Count>	0	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTrayBase	Apple-Count	sample-full	uper	FC	63	confirmed by independent implementations
+FruitTrayBase	Apple-Count	sample-full	aper	FC	63	confirmed by independent implementations
+FruitTrayBase	Apple-Count	sample-full	oer	3F	63	confirmed by independent implementations
+FruitTrayBase	Apple-Count	sample-full	der	02013F	63	confirmed by independent implementations
+FruitTrayBase	Apple-Count	sample-full	cxer	<Apple-Count>63</Apple-Count>	63	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTrayBase	Apple-Count	sample-random-0	uper	8C	35	confirmed by independent implementations
+FruitTrayBase	Apple-Count	sample-random-0	aper	8C	35	confirmed by independent implementations
+FruitTrayBase	Apple-Count	sample-random-0	oer	23	35	confirmed by independent implementations
+FruitTrayBase	Apple-Count	sample-random-0	der	020123	35	confirmed by independent implementations
+FruitTrayBase	Apple-Count	sample-random-0	cxer	<Apple-Count>35</Apple-Count>	35	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTrayBase	Apple-Count	sample-random-1	uper	20	8	confirmed by independent implementations
+FruitTrayBase	Apple-Count	sample-random-1	aper	20	8	confirmed by independent implementations
+FruitTrayBase	Apple-Count	sample-random-1	oer	08	8	confirmed by independent implementations
+FruitTrayBase	Apple-Count	sample-random-1	der	020108	8	confirmed by independent implementations
+FruitTrayBase	Apple-Count	sample-random-1	cxer	<Apple-Count>8</Apple-Count>	8	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTrayBase	Apple-Count	sample-random-2	uper	D8	54	confirmed by independent implementations
+FruitTrayBase	Apple-Count	sample-random-2	aper	D8	54	confirmed by independent implementations
+FruitTrayBase	Apple-Count	sample-random-2	oer	36	54	confirmed by independent implementations
+FruitTrayBase	Apple-Count	sample-random-2	der	020136	54	confirmed by independent implementations
+FruitTrayBase	Apple-Count	sample-random-2	cxer	<Apple-Count>54</Apple-Count>	54	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTrayBase	Apple-Count	sample-random-3	uper	80	32	confirmed by independent implementations
+FruitTrayBase	Apple-Count	sample-random-3	aper	80	32	confirmed by independent implementations
+FruitTrayBase	Apple-Count	sample-random-3	oer	20	32	confirmed by independent implementations
+FruitTrayBase	Apple-Count	sample-random-3	der	020120	32	confirmed by independent implementations
+FruitTrayBase	Apple-Count	sample-random-3	cxer	<Apple-Count>32</Apple-Count>	32	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTrayBase	Apple-Count	sample-random-4	uper	08	2	confirmed by independent implementations
+FruitTrayBase	Apple-Count	sample-random-4	aper	08	2	confirmed by independent implementations
+FruitTrayBase	Apple-Count	sample-random-4	oer	02	2	confirmed by independent implementations
+FruitTrayBase	Apple-Count	sample-random-4	der	020102	2	confirmed by independent implementations
+FruitTrayBase	Apple-Count	sample-random-4	cxer	<Apple-Count>2</Apple-Count>	2	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTrayUse	Grower	sample-minimal	uper	0C00	"0"	confirmed by independent implementations
+FruitTrayUse	Grower	sample-minimal	aper	0030	"0"	confirmed by independent implementations
+FruitTrayUse	Grower	sample-minimal	oer	0130	"0"	confirmed by independent implementations
+FruitTrayUse	Grower	sample-minimal	der	1A0130	"0"	confirmed by independent implementations
+FruitTrayUse	Grower	sample-minimal	cxer	<Grower>0</Grower>	"0"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTrayUse	Grower	sample-full	uper	EC18B266D1AB66E0	"01234567"	confirmed by independent implementations
+FruitTrayUse	Grower	sample-full	aper	E03031323334353637	"01234567"	confirmed by independent implementations
+FruitTrayUse	Grower	sample-full	oer	083031323334353637	"01234567"	confirmed by independent implementations
+FruitTrayUse	Grower	sample-full	der	1A083031323334353637	"01234567"	confirmed by independent implementations
+FruitTrayUse	Grower	sample-full	cxer	<Grower>01234567</Grower>	"01234567"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTrayUse	Grower	sample-random-0	uper	99E94464E4	"gRD29"	confirmed by independent implementations
+FruitTrayUse	Grower	sample-random-0	aper	806752443239	"gRD29"	confirmed by independent implementations
+FruitTrayUse	Grower	sample-random-0	oer	056752443239	"gRD29"	confirmed by independent implementations
+FruitTrayUse	Grower	sample-random-0	der	1A056752443239	"gRD29"	confirmed by independent implementations
+FruitTrayUse	Grower	sample-random-0	cxer	<Grower>gRD29</Grower>	"gRD29"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTrayUse	Grower	sample-random-1	uper	31E180	"GC"	confirmed by independent implementations
+FruitTrayUse	Grower	sample-random-1	aper	204743	"GC"	confirmed by independent implementations
+FruitTrayUse	Grower	sample-random-1	oer	024743	"GC"	confirmed by independent implementations
+FruitTrayUse	Grower	sample-random-1	der	1A024743	"GC"	confirmed by independent implementations
+FruitTrayUse	Grower	sample-random-1	cxer	<Grower>GC</Grower>	"GC"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTrayUse	Grower	sample-random-2	uper	D1B5E8C4C764A0	"Fkhb1lJ"	confirmed by independent implementations
+FruitTrayUse	Grower	sample-random-2	aper	C0466B6862316C4A	"Fkhb1lJ"	confirmed by independent implementations
+FruitTrayUse	Grower	sample-random-2	oer	07466B6862316C4A	"Fkhb1lJ"	confirmed by independent implementations
+FruitTrayUse	Grower	sample-random-2	der	1A07466B6862316C4A	"Fkhb1lJ"	confirmed by independent implementations
+FruitTrayUse	Grower	sample-random-2	cxer	<Grower>Fkhb1lJ</Grower>	"Fkhb1lJ"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTrayUse	Grower	sample-random-3	uper	932379DB68	"LFymZ"	confirmed by independent implementations
+FruitTrayUse	Grower	sample-random-3	aper	804C46796D5A	"LFymZ"	confirmed by independent implementations
+FruitTrayUse	Grower	sample-random-3	oer	054C46796D5A	"LFymZ"	confirmed by independent implementations
+FruitTrayUse	Grower	sample-random-3	der	1A054C46796D5A	"LFymZ"	confirmed by independent implementations
+FruitTrayUse	Grower	sample-random-3	cxer	<Grower>LFymZ</Grower>	"LFymZ"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTrayUse	Grower	sample-random-4	uper	0C80	"2"	confirmed by independent implementations
+FruitTrayUse	Grower	sample-random-4	aper	0032	"2"	confirmed by independent implementations
+FruitTrayUse	Grower	sample-random-4	oer	0132	"2"	confirmed by independent implementations
+FruitTrayUse	Grower	sample-random-4	der	1A0132	"2"	confirmed by independent implementations
+FruitTrayUse	Grower	sample-random-4	cxer	<Grower>2</Grower>	"2"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTrayOutside	Pit-Tray	sample-minimal	uper	0000	{"slot":0,"item":0}	confirmed by independent implementations
+FruitTrayOutside	Pit-Tray	sample-minimal	aper	0000	{"slot":0,"item":0}	confirmed by independent implementations
+FruitTrayOutside	Pit-Tray	sample-minimal	oer	0000	{"slot":0,"item":0}	confirmed by independent implementations
+FruitTrayOutside	Pit-Tray	sample-minimal	der	3006020100020100	{"slot":0,"item":0}	confirmed by independent implementations
+FruitTrayOutside	Pit-Tray	sample-minimal	cxer	<Pit-Tray><slot>0</slot><item>0</item></Pit-Tray>	{"slot":0,"item":0}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTrayOutside	Pit-Tray	sample-full	uper	FFC0	{"slot":15,"item":63}	confirmed by independent implementations
+FruitTrayOutside	Pit-Tray	sample-full	aper	FFC0	{"slot":15,"item":63}	confirmed by independent implementations
+FruitTrayOutside	Pit-Tray	sample-full	oer	0F3F	{"slot":15,"item":63}	confirmed by independent implementations
+FruitTrayOutside	Pit-Tray	sample-full	der	300602010F02013F	{"slot":15,"item":63}	confirmed by independent implementations
+FruitTrayOutside	Pit-Tray	sample-full	cxer	<Pit-Tray><slot>15</slot><item>63</item></Pit-Tray>	{"slot":15,"item":63}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTrayOutside	Pit-Tray	sample-random-0	uper	8500	{"slot":8,"item":20}	confirmed by independent implementations
+FruitTrayOutside	Pit-Tray	sample-random-0	aper	8500	{"slot":8,"item":20}	confirmed by independent implementations
+FruitTrayOutside	Pit-Tray	sample-random-0	oer	0814	{"slot":8,"item":20}	confirmed by independent implementations
+FruitTrayOutside	Pit-Tray	sample-random-0	der	3006020108020114	{"slot":8,"item":20}	confirmed by independent implementations
+FruitTrayOutside	Pit-Tray	sample-random-0	cxer	<Pit-Tray><slot>8</slot><item>20</item></Pit-Tray>	{"slot":8,"item":20}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTrayOutside	Pit-Tray	sample-random-1	uper	2A40	{"slot":2,"item":41}	confirmed by independent implementations
+FruitTrayOutside	Pit-Tray	sample-random-1	aper	2A40	{"slot":2,"item":41}	confirmed by independent implementations
+FruitTrayOutside	Pit-Tray	sample-random-1	oer	0229	{"slot":2,"item":41}	confirmed by independent implementations
+FruitTrayOutside	Pit-Tray	sample-random-1	der	3006020102020129	{"slot":2,"item":41}	confirmed by independent implementations
+FruitTrayOutside	Pit-Tray	sample-random-1	cxer	<Pit-Tray><slot>2</slot><item>41</item></Pit-Tray>	{"slot":2,"item":41}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTrayOutside	Pit-Tray	sample-random-2	uper	D480	{"slot":13,"item":18}	confirmed by independent implementations
+FruitTrayOutside	Pit-Tray	sample-random-2	aper	D480	{"slot":13,"item":18}	confirmed by independent implementations
+FruitTrayOutside	Pit-Tray	sample-random-2	oer	0D12	{"slot":13,"item":18}	confirmed by independent implementations
+FruitTrayOutside	Pit-Tray	sample-random-2	der	300602010D020112	{"slot":13,"item":18}	confirmed by independent implementations
+FruitTrayOutside	Pit-Tray	sample-random-2	cxer	<Pit-Tray><slot>13</slot><item>18</item></Pit-Tray>	{"slot":13,"item":18}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTrayOutside	Pit-Tray	sample-random-3	uper	8B80	{"slot":8,"item":46}	confirmed by independent implementations
+FruitTrayOutside	Pit-Tray	sample-random-3	aper	8B80	{"slot":8,"item":46}	confirmed by independent implementations
+FruitTrayOutside	Pit-Tray	sample-random-3	oer	082E	{"slot":8,"item":46}	confirmed by independent implementations
+FruitTrayOutside	Pit-Tray	sample-random-3	der	300602010802012E	{"slot":8,"item":46}	confirmed by independent implementations
+FruitTrayOutside	Pit-Tray	sample-random-3	cxer	<Pit-Tray><slot>8</slot><item>46</item></Pit-Tray>	{"slot":8,"item":46}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTrayOutside	Pit-Tray	sample-random-4	uper	01C0	{"slot":0,"item":7}	confirmed by independent implementations
+FruitTrayOutside	Pit-Tray	sample-random-4	aper	01C0	{"slot":0,"item":7}	confirmed by independent implementations
+FruitTrayOutside	Pit-Tray	sample-random-4	oer	0007	{"slot":0,"item":7}	confirmed by independent implementations
+FruitTrayOutside	Pit-Tray	sample-random-4	der	3006020100020107	{"slot":0,"item":7}	confirmed by independent implementations
+FruitTrayOutside	Pit-Tray	sample-random-4	cxer	<Pit-Tray><slot>0</slot><item>7</item></Pit-Tray>	{"slot":0,"item":7}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTrayUse	Count-Tray	sample-minimal	uper	0000	{"slot":0,"item":0}	confirmed by independent implementations
+FruitTrayUse	Count-Tray	sample-minimal	aper	0000	{"slot":0,"item":0}	confirmed by independent implementations
+FruitTrayUse	Count-Tray	sample-minimal	oer	0000	{"slot":0,"item":0}	confirmed by independent implementations
+FruitTrayUse	Count-Tray	sample-minimal	der	3006020100020100	{"slot":0,"item":0}	confirmed by independent implementations
+FruitTrayUse	Count-Tray	sample-minimal	cxer	<Count-Tray><slot>0</slot><item>0</item></Count-Tray>	{"slot":0,"item":0}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTrayUse	Count-Tray	sample-full	uper	FFC0	{"slot":15,"item":63}	confirmed by independent implementations
+FruitTrayUse	Count-Tray	sample-full	aper	FFC0	{"slot":15,"item":63}	confirmed by independent implementations
+FruitTrayUse	Count-Tray	sample-full	oer	0F3F	{"slot":15,"item":63}	confirmed by independent implementations
+FruitTrayUse	Count-Tray	sample-full	der	300602010F02013F	{"slot":15,"item":63}	confirmed by independent implementations
+FruitTrayUse	Count-Tray	sample-full	cxer	<Count-Tray><slot>15</slot><item>63</item></Count-Tray>	{"slot":15,"item":63}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTrayUse	Count-Tray	sample-random-0	uper	8500	{"slot":8,"item":20}	confirmed by independent implementations
+FruitTrayUse	Count-Tray	sample-random-0	aper	8500	{"slot":8,"item":20}	confirmed by independent implementations
+FruitTrayUse	Count-Tray	sample-random-0	oer	0814	{"slot":8,"item":20}	confirmed by independent implementations
+FruitTrayUse	Count-Tray	sample-random-0	der	3006020108020114	{"slot":8,"item":20}	confirmed by independent implementations
+FruitTrayUse	Count-Tray	sample-random-0	cxer	<Count-Tray><slot>8</slot><item>20</item></Count-Tray>	{"slot":8,"item":20}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTrayUse	Count-Tray	sample-random-1	uper	2A40	{"slot":2,"item":41}	confirmed by independent implementations
+FruitTrayUse	Count-Tray	sample-random-1	aper	2A40	{"slot":2,"item":41}	confirmed by independent implementations
+FruitTrayUse	Count-Tray	sample-random-1	oer	0229	{"slot":2,"item":41}	confirmed by independent implementations
+FruitTrayUse	Count-Tray	sample-random-1	der	3006020102020129	{"slot":2,"item":41}	confirmed by independent implementations
+FruitTrayUse	Count-Tray	sample-random-1	cxer	<Count-Tray><slot>2</slot><item>41</item></Count-Tray>	{"slot":2,"item":41}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTrayUse	Count-Tray	sample-random-2	uper	D480	{"slot":13,"item":18}	confirmed by independent implementations
+FruitTrayUse	Count-Tray	sample-random-2	aper	D480	{"slot":13,"item":18}	confirmed by independent implementations
+FruitTrayUse	Count-Tray	sample-random-2	oer	0D12	{"slot":13,"item":18}	confirmed by independent implementations
+FruitTrayUse	Count-Tray	sample-random-2	der	300602010D020112	{"slot":13,"item":18}	confirmed by independent implementations
+FruitTrayUse	Count-Tray	sample-random-2	cxer	<Count-Tray><slot>13</slot><item>18</item></Count-Tray>	{"slot":13,"item":18}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTrayUse	Count-Tray	sample-random-3	uper	8B80	{"slot":8,"item":46}	confirmed by independent implementations
+FruitTrayUse	Count-Tray	sample-random-3	aper	8B80	{"slot":8,"item":46}	confirmed by independent implementations
+FruitTrayUse	Count-Tray	sample-random-3	oer	082E	{"slot":8,"item":46}	confirmed by independent implementations
+FruitTrayUse	Count-Tray	sample-random-3	der	300602010802012E	{"slot":8,"item":46}	confirmed by independent implementations
+FruitTrayUse	Count-Tray	sample-random-3	cxer	<Count-Tray><slot>8</slot><item>46</item></Count-Tray>	{"slot":8,"item":46}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTrayUse	Count-Tray	sample-random-4	uper	01C0	{"slot":0,"item":7}	confirmed by independent implementations
+FruitTrayUse	Count-Tray	sample-random-4	aper	01C0	{"slot":0,"item":7}	confirmed by independent implementations
+FruitTrayUse	Count-Tray	sample-random-4	oer	0007	{"slot":0,"item":7}	confirmed by independent implementations
+FruitTrayUse	Count-Tray	sample-random-4	der	3006020100020107	{"slot":0,"item":7}	confirmed by independent implementations
+FruitTrayUse	Count-Tray	sample-random-4	cxer	<Count-Tray><slot>0</slot><item>7</item></Count-Tray>	{"slot":0,"item":7}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTrayUse	Grower-Tray	sample-minimal	uper	00C0	{"slot":0,"item":"0"}	confirmed by independent implementations
+FruitTrayUse	Grower-Tray	sample-minimal	aper	0030	{"slot":0,"item":"0"}	confirmed by independent implementations
+FruitTrayUse	Grower-Tray	sample-minimal	oer	000130	{"slot":0,"item":"0"}	confirmed by independent implementations
+FruitTrayUse	Grower-Tray	sample-minimal	der	30060201001A0130	{"slot":0,"item":"0"}	confirmed by independent implementations
+FruitTrayUse	Grower-Tray	sample-minimal	cxer	<Grower-Tray><slot>0</slot><item>0</item></Grower-Tray>	{"slot":0,"item":"0"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTrayUse	Grower-Tray	sample-full	uper	FEC18B266D1AB66E	{"slot":15,"item":"01234567"}	confirmed by independent implementations
+FruitTrayUse	Grower-Tray	sample-full	aper	FE3031323334353637	{"slot":15,"item":"01234567"}	confirmed by independent implementations
+FruitTrayUse	Grower-Tray	sample-full	oer	0F083031323334353637	{"slot":15,"item":"01234567"}	confirmed by independent implementations
+FruitTrayUse	Grower-Tray	sample-full	der	300D02010F1A083031323334353637	{"slot":15,"item":"01234567"}	confirmed by independent implementations
+FruitTrayUse	Grower-Tray	sample-full	cxer	<Grower-Tray><slot>15</slot><item>01234567</item></Grower-Tray>	{"slot":15,"item":"01234567"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTrayUse	Grower-Tray	sample-random-0	uper	854A2320	{"slot":8,"item":"RD2"}	confirmed by independent implementations
+FruitTrayUse	Grower-Tray	sample-random-0	aper	84524432	{"slot":8,"item":"RD2"}	confirmed by independent implementations
+FruitTrayUse	Grower-Tray	sample-random-0	oer	0803524432	{"slot":8,"item":"RD2"}	confirmed by independent implementations
+FruitTrayUse	Grower-Tray	sample-random-0	der	30080201081A03524432	{"slot":8,"item":"RD2"}	confirmed by independent implementations
+FruitTrayUse	Grower-Tray	sample-random-0	cxer	<Grower-Tray><slot>8</slot><item>RD2</item></Grower-Tray>	{"slot":8,"item":"RD2"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTrayUse	Grower-Tray	sample-random-1	uper	2B0F5C8E1A3A00	{"slot":2,"item":"CkHpht"}	confirmed by independent implementations
+FruitTrayUse	Grower-Tray	sample-random-1	aper	2A436B48706874	{"slot":2,"item":"CkHpht"}	confirmed by independent implementations
+FruitTrayUse	Grower-Tray	sample-random-1	oer	0206436B48706874	{"slot":2,"item":"CkHpht"}	confirmed by independent implementations
+FruitTrayUse	Grower-Tray	sample-random-1	der	300B0201021A06436B48706874	{"slot":2,"item":"CkHpht"}	confirmed by independent implementations
+FruitTrayUse	Grower-Tray	sample-random-1	cxer	<Grower-Tray><slot>2</slot><item>CkHpht</item></Grower-Tray>	{"slot":2,"item":"CkHpht"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTrayUse	Grower-Tray	sample-random-2	uper	D5AF4620	{"slot":13,"item":"khb"}	confirmed by independent implementations
+FruitTrayUse	Grower-Tray	sample-random-2	aper	D46B6862	{"slot":13,"item":"khb"}	confirmed by independent implementations
+FruitTrayUse	Grower-Tray	sample-random-2	oer	0D036B6862	{"slot":13,"item":"khb"}	confirmed by independent implementations
+FruitTrayUse	Grower-Tray	sample-random-2	der	300802010D1A036B6862	{"slot":13,"item":"khb"}	confirmed by independent implementations
+FruitTrayUse	Grower-Tray	sample-random-2	cxer	<Grower-Tray><slot>13</slot><item>khb</item></Grower-Tray>	{"slot":13,"item":"khb"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTrayUse	Grower-Tray	sample-random-3	uper	8B1BCEDB5DB600	{"slot":8,"item":"FymZvl"}	confirmed by independent implementations
+FruitTrayUse	Grower-Tray	sample-random-3	aper	8A46796D5A766C	{"slot":8,"item":"FymZvl"}	confirmed by independent implementations
+FruitTrayUse	Grower-Tray	sample-random-3	oer	080646796D5A766C	{"slot":8,"item":"FymZvl"}	confirmed by independent implementations
+FruitTrayUse	Grower-Tray	sample-random-3	der	300B0201081A0646796D5A766C	{"slot":8,"item":"FymZvl"}	confirmed by independent implementations
+FruitTrayUse	Grower-Tray	sample-random-3	cxer	<Grower-Tray><slot>8</slot><item>FymZvl</item></Grower-Tray>	{"slot":8,"item":"FymZvl"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitTrayUse	Grower-Tray	sample-random-4	uper	01B8	{"slot":0,"item":"n"}	confirmed by independent implementations
+FruitTrayUse	Grower-Tray	sample-random-4	aper	006E	{"slot":0,"item":"n"}	confirmed by independent implementations
+FruitTrayUse	Grower-Tray	sample-random-4	oer	00016E	{"slot":0,"item":"n"}	confirmed by independent implementations
+FruitTrayUse	Grower-Tray	sample-random-4	der	30060201001A016E	{"slot":0,"item":"n"}	confirmed by independent implementations
+FruitTrayUse	Grower-Tray	sample-random-4	cxer	<Grower-Tray><slot>0</slot><item>n</item></Grower-Tray>	{"slot":0,"item":"n"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type

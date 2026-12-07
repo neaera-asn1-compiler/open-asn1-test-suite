@@ -1,0 +1,23 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A contents constraint whose contained type is a type parameter, with instances of a defined type
+-- and of a SEQUENCE.
+-- Tests X.683 clauses 9.7; X.682 11; X.691 11.1; X.696 8.5.
+
+FruitContainedParameter { joint-iso-itu-t example(999) asn1-test-suite(1) x683(683) contained-parameter(11) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+Wrapped{Item} ::= OCTET STRING (CONTAINING Item)
+
+Apple-Count ::= INTEGER (0..63)
+
+Pallet ::= SEQUENCE {
+   rows INTEGER (0..7),
+   sealed BOOLEAN
+}
+
+Wrapped-Count ::= Wrapped{Apple-Count}
+Wrapped-Pallet ::= Wrapped{Pallet}
+
+END

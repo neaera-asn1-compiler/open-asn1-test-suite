@@ -1,0 +1,17 @@
+module	type	label	encoding	octets	jer	clause
+FruitPestSightings	Sighting	imported-object	uper	101800	{"code":1,"report":true}	X.681 8.1, 8.3, 14.1; X.682 10.3, 10.7; X.691 11.2, 11.1, 13.2.5, 11.5.7.1; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 13.17, 31.2.7 c
+FruitPestSightings	Sighting	imported-object	aper	100180	{"code":1,"report":true}	X.681 8.1, 8.3, 14.1; X.682 10.3, 10.7; X.691 11.2, 11.1, 13.2.5, 11.5.7.1; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 13.17, 31.2.7 c
+FruitPestSightings	Sighting	imported-object	oer	0101FF	{"code":1,"report":true}	X.681 8.1, 8.3, 14.1; X.682 10.3, 10.7; X.691 11.2, 11.1, 13.2.5, 11.5.7.1; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 13.17, 31.2.7 c
+FruitPestSightings	Sighting	imported-object	der	3008800101A1030101FF	{"code":1,"report":true}	X.681 8.1, 8.3, 14.1; X.682 10.3, 10.7; X.691 11.2, 11.1, 13.2.5, 11.5.7.1; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 13.17, 31.2.7 c
+FruitPestSightings	Sighting	local-object	uper	301540	{"code":3,"report":42}	X.681 8.1, 8.3, 14.1; X.682 10.3, 10.7; X.691 11.2, 11.1, 13.2.5, 11.5.7.1; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 13.17, 31.2.7 c
+FruitPestSightings	Sighting	local-object	aper	300154	{"code":3,"report":42}	X.681 8.1, 8.3, 14.1; X.682 10.3, 10.7; X.691 11.2, 11.1, 13.2.5, 11.5.7.1; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 13.17, 31.2.7 c
+FruitPestSightings	Sighting	local-object	oer	03012A	{"code":3,"report":42}	X.681 8.1, 8.3, 14.1; X.682 10.3, 10.7; X.691 11.2, 11.1, 13.2.5, 11.5.7.1; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 13.17, 31.2.7 c
+FruitPestSightings	Sighting	local-object	der	3008800103A10302012A	{"code":3,"report":42}	X.681 8.1, 8.3, 14.1; X.682 10.3, 10.7; X.691 11.2, 11.1, 13.2.5, 11.5.7.1; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 13.17, 31.2.7 c
+FruitPestSightings	Any-Pest	imported-set	uper	2047B74F4CA0	{"code":2,"report":"mite"}	X.681 8.1, 8.3, 14.1; X.682 10.3, 10.7; X.691 11.2, 11.1, 13.2.5, 11.5.7.1; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 13.17, 31.2.7 c
+FruitPestSightings	Any-Pest	imported-set	aper	2005606D697465	{"code":2,"report":"mite"}	X.681 8.1, 8.3, 14.1; X.682 10.3, 10.7; X.691 11.2, 11.1, 13.2.5, 11.5.7.1; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 13.17, 31.2.7 c
+FruitPestSightings	Any-Pest	imported-set	oer	0205046D697465	{"code":2,"report":"mite"}	X.681 8.1, 8.3, 14.1; X.682 10.3, 10.7; X.691 11.2, 11.1, 13.2.5, 11.5.7.1; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 13.17, 31.2.7 c
+FruitPestSightings	Any-Pest	imported-set	der	300B800102A10616046D697465	{"code":2,"report":"mite"}	X.681 8.1, 8.3, 14.1; X.682 10.3, 10.7; X.691 11.2, 11.1, 13.2.5, 11.5.7.1; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 13.17, 31.2.7 c
+FruitPestSightings	Any-Pest	imported-set-first	uper	101800	{"code":1,"report":true}	X.681 8.1, 8.3, 14.1; X.682 10.3, 10.7; X.691 11.2, 11.1, 13.2.5, 11.5.7.1; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 13.17, 31.2.7 c
+FruitPestSightings	Any-Pest	imported-set-first	aper	100180	{"code":1,"report":true}	X.681 8.1, 8.3, 14.1; X.682 10.3, 10.7; X.691 11.2, 11.1, 13.2.5, 11.5.7.1; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 13.17, 31.2.7 c
+FruitPestSightings	Any-Pest	imported-set-first	oer	0101FF	{"code":1,"report":true}	X.681 8.1, 8.3, 14.1; X.682 10.3, 10.7; X.691 11.2, 11.1, 13.2.5, 11.5.7.1; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 13.17, 31.2.7 c
+FruitPestSightings	Any-Pest	imported-set-first	der	3008800101A1030101FF	{"code":1,"report":true}	X.681 8.1, 8.3, 14.1; X.682 10.3, 10.7; X.691 11.2, 11.1, 13.2.5, 11.5.7.1; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 13.17, 31.2.7 c

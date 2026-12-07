@@ -1,0 +1,35 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- References that read the same as a value or an object and as a type or an object set: an object
+-- defined as another object, an object set made of another set, and a table constraint on them.
+-- Tests X.681 clauses 7.1 to 7.3, 11.1, 12.1, 12.10; X.682 10.
+
+FruitObjectReferences { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) object-references(11) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+CRATE-KIND ::= CLASS {
+   &code INTEGER (0..15) UNIQUE,
+   &Contents
+}
+
+Apple-Count ::= INTEGER (0..63)
+Crate-Note ::= VisibleString (SIZE (1..8))
+
+apples CRATE-KIND ::= { &code 1, &Contents Apple-Count }
+notes CRATE-KIND ::= { &code 3, &Contents Crate-Note }
+
+-- An object defined as another object (11.1)
+fruit CRATE-KIND ::= apples
+
+Fruit-Kinds CRATE-KIND ::= { fruit }
+
+-- An object set made of another set and an object (12.10)
+All-Kinds CRATE-KIND ::= { Fruit-Kinds | notes }
+
+Crate ::= SEQUENCE {
+   code CRATE-KIND.&code ({All-Kinds}),
+   contents CRATE-KIND.&Contents ({All-Kinds}{@code})
+}
+
+END

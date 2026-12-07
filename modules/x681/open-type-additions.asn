@@ -1,0 +1,29 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- An open type as an extension addition, selected by a component of the root.
+-- Tests X.681 clause 14.1; X.682 10.10; X.680 25.
+
+FruitOpenTypeAdditions { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) open-type-additions(19) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+CRATE-KIND ::= CLASS {
+   &code INTEGER (0..15) UNIQUE,
+   &Contents
+}
+
+Apple-Count ::= INTEGER (0..63)
+Crate-Note ::= VisibleString (SIZE (1..8))
+
+apples CRATE-KIND ::= { &code 1, &Contents Apple-Count }
+notes CRATE-KIND ::= { &code 3, &Contents Crate-Note }
+
+Crate-Kinds CRATE-KIND ::= { apples | notes }
+
+Crate ::= SEQUENCE {
+   code CRATE-KIND.&code ({Crate-Kinds}),
+   ...,
+   contents CRATE-KIND.&Contents ({Crate-Kinds}{@code})
+}
+
+END

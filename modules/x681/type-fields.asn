@@ -1,0 +1,30 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- Objects with two type fields, set to built-in types and restricted character string types, and
+-- a sequence with an open type for each.
+-- Tests X.681 clauses 9.5, 11.7 and 14.12; X.682 10.19.
+
+FruitTypeFields { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) type-fields(9) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+PAIR ::= CLASS {
+   &id INTEGER (0..7) UNIQUE,
+   &First,
+   &Second
+}
+
+-- Built-in types written in the objects; the XML element of each is its xmlasn1typename (14.12).
+flag-and-name PAIR ::= { &id 1, &First BOOLEAN, &Second VisibleString }
+count-and-name PAIR ::= { &id 2, &First INTEGER (0..15), &Second UTF8String }
+count-and-flag PAIR ::= { &id 3, &First INTEGER (0..15), &Second BOOLEAN }
+
+Pairs PAIR ::= { flag-and-name | count-and-name | count-and-flag }
+
+Pair ::= SEQUENCE {
+   id PAIR.&id ({Pairs}),
+   first PAIR.&First ({Pairs}{@id}),
+   second PAIR.&Second ({Pairs}{@id})
+}
+
+END

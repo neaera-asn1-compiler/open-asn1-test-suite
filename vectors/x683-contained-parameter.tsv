@@ -1,0 +1,16 @@
+module	type	label	encoding	octets	jer	clause
+FruitContainedParameter	Wrapped-Count	five	uper	0114	{"containing":5}	X.683 9.7; X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9, 13.2.5, 11.5.7.1; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3
+FruitContainedParameter	Wrapped-Count	five	aper	0114	{"containing":5}	X.683 9.7; X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9, 13.2.5, 11.5.7.1; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3
+FruitContainedParameter	Wrapped-Count	five	oer	0105	{"containing":5}	X.683 9.7; X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9, 13.2.5, 11.5.7.1; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3
+FruitContainedParameter	Wrapped-Count	five	der	0403020105	{"containing":5}	X.683 9.7; X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9, 13.2.5, 11.5.7.1; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3
+FruitContainedParameter	Wrapped-Count	five	cxer	<Wrapped-Count><Apple-Count>5</Apple-Count></Wrapped-Count>	{"containing":5}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitContainedParameter	Wrapped-Count	zero	uper	0100	{"containing":0}	X.683 9.7; X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9, 13.2.5, 11.5.7.1; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3
+FruitContainedParameter	Wrapped-Count	zero	aper	0100	{"containing":0}	X.683 9.7; X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9, 13.2.5, 11.5.7.1; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3
+FruitContainedParameter	Wrapped-Count	zero	oer	0100	{"containing":0}	X.683 9.7; X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9, 13.2.5, 11.5.7.1; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3
+FruitContainedParameter	Wrapped-Count	zero	der	0403020100	{"containing":0}	X.683 9.7; X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9, 13.2.5, 11.5.7.1; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3
+FruitContainedParameter	Wrapped-Count	zero	cxer	<Wrapped-Count><Apple-Count>0</Apple-Count></Wrapped-Count>	{"containing":0}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitContainedParameter	Wrapped-Pallet	sealed	uper	0170	{"containing":{"rows":3,"sealed":true}}	X.683 9.7; X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9, 13.2.5, 11.5.7.1; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.691 19, 12; X.696 16, 9; X.690 8.9, 8.2
+FruitContainedParameter	Wrapped-Pallet	sealed	aper	0170	{"containing":{"rows":3,"sealed":true}}	X.683 9.7; X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9, 13.2.5, 11.5.7.1; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.691 19, 12; X.696 16, 9; X.690 8.9, 8.2
+FruitContainedParameter	Wrapped-Pallet	sealed	oer	0203FF	{"containing":{"rows":3,"sealed":true}}	X.683 9.7; X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9, 13.2.5, 11.5.7.1; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.691 19, 12; X.696 16, 9; X.690 8.9, 8.2
+FruitContainedParameter	Wrapped-Pallet	sealed	der	040830068001038101FF	{"containing":{"rows":3,"sealed":true}}	X.683 9.7; X.682 11.4; X.691 11.1.3.1, 11.1.4, 17.8, 11.9, 13.2.5, 11.5.7.1; X.696 8.5, 14.2, 10.3 a; X.690 8.7, 8.3; X.691 19, 12; X.696 16, 9; X.690 8.9, 8.2
+FruitContainedParameter	Wrapped-Pallet	sealed	cxer	<Wrapped-Pallet><Pallet><rows>3</rows><sealed><true/></sealed></Pallet></Wrapped-Pallet>	{"containing":{"rows":3,"sealed":true}}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type

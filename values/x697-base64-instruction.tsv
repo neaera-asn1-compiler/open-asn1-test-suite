@@ -1,0 +1,7 @@
+module	type	label	jer
+FruitJerBase64	Peel-Scan	two-pad-characters	"YQ=="
+FruitJerBase64	Peel-Scan	one-pad-character	"8PE="
+FruitJerBase64	Peel-Scan	no-pad-character	"8PHy"
+FruitJerBase64	Peel-Scan	empty	""
+FruitJerBase64	Peel-Scan	longest	"+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+w=="
+FruitJerBase64	Scan-Record	three-octets	{"tray":3,"scan":"8PHy"}

@@ -1,0 +1,6 @@
+module	type	label	encoding	octets	jer	clause
+FruitModuleIri	Label	fuji	uper	71BAEAD2	"Fuji"	X.680 13.1, 13.8; X.691 30.5; X.696 27; X.690 8.23
+FruitModuleIri	Label	fuji	aper	6046756A69	"Fuji"	X.680 13.1, 13.8; X.691 30.5; X.696 27; X.690 8.23
+FruitModuleIri	Label	fuji	oer	0446756A69	"Fuji"	X.680 13.1, 13.8; X.691 30.5; X.696 27; X.690 8.23
+FruitModuleIri	Label	fuji	der	1A0446756A69	"Fuji"	X.680 13.1, 13.8; X.691 30.5; X.696 27; X.690 8.23
+FruitModuleIri	Label	fuji	cxer	<Label>Fuji</Label>	"Fuji"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type

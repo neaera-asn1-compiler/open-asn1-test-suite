@@ -1,0 +1,15 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A class and one object, which FruitInvalidMissingUse names by this module's name.
+
+FruitInvalidMissingBase { joint-iso-itu-t example(999) asn1-test-suite(1) invalid(2) x681(681) external-object-missing(5) base(1) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+HUSK ::= CLASS {
+   &id INTEGER UNIQUE
+}
+
+corn-husk HUSK ::= { &id 1 }
+
+END

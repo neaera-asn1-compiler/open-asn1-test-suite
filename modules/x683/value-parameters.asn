@@ -1,0 +1,39 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- Parameterized types with value parameters: a size bound, a bound of a range, a parameter passed
+-- on to another parameterized type, a value reference as the actual parameter, and a parameter
+-- as the default of a component.
+-- Tests X.683 clauses 8.3 b, 8.13, 9.5 to 9.7.
+
+FruitValueParameters { joint-iso-itu-t example(999) asn1-test-suite(1) x683(683) value-parameters(83) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+Apple-Weight ::= INTEGER (0..255)
+
+Basket{INTEGER:capacity} ::= SEQUENCE (SIZE (1..capacity)) OF weight Apple-Weight
+
+Scale{INTEGER:top} ::= INTEGER (0..top)
+
+-- The parameter passed on as the actual parameter of two other instances
+Crate{INTEGER:limit} ::= SEQUENCE {
+   count Scale{limit},
+   baskets Basket{limit}
+}
+
+-- The parameter as a default value
+Bin{INTEGER:usual} ::= SEQUENCE {
+   count INTEGER (0..15) DEFAULT usual,
+   ripe BOOLEAN
+}
+
+max-baskets INTEGER ::= 6
+
+Small-Basket ::= Basket{3}
+Large-Basket ::= Basket{12}
+Fine-Scale ::= Scale{1000}
+Small-Crate ::= Crate{4}
+Shelf ::= Basket{max-baskets}
+Usual-Bin ::= Bin{5}
+
+END

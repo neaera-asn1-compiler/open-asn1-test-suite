@@ -1,0 +1,161 @@
+module	type	label	encoding	octets	jer	clause
+FruitUserConstraints	Even-Count	four	uper	04	4	X.682 9; X.691 10.3.3, 10.3.20, 13.2.5, 11.5.7.2; X.696 8.2.2 c, 10.3 a; X.690 8.3
+FruitUserConstraints	Even-Count	four	aper	04	4	X.682 9; X.691 10.3.3, 10.3.20, 13.2.5, 11.5.7.2; X.696 8.2.2 c, 10.3 a; X.690 8.3
+FruitUserConstraints	Even-Count	four	oer	04	4	X.682 9; X.691 10.3.3, 10.3.20, 13.2.5, 11.5.7.2; X.696 8.2.2 c, 10.3 a; X.690 8.3
+FruitUserConstraints	Even-Count	four	der	020104	4	X.682 9; X.691 10.3.3, 10.3.20, 13.2.5, 11.5.7.2; X.696 8.2.2 c, 10.3 a; X.690 8.3
+FruitUserConstraints	Even-Count	four	cxer	<Even-Count>4</Even-Count>	4	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUserConstraints	Even-Count	top	uper	FE	254	X.682 9; X.691 10.3.3, 10.3.20, 13.2.5, 11.5.7.2; X.696 8.2.2 c, 10.3 a; X.690 8.3
+FruitUserConstraints	Even-Count	top	aper	FE	254	X.682 9; X.691 10.3.3, 10.3.20, 13.2.5, 11.5.7.2; X.696 8.2.2 c, 10.3 a; X.690 8.3
+FruitUserConstraints	Even-Count	top	oer	FE	254	X.682 9; X.691 10.3.3, 10.3.20, 13.2.5, 11.5.7.2; X.696 8.2.2 c, 10.3 a; X.690 8.3
+FruitUserConstraints	Even-Count	top	der	020200FE	254	X.682 9; X.691 10.3.3, 10.3.20, 13.2.5, 11.5.7.2; X.696 8.2.2 c, 10.3 a; X.690 8.3
+FruitUserConstraints	Even-Count	top	cxer	<Even-Count>254</Even-Count>	254	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUserConstraints	Sealed-Count	one-octet	uper	0105	"05"	X.682 9.3; X.691 10.3.3, 17.8, 11.9; X.696 8.2.2 c, 14.2; X.690 8.7
+FruitUserConstraints	Sealed-Count	one-octet	aper	0105	"05"	X.682 9.3; X.691 10.3.3, 17.8, 11.9; X.696 8.2.2 c, 14.2; X.690 8.7
+FruitUserConstraints	Sealed-Count	one-octet	oer	0105	"05"	X.682 9.3; X.691 10.3.3, 17.8, 11.9; X.696 8.2.2 c, 14.2; X.690 8.7
+FruitUserConstraints	Sealed-Count	one-octet	der	040105	"05"	X.682 9.3; X.691 10.3.3, 17.8, 11.9; X.696 8.2.2 c, 14.2; X.690 8.7
+FruitUserConstraints	Sealed-Count	one-octet	cxer	<Sealed-Count>05</Sealed-Count>	"05"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUserConstraints	Basket	negative	uper	01FB323480	{"count":-5,"label":"Hi"}	X.682 9; X.691 10.3.3, 19, 13.2.6, 11.8, 11.9, 30.5; X.696 8.2.2 c, 16, 10.4, 27; X.690 8.9, 8.3, 8.23
+FruitUserConstraints	Basket	negative	aper	01FB204869	{"count":-5,"label":"Hi"}	X.682 9; X.691 10.3.3, 19, 13.2.6, 11.8, 11.9, 30.5; X.696 8.2.2 c, 16, 10.4, 27; X.690 8.9, 8.3, 8.23
+FruitUserConstraints	Basket	negative	oer	01FB024869	{"count":-5,"label":"Hi"}	X.682 9; X.691 10.3.3, 19, 13.2.6, 11.8, 11.9, 30.5; X.696 8.2.2 c, 16, 10.4, 27; X.690 8.9, 8.3, 8.23
+FruitUserConstraints	Basket	negative	der	30078001FB81024869	{"count":-5,"label":"Hi"}	X.682 9; X.691 10.3.3, 19, 13.2.6, 11.8, 11.9, 30.5; X.696 8.2.2 c, 16, 10.4, 27; X.690 8.9, 8.3, 8.23
+FruitUserConstraints	Basket	negative	cxer	<Basket><count>-5</count><label>Hi</label></Basket>	{"count":-5,"label":"Hi"}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUserConstraints	Basket	two-octets	uper	02012C7234ECD8	{"count":300,"label":"Hill"}	X.682 9; X.691 10.3.3, 19, 13.2.6, 11.8, 11.9, 30.5; X.696 8.2.2 c, 16, 10.4, 27; X.690 8.9, 8.3, 8.23
+FruitUserConstraints	Basket	two-octets	aper	02012C6048696C6C	{"count":300,"label":"Hill"}	X.682 9; X.691 10.3.3, 19, 13.2.6, 11.8, 11.9, 30.5; X.696 8.2.2 c, 16, 10.4, 27; X.690 8.9, 8.3, 8.23
+FruitUserConstraints	Basket	two-octets	oer	02012C0448696C6C	{"count":300,"label":"Hill"}	X.682 9; X.691 10.3.3, 19, 13.2.6, 11.8, 11.9, 30.5; X.696 8.2.2 c, 16, 10.4, 27; X.690 8.9, 8.3, 8.23
+FruitUserConstraints	Basket	two-octets	der	300A8002012C810448696C6C	{"count":300,"label":"Hill"}	X.682 9; X.691 10.3.3, 19, 13.2.6, 11.8, 11.9, 30.5; X.696 8.2.2 c, 16, 10.4, 27; X.690 8.9, 8.3, 8.23
+FruitUserConstraints	Basket	two-octets	cxer	<Basket><count>300</count><label>Hill</label></Basket>	{"count":300,"label":"Hill"}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUserConstraints	Apple-Count	sample-minimal	uper	00	0	confirmed by independent implementations
+FruitUserConstraints	Apple-Count	sample-minimal	aper	00	0	confirmed by independent implementations
+FruitUserConstraints	Apple-Count	sample-minimal	oer	00	0	confirmed by independent implementations
+FruitUserConstraints	Apple-Count	sample-minimal	der	020100	0	confirmed by independent implementations
+FruitUserConstraints	Apple-Count	sample-minimal	cxer	<Apple-Count>0</Apple-Count>	0	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUserConstraints	Apple-Count	sample-full	uper	FC	63	confirmed by independent implementations
+FruitUserConstraints	Apple-Count	sample-full	aper	FC	63	confirmed by independent implementations
+FruitUserConstraints	Apple-Count	sample-full	oer	3F	63	confirmed by independent implementations
+FruitUserConstraints	Apple-Count	sample-full	der	02013F	63	confirmed by independent implementations
+FruitUserConstraints	Apple-Count	sample-full	cxer	<Apple-Count>63</Apple-Count>	63	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUserConstraints	Apple-Count	sample-random-0	uper	8C	35	confirmed by independent implementations
+FruitUserConstraints	Apple-Count	sample-random-0	aper	8C	35	confirmed by independent implementations
+FruitUserConstraints	Apple-Count	sample-random-0	oer	23	35	confirmed by independent implementations
+FruitUserConstraints	Apple-Count	sample-random-0	der	020123	35	confirmed by independent implementations
+FruitUserConstraints	Apple-Count	sample-random-0	cxer	<Apple-Count>35</Apple-Count>	35	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUserConstraints	Apple-Count	sample-random-1	uper	20	8	confirmed by independent implementations
+FruitUserConstraints	Apple-Count	sample-random-1	aper	20	8	confirmed by independent implementations
+FruitUserConstraints	Apple-Count	sample-random-1	oer	08	8	confirmed by independent implementations
+FruitUserConstraints	Apple-Count	sample-random-1	der	020108	8	confirmed by independent implementations
+FruitUserConstraints	Apple-Count	sample-random-1	cxer	<Apple-Count>8</Apple-Count>	8	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUserConstraints	Apple-Count	sample-random-2	uper	D8	54	confirmed by independent implementations
+FruitUserConstraints	Apple-Count	sample-random-2	aper	D8	54	confirmed by independent implementations
+FruitUserConstraints	Apple-Count	sample-random-2	oer	36	54	confirmed by independent implementations
+FruitUserConstraints	Apple-Count	sample-random-2	der	020136	54	confirmed by independent implementations
+FruitUserConstraints	Apple-Count	sample-random-2	cxer	<Apple-Count>54</Apple-Count>	54	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUserConstraints	Apple-Count	sample-random-3	uper	80	32	confirmed by independent implementations
+FruitUserConstraints	Apple-Count	sample-random-3	aper	80	32	confirmed by independent implementations
+FruitUserConstraints	Apple-Count	sample-random-3	oer	20	32	confirmed by independent implementations
+FruitUserConstraints	Apple-Count	sample-random-3	der	020120	32	confirmed by independent implementations
+FruitUserConstraints	Apple-Count	sample-random-3	cxer	<Apple-Count>32</Apple-Count>	32	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUserConstraints	Apple-Count	sample-random-4	uper	08	2	confirmed by independent implementations
+FruitUserConstraints	Apple-Count	sample-random-4	aper	08	2	confirmed by independent implementations
+FruitUserConstraints	Apple-Count	sample-random-4	oer	02	2	confirmed by independent implementations
+FruitUserConstraints	Apple-Count	sample-random-4	der	020102	2	confirmed by independent implementations
+FruitUserConstraints	Apple-Count	sample-random-4	cxer	<Apple-Count>2</Apple-Count>	2	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUserConstraints	Even-Count	sample-minimal	uper	00	0	confirmed by independent implementations
+FruitUserConstraints	Even-Count	sample-minimal	aper	00	0	confirmed by independent implementations
+FruitUserConstraints	Even-Count	sample-minimal	oer	00	0	confirmed by independent implementations
+FruitUserConstraints	Even-Count	sample-minimal	der	020100	0	confirmed by independent implementations
+FruitUserConstraints	Even-Count	sample-minimal	cxer	<Even-Count>0</Even-Count>	0	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUserConstraints	Even-Count	sample-full	uper	FF	255	confirmed by independent implementations
+FruitUserConstraints	Even-Count	sample-full	aper	FF	255	confirmed by independent implementations
+FruitUserConstraints	Even-Count	sample-full	oer	FF	255	confirmed by independent implementations
+FruitUserConstraints	Even-Count	sample-full	der	020200FF	255	confirmed by independent implementations
+FruitUserConstraints	Even-Count	sample-full	cxer	<Even-Count>255</Even-Count>	255	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUserConstraints	Even-Count	sample-random-0	uper	8C	140	confirmed by independent implementations
+FruitUserConstraints	Even-Count	sample-random-0	aper	8C	140	confirmed by independent implementations
+FruitUserConstraints	Even-Count	sample-random-0	oer	8C	140	confirmed by independent implementations
+FruitUserConstraints	Even-Count	sample-random-0	der	0202008C	140	confirmed by independent implementations
+FruitUserConstraints	Even-Count	sample-random-0	cxer	<Even-Count>140</Even-Count>	140	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUserConstraints	Even-Count	sample-random-1	uper	23	35	confirmed by independent implementations
+FruitUserConstraints	Even-Count	sample-random-1	aper	23	35	confirmed by independent implementations
+FruitUserConstraints	Even-Count	sample-random-1	oer	23	35	confirmed by independent implementations
+FruitUserConstraints	Even-Count	sample-random-1	der	020123	35	confirmed by independent implementations
+FruitUserConstraints	Even-Count	sample-random-1	cxer	<Even-Count>35</Even-Count>	35	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUserConstraints	Even-Count	sample-random-2	uper	D8	216	confirmed by independent implementations
+FruitUserConstraints	Even-Count	sample-random-2	aper	D8	216	confirmed by independent implementations
+FruitUserConstraints	Even-Count	sample-random-2	oer	D8	216	confirmed by independent implementations
+FruitUserConstraints	Even-Count	sample-random-2	der	020200D8	216	confirmed by independent implementations
+FruitUserConstraints	Even-Count	sample-random-2	cxer	<Even-Count>216</Even-Count>	216	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUserConstraints	Even-Count	sample-random-3	uper	81	129	confirmed by independent implementations
+FruitUserConstraints	Even-Count	sample-random-3	aper	81	129	confirmed by independent implementations
+FruitUserConstraints	Even-Count	sample-random-3	oer	81	129	confirmed by independent implementations
+FruitUserConstraints	Even-Count	sample-random-3	der	02020081	129	confirmed by independent implementations
+FruitUserConstraints	Even-Count	sample-random-3	cxer	<Even-Count>129</Even-Count>	129	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUserConstraints	Even-Count	sample-random-4	uper	08	8	confirmed by independent implementations
+FruitUserConstraints	Even-Count	sample-random-4	aper	08	8	confirmed by independent implementations
+FruitUserConstraints	Even-Count	sample-random-4	oer	08	8	confirmed by independent implementations
+FruitUserConstraints	Even-Count	sample-random-4	der	020108	8	confirmed by independent implementations
+FruitUserConstraints	Even-Count	sample-random-4	cxer	<Even-Count>8</Even-Count>	8	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUserConstraints	Sealed-Count	sample-minimal	uper	00	""	confirmed by independent implementations
+FruitUserConstraints	Sealed-Count	sample-minimal	aper	00	""	confirmed by independent implementations
+FruitUserConstraints	Sealed-Count	sample-minimal	oer	00	""	confirmed by independent implementations
+FruitUserConstraints	Sealed-Count	sample-minimal	der	0400	""	confirmed by independent implementations
+FruitUserConstraints	Sealed-Count	sample-minimal	cxer	<Sealed-Count/>	""	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUserConstraints	Sealed-Count	sample-full	uper	080102030405060708	"0102030405060708"	confirmed by independent implementations
+FruitUserConstraints	Sealed-Count	sample-full	aper	080102030405060708	"0102030405060708"	confirmed by independent implementations
+FruitUserConstraints	Sealed-Count	sample-full	oer	080102030405060708	"0102030405060708"	confirmed by independent implementations
+FruitUserConstraints	Sealed-Count	sample-full	der	04080102030405060708	"0102030405060708"	confirmed by independent implementations
+FruitUserConstraints	Sealed-Count	sample-full	cxer	<Sealed-Count>0102030405060708</Sealed-Count>	"0102030405060708"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUserConstraints	Sealed-Count	sample-random-0	uper	03974ED9	"974ED9"	confirmed by independent implementations
+FruitUserConstraints	Sealed-Count	sample-random-0	aper	03974ED9	"974ED9"	confirmed by independent implementations
+FruitUserConstraints	Sealed-Count	sample-random-0	oer	03974ED9	"974ED9"	confirmed by independent implementations
+FruitUserConstraints	Sealed-Count	sample-random-0	der	0403974ED9	"974ED9"	confirmed by independent implementations
+FruitUserConstraints	Sealed-Count	sample-random-0	cxer	<Sealed-Count>974ED9</Sealed-Count>	"974ED9"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUserConstraints	Sealed-Count	sample-random-1	uper	04614893E0	"614893E0"	confirmed by independent implementations
+FruitUserConstraints	Sealed-Count	sample-random-1	aper	04614893E0	"614893E0"	confirmed by independent implementations
+FruitUserConstraints	Sealed-Count	sample-random-1	oer	04614893E0	"614893E0"	confirmed by independent implementations
+FruitUserConstraints	Sealed-Count	sample-random-1	der	0404614893E0	"614893E0"	confirmed by independent implementations
+FruitUserConstraints	Sealed-Count	sample-random-1	cxer	<Sealed-Count>614893E0</Sealed-Count>	"614893E0"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUserConstraints	Sealed-Count	sample-random-3	uper	06E7F9B1F012C9	"E7F9B1F012C9"	confirmed by independent implementations
+FruitUserConstraints	Sealed-Count	sample-random-3	aper	06E7F9B1F012C9	"E7F9B1F012C9"	confirmed by independent implementations
+FruitUserConstraints	Sealed-Count	sample-random-3	oer	06E7F9B1F012C9	"E7F9B1F012C9"	confirmed by independent implementations
+FruitUserConstraints	Sealed-Count	sample-random-3	der	0406E7F9B1F012C9	"E7F9B1F012C9"	confirmed by independent implementations
+FruitUserConstraints	Sealed-Count	sample-random-3	cxer	<Sealed-Count>E7F9B1F012C9</Sealed-Count>	"E7F9B1F012C9"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUserConstraints	Sealed-Count	sample-random-4	uper	02A8B3	"A8B3"	confirmed by independent implementations
+FruitUserConstraints	Sealed-Count	sample-random-4	aper	02A8B3	"A8B3"	confirmed by independent implementations
+FruitUserConstraints	Sealed-Count	sample-random-4	oer	02A8B3	"A8B3"	confirmed by independent implementations
+FruitUserConstraints	Sealed-Count	sample-random-4	der	0402A8B3	"A8B3"	confirmed by independent implementations
+FruitUserConstraints	Sealed-Count	sample-random-4	cxer	<Sealed-Count>A8B3</Sealed-Count>	"A8B3"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUserConstraints	Basket	sample-minimal	uper	01000C00	{"count":0,"label":"0"}	confirmed by independent implementations
+FruitUserConstraints	Basket	sample-minimal	aper	01000030	{"count":0,"label":"0"}	confirmed by independent implementations
+FruitUserConstraints	Basket	sample-minimal	oer	01000130	{"count":0,"label":"0"}	confirmed by independent implementations
+FruitUserConstraints	Basket	sample-minimal	der	3006800100810130	{"count":0,"label":"0"}	confirmed by independent implementations
+FruitUserConstraints	Basket	sample-minimal	cxer	<Basket><count>0</count><label>0</label></Basket>	{"count":0,"label":"0"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUserConstraints	Basket	sample-full	uper	012AEC18B266D1AB66E0	{"count":42,"label":"01234567"}	confirmed by independent implementations
+FruitUserConstraints	Basket	sample-full	aper	012AE03031323334353637	{"count":42,"label":"01234567"}	confirmed by independent implementations
+FruitUserConstraints	Basket	sample-full	oer	012A083031323334353637	{"count":42,"label":"01234567"}	confirmed by independent implementations
+FruitUserConstraints	Basket	sample-full	der	300D80012A81083031323334353637	{"count":42,"label":"01234567"}	confirmed by independent implementations
+FruitUserConstraints	Basket	sample-full	cxer	<Basket><count>42</count><label>01234567</label></Basket>	{"count":42,"label":"01234567"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUserConstraints	Basket	sample-random-0	uper	0200F2D11939DD922C60	{"count":242,"label":"D29ndEF"}	confirmed by independent implementations
+FruitUserConstraints	Basket	sample-random-0	aper	0200F2C04432396E644546	{"count":242,"label":"D29ndEF"}	confirmed by independent implementations
+FruitUserConstraints	Basket	sample-random-0	oer	0200F2074432396E644546	{"count":242,"label":"D29ndEF"}	confirmed by independent implementations
+FruitUserConstraints	Basket	sample-random-0	der	300D800200F281074432396E644546	{"count":242,"label":"D29ndEF"}	confirmed by independent implementations
+FruitUserConstraints	Basket	sample-random-0	cxer	<Basket><count>242</count><label>D29ndEF</label></Basket>	{"count":242,"label":"D29ndEF"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUserConstraints	Basket	sample-random-1	uper	0201E3FAE470D1D3AB5A80	{"count":483,"label":"kHphtu5T"}	confirmed by independent implementations
+FruitUserConstraints	Basket	sample-random-1	aper	0201E3E06B48706874753554	{"count":483,"label":"kHphtu5T"}	confirmed by independent implementations
+FruitUserConstraints	Basket	sample-random-1	oer	0201E3086B48706874753554	{"count":483,"label":"kHphtu5T"}	confirmed by independent implementations
+FruitUserConstraints	Basket	sample-random-1	der	300E800201E381086B48706874753554	{"count":483,"label":"kHphtu5T"}	confirmed by independent implementations
+FruitUserConstraints	Basket	sample-random-1	cxer	<Basket><count>483</count><label>kHphtu5T</label></Basket>	{"count":483,"label":"kHphtu5T"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUserConstraints	Basket	sample-random-2	uper	02FF27FA3131D929BD4D60	{"count":-217,"label":"hb1lJ7Tk"}	confirmed by independent implementations
+FruitUserConstraints	Basket	sample-random-2	aper	02FF27E06862316C4A37546B	{"count":-217,"label":"hb1lJ7Tk"}	confirmed by independent implementations
+FruitUserConstraints	Basket	sample-random-2	oer	02FF27086862316C4A37546B	{"count":-217,"label":"hb1lJ7Tk"}	confirmed by independent implementations
+FruitUserConstraints	Basket	sample-random-2	der	300E8002FF2781086862316C4A37546B	{"count":-217,"label":"hb1lJ7Tk"}	confirmed by independent implementations
+FruitUserConstraints	Basket	sample-random-2	cxer	<Basket><count>-217</count><label>hb1lJ7Tk</label></Basket>	{"count":-217,"label":"hb1lJ7Tk"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUserConstraints	Basket	sample-random-3	uper	02FDD4FE76DAEDB1CE8A00	{"count":-556,"label":"ymZvl9hP"}	confirmed by independent implementations
+FruitUserConstraints	Basket	sample-random-3	aper	02FDD4E0796D5A766C396850	{"count":-556,"label":"ymZvl9hP"}	confirmed by independent implementations
+FruitUserConstraints	Basket	sample-random-3	oer	02FDD408796D5A766C396850	{"count":-556,"label":"ymZvl9hP"}	confirmed by independent implementations
+FruitUserConstraints	Basket	sample-random-3	der	300E8002FDD48108796D5A766C396850	{"count":-556,"label":"ymZvl9hP"}	confirmed by independent implementations
+FruitUserConstraints	Basket	sample-random-3	cxer	<Basket><count>-556</count><label>ymZvl9hP</label></Basket>	{"count":-556,"label":"ymZvl9hP"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitUserConstraints	Basket	sample-random-4	uper	0161B32C6DA6D3D0	{"count":97,"label":"LXmS4z"}	confirmed by independent implementations
+FruitUserConstraints	Basket	sample-random-4	aper	0161A04C586D53347A	{"count":97,"label":"LXmS4z"}	confirmed by independent implementations
+FruitUserConstraints	Basket	sample-random-4	oer	0161064C586D53347A	{"count":97,"label":"LXmS4z"}	confirmed by independent implementations
+FruitUserConstraints	Basket	sample-random-4	der	300B80016181064C586D53347A	{"count":97,"label":"LXmS4z"}	confirmed by independent implementations
+FruitUserConstraints	Basket	sample-random-4	cxer	<Basket><count>97</count><label>LXmS4z</label></Basket>	{"count":97,"label":"LXmS4z"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type

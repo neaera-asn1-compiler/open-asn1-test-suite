@@ -1,0 +1,53 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- JER instructions assigned in an encoding control section, and the order in which instructions
+-- of one category replace and remove each other.
+-- Tests X.697 7.5, 9.9, 11, 12.2, 12.3, 13, 15, 18, 19, 30.3.2 a; X.680 54; X.691 10.6.4;
+-- X.696 8.4.3; X.690 8.1.1.5.
+
+FruitJerTargets { joint-iso-itu-t example(999) asn1-test-suite(1) x697(697) instruction-targets(12) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+-- Every ENUMERATED of the module gets the TEXT of the section (12.3), and a type reference brings it
+-- along (9.9, 13.1.2).
+Grade ::= ENUMERATED { first-class, second-class }
+
+-- The section gives each OCTET STRING a BASE64 (12.3) and then takes it from the type of each type
+-- assignment (12.2.2, 13.1.3, 13.2): this one is written in hex, and the one written in place in
+-- Shipment in Base64.
+Token ::= OCTET STRING (SIZE (2))
+
+-- Every CHOICE is UNWRAPPED (12.3).
+Mark ::= CHOICE {
+   seal-code VisibleString (SIZE (1..8)),
+   crate-count INTEGER (0..99)
+}
+
+-- A prefix comes after the section (13.1.4): it removes the TEXT (13.2) or the UNWRAPPED, or puts
+-- another TEXT in place of the one there (13.3.2).
+Shipment ::= SEQUENCE {
+   grade Grade,
+   plain-grade [JER:NOT TEXT] Grade,
+   camel-grade [JER:TEXT ALL AS LOWERCAMELCASED] Grade,
+   seal OCTET STRING (SIZE (2)),
+   token Token,
+   mark Mark,
+   wrapped-mark [JER:NOT UNWRAPPED] Mark
+}
+
+-- The key of an object is written as the TEXT of its type makes it (30.3.2 a NOTE).
+Ripeness ::= ENUMERATED { unripe, ripe }
+
+Counts ::= [JER:OBJECT] SET OF SEQUENCE {
+   stage Ripeness,
+   count INTEGER (0..999)
+}
+
+ENCODING-CONTROL JER
+   [TEXT ALL AS UPPERCASED] ENUMERATED
+   [BASE64] OCTET STRING
+   [NOT BASE64] ALL
+   [UNWRAPPED] CHOICE
+
+END

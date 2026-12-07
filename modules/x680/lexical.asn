@@ -1,0 +1,123 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- Lexical items: comments, names, numbers and string literals.  The type names that differ only in
+-- case are in case-names.asn, and those that programming languages predefine in predefined-names.asn.
+-- Tests X.680 clause 12.  Comments may hold any character (12.6.3): café, piña, 苹果.
+
+FruitLexical { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) lexical(12) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+-- This comment ends at the next two hyphens, so the module defines Melon (12.6.3). -- Melon ::= INTEGER
+
+/* A comment that starts with a slash and an asterisk ends at its matching end (12.6.4).
+   /* It may nest. */  -- and the two hyphens here mean nothing.
+   The module does not define Gourd.
+   Gourd ::= BOOLEAN
+*/
+
+-- A slash and an asterisk mean nothing inside a comment that starts with two hyphens: /*
+Berry ::= INTEGER -- a comment that ends the line
+Currant ::= INTEGER -- this comment ends here, so Currant is INTEGER (0..9) -- (0..9)
+
+-- Two assignments on one line need no white space between them beyond what separates items (12.1.5).
+Seed ::= BOOLEAN  Pit ::= NULL
+
+-- Hyphens and digits in names (12.2, 12.3).
+Blood-Orange ::= SEQUENCE {
+   peel-thickness-mm2 INTEGER (0..40),
+   wedge-count INTEGER (0..20)
+}
+
+-- Names that differ only in hyphens and case map to one name in many programming languages.
+Ripeness ::= SEQUENCE {
+   ripe-pear BOOLEAN,
+   ripePear BOOLEAN,
+   ripe-Pear BOOLEAN,
+   ripepear BOOLEAN
+}
+
+-- Words that programming languages reserve are valid ASN.1 names.
+Keywords ::= SEQUENCE {
+   class INTEGER (0..1),
+   default BOOLEAN,
+   int INTEGER (0..1),
+   object BOOLEAN,
+   string BOOLEAN,
+   override BOOLEAN,
+   void BOOLEAN,
+   null BOOLEAN,
+   true BOOLEAN,
+   false BOOLEAN,
+   new BOOLEAN,
+   delete BOOLEAN,
+   function BOOLEAN,
+   var BOOLEAN,
+   self BOOLEAN,
+   this BOOLEAN,
+   in BOOLEAN,
+   is BOOLEAN,
+   when BOOLEAN,
+   def BOOLEAN,
+   end BOOLEAN,
+   type BOOLEAN,
+   package BOOLEAN,
+   import BOOLEAN,
+   return BOOLEAN,
+   operator BOOLEAN,
+   template BOOLEAN,
+   namespace BOOLEAN,
+   struct BOOLEAN,
+   union BOOLEAN,
+   enum BOOLEAN,
+   goto BOOLEAN,
+   local BOOLEAN,
+   nil BOOLEAN,
+   and BOOLEAN,
+   or BOOLEAN,
+   not BOOLEAN,
+   repeat BOOLEAN,
+   then BOOLEAN,
+   value BOOLEAN,
+   size BOOLEAN,
+   length BOOLEAN,
+   hash-code BOOLEAN,
+   to-string BOOLEAN,
+   equals BOOLEAN
+}
+
+-- Enumerations whose items are reserved words of programming languages.
+Keyword-Items ::= ENUMERATED { class, default, int, null, true, false, new, none, self }
+
+-- A long name.
+A-Very-Long-Type-Reference-Name-For-A-Box-Of-Ripe-Apples-Picked-Early-In-The-Morning-From-The-East-Orchard ::= SEQUENCE {
+   a-very-long-identifier-for-the-number-of-apples-in-the-box-counted-at-the-packing-house INTEGER (0..500)
+}
+
+-- A number is a series of digits with no leading zero (12.8).
+Crate-Weight ::= INTEGER (0..1234567890123)
+zero-weight Crate-Weight ::= 0
+heavy-weight Crate-Weight ::= 1234567890123
+
+-- White space may appear inside binary and hexadecimal strings (12.10, 12.12).
+Seed-Pattern ::= BIT STRING (SIZE (12))
+seed-pattern-binary Seed-Pattern ::= '1010 1111 0000'B
+Peel-Code ::= OCTET STRING (SIZE (4))
+peel-code-hex Peel-Code ::= 'DE AD BE EF'H
+empty-peel OCTET STRING ::= ''H
+
+-- A quotation mark inside a character string is written twice (12.14.1).
+Label ::= VisibleString
+quoted-label Label ::= "Say ""cheese"" to the peach"
+
+-- A character string may span lines.  The white space next to the line end is not part of it (12.14.1).
+wrapped-label Label ::= "Apples, pears
+                         and plums"
+
+-- Real numbers (12.9).
+Juice-Ratio ::= REAL
+half-ratio Juice-Ratio ::= 0.5
+large-ratio Juice-Ratio ::= 2.5E3
+small-ratio Juice-Ratio ::= 1e-3
+
+END

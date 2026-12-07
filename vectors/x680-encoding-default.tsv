@@ -1,0 +1,21 @@
+module	type	label	encoding	octets	jer	clause
+FruitEncodingDefault	Stall-Sign	fresh	uper	2CB1B965E7A0	{"stall":12,"motto":"Fresh"}	X.680 13.5, 31.3.3; X.691 10.6.4; X.696 8.4.3; X.690 8.1.1.5; X.680 25.2, 25.3; X.691 19, 13.2.5, 30.5.7; X.696 16, 10, 27; X.690 8.9, 8.21
+FruitEncodingDefault	Stall-Sign	fresh	aper	2CA04672657368	{"stall":12,"motto":"Fresh"}	X.680 13.5, 31.3.3; X.691 10.6.4; X.696 8.4.3; X.690 8.1.1.5; X.680 25.2, 25.3; X.691 19, 13.2.5, 30.5.7; X.696 16, 10, 27; X.690 8.9, 8.21
+FruitEncodingDefault	Stall-Sign	fresh	oer	0C054672657368	{"stall":12,"motto":"Fresh"}	X.680 13.5, 31.3.3; X.691 10.6.4; X.696 8.4.3; X.690 8.1.1.5; X.680 25.2, 25.3; X.691 19, 13.2.5, 30.5.7; X.696 16, 10, 27; X.690 8.9, 8.21
+FruitEncodingDefault	Stall-Sign	fresh	der	300A80010C81054672657368	{"stall":12,"motto":"Fresh"}	X.680 13.5, 31.3.3; X.691 10.6.4; X.696 8.4.3; X.690 8.1.1.5; X.680 25.2, 25.3; X.691 19, 13.2.5, 30.5.7; X.696 16, 10, 27; X.690 8.9, 8.21
+FruitEncodingDefault	Stall-Sign	fresh	cxer	<Stall-Sign><stall>12</stall><motto>Fresh</motto></Stall-Sign>	{"stall":12,"motto":"Fresh"}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEncodingDefault	Stall-Sign	blank	uper	FC00	{"stall":64,"motto":""}	X.680 13.5, 31.3.3; X.691 10.6.4; X.696 8.4.3; X.690 8.1.1.5; X.680 25.2, 25.3; X.691 19, 13.2.5, 30.5.7; X.696 16, 10, 27; X.690 8.9, 8.21
+FruitEncodingDefault	Stall-Sign	blank	aper	FC00	{"stall":64,"motto":""}	X.680 13.5, 31.3.3; X.691 10.6.4; X.696 8.4.3; X.690 8.1.1.5; X.680 25.2, 25.3; X.691 19, 13.2.5, 30.5.7; X.696 16, 10, 27; X.690 8.9, 8.21
+FruitEncodingDefault	Stall-Sign	blank	oer	4000	{"stall":64,"motto":""}	X.680 13.5, 31.3.3; X.691 10.6.4; X.696 8.4.3; X.690 8.1.1.5; X.680 25.2, 25.3; X.691 19, 13.2.5, 30.5.7; X.696 16, 10, 27; X.690 8.9, 8.21
+FruitEncodingDefault	Stall-Sign	blank	der	30058001408100	{"stall":64,"motto":""}	X.680 13.5, 31.3.3; X.691 10.6.4; X.696 8.4.3; X.690 8.1.1.5; X.680 25.2, 25.3; X.691 19, 13.2.5, 30.5.7; X.696 16, 10, 27; X.690 8.9, 8.21
+FruitEncodingDefault	Stall-Sign	blank	cxer	<Stall-Sign><stall>64</stall><motto/></Stall-Sign>	{"stall":64,"motto":""}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEncodingDefault	Stall-Number	lowest	uper	00	1	X.680 31.2.2, 31.2.4; X.691 13.2.5; X.696 10; X.690 8.3, 8.14
+FruitEncodingDefault	Stall-Number	lowest	aper	00	1	X.680 31.2.2, 31.2.4; X.691 13.2.5; X.696 10; X.690 8.3, 8.14
+FruitEncodingDefault	Stall-Number	lowest	oer	01	1	X.680 31.2.2, 31.2.4; X.691 13.2.5; X.696 10; X.690 8.3, 8.14
+FruitEncodingDefault	Stall-Number	lowest	der	490101	1	X.680 31.2.2, 31.2.4; X.691 13.2.5; X.696 10; X.690 8.3, 8.14
+FruitEncodingDefault	Stall-Number	lowest	cxer	<Stall-Number>1</Stall-Number>	1	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEncodingDefault	Stall-Pair	highest	uper	FF80	{"first":64,"second":7}	X.680 13.5, 31.3.3; X.691 10.6.4; X.696 8.4.3; X.690 8.1.1.5; X.680 31.2.2, 25.2, 25.3, 31.2.7; X.691 19, 13.2.5; X.696 16, 10; X.690 8.9, 8.14
+FruitEncodingDefault	Stall-Pair	highest	aper	FF80	{"first":64,"second":7}	X.680 13.5, 31.3.3; X.691 10.6.4; X.696 8.4.3; X.690 8.1.1.5; X.680 31.2.2, 25.2, 25.3, 31.2.7; X.691 19, 13.2.5; X.696 16, 10; X.690 8.9, 8.14
+FruitEncodingDefault	Stall-Pair	highest	oer	4007	{"first":64,"second":7}	X.680 13.5, 31.3.3; X.691 10.6.4; X.696 8.4.3; X.690 8.1.1.5; X.680 31.2.2, 25.2, 25.3, 31.2.7; X.691 19, 13.2.5; X.696 16, 10; X.690 8.9, 8.14
+FruitEncodingDefault	Stall-Pair	highest	der	3006800140810107	{"first":64,"second":7}	X.680 13.5, 31.3.3; X.691 10.6.4; X.696 8.4.3; X.690 8.1.1.5; X.680 31.2.2, 25.2, 25.3, 31.2.7; X.691 19, 13.2.5; X.696 16, 10; X.690 8.9, 8.14
+FruitEncodingDefault	Stall-Pair	highest	cxer	<Stall-Pair><first>64</first><second>7</second></Stall-Pair>	{"first":64,"second":7}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type

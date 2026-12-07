@@ -1,0 +1,64 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- SET types, and the order of their components on the wire.
+-- Tests X.680 clauses 27 and 8.6; X.690 8.11, 9.3 and 10.3; X.691 clause 21; X.696 clause 18;
+-- X.697 clause 29.  DER, CER, PER and OER write the components of a SET in the canonical order of
+-- their tags (X.680 8.6), not in the order of the definition.
+
+FruitSet { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) set(27) automatic(1) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+-- Automatic tags follow the order of the definition, so the canonical order is the same.
+Picnic ::= SET {
+   sandwiches INTEGER (0..10),
+   grapes BOOLEAN OPTIONAL,
+   blanket UTF8String DEFAULT "plaid"
+}
+picnic Picnic ::= { grapes TRUE, sandwiches 4 }
+
+-- An empty SET.
+Empty-Basket ::= SET {}
+
+END
+
+FruitSetTags { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) set(27) tags(2) }
+DEFINITIONS IMPLICIT TAGS ::= BEGIN
+
+-- Components with universal tags, written out of tag order: BOOLEAN is 1, INTEGER 2, NULL 5,
+-- UTF8String 12 (X.680 8.6; X.690 10.3; X.691 21.1; X.696 18).
+Market-Day ::= SET {
+   stalls INTEGER,
+   name UTF8String,
+   raining BOOLEAN,
+   closed NULL OPTIONAL
+}
+market-day Market-Day ::= { stalls 12, name "Saturday", raining FALSE }
+
+-- Written tags out of order, across the classes: universal, application, context, private (8.6).
+Stall-Count ::= SET {
+   sold [PRIVATE 1] INTEGER,
+   left [3] INTEGER,
+   spoiled [APPLICATION 7] INTEGER,
+   given [0] INTEGER OPTIONAL,
+   open BOOLEAN
+}
+
+-- An untagged CHOICE among the components sorts by the least tag of its alternatives (8.6).
+Payment ::= CHOICE { cash [5] INTEGER, card [2] VisibleString }
+Sale ::= SET {
+   item [4] UTF8String,
+   payment Payment,
+   receipt [1] BOOLEAN
+}
+
+-- A SET with an extension marker and additions, whose tags must be greater than the others (27.3).
+Stall-Stock ::= SET {
+   apples [0] INTEGER,
+   pears [1] INTEGER,
+   ...,
+   plums [2] INTEGER OPTIONAL,
+   figs [3] INTEGER OPTIONAL
+}
+
+END

@@ -1,0 +1,9 @@
+module	type	label	encoding	octets	jer	clause
+FruitCanonicalOrder	Tray-Marks	asterisk-outside	uper	-	"(*)"	X.680 51.7, 43.6
+FruitCanonicalOrder	Tray-Marks	asterisk-outside	aper	-	"(*)"	X.680 51.7, 43.6
+FruitCanonicalOrder	Tray-Marks	asterisk-outside	oer	-	"(*)"	X.680 51.7, 43.6
+FruitCanonicalOrder	Tray-Marks	asterisk-outside	der	-	"(*)"	X.680 51.7, 43.6
+FruitCanonicalOrder	Bracket-Marks	before-range	uper	-	"{w}"	X.680 51.7, 43.7
+FruitCanonicalOrder	Bracket-Marks	before-range	aper	-	"{w}"	X.680 51.7, 43.7
+FruitCanonicalOrder	Bracket-Marks	before-range	oer	-	"{w}"	X.680 51.7, 43.7
+FruitCanonicalOrder	Bracket-Marks	before-range	der	-	"{w}"	X.680 51.7, 43.7

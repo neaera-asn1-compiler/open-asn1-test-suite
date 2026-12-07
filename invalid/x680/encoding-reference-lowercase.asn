@@ -1,0 +1,18 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- An encoding reference with lower-case letters.
+-- A compiler must reject it.
+-- Breaks X.680 clause 12.25.
+
+FruitInvalidEncodingReferenceLowercase { joint-iso-itu-t example(999) asn1-test-suite(1) invalid(2) x680(680) encoding-reference-lowercase(30) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+Plum-Tray ::= SEQUENCE {
+   count INTEGER (0..50)
+}
+
+ENCODING-CONTROL Xer
+   [ATTRIBUTE] Plum-Tray.count
+
+END

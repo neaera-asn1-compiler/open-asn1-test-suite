@@ -1,0 +1,16 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- An identifier field with a default value.
+-- A compiler must reject it.
+-- Breaks X.681 clause 9.6.
+
+FruitInvalidUniqueWithDefault { joint-iso-itu-t example(999) asn1-test-suite(1) invalid(2) x681(681) unique-with-default(3) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+FRUIT-KIND ::= CLASS {
+   &code INTEGER UNIQUE DEFAULT 0,
+   &Size
+}
+
+END

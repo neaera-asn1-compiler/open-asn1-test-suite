@@ -1,0 +1,24 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A type field used as a type with no table constraint: a type assignment and a component that are
+-- open types of any type.  The suite gives them no values, as nothing in a value names its type.
+-- Tests X.681 clauses 14.1, 14.2, 14.5.
+
+FruitUnconstrainedOpenTypes { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) unconstrained-open-types(20) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+CRATE-KIND ::= CLASS {
+   &code INTEGER (0..15) UNIQUE,
+   &Contents
+}
+
+-- An open type (14.2)
+Any-Contents ::= CRATE-KIND.&Contents
+
+Loose-Crate ::= SEQUENCE {
+   code CRATE-KIND.&code,
+   contents CRATE-KIND.&Contents
+}
+
+END

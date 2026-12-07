@@ -1,0 +1,3 @@
+module	type	label	jer
+FruitObjectReferences	Crate	fruit	{"code":1,"contents":42}
+FruitObjectReferences	Crate	notes	{"code":3,"contents":"Hill"}

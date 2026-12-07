@@ -1,0 +1,49 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A module that imports from every other module of the unit.
+-- Tests X.680 clauses 13.9 to 13.20 and 14.
+
+FruitImportsTop { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) imports(13) top(7) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+-- Nothing is exported (13.13 c).
+EXPORTS ;
+
+IMPORTS
+   -- Apple-Count comes through FruitImportsMiddle, which imports it (13.16 a).
+   Apple-Count, Basket FROM FruitImportsMiddle
+      { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) imports(13) middle(2) }
+   -- Count comes from two modules, so it is used only as Module.Count (13.20, 14.7).
+   Pear-Cultivar, Count, max-apples FROM FruitImportsBase
+      { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) imports(13) base(1) }
+   Count FROM FruitImportsOther
+      { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) imports(13) other(3) }
+   -- The latest version: FruitPricesTwo, under another name (13.10, 13.16 f i).
+   Price FROM FruitPrices
+      { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) imports(13) prices(4) 1 } WITH SUCCESSORS
+   -- The greatest module under stores(5): FruitStoreWest (13.16 f ii).
+   Crate FROM FruitStore
+      { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) imports(13) stores(5) } WITH DESCENDANTS
+   -- A module with no identifier (13.12).
+   Plain-Flag FROM FruitImportsPlain
+   -- An identifier given by a value reference is in the unit imports-by-reference.
+   Label FROM FruitImportsLabels
+      { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) imports(13) labels(6) };
+
+-- An imported value in a constraint (13.19).
+Big-Load ::= INTEGER (max-apples..1000)
+
+Stock-Report ::= SEQUENCE {
+   apples Apple-Count,
+   basket Basket,
+   kind Pear-Cultivar,
+   small-count FruitImportsBase.Count,
+   large-count FruitImportsOther.Count,
+   price Price,
+   crate Crate,
+   label Label,
+   flag Plain-Flag
+}
+
+END

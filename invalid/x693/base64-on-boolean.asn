@@ -1,0 +1,13 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A BASE64 instruction on a boolean type.
+-- A compiler must reject it.
+-- Breaks X.693 clause 21.2.1.
+
+FruitInvalidBase64OnBoolean { joint-iso-itu-t example(999) asn1-test-suite(1) invalid(2) x693(693) base64-on-boolean(8) }
+DEFINITIONS XER INSTRUCTIONS AUTOMATIC TAGS ::= BEGIN
+
+Seeded ::= [BASE64] BOOLEAN
+
+END

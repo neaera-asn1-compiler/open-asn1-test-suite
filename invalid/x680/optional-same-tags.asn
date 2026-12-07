@@ -1,0 +1,16 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- An optional component and the component after it with the same tag, in a module of IMPLICIT TAGS.
+-- A compiler must reject it.
+-- Breaks X.680 clause 25.6.1.
+
+FruitInvalidOptionalSameTags { joint-iso-itu-t example(999) asn1-test-suite(1) invalid(2) x680(680) optional-same-tags(12) }
+DEFINITIONS IMPLICIT TAGS ::= BEGIN
+
+Ripeness-Check ::= SEQUENCE {
+   soft [0] BOOLEAN OPTIONAL,
+   sweet [0] BOOLEAN
+}
+
+END

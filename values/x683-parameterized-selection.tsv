@@ -1,0 +1,3 @@
+module	type	label	jer
+FruitParameterizedSelection	Order-Line	rush	{"amount":5,"label":"Hi","urgent":true}
+FruitParameterizedSelection	Order-Line	full	{"amount":63,"label":"Orchards","urgent":false}

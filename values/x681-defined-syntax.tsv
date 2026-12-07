@@ -1,0 +1,4 @@
+module	type	label	jer
+FruitDefinedSyntax	Shelf-Item	top-shelf	{"slot":1,"item":5}
+FruitDefinedSyntax	Shelf-Item	middle-shelf	{"slot":2,"item":{"grower":"Ridge","sealed":false}}
+FruitDefinedSyntax	Shelf-Item	bottom-shelf	{"slot":3,"item":true,"label":"low"}

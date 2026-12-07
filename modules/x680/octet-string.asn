@@ -1,0 +1,48 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- OCTET STRING types: sizes and values.
+-- Tests X.680 clause 23 and 51.5; X.690 8.7 and 10.2; X.691 clause 17; X.696 clause 14; X.697
+-- clause 25.
+
+FruitOctetString { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) octet-string(23) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+-- No constraint (23.1).
+Crate-Label ::= OCTET STRING
+
+-- Values in hexadecimal, binary and empty (23.3, 23.6, 23.7).
+label-hex Crate-Label ::= '0102A0FF'H
+label-binary Crate-Label ::= '11110000 00001111'B
+label-empty Crate-Label ::= ''H
+
+-- An odd number of hexadecimal digits gains a trailing zero (23.8).
+label-odd Crate-Label ::= 'ABC'H
+
+-- Fixed sizes on each side of the PER limits (X.691 17.5 to 17.7).
+Empty-Label ::= OCTET STRING (SIZE (0))
+Stem-Code ::= OCTET STRING (SIZE (2))
+Leaf-Code ::= OCTET STRING (SIZE (3))
+Big-Block ::= OCTET STRING (SIZE (65536))
+
+-- A size range, an extensible size, and a lower bound only (51.5; X.691 17.3 and 17.8).
+Barcode ::= OCTET STRING (SIZE (4..20))
+Barcode-Extensible ::= OCTET STRING (SIZE (8, ...))
+Barcode-At-Least ::= OCTET STRING (SIZE (1..MAX))
+
+-- A union of sizes.  PER encodes the range from the lowest to the highest (X.691 10.3.10).
+Hash-Digest ::= OCTET STRING (SIZE (16 | 32 | 64))
+
+-- A single value.
+Magic ::= OCTET STRING ('CAFE'H)
+
+-- Components, with DEFAULTs in hexadecimal and binary.
+Crate ::= SEQUENCE {
+   label Crate-Label DEFAULT ''H,
+   pair Stem-Code DEFAULT 'BEEF'H,
+   triple Leaf-Code DEFAULT '000000000000000000000001'B,
+   code Barcode OPTIONAL,
+   digest Hash-Digest OPTIONAL
+}
+
+END

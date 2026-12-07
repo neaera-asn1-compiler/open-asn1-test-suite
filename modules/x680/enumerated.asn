@@ -1,0 +1,62 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- ENUMERATED types.
+-- Tests X.680 clause 20; X.690 8.4; X.691 clause 14 and 11.6; X.696 clause 11 and 31.5; X.697
+-- clause 22.
+
+FruitEnumerated { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) enumerated(20) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+-- Items with no numbers take 0, 1, 2 and so on (20.3).
+Color ::= ENUMERATED { green, yellow, red }
+
+-- Items with numbers, not in ascending order.  PER sorts them by number (X.691 14.1).
+Grade ::= ENUMERATED { premium(10), standard(5), juice(0), compost(-3) }
+
+-- Items with and without numbers (20.3).  The items with no number take the lowest free values: plum is 0,
+-- pear is 2, fig is 4.
+Stall-Fruit ::= ENUMERATED { plum, apple(1), pear, cherry(3), fig }
+
+-- One item.  PER writes nothing for it (X.691 14.2 and 11.5.4).
+Only-Kiwi ::= ENUMERATED { kiwi }
+
+-- Numbers that need more than one octet in OER (X.696 11.4).
+Warehouse ::= ENUMERATED { north(1000), south(-1000), east(127), west(128) }
+
+-- An extension marker with no additions (X.680 20.1; X.691 14.3).
+Peel ::= ENUMERATED { thin, thick, ... }
+
+-- Additions after the marker (20.5 and 20.6).
+Season ::= ENUMERATED { spring, summer, ..., autumn, winter(7) }
+
+-- An addition whose number is below a number of the root.  Only earlier additions must have lower
+-- numbers (20.4), and no item may share a number (20.5).
+Box-Size ::= ENUMERATED { small(1), large(9), ..., medium(5) }
+
+-- More than 64 additions: the index of the later ones is not a small number (X.691 11.6.2).
+Varietal ::= ENUMERATED {
+   v0, ...,
+   a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15, a16,
+   a17, a18, a19, a20, a21, a22, a23, a24, a25, a26, a27, a28, a29, a30, a31, a32,
+   a33, a34, a35, a36, a37, a38, a39, a40, a41, a42, a43, a44, a45, a46, a47, a48,
+   a49, a50, a51, a52, a53, a54, a55, a56, a57, a58, a59, a60, a61, a62, a63, a64,
+   a65, a66, a67
+}
+
+-- An ENUMERATED defined as another, with a constraint on its items (X.680 51.2).
+Warm-Color ::= Color (yellow | red)
+
+-- Values (20.8).
+color-red Color ::= red
+season-winter Season ::= winter
+
+-- Components, with a DEFAULT of each kind.
+Stall-Sign ::= SEQUENCE {
+   color Color DEFAULT green,
+   grade Grade DEFAULT standard,
+   season Season,
+   size Box-Size OPTIONAL
+}
+
+END

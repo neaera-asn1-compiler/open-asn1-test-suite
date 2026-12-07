@@ -1,0 +1,64 @@
+unit	clause	kind	summary
+x680/ambiguous-import	X.680 13.20	meaning	A symbol imported from two modules and used without its module name
+x680/choice-same-tags.asn	X.680 29.3	meaning	A CHOICE with two alternatives of one tag
+x680/components-of-set.asn	X.680 25.5	meaning	COMPONENTS OF a SET in a SEQUENCE
+x680/constraint-outside-root.asn	X.680 50.11	meaning	A constraint on an extensible type that refers to a value of its extensions
+x680/duplicate-assignment.asn	X.680 13.21	meaning	Two assignments to one reference in a module
+x680/duplicate-component-names.asn	X.680 25.14	meaning	A SEQUENCE with two components of one name
+x680/enumerated-duplicate-name.asn	X.680 20.2	meaning	An ENUMERATED with one identifier twice
+x680/enumerated-reused-number.asn	X.680 20.5	meaning	An ENUMERATED addition that reuses a number of the root
+x680/export-undefined.asn	X.680 13.13 a	meaning	EXPORTS of a symbol the module does not define
+x680/from-range-descriptor.asn	X.680 51.1, 51.7.1	meaning	A range in FROM on ObjectDescriptor
+x680/hyphen-at-end.asn	X.680 12.2.1	syntax	A type reference that ends in a hyphen
+x680/implicit-untagged-choice.asn	X.680 31.2.9	meaning	IMPLICIT on an untagged CHOICE
+x680/import-not-exported	X.680 13.16 b	meaning	An import of a symbol that its module does not export
+x680/leading-zero.asn	X.680 12.8	syntax	A number with a leading zero
+x680/minus-zero.asn	X.680 19.2	meaning	-0 as an INTEGER value
+x680/missing-component-value.asn	X.680 25.20	meaning	A SEQUENCE value without a mandatory component
+x680/optional-same-tags.asn	X.680 25.6.1	meaning	An OPTIONAL component with the tag of the component after it
+x680/reserved-word.asn	X.680 12.2.2, 16.1	syntax	A reserved word as a type reference
+x680/set-same-tags.asn	X.680 27.3	meaning	A SET with two components of one tag
+x680/size-on-time.asn	X.680 51.1	meaning	SIZE on GeneralizedTime
+x680/two-hyphens.asn	X.680 12.2.1	syntax	A type reference with two adjacent hyphens
+x680/two-module-names	X.680 13.7	meaning	Two modules with one name
+x680/two-module-oids	X.680 13.8	meaning	Two modules with one object identifier
+x680/undefined-reference.asn	X.680 14.4	meaning	A reference to a type that no module assigns
+x680/value-outside-constraint.asn	X.680 16.2	meaning	A value assignment outside the constraint of its type
+x680/version-and-unnumbered.asn	X.680 25.16	meaning	A version number in a module that has an addition outside a numbered group
+x680/encoding-control-twice.asn	X.680 54.2	meaning	Two encoding control sections for XER
+x680/encoding-control-tag.asn	X.680 54.3	meaning	An encoding control section for TAG
+x680/encoding-reference-lowercase.asn	X.680 12.25	syntax	An encoding reference with lower-case letters
+x680/tag-without-reference.asn	X.680 31.2.2	meaning	A tag with no encoding reference where the default encoding reference is XER
+x681/missing-field.asn	X.681 11.5	meaning	An object without a field that is not OPTIONAL
+x681/unique-twice.asn	X.681 9.7	meaning	Two objects of one value of a UNIQUE field in a set
+x681/unique-with-default.asn	X.681 9.6	meaning	A UNIQUE field with a DEFAULT
+x681/class-copy.asn	X.681 8.2	meaning	An object of a class written out again as another class, in a set of the first
+x681/external-object-missing	X.681 8.3	meaning	An external reference to an object that its module doesn't assign
+x682/relation-unknown-component.asn	X.682 10.9	meaning	A component relation that names no component
+x682/relation-object-parameter.asn	X.682 10.7	syntax	A component relation that names an object parameter, not an object set
+x683/wrong-parameter-count.asn	X.683 9.6	meaning	A parameterized type given too few actual parameters
+x683/inconsistent-dummy.asn	X.683 8.5	meaning	A value parameter governed by INTEGER used as a BOOLEAN default
+x683/unused-dummy.asn	X.683 8.6	meaning	A dummy reference never used on the right side
+x683/self-referencing-value.asn	X.683 8.6	meaning	A parameterized value defined as an instance of itself
+x683/growing-recursion.asn	X.683 8.7	meaning	A recursive instance whose actual parameter wraps the dummy reference
+x683/circular-instance.asn	X.683 8.8	meaning	A recursive instance through a mandatory component
+x683/dummy-governs-dummy.asn	X.683 8.9	meaning	A dummy reference governed by another dummy reference that has a governor
+x683/dummy-alone.asn	X.683 8.10	meaning	A parameterized type whose right side is only its dummy reference
+x683/governor-needs-dummy.asn	X.683 8.11	meaning	A dummy reference whose governor needs the dummy reference itself
+x683/incompatible-actual.asn	X.683 8.12	meaning	A BOOLEAN actual parameter for a dummy reference governed by INTEGER
+x683/not-parameterized.asn	X.683 9.3	meaning	Actual parameters given to a type with no parameters
+x683/abstract-syntax-parameter-default.asn	X.683 10.2	meaning	A parameter of an abstract syntax used only as a default, not in a constraint
+x697/base64-on-integer.asn	X.697 15.2, 6.6	meaning	A BASE64 instruction on an integer type
+x697/unwrapped-two-numbers.asn	X.697 19.2.2, 6.6	meaning	An UNWRAPPED choice with two alternatives that are both JSON numbers
+x697/name-collision.asn	X.697 16.2, 6.6	meaning	A NAME instruction that gives a component the name of another
+x697/text-collision.asn	X.697 18.2.3, 6.6	meaning	A TEXT instruction that gives two enumeration items one string
+x697/array-on-set.asn	X.697 14.2, 6.6	meaning	An ARRAY instruction on a set type
+x697/object-optional.asn	X.697 17.2, 6.6	meaning	An OBJECT instruction on a set-of whose pairs have an OPTIONAL value
+x693/untagged-unmodified.asn	X.693 32.2.5, 10.2.1	meaning	An UNTAGGED instruction in a module with no GLOBAL-DEFAULTS MODIFIED-ENCODINGS
+x693/decimal-unmodified.asn	X.693 22.2.3, 10.2.1	meaning	A DECIMAL instruction in a module with no GLOBAL-DEFAULTS MODIFIED-ENCODINGS
+x693/global-defaults-late.asn	X.693 26.2.1, 26.2.3, 10.2.1	meaning	A GLOBAL-DEFAULTS MODIFIED-ENCODINGS after another instruction of the control section
+x693/text-without-qualifier.asn	X.693 31.2.8, 13.12, 10.2.1	meaning	A TEXT instruction in a type prefix, where it can have no qualifying information
+x693/list-of-sequences.asn	X.693 27.2.2, 10.2.1	meaning	A LIST instruction on a list whose items are sequences, which are not character-encodable
+x693/attribute-sequence.asn	X.693 20.2.1, 10.2.1	meaning	An ATTRIBUTE instruction on a component that is a sequence, whose values have XML tags
+x693/untagged-optional-text.asn	X.693 32.2.2, 10.2.1	meaning	An UNTAGGED component that is text and OPTIONAL
+x693/base64-on-boolean.asn	X.693 21.2.1, 10.2.1	meaning	A BASE64 instruction on a boolean type

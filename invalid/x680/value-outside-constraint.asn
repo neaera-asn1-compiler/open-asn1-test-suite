@@ -1,0 +1,15 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A value assigned to a type whose constraint does not allow it.
+-- A compiler must reject it.
+-- Breaks X.680 clause 16.2.
+
+FruitInvalidValueOutsideConstraint { joint-iso-itu-t example(999) asn1-test-suite(1) invalid(2) x680(680) value-outside-constraint(19) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+Box-Count ::= INTEGER (1..12)
+
+big-box Box-Count ::= 30
+
+END

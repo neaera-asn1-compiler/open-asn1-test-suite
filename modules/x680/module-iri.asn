@@ -1,0 +1,13 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A module identified by an object identifier and an IRI.
+-- Tests X.680 clauses 13.1 and 13.8.
+
+FruitModuleIri { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) imports(13) iri(9) }
+   "/2/999/1/680/13/9"
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+Label ::= VisibleString (SIZE (1..8))
+
+END

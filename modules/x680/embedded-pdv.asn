@@ -1,0 +1,36 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- EMBEDDED PDV: the general case, the two predefined cases, and as a component.
+-- Tests X.680 clause 36; X.690 8.17; X.691 clause 28; X.696 clause 25; X.693 8.3; X.697 clause 36.
+
+FruitEmbeddedPdv { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) embedded-pdv(36) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+-- A made-up syntax of crate labels and its octets, which are not the encoding of an ASN.1 type.
+label-abstract OBJECT IDENTIFIER ::= { joint-iso-itu-t example(999) asn1-test-suite(1) syntaxes(7) label(1) }
+label-transfer OBJECT IDENTIFIER ::= { joint-iso-itu-t example(999) asn1-test-suite(1) syntaxes(7) label-octets(2) }
+
+-- No constraint: PER and OER write the identification and the data value, and no presence bit
+-- for the data-value-descriptor, which 36.5 rules out (X.691 28.3; X.696 25.3).
+Label-Data ::= EMBEDDED PDV
+
+-- The identification limited to fixed: PER and OER write only the data value, as an OCTET STRING
+-- (X.691 28.1 a, 28.2; X.696 25.2).  BER has no such case (X.690 8.17.1).
+Fixed-Label ::= EMBEDDED PDV (WITH COMPONENTS { ..., identification (WITH COMPONENTS { fixed PRESENT }) })
+
+-- The syntaxes limited to one value: the other predefined case (X.691 10.3.15).
+Agreed-Label ::= EMBEDDED PDV (WITH COMPONENTS { ...,
+   identification (WITH COMPONENTS { syntaxes ({ abstract label-abstract, transfer label-transfer }) }) })
+
+-- As a component, with an implicit tag in place of the universal tag 11 (36.2).
+Labeled-Crate ::= SEQUENCE {
+   count INTEGER (0..255),
+   label Label-Data OPTIONAL
+}
+
+-- Values in the notation of the associated type (36.8).
+label-by-syntax Label-Data ::= { identification syntax : label-abstract, data-value '0A0B'H }
+label-fixed Fixed-Label ::= { identification fixed : NULL, data-value '0A0B'H }
+
+END

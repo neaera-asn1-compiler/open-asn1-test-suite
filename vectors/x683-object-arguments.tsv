@@ -1,0 +1,16 @@
+module	type	label	encoding	octets	jer	clause
+FruitObjectArguments	Pick-Seal	first-day	uper	201000	{"id":2,"value":1}	X.683 9.5, 9.7; X.681 12.10 a, 14.1; X.682 10.3, 10.6; X.691 11.2, 13.2.5, 11.5.7.1; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 31.2.7 c
+FruitObjectArguments	Pick-Seal	first-day	aper	200100	{"id":2,"value":1}	X.683 9.5, 9.7; X.681 12.10 a, 14.1; X.682 10.3, 10.6; X.691 11.2, 13.2.5, 11.5.7.1; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 31.2.7 c
+FruitObjectArguments	Pick-Seal	first-day	oer	020101	{"id":2,"value":1}	X.683 9.5, 9.7; X.681 12.10 a, 14.1; X.682 10.3, 10.6; X.691 11.2, 13.2.5, 11.5.7.1; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 31.2.7 c
+FruitObjectArguments	Pick-Seal	first-day	der	3008800102A103020101	{"id":2,"value":1}	X.683 9.5, 9.7; X.681 12.10 a, 14.1; X.682 10.3, 10.6; X.691 11.2, 13.2.5, 11.5.7.1; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 31.2.7 c
+FruitObjectArguments	Pick-Seal	first-day	cxer	<Pick-Seal><id>2</id><value><INTEGER>1</INTEGER></value></Pick-Seal>	{"id":2,"value":1}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitObjectArguments	Pick-Seal	last-day	uper	201F00	{"id":2,"value":31}	X.683 9.5, 9.7; X.681 12.10 a, 14.1; X.682 10.3, 10.6; X.691 11.2, 13.2.5, 11.5.7.1; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 31.2.7 c
+FruitObjectArguments	Pick-Seal	last-day	aper	2001F0	{"id":2,"value":31}	X.683 9.5, 9.7; X.681 12.10 a, 14.1; X.682 10.3, 10.6; X.691 11.2, 13.2.5, 11.5.7.1; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 31.2.7 c
+FruitObjectArguments	Pick-Seal	last-day	oer	02011F	{"id":2,"value":31}	X.683 9.5, 9.7; X.681 12.10 a, 14.1; X.682 10.3, 10.6; X.691 11.2, 13.2.5, 11.5.7.1; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 31.2.7 c
+FruitObjectArguments	Pick-Seal	last-day	der	3008800102A10302011F	{"id":2,"value":31}	X.683 9.5, 9.7; X.681 12.10 a, 14.1; X.682 10.3, 10.6; X.691 11.2, 13.2.5, 11.5.7.1; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 31.2.7 c
+FruitObjectArguments	Pick-Seal	last-day	cxer	<Pick-Seal><id>2</id><value><INTEGER>31</INTEGER></value></Pick-Seal>	{"id":2,"value":31}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitObjectArguments	Stem-Seal	in-place	uper	901800	{"id":9,"value":true}	X.683 9.5, 9.7; X.681 12.10 a, 14.1; X.682 10.3, 10.6; X.691 11.2, 13.2.5, 11.5.7.1; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 31.2.7 c
+FruitObjectArguments	Stem-Seal	in-place	aper	900180	{"id":9,"value":true}	X.683 9.5, 9.7; X.681 12.10 a, 14.1; X.682 10.3, 10.6; X.691 11.2, 13.2.5, 11.5.7.1; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 31.2.7 c
+FruitObjectArguments	Stem-Seal	in-place	oer	0901FF	{"id":9,"value":true}	X.683 9.5, 9.7; X.681 12.10 a, 14.1; X.682 10.3, 10.6; X.691 11.2, 13.2.5, 11.5.7.1; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 31.2.7 c
+FruitObjectArguments	Stem-Seal	in-place	der	3008800109A1030101FF	{"id":9,"value":true}	X.683 9.5, 9.7; X.681 12.10 a, 14.1; X.682 10.3, 10.6; X.691 11.2, 13.2.5, 11.5.7.1; X.696 30, 10.3 a; X.690 8.15, 8.14; X.680 31.2.7 c
+FruitObjectArguments	Stem-Seal	in-place	cxer	<Stem-Seal><id>9</id><value><BOOLEAN><true/></BOOLEAN></value></Stem-Seal>	{"id":9,"value":true}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type

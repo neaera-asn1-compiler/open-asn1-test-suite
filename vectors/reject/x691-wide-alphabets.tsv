@@ -1,0 +1,5 @@
+module	type	label	encoding	octets	jer	clause
+FruitWideAlphabets	Orchard-Sign	outside-alphabet	uper	-	"A桃"	X.680 51.7
+FruitWideAlphabets	Orchard-Sign	outside-alphabet	oer	-	"A桃"	X.680 51.7
+FruitWideAlphabets	Orchard-Sign	outside-alphabet	der	-	"A桃"	X.680 51.7
+FruitWideAlphabets	Orchard-Sign	index-past-alphabet	uper	019C40		X.691 30.5.4 b

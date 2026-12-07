@@ -1,0 +1,53 @@
+module	type	label	encoding	octets	jer	clause
+FruitValueFromObject	Apple-Tally	top	uper	F0	60	X.681 15; X.680 51.4; X.691 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3
+FruitValueFromObject	Apple-Tally	top	aper	F0	60	X.681 15; X.680 51.4; X.691 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3
+FruitValueFromObject	Apple-Tally	top	oer	3C	60	X.681 15; X.680 51.4; X.691 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3
+FruitValueFromObject	Apple-Tally	top	der	02013C	60	X.681 15; X.680 51.4; X.691 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3
+FruitValueFromObject	Apple-Tally	top	cxer	<Apple-Tally>60</Apple-Tally>	60	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitValueFromObject	Apple-Tally	zero	uper	00	0	X.681 15; X.680 51.4; X.691 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3
+FruitValueFromObject	Apple-Tally	zero	aper	00	0	X.681 15; X.680 51.4; X.691 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3
+FruitValueFromObject	Apple-Tally	zero	oer	00	0	X.681 15; X.680 51.4; X.691 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3
+FruitValueFromObject	Apple-Tally	zero	der	020100	0	X.681 15; X.680 51.4; X.691 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3
+FruitValueFromObject	Apple-Tally	zero	cxer	<Apple-Tally>0</Apple-Tally>	0	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitValueFromObject	Crate-Order	usual	uper	40	{"ripe":true}	X.681 15; X.680 25.12; X.691 19.2, 19.3, 13.2.5, 11.5.7.2, 12; X.696 16.2, 16.3, 10.3 a, 9; X.690 8.9, 11.5, 8.3, 8.2
+FruitValueFromObject	Crate-Order	usual	aper	40	{"ripe":true}	X.681 15; X.680 25.12; X.691 19.2, 19.3, 13.2.5, 11.5.7.2, 12; X.696 16.2, 16.3, 10.3 a, 9; X.690 8.9, 11.5, 8.3, 8.2
+FruitValueFromObject	Crate-Order	usual	oer	00FF	{"ripe":true}	X.681 15; X.680 25.12; X.691 19.2, 19.3, 13.2.5, 11.5.7.2, 12; X.696 16.2, 16.3, 10.3 a, 9; X.690 8.9, 11.5, 8.3, 8.2
+FruitValueFromObject	Crate-Order	usual	der	30038101FF	{"ripe":true}	X.681 15; X.680 25.12; X.691 19.2, 19.3, 13.2.5, 11.5.7.2, 12; X.696 16.2, 16.3, 10.3 a, 9; X.690 8.9, 11.5, 8.3, 8.2
+FruitValueFromObject	Crate-Order	usual	cxer	<Crate-Order><limit>60</limit><ripe><true/></ripe></Crate-Order>	{"ripe":true}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitValueFromObject	Crate-Order	large	uper	E400	{"limit":200,"ripe":false}	X.681 15; X.680 25.12; X.691 19.2, 19.3, 13.2.5, 11.5.7.2, 12; X.696 16.2, 16.3, 10.3 a, 9; X.690 8.9, 11.5, 8.3, 8.2
+FruitValueFromObject	Crate-Order	large	aper	80C800	{"limit":200,"ripe":false}	X.681 15; X.680 25.12; X.691 19.2, 19.3, 13.2.5, 11.5.7.2, 12; X.696 16.2, 16.3, 10.3 a, 9; X.690 8.9, 11.5, 8.3, 8.2
+FruitValueFromObject	Crate-Order	large	oer	80C800	{"limit":200,"ripe":false}	X.681 15; X.680 25.12; X.691 19.2, 19.3, 13.2.5, 11.5.7.2, 12; X.696 16.2, 16.3, 10.3 a, 9; X.690 8.9, 11.5, 8.3, 8.2
+FruitValueFromObject	Crate-Order	large	der	3007800200C8810100	{"limit":200,"ripe":false}	X.681 15; X.680 25.12; X.691 19.2, 19.3, 13.2.5, 11.5.7.2, 12; X.696 16.2, 16.3, 10.3 a, 9; X.690 8.9, 11.5, 8.3, 8.2
+FruitValueFromObject	Crate-Order	large	cxer	<Crate-Order><limit>200</limit><ripe><false/></ripe></Crate-Order>	{"limit":200,"ripe":false}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitValueFromObject	Apple-Tally	sample-minimal	uper	00	0	confirmed by independent implementations
+FruitValueFromObject	Apple-Tally	sample-minimal	aper	00	0	confirmed by independent implementations
+FruitValueFromObject	Apple-Tally	sample-minimal	der	020100	0	confirmed by independent implementations
+FruitValueFromObject	Apple-Tally	sample-minimal	cxer	<Apple-Tally>0</Apple-Tally>	0	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitValueFromObject	Apple-Tally	sample-full	uper	A8	42	confirmed by independent implementations
+FruitValueFromObject	Apple-Tally	sample-full	aper	A8	42	confirmed by independent implementations
+FruitValueFromObject	Apple-Tally	sample-full	der	02012A	42	confirmed by independent implementations
+FruitValueFromObject	Apple-Tally	sample-full	cxer	<Apple-Tally>42</Apple-Tally>	42	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitValueFromObject	Crate-Order	sample-minimal	uper	00	{"ripe":false}	confirmed by independent implementations
+FruitValueFromObject	Crate-Order	sample-minimal	aper	00	{"ripe":false}	confirmed by independent implementations
+FruitValueFromObject	Crate-Order	sample-minimal	der	3003810100	{"ripe":false}	confirmed by independent implementations
+FruitValueFromObject	Crate-Order	sample-minimal	cxer	<Crate-Order><limit>60</limit><ripe><false/></ripe></Crate-Order>	{"ripe":false}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitValueFromObject	Crate-Order	sample-full	uper	FFC0	{"limit":255,"ripe":true}	confirmed by independent implementations
+FruitValueFromObject	Crate-Order	sample-full	aper	80FF80	{"limit":255,"ripe":true}	confirmed by independent implementations
+FruitValueFromObject	Crate-Order	sample-full	der	3007800200FF8101FF	{"limit":255,"ripe":true}	confirmed by independent implementations
+FruitValueFromObject	Crate-Order	sample-full	cxer	<Crate-Order><limit>255</limit><ripe><true/></ripe></Crate-Order>	{"limit":255,"ripe":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitValueFromObject	Crate-Order	sample-random-0	uper	A9C0	{"limit":83,"ripe":true}	confirmed by independent implementations
+FruitValueFromObject	Crate-Order	sample-random-0	aper	805380	{"limit":83,"ripe":true}	confirmed by independent implementations
+FruitValueFromObject	Crate-Order	sample-random-0	der	30068001538101FF	{"limit":83,"ripe":true}	confirmed by independent implementations
+FruitValueFromObject	Crate-Order	sample-random-0	cxer	<Crate-Order><limit>83</limit><ripe><true/></ripe></Crate-Order>	{"limit":83,"ripe":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitValueFromObject	Crate-Order	sample-random-1	uper	40	{"ripe":true}	confirmed by independent implementations
+FruitValueFromObject	Crate-Order	sample-random-1	aper	40	{"ripe":true}	confirmed by independent implementations
+FruitValueFromObject	Crate-Order	sample-random-1	der	30038101FF	{"ripe":true}	confirmed by independent implementations
+FruitValueFromObject	Crate-Order	sample-random-1	cxer	<Crate-Order><limit>60</limit><ripe><true/></ripe></Crate-Order>	{"ripe":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitValueFromObject	Crate-Order	sample-random-2	uper	A440	{"limit":72,"ripe":true}	confirmed by independent implementations
+FruitValueFromObject	Crate-Order	sample-random-2	aper	804880	{"limit":72,"ripe":true}	confirmed by independent implementations
+FruitValueFromObject	Crate-Order	sample-random-2	der	30068001488101FF	{"limit":72,"ripe":true}	confirmed by independent implementations
+FruitValueFromObject	Crate-Order	sample-random-2	cxer	<Crate-Order><limit>72</limit><ripe><true/></ripe></Crate-Order>	{"limit":72,"ripe":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitValueFromObject	Crate-Order	sample-random-3	uper	DC40	{"limit":184,"ripe":true}	confirmed by independent implementations
+FruitValueFromObject	Crate-Order	sample-random-3	aper	80B880	{"limit":184,"ripe":true}	confirmed by independent implementations
+FruitValueFromObject	Crate-Order	sample-random-3	der	3007800200B88101FF	{"limit":184,"ripe":true}	confirmed by independent implementations
+FruitValueFromObject	Crate-Order	sample-random-3	cxer	<Crate-Order><limit>184</limit><ripe><true/></ripe></Crate-Order>	{"limit":184,"ripe":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type

@@ -1,0 +1,17 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A parameterized value whose value is an instance of itself.
+-- A compiler must reject it.
+-- Breaks X.683 clause 8.6.
+
+FruitInvalidSelfReferencingValue { joint-iso-itu-t example(999) asn1-test-suite(1) invalid(2) x683(683) self-referencing-value(4) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+Weight ::= INTEGER (0..1000)
+
+doubled {Weight:base} Weight ::= doubled {base}
+
+usual-weight Weight ::= doubled {12}
+
+END

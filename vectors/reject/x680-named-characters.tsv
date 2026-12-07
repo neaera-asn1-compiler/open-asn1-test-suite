@@ -1,0 +1,9 @@
+module	type	label	encoding	octets	jer	clause
+FruitNamedCharacters	Crate-Label	line-feed-in-text	uper	-	{"text":"Ripe\nfig"}	X.680 42.1.1, 51.7
+FruitNamedCharacters	Crate-Label	line-feed-in-text	aper	-	{"text":"Ripe\nfig"}	X.680 42.1.1, 51.7
+FruitNamedCharacters	Crate-Label	line-feed-in-text	oer	-	{"text":"Ripe\nfig"}	X.680 42.1.1, 51.7
+FruitNamedCharacters	Crate-Label	line-feed-in-text	der	-	{"text":"Ripe\nfig"}	X.680 42.1.1, 51.7
+FruitNamedCharacters	Grade-Letter	other-letter	uper	-	"B"	X.680 42.1.2, 51.7
+FruitNamedCharacters	Grade-Letter	other-letter	aper	-	"B"	X.680 42.1.2, 51.7
+FruitNamedCharacters	Grade-Letter	other-letter	oer	-	"B"	X.680 42.1.2, 51.7
+FruitNamedCharacters	Grade-Letter	other-letter	der	-	"B"	X.680 42.1.2, 51.7

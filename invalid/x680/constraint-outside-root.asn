@@ -1,0 +1,15 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A single value constraint, serially applied, on a value that is not in the root of the parent type.
+-- A compiler must reject it.
+-- Breaks X.680 clause 50.11.
+
+FruitInvalidConstraintOutsideRoot { joint-iso-itu-t example(999) asn1-test-suite(1) invalid(2) x680(680) constraint-outside-root(22) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+Lot-Number ::= INTEGER (1..9, ..., 20..30)
+
+Late-Lot ::= Lot-Number (25)
+
+END

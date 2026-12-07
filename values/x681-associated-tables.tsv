@@ -1,0 +1,4 @@
+module	type	label	jer
+FruitAssociatedTables	Sighting	apple-aphid	{"crop":3,"code":1,"report":true}
+FruitAssociatedTables	Sighting	pear-mite	{"crop":4,"code":2,"report":"web"}
+FruitAssociatedTables	Sighting	plum-aphid	{"crop":5,"code":1,"report":false}

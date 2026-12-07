@@ -1,0 +1,16 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A choice whose two alternatives have the tag [1], in a module of IMPLICIT TAGS.
+-- A compiler must reject it.
+-- Breaks X.680 clause 29.3.
+
+FruitInvalidChoiceSameTags { joint-iso-itu-t example(999) asn1-test-suite(1) invalid(2) x680(680) choice-same-tags(14) }
+DEFINITIONS IMPLICIT TAGS ::= BEGIN
+
+Stone-Fruit ::= CHOICE {
+   cherry [1] NULL,
+   peach [1] BOOLEAN
+}
+
+END

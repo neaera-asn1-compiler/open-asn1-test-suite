@@ -1,0 +1,371 @@
+module	type	label	encoding	octets	jer	clause
+FruitImportsTop	Stock-Report	upper-bounds	uper	FA033EFF45DDFB8DD75698	{"apples":500,"basket":{"apples":12,"pears":15},"kind":"comice","small-count":7,"large-count":1000,"price":750,"crate":63,"label":"Fuji","flag":true}	X.680 13.16, 13.19, 13.20, 14.7; X.691 19, 11.5.7; X.696 16, 10.3; X.690 8.9
+FruitImportsTop	Stock-Report	upper-bounds	aper	01F4000CFB8003E802EEFD8046756A6980	{"apples":500,"basket":{"apples":12,"pears":15},"kind":"comice","small-count":7,"large-count":1000,"price":750,"crate":63,"label":"Fuji","flag":true}	X.680 13.16, 13.19, 13.20, 14.7; X.691 19, 11.5.7; X.696 16, 10.3; X.690 8.9
+FruitImportsTop	Stock-Report	upper-bounds	oer	01F4000C0F020703E802EE3F0446756A69FF	{"apples":500,"basket":{"apples":12,"pears":15},"kind":"comice","small-count":7,"large-count":1000,"price":750,"crate":63,"label":"Fuji","flag":true}	X.680 13.16, 13.19, 13.20, 14.7; X.691 19, 11.5.7; X.696 16, 10.3; X.690 8.9
+FruitImportsTop	Stock-Report	upper-bounds	der	3026800201F4A10680010C81010F820102830107840203E8850202EE86013F870446756A698801FF	{"apples":500,"basket":{"apples":12,"pears":15},"kind":"comice","small-count":7,"large-count":1000,"price":750,"crate":63,"label":"Fuji","flag":true}	X.680 13.16, 13.19, 13.20, 14.7; X.691 19, 11.5.7; X.696 16, 10.3; X.690 8.9
+FruitImportsTop	Stock-Report	upper-bounds	cxer	<Stock-Report><apples>500</apples><basket><apples>12</apples><pears>15</pears></basket><kind><comice/></kind><small-count>7</small-count><large-count>1000</large-count><price>750</price><crate>63</crate><label>Fuji</label><flag><true/></flag></Stock-Report>	{"apples":500,"basket":{"apples":12,"pears":15},"kind":"comice","small-count":7,"large-count":1000,"price":750,"crate":63,"label":"Fuji","flag":true}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitImportsTop	Stock-Report	lower-bounds	uper	00000000000000C2	{"apples":0,"basket":{"apples":0,"pears":0},"kind":"bosc","small-count":0,"large-count":0,"price":0,"crate":0,"label":"a","flag":false}	X.680 13.16, 13.19, 13.20, 14.7; X.691 19, 11.5.7; X.696 16, 10.3; X.690 8.9
+FruitImportsTop	Stock-Report	lower-bounds	aper	0000000000000000000000006100	{"apples":0,"basket":{"apples":0,"pears":0},"kind":"bosc","small-count":0,"large-count":0,"price":0,"crate":0,"label":"a","flag":false}	X.680 13.16, 13.19, 13.20, 14.7; X.691 19, 11.5.7; X.696 16, 10.3; X.690 8.9
+FruitImportsTop	Stock-Report	lower-bounds	oer	000000000000000000000000016100	{"apples":0,"basket":{"apples":0,"pears":0},"kind":"bosc","small-count":0,"large-count":0,"price":0,"crate":0,"label":"a","flag":false}	X.680 13.16, 13.19, 13.20, 14.7; X.691 19, 11.5.7; X.696 16, 10.3; X.690 8.9
+FruitImportsTop	Stock-Report	lower-bounds	der	3020800100A106800100810100820100830100840100850100860100870161880100	{"apples":0,"basket":{"apples":0,"pears":0},"kind":"bosc","small-count":0,"large-count":0,"price":0,"crate":0,"label":"a","flag":false}	X.680 13.16, 13.19, 13.20, 14.7; X.691 19, 11.5.7; X.696 16, 10.3; X.690 8.9
+FruitImportsTop	Stock-Report	lower-bounds	cxer	<Stock-Report><apples>0</apples><basket><apples>0</apples><pears>0</pears></basket><kind><bosc/></kind><small-count>0</small-count><large-count>0</large-count><price>0</price><crate>0</crate><label>a</label><flag><false/></flag></Stock-Report>	{"apples":0,"basket":{"apples":0,"pears":0},"kind":"bosc","small-count":0,"large-count":0,"price":0,"crate":0,"label":"a","flag":false}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitImportsTop	Big-Load	lower-bound	uper	0000	500	X.680 13.19; X.691 13.2.5, 11.5.7.3; X.696 10.3 b; X.690 8.3
+FruitImportsTop	Big-Load	lower-bound	aper	0000	500	X.680 13.19; X.691 13.2.5, 11.5.7.3; X.696 10.3 b; X.690 8.3
+FruitImportsTop	Big-Load	lower-bound	oer	01F4	500	X.680 13.19; X.691 13.2.5, 11.5.7.3; X.696 10.3 b; X.690 8.3
+FruitImportsTop	Big-Load	lower-bound	der	020201F4	500	X.680 13.19; X.691 13.2.5, 11.5.7.3; X.696 10.3 b; X.690 8.3
+FruitImportsTop	Big-Load	lower-bound	cxer	<Big-Load>500</Big-Load>	500	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitImportsTop	Big-Load	upper-bound	uper	FA00	1000	X.680 13.19; X.691 13.2.5, 11.5.7.3; X.696 10.3 b; X.690 8.3
+FruitImportsTop	Big-Load	upper-bound	aper	01F4	1000	X.680 13.19; X.691 13.2.5, 11.5.7.3; X.696 10.3 b; X.690 8.3
+FruitImportsTop	Big-Load	upper-bound	oer	03E8	1000	X.680 13.19; X.691 13.2.5, 11.5.7.3; X.696 10.3 b; X.690 8.3
+FruitImportsTop	Big-Load	upper-bound	der	020203E8	1000	X.680 13.19; X.691 13.2.5, 11.5.7.3; X.696 10.3 b; X.690 8.3
+FruitImportsTop	Big-Load	upper-bound	cxer	<Big-Load>1000</Big-Load>	1000	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPricesTwo	Price	upper-bound	uper	FA00	1000	X.691 13.2.5, 11.5.7.3; X.696 10.3 b; X.690 8.3
+FruitPricesTwo	Price	upper-bound	aper	03E8	1000	X.691 13.2.5, 11.5.7.3; X.696 10.3 b; X.690 8.3
+FruitPricesTwo	Price	upper-bound	oer	03E8	1000	X.691 13.2.5, 11.5.7.3; X.696 10.3 b; X.690 8.3
+FruitPricesTwo	Price	upper-bound	der	020203E8	1000	X.691 13.2.5, 11.5.7.3; X.696 10.3 b; X.690 8.3
+FruitPricesTwo	Price	upper-bound	cxer	<Price>1000</Price>	1000	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitStoreWest	Crate	upper-bound	uper	FC	63	X.691 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3
+FruitStoreWest	Crate	upper-bound	aper	FC	63	X.691 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3
+FruitStoreWest	Crate	upper-bound	oer	3F	63	X.691 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3
+FruitStoreWest	Crate	upper-bound	der	02013F	63	X.691 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3
+FruitStoreWest	Crate	upper-bound	cxer	<Crate>63</Crate>	63	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitImportsMiddle	Basket	upper-bounds	uper	FA78	{"apples":500,"pears":15}	X.680 13.16 a; X.691 19; X.696 16; X.690 8.9
+FruitImportsMiddle	Basket	upper-bounds	aper	01F4F0	{"apples":500,"pears":15}	X.680 13.16 a; X.691 19; X.696 16; X.690 8.9
+FruitImportsMiddle	Basket	upper-bounds	oer	01F40F	{"apples":500,"pears":15}	X.680 13.16 a; X.691 19; X.696 16; X.690 8.9
+FruitImportsMiddle	Basket	upper-bounds	der	3007800201F481010F	{"apples":500,"pears":15}	X.680 13.16 a; X.691 19; X.696 16; X.690 8.9
+FruitImportsMiddle	Basket	upper-bounds	cxer	<Basket><apples>500</apples><pears>15</pears></Basket>	{"apples":500,"pears":15}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitImportsOutside	Pear-Order	external-reference	uper	60	{"kind":"anjou","count":9}	X.680 13.17, 14.7; X.691 19, 14; X.696 16, 11; X.690 8.9
+FruitImportsOutside	Pear-Order	external-reference	aper	60	{"kind":"anjou","count":9}	X.680 13.17, 14.7; X.691 19, 14; X.696 16, 11; X.690 8.9
+FruitImportsOutside	Pear-Order	external-reference	oer	0109	{"kind":"anjou","count":9}	X.680 13.17, 14.7; X.691 19, 14; X.696 16, 11; X.690 8.9
+FruitImportsOutside	Pear-Order	external-reference	der	3006800101810109	{"kind":"anjou","count":9}	X.680 13.17, 14.7; X.691 19, 14; X.696 16, 11; X.690 8.9
+FruitImportsOutside	Pear-Order	external-reference	cxer	<Pear-Order><kind><anjou/></kind><count>9</count></Pear-Order>	{"kind":"anjou","count":9}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitImportsBase	Pear-Cultivar	sample-minimal	uper	00	"bosc"	confirmed by independent implementations
+FruitImportsBase	Pear-Cultivar	sample-minimal	aper	00	"bosc"	confirmed by independent implementations
+FruitImportsBase	Pear-Cultivar	sample-minimal	oer	00	"bosc"	confirmed by independent implementations
+FruitImportsBase	Pear-Cultivar	sample-minimal	der	0A0100	"bosc"	confirmed by independent implementations
+FruitImportsBase	Pear-Cultivar	sample-minimal	cxer	<Pear-Cultivar><bosc/></Pear-Cultivar>	"bosc"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitImportsBase	Pear-Cultivar	sample-full	uper	80	"comice"	confirmed by independent implementations
+FruitImportsBase	Pear-Cultivar	sample-full	aper	80	"comice"	confirmed by independent implementations
+FruitImportsBase	Pear-Cultivar	sample-full	oer	02	"comice"	confirmed by independent implementations
+FruitImportsBase	Pear-Cultivar	sample-full	der	0A0102	"comice"	confirmed by independent implementations
+FruitImportsBase	Pear-Cultivar	sample-full	cxer	<Pear-Cultivar><comice/></Pear-Cultivar>	"comice"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitImportsBase	Pear-Cultivar	sample-random-2	uper	40	"anjou"	confirmed by independent implementations
+FruitImportsBase	Pear-Cultivar	sample-random-2	aper	40	"anjou"	confirmed by independent implementations
+FruitImportsBase	Pear-Cultivar	sample-random-2	oer	01	"anjou"	confirmed by independent implementations
+FruitImportsBase	Pear-Cultivar	sample-random-2	der	0A0101	"anjou"	confirmed by independent implementations
+FruitImportsBase	Pear-Cultivar	sample-random-2	cxer	<Pear-Cultivar><anjou/></Pear-Cultivar>	"anjou"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitImportsBase	Count	sample-minimal	uper	00	0	confirmed by independent implementations
+FruitImportsBase	Count	sample-minimal	aper	00	0	confirmed by independent implementations
+FruitImportsBase	Count	sample-minimal	oer	00	0	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitImportsBase	Count	sample-minimal	der	020100	0	confirmed by independent implementations
+FruitImportsBase	Count	sample-minimal	cxer	<Count>0</Count>	0	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitImportsBase	Count	sample-full	uper	E0	7	confirmed by independent implementations
+FruitImportsBase	Count	sample-full	aper	E0	7	confirmed by independent implementations
+FruitImportsBase	Count	sample-full	oer	07	7	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitImportsBase	Count	sample-full	der	020107	7	confirmed by independent implementations
+FruitImportsBase	Count	sample-full	cxer	<Count>7</Count>	7	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitImportsBase	Count	sample-random-0	uper	80	4	confirmed by independent implementations
+FruitImportsBase	Count	sample-random-0	aper	80	4	confirmed by independent implementations
+FruitImportsBase	Count	sample-random-0	oer	04	4	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitImportsBase	Count	sample-random-0	der	020104	4	confirmed by independent implementations
+FruitImportsBase	Count	sample-random-0	cxer	<Count>4</Count>	4	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitImportsBase	Count	sample-random-1	uper	20	1	confirmed by independent implementations
+FruitImportsBase	Count	sample-random-1	aper	20	1	confirmed by independent implementations
+FruitImportsBase	Count	sample-random-1	oer	01	1	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitImportsBase	Count	sample-random-1	der	020101	1	confirmed by independent implementations
+FruitImportsBase	Count	sample-random-1	cxer	<Count>1</Count>	1	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitImportsBase	Count	sample-random-2	uper	C0	6	confirmed by independent implementations
+FruitImportsBase	Count	sample-random-2	aper	C0	6	confirmed by independent implementations
+FruitImportsBase	Count	sample-random-2	oer	06	6	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitImportsBase	Count	sample-random-2	der	020106	6	confirmed by independent implementations
+FruitImportsBase	Count	sample-random-2	cxer	<Count>6</Count>	6	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitImportsBase	Hidden-Flag	sample-minimal	uper	00	false	confirmed by independent implementations
+FruitImportsBase	Hidden-Flag	sample-minimal	aper	00	false	confirmed by independent implementations
+FruitImportsBase	Hidden-Flag	sample-minimal	oer	00	false	confirmed by independent implementations
+FruitImportsBase	Hidden-Flag	sample-minimal	der	010100	false	confirmed by independent implementations
+FruitImportsBase	Hidden-Flag	sample-minimal	cxer	<Hidden-Flag><false/></Hidden-Flag>	false	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitImportsBase	Hidden-Flag	sample-full	uper	80	true	confirmed by independent implementations
+FruitImportsBase	Hidden-Flag	sample-full	aper	80	true	confirmed by independent implementations
+FruitImportsBase	Hidden-Flag	sample-full	oer	FF	true	confirmed by independent implementations
+FruitImportsBase	Hidden-Flag	sample-full	der	0101FF	true	confirmed by independent implementations
+FruitImportsBase	Hidden-Flag	sample-full	cxer	<Hidden-Flag><true/></Hidden-Flag>	true	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitImportsLabels	Label	sample-minimal	uper	0C00	"0"	confirmed by independent implementations
+FruitImportsLabels	Label	sample-minimal	aper	0030	"0"	confirmed by independent implementations
+FruitImportsLabels	Label	sample-minimal	oer	0130	"0"	confirmed by independent implementations
+FruitImportsLabels	Label	sample-minimal	der	1A0130	"0"	confirmed by independent implementations
+FruitImportsLabels	Label	sample-minimal	cxer	<Label>0</Label>	"0"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitImportsLabels	Label	sample-full	uper	EC18B266D1AB66E0	"01234567"	confirmed by independent implementations
+FruitImportsLabels	Label	sample-full	aper	E03031323334353637	"01234567"	confirmed by independent implementations
+FruitImportsLabels	Label	sample-full	oer	083031323334353637	"01234567"	confirmed by independent implementations
+FruitImportsLabels	Label	sample-full	der	1A083031323334353637	"01234567"	confirmed by independent implementations
+FruitImportsLabels	Label	sample-full	cxer	<Label>01234567</Label>	"01234567"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitImportsLabels	Label	sample-random-0	uper	99E94464E4	"gRD29"	confirmed by independent implementations
+FruitImportsLabels	Label	sample-random-0	aper	806752443239	"gRD29"	confirmed by independent implementations
+FruitImportsLabels	Label	sample-random-0	oer	056752443239	"gRD29"	confirmed by independent implementations
+FruitImportsLabels	Label	sample-random-0	der	1A056752443239	"gRD29"	confirmed by independent implementations
+FruitImportsLabels	Label	sample-random-0	cxer	<Label>gRD29</Label>	"gRD29"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitImportsLabels	Label	sample-random-1	uper	31E180	"GC"	confirmed by independent implementations
+FruitImportsLabels	Label	sample-random-1	aper	204743	"GC"	confirmed by independent implementations
+FruitImportsLabels	Label	sample-random-1	oer	024743	"GC"	confirmed by independent implementations
+FruitImportsLabels	Label	sample-random-1	der	1A024743	"GC"	confirmed by independent implementations
+FruitImportsLabels	Label	sample-random-1	cxer	<Label>GC</Label>	"GC"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitImportsLabels	Label	sample-random-2	uper	D1B5E8C4C764A0	"Fkhb1lJ"	confirmed by independent implementations
+FruitImportsLabels	Label	sample-random-2	aper	C0466B6862316C4A	"Fkhb1lJ"	confirmed by independent implementations
+FruitImportsLabels	Label	sample-random-2	oer	07466B6862316C4A	"Fkhb1lJ"	confirmed by independent implementations
+FruitImportsLabels	Label	sample-random-2	der	1A07466B6862316C4A	"Fkhb1lJ"	confirmed by independent implementations
+FruitImportsLabels	Label	sample-random-2	cxer	<Label>Fkhb1lJ</Label>	"Fkhb1lJ"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitImportsLabels	Label	sample-random-3	uper	932379DB68	"LFymZ"	confirmed by independent implementations
+FruitImportsLabels	Label	sample-random-3	aper	804C46796D5A	"LFymZ"	confirmed by independent implementations
+FruitImportsLabels	Label	sample-random-3	oer	054C46796D5A	"LFymZ"	confirmed by independent implementations
+FruitImportsLabels	Label	sample-random-3	der	1A054C46796D5A	"LFymZ"	confirmed by independent implementations
+FruitImportsLabels	Label	sample-random-3	cxer	<Label>LFymZ</Label>	"LFymZ"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitImportsLabels	Label	sample-random-4	uper	0C80	"2"	confirmed by independent implementations
+FruitImportsLabels	Label	sample-random-4	aper	0032	"2"	confirmed by independent implementations
+FruitImportsLabels	Label	sample-random-4	oer	0132	"2"	confirmed by independent implementations
+FruitImportsLabels	Label	sample-random-4	der	1A0132	"2"	confirmed by independent implementations
+FruitImportsLabels	Label	sample-random-4	cxer	<Label>2</Label>	"2"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitImportsPlain	Plain-Flag	sample-minimal	uper	00	false	confirmed by independent implementations
+FruitImportsPlain	Plain-Flag	sample-minimal	aper	00	false	confirmed by independent implementations
+FruitImportsPlain	Plain-Flag	sample-minimal	oer	00	false	confirmed by independent implementations
+FruitImportsPlain	Plain-Flag	sample-minimal	der	010100	false	confirmed by independent implementations
+FruitImportsPlain	Plain-Flag	sample-minimal	cxer	<Plain-Flag><false/></Plain-Flag>	false	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitImportsPlain	Plain-Flag	sample-full	uper	80	true	confirmed by independent implementations
+FruitImportsPlain	Plain-Flag	sample-full	aper	80	true	confirmed by independent implementations
+FruitImportsPlain	Plain-Flag	sample-full	oer	FF	true	confirmed by independent implementations
+FruitImportsPlain	Plain-Flag	sample-full	der	0101FF	true	confirmed by independent implementations
+FruitImportsPlain	Plain-Flag	sample-full	cxer	<Plain-Flag><true/></Plain-Flag>	true	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitImportsOther	Count	sample-minimal	uper	0000	0	confirmed by independent implementations
+FruitImportsOther	Count	sample-minimal	aper	0000	0	confirmed by independent implementations
+FruitImportsOther	Count	sample-minimal	oer	0000	0	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitImportsOther	Count	sample-minimal	der	020100	0	confirmed by independent implementations
+FruitImportsOther	Count	sample-minimal	cxer	<Count>0</Count>	0	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitImportsOther	Count	sample-full	uper	FA00	1000	confirmed by independent implementations
+FruitImportsOther	Count	sample-full	aper	03E8	1000	confirmed by independent implementations
+FruitImportsOther	Count	sample-full	oer	03E8	1000	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitImportsOther	Count	sample-full	der	020203E8	1000	confirmed by independent implementations
+FruitImportsOther	Count	sample-full	cxer	<Count>1000</Count>	1000	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitImportsOther	Count	sample-random-0	uper	3500	212	confirmed by independent implementations
+FruitImportsOther	Count	sample-random-0	aper	00D4	212	confirmed by independent implementations
+FruitImportsOther	Count	sample-random-0	oer	00D4	212	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitImportsOther	Count	sample-random-0	der	020200D4	212	confirmed by independent implementations
+FruitImportsOther	Count	sample-random-0	cxer	<Count>212</Count>	212	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitImportsOther	Count	sample-random-1	uper	A240	649	confirmed by independent implementations
+FruitImportsOther	Count	sample-random-1	aper	0289	649	confirmed by independent implementations
+FruitImportsOther	Count	sample-random-1	oer	0289	649	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitImportsOther	Count	sample-random-1	der	02020289	649	confirmed by independent implementations
+FruitImportsOther	Count	sample-random-1	cxer	<Count>649</Count>	649	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitImportsOther	Count	sample-random-2	uper	CDC0	823	confirmed by independent implementations
+FruitImportsOther	Count	sample-random-2	aper	0337	823	confirmed by independent implementations
+FruitImportsOther	Count	sample-random-2	oer	0337	823	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitImportsOther	Count	sample-random-2	der	02020337	823	confirmed by independent implementations
+FruitImportsOther	Count	sample-random-2	cxer	<Count>823</Count>	823	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitImportsOther	Count	sample-random-3	uper	ED40	949	confirmed by independent implementations
+FruitImportsOther	Count	sample-random-3	aper	03B5	949	confirmed by independent implementations
+FruitImportsOther	Count	sample-random-3	oer	03B5	949	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitImportsOther	Count	sample-random-3	der	020203B5	949	confirmed by independent implementations
+FruitImportsOther	Count	sample-random-3	cxer	<Count>949</Count>	949	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitImportsOther	Count	sample-random-4	uper	84C0	531	confirmed by independent implementations
+FruitImportsOther	Count	sample-random-4	aper	0213	531	confirmed by independent implementations
+FruitImportsOther	Count	sample-random-4	oer	0213	531	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitImportsOther	Count	sample-random-4	der	02020213	531	confirmed by independent implementations
+FruitImportsOther	Count	sample-random-4	cxer	<Count>531</Count>	531	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitImportsOutside	Pear-Order	sample-minimal	uper	00	{"kind":"bosc","count":1}	confirmed by independent implementations
+FruitImportsOutside	Pear-Order	sample-minimal	aper	00	{"kind":"bosc","count":1}	confirmed by independent implementations
+FruitImportsOutside	Pear-Order	sample-minimal	oer	0001	{"kind":"bosc","count":1}	confirmed by independent implementations
+FruitImportsOutside	Pear-Order	sample-minimal	der	3006800100810101	{"kind":"bosc","count":1}	confirmed by independent implementations
+FruitImportsOutside	Pear-Order	sample-minimal	cxer	<Pear-Order><kind><bosc/></kind><count>1</count></Pear-Order>	{"kind":"bosc","count":1}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitImportsOutside	Pear-Order	sample-full	uper	A0	{"kind":"comice","count":9}	confirmed by independent implementations
+FruitImportsOutside	Pear-Order	sample-full	aper	A0	{"kind":"comice","count":9}	confirmed by independent implementations
+FruitImportsOutside	Pear-Order	sample-full	oer	0209	{"kind":"comice","count":9}	confirmed by independent implementations
+FruitImportsOutside	Pear-Order	sample-full	der	3006800102810109	{"kind":"comice","count":9}	confirmed by independent implementations
+FruitImportsOutside	Pear-Order	sample-full	cxer	<Pear-Order><kind><comice/></kind><count>9</count></Pear-Order>	{"kind":"comice","count":9}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitImportsOutside	Pear-Order	sample-random-0	uper	04	{"kind":"bosc","count":2}	confirmed by independent implementations
+FruitImportsOutside	Pear-Order	sample-random-0	aper	04	{"kind":"bosc","count":2}	confirmed by independent implementations
+FruitImportsOutside	Pear-Order	sample-random-0	oer	0002	{"kind":"bosc","count":2}	confirmed by independent implementations
+FruitImportsOutside	Pear-Order	sample-random-0	der	3006800100810102	{"kind":"bosc","count":2}	confirmed by independent implementations
+FruitImportsOutside	Pear-Order	sample-random-0	cxer	<Pear-Order><kind><bosc/></kind><count>2</count></Pear-Order>	{"kind":"bosc","count":2}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitImportsOutside	Pear-Order	sample-random-1	uper	14	{"kind":"bosc","count":6}	confirmed by independent implementations
+FruitImportsOutside	Pear-Order	sample-random-1	aper	14	{"kind":"bosc","count":6}	confirmed by independent implementations
+FruitImportsOutside	Pear-Order	sample-random-1	oer	0006	{"kind":"bosc","count":6}	confirmed by independent implementations
+FruitImportsOutside	Pear-Order	sample-random-1	der	3006800100810106	{"kind":"bosc","count":6}	confirmed by independent implementations
+FruitImportsOutside	Pear-Order	sample-random-1	cxer	<Pear-Order><kind><bosc/></kind><count>6</count></Pear-Order>	{"kind":"bosc","count":6}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitImportsOutside	Pear-Order	sample-random-2	uper	40	{"kind":"anjou","count":1}	confirmed by independent implementations
+FruitImportsOutside	Pear-Order	sample-random-2	aper	40	{"kind":"anjou","count":1}	confirmed by independent implementations
+FruitImportsOutside	Pear-Order	sample-random-2	oer	0101	{"kind":"anjou","count":1}	confirmed by independent implementations
+FruitImportsOutside	Pear-Order	sample-random-2	der	3006800101810101	{"kind":"anjou","count":1}	confirmed by independent implementations
+FruitImportsOutside	Pear-Order	sample-random-2	cxer	<Pear-Order><kind><anjou/></kind><count>1</count></Pear-Order>	{"kind":"anjou","count":1}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitImportsOutside	Pear-Order	sample-random-3	uper	08	{"kind":"bosc","count":3}	confirmed by independent implementations
+FruitImportsOutside	Pear-Order	sample-random-3	aper	08	{"kind":"bosc","count":3}	confirmed by independent implementations
+FruitImportsOutside	Pear-Order	sample-random-3	oer	0003	{"kind":"bosc","count":3}	confirmed by independent implementations
+FruitImportsOutside	Pear-Order	sample-random-3	der	3006800100810103	{"kind":"bosc","count":3}	confirmed by independent implementations
+FruitImportsOutside	Pear-Order	sample-random-3	cxer	<Pear-Order><kind><bosc/></kind><count>3</count></Pear-Order>	{"kind":"bosc","count":3}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitImportsOutside	Pear-Order	sample-random-4	uper	10	{"kind":"bosc","count":5}	confirmed by independent implementations
+FruitImportsOutside	Pear-Order	sample-random-4	aper	10	{"kind":"bosc","count":5}	confirmed by independent implementations
+FruitImportsOutside	Pear-Order	sample-random-4	oer	0005	{"kind":"bosc","count":5}	confirmed by independent implementations
+FruitImportsOutside	Pear-Order	sample-random-4	der	3006800100810105	{"kind":"bosc","count":5}	confirmed by independent implementations
+FruitImportsOutside	Pear-Order	sample-random-4	cxer	<Pear-Order><kind><bosc/></kind><count>5</count></Pear-Order>	{"kind":"bosc","count":5}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPricesOne	Price	sample-minimal	uper	00	0	confirmed by independent implementations
+FruitPricesOne	Price	sample-minimal	aper	00	0	confirmed by independent implementations
+FruitPricesOne	Price	sample-minimal	oer	00	0	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitPricesOne	Price	sample-minimal	der	020100	0	confirmed by independent implementations
+FruitPricesOne	Price	sample-minimal	cxer	<Price>0</Price>	0	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPricesOne	Price	sample-full	uper	C8	100	confirmed by independent implementations
+FruitPricesOne	Price	sample-full	aper	C8	100	confirmed by independent implementations
+FruitPricesOne	Price	sample-full	oer	64	100	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitPricesOne	Price	sample-full	der	020164	100	confirmed by independent implementations
+FruitPricesOne	Price	sample-full	cxer	<Price>100</Price>	100	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPricesOne	Price	sample-random-0	uper	56	43	confirmed by independent implementations
+FruitPricesOne	Price	sample-random-0	aper	56	43	confirmed by independent implementations
+FruitPricesOne	Price	sample-random-0	oer	2B	43	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitPricesOne	Price	sample-random-0	der	02012B	43	confirmed by independent implementations
+FruitPricesOne	Price	sample-random-0	cxer	<Price>43</Price>	43	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPricesOne	Price	sample-random-1	uper	0E	7	confirmed by independent implementations
+FruitPricesOne	Price	sample-random-1	aper	0E	7	confirmed by independent implementations
+FruitPricesOne	Price	sample-random-1	oer	07	7	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitPricesOne	Price	sample-random-1	der	020107	7	confirmed by independent implementations
+FruitPricesOne	Price	sample-random-1	cxer	<Price>7</Price>	7	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPricesOne	Price	sample-random-2	uper	9E	79	confirmed by independent implementations
+FruitPricesOne	Price	sample-random-2	aper	9E	79	confirmed by independent implementations
+FruitPricesOne	Price	sample-random-2	oer	4F	79	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitPricesOne	Price	sample-random-2	der	02014F	79	confirmed by independent implementations
+FruitPricesOne	Price	sample-random-2	cxer	<Price>79</Price>	79	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPricesOne	Price	sample-random-3	uper	80	64	confirmed by independent implementations
+FruitPricesOne	Price	sample-random-3	aper	80	64	confirmed by independent implementations
+FruitPricesOne	Price	sample-random-3	oer	40	64	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitPricesOne	Price	sample-random-3	der	020140	64	confirmed by independent implementations
+FruitPricesOne	Price	sample-random-3	cxer	<Price>64</Price>	64	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPricesOne	Price	sample-random-4	uper	B2	89	confirmed by independent implementations
+FruitPricesOne	Price	sample-random-4	aper	B2	89	confirmed by independent implementations
+FruitPricesOne	Price	sample-random-4	oer	59	89	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitPricesOne	Price	sample-random-4	der	020159	89	confirmed by independent implementations
+FruitPricesOne	Price	sample-random-4	cxer	<Price>89</Price>	89	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPricesTwo	Price	sample-minimal	uper	0000	0	confirmed by independent implementations
+FruitPricesTwo	Price	sample-minimal	aper	0000	0	confirmed by independent implementations
+FruitPricesTwo	Price	sample-minimal	oer	0000	0	confirmed by independent implementations
+FruitPricesTwo	Price	sample-minimal	der	020100	0	confirmed by independent implementations
+FruitPricesTwo	Price	sample-minimal	cxer	<Price>0</Price>	0	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPricesTwo	Price	sample-full	uper	FA00	1000	confirmed by independent implementations
+FruitPricesTwo	Price	sample-full	aper	03E8	1000	confirmed by independent implementations
+FruitPricesTwo	Price	sample-full	oer	03E8	1000	confirmed by independent implementations
+FruitPricesTwo	Price	sample-full	der	020203E8	1000	confirmed by independent implementations
+FruitPricesTwo	Price	sample-full	cxer	<Price>1000</Price>	1000	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPricesTwo	Price	sample-random-0	uper	3500	212	confirmed by independent implementations
+FruitPricesTwo	Price	sample-random-0	aper	00D4	212	confirmed by independent implementations
+FruitPricesTwo	Price	sample-random-0	oer	00D4	212	confirmed by independent implementations
+FruitPricesTwo	Price	sample-random-0	der	020200D4	212	confirmed by independent implementations
+FruitPricesTwo	Price	sample-random-0	cxer	<Price>212</Price>	212	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPricesTwo	Price	sample-random-1	uper	A240	649	confirmed by independent implementations
+FruitPricesTwo	Price	sample-random-1	aper	0289	649	confirmed by independent implementations
+FruitPricesTwo	Price	sample-random-1	oer	0289	649	confirmed by independent implementations
+FruitPricesTwo	Price	sample-random-1	der	02020289	649	confirmed by independent implementations
+FruitPricesTwo	Price	sample-random-1	cxer	<Price>649</Price>	649	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPricesTwo	Price	sample-random-2	uper	CDC0	823	confirmed by independent implementations
+FruitPricesTwo	Price	sample-random-2	aper	0337	823	confirmed by independent implementations
+FruitPricesTwo	Price	sample-random-2	oer	0337	823	confirmed by independent implementations
+FruitPricesTwo	Price	sample-random-2	der	02020337	823	confirmed by independent implementations
+FruitPricesTwo	Price	sample-random-2	cxer	<Price>823</Price>	823	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPricesTwo	Price	sample-random-3	uper	ED40	949	confirmed by independent implementations
+FruitPricesTwo	Price	sample-random-3	aper	03B5	949	confirmed by independent implementations
+FruitPricesTwo	Price	sample-random-3	oer	03B5	949	confirmed by independent implementations
+FruitPricesTwo	Price	sample-random-3	der	020203B5	949	confirmed by independent implementations
+FruitPricesTwo	Price	sample-random-3	cxer	<Price>949</Price>	949	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitPricesTwo	Price	sample-random-4	uper	84C0	531	confirmed by independent implementations
+FruitPricesTwo	Price	sample-random-4	aper	0213	531	confirmed by independent implementations
+FruitPricesTwo	Price	sample-random-4	oer	0213	531	confirmed by independent implementations
+FruitPricesTwo	Price	sample-random-4	der	02020213	531	confirmed by independent implementations
+FruitPricesTwo	Price	sample-random-4	cxer	<Price>531</Price>	531	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitStoreEast	Crate	sample-minimal	uper	00	0	confirmed by independent implementations
+FruitStoreEast	Crate	sample-minimal	aper	00	0	confirmed by independent implementations
+FruitStoreEast	Crate	sample-minimal	oer	00	0	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitStoreEast	Crate	sample-minimal	der	020100	0	confirmed by independent implementations
+FruitStoreEast	Crate	sample-minimal	cxer	<Crate>0</Crate>	0	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitStoreEast	Crate	sample-full	uper	F0	15	confirmed by independent implementations
+FruitStoreEast	Crate	sample-full	aper	F0	15	confirmed by independent implementations
+FruitStoreEast	Crate	sample-full	oer	0F	15	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitStoreEast	Crate	sample-full	der	02010F	15	confirmed by independent implementations
+FruitStoreEast	Crate	sample-full	cxer	<Crate>15</Crate>	15	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitStoreEast	Crate	sample-random-0	uper	80	8	confirmed by independent implementations
+FruitStoreEast	Crate	sample-random-0	aper	80	8	confirmed by independent implementations
+FruitStoreEast	Crate	sample-random-0	oer	08	8	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitStoreEast	Crate	sample-random-0	der	020108	8	confirmed by independent implementations
+FruitStoreEast	Crate	sample-random-0	cxer	<Crate>8</Crate>	8	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitStoreEast	Crate	sample-random-1	uper	20	2	confirmed by independent implementations
+FruitStoreEast	Crate	sample-random-1	aper	20	2	confirmed by independent implementations
+FruitStoreEast	Crate	sample-random-1	oer	02	2	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitStoreEast	Crate	sample-random-1	der	020102	2	confirmed by independent implementations
+FruitStoreEast	Crate	sample-random-1	cxer	<Crate>2</Crate>	2	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitStoreEast	Crate	sample-random-2	uper	D0	13	confirmed by independent implementations
+FruitStoreEast	Crate	sample-random-2	aper	D0	13	confirmed by independent implementations
+FruitStoreEast	Crate	sample-random-2	oer	0D	13	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitStoreEast	Crate	sample-random-2	der	02010D	13	confirmed by independent implementations
+FruitStoreEast	Crate	sample-random-2	cxer	<Crate>13</Crate>	13	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitStoreWest	Crate	sample-minimal	uper	00	0	confirmed by independent implementations
+FruitStoreWest	Crate	sample-minimal	aper	00	0	confirmed by independent implementations
+FruitStoreWest	Crate	sample-minimal	oer	00	0	confirmed by independent implementations
+FruitStoreWest	Crate	sample-minimal	der	020100	0	confirmed by independent implementations
+FruitStoreWest	Crate	sample-minimal	cxer	<Crate>0</Crate>	0	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitStoreWest	Crate	sample-full	uper	FC	63	confirmed by independent implementations
+FruitStoreWest	Crate	sample-full	aper	FC	63	confirmed by independent implementations
+FruitStoreWest	Crate	sample-full	oer	3F	63	confirmed by independent implementations
+FruitStoreWest	Crate	sample-full	der	02013F	63	confirmed by independent implementations
+FruitStoreWest	Crate	sample-full	cxer	<Crate>63</Crate>	63	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitStoreWest	Crate	sample-random-0	uper	8C	35	confirmed by independent implementations
+FruitStoreWest	Crate	sample-random-0	aper	8C	35	confirmed by independent implementations
+FruitStoreWest	Crate	sample-random-0	oer	23	35	confirmed by independent implementations
+FruitStoreWest	Crate	sample-random-0	der	020123	35	confirmed by independent implementations
+FruitStoreWest	Crate	sample-random-0	cxer	<Crate>35</Crate>	35	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitStoreWest	Crate	sample-random-1	uper	20	8	confirmed by independent implementations
+FruitStoreWest	Crate	sample-random-1	aper	20	8	confirmed by independent implementations
+FruitStoreWest	Crate	sample-random-1	oer	08	8	confirmed by independent implementations
+FruitStoreWest	Crate	sample-random-1	der	020108	8	confirmed by independent implementations
+FruitStoreWest	Crate	sample-random-1	cxer	<Crate>8</Crate>	8	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitStoreWest	Crate	sample-random-2	uper	D8	54	confirmed by independent implementations
+FruitStoreWest	Crate	sample-random-2	aper	D8	54	confirmed by independent implementations
+FruitStoreWest	Crate	sample-random-2	oer	36	54	confirmed by independent implementations
+FruitStoreWest	Crate	sample-random-2	der	020136	54	confirmed by independent implementations
+FruitStoreWest	Crate	sample-random-2	cxer	<Crate>54</Crate>	54	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitStoreWest	Crate	sample-random-3	uper	80	32	confirmed by independent implementations
+FruitStoreWest	Crate	sample-random-3	aper	80	32	confirmed by independent implementations
+FruitStoreWest	Crate	sample-random-3	oer	20	32	confirmed by independent implementations
+FruitStoreWest	Crate	sample-random-3	der	020120	32	confirmed by independent implementations
+FruitStoreWest	Crate	sample-random-3	cxer	<Crate>32</Crate>	32	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitStoreWest	Crate	sample-random-4	uper	08	2	confirmed by independent implementations
+FruitStoreWest	Crate	sample-random-4	aper	08	2	confirmed by independent implementations
+FruitStoreWest	Crate	sample-random-4	oer	02	2	confirmed by independent implementations
+FruitStoreWest	Crate	sample-random-4	der	020102	2	confirmed by independent implementations
+FruitStoreWest	Crate	sample-random-4	cxer	<Crate>2</Crate>	2	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitImportsTop	Big-Load	sample-minimal	uper	0000	500	confirmed by independent implementations
+FruitImportsTop	Big-Load	sample-minimal	aper	0000	500	confirmed by independent implementations
+FruitImportsTop	Big-Load	sample-minimal	oer	01F4	500	confirmed by independent implementations
+FruitImportsTop	Big-Load	sample-minimal	der	020201F4	500	confirmed by independent implementations
+FruitImportsTop	Big-Load	sample-minimal	cxer	<Big-Load>500</Big-Load>	500	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitImportsTop	Big-Load	sample-full	uper	FA00	1000	confirmed by independent implementations
+FruitImportsTop	Big-Load	sample-full	aper	01F4	1000	confirmed by independent implementations
+FruitImportsTop	Big-Load	sample-full	oer	03E8	1000	confirmed by independent implementations
+FruitImportsTop	Big-Load	sample-full	der	020203E8	1000	confirmed by independent implementations
+FruitImportsTop	Big-Load	sample-full	cxer	<Big-Load>1000</Big-Load>	1000	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitImportsTop	Big-Load	sample-random-0	uper	AE00	848	confirmed by independent implementations
+FruitImportsTop	Big-Load	sample-random-0	aper	015C	848	confirmed by independent implementations
+FruitImportsTop	Big-Load	sample-random-0	oer	0350	848	confirmed by independent implementations
+FruitImportsTop	Big-Load	sample-random-0	der	02020350	848	confirmed by independent implementations
+FruitImportsTop	Big-Load	sample-random-0	cxer	<Big-Load>848</Big-Load>	848	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitImportsTop	Big-Load	sample-random-1	uper	AD00	846	confirmed by independent implementations
+FruitImportsTop	Big-Load	sample-random-1	aper	015A	846	confirmed by independent implementations
+FruitImportsTop	Big-Load	sample-random-1	oer	034E	846	confirmed by independent implementations
+FruitImportsTop	Big-Load	sample-random-1	der	0202034E	846	confirmed by independent implementations
+FruitImportsTop	Big-Load	sample-random-1	cxer	<Big-Load>846</Big-Load>	846	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitImportsTop	Big-Load	sample-random-2	uper	0D80	527	confirmed by independent implementations
+FruitImportsTop	Big-Load	sample-random-2	aper	001B	527	confirmed by independent implementations
+FruitImportsTop	Big-Load	sample-random-2	oer	020F	527	confirmed by independent implementations
+FruitImportsTop	Big-Load	sample-random-2	der	0202020F	527	confirmed by independent implementations
+FruitImportsTop	Big-Load	sample-random-2	cxer	<Big-Load>527</Big-Load>	527	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitImportsTop	Big-Load	sample-random-3	uper	9000	788	confirmed by independent implementations
+FruitImportsTop	Big-Load	sample-random-3	aper	0120	788	confirmed by independent implementations
+FruitImportsTop	Big-Load	sample-random-3	oer	0314	788	confirmed by independent implementations
+FruitImportsTop	Big-Load	sample-random-3	der	02020314	788	confirmed by independent implementations
+FruitImportsTop	Big-Load	sample-random-3	cxer	<Big-Load>788</Big-Load>	788	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitImportsTop	Big-Load	sample-random-4	uper	8680	769	confirmed by independent implementations
+FruitImportsTop	Big-Load	sample-random-4	aper	010D	769	confirmed by independent implementations
+FruitImportsTop	Big-Load	sample-random-4	oer	0301	769	confirmed by independent implementations
+FruitImportsTop	Big-Load	sample-random-4	der	02020301	769	confirmed by independent implementations
+FruitImportsTop	Big-Load	sample-random-4	cxer	<Big-Load>769</Big-Load>	769	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type

@@ -1,0 +1,11 @@
+module	type	label	encoding	octets	jer	clause
+FruitParameterizedClasses	Labeled	apple	uper	081A8DA738	{"code":1,"text":"Fig"}	X.683 9.2, 9.7; X.681 14.3; X.682 10.19; X.691 19, 11.2, 13.2.5, 11.5.7.1, 30.5; X.696 16, 30, 10.3 a, 27; X.690 8.9, 8.15, 8.14, 8.23
+FruitParameterizedClasses	Labeled	apple	aper	080440466967	{"code":1,"text":"Fig"}	X.683 9.2, 9.7; X.681 14.3; X.682 10.19; X.691 19, 11.2, 13.2.5, 11.5.7.1, 30.5; X.696 16, 30, 10.3 a, 27; X.690 8.9, 8.15, 8.14, 8.23
+FruitParameterizedClasses	Labeled	apple	oer	010403466967	{"code":1,"text":"Fig"}	X.683 9.2, 9.7; X.681 14.3; X.682 10.19; X.691 19, 11.2, 13.2.5, 11.5.7.1, 30.5; X.696 16, 30, 10.3 a, 27; X.690 8.9, 8.15, 8.14, 8.23
+FruitParameterizedClasses	Labeled	apple	der	300A800101A1051A03466967	{"code":1,"text":"Fig"}	X.683 9.2, 9.7; X.681 14.3; X.682 10.19; X.691 19, 11.2, 13.2.5, 11.5.7.1, 30.5; X.696 16, 30, 10.3 a, 27; X.690 8.9, 8.15, 8.14, 8.23
+FruitParameterizedClasses	Labeled	apple	cxer	<Labeled><code>1</code><text><Short-Text>Fig</Short-Text></text></Labeled>	{"code":1,"text":"Fig"}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedClasses	Labeled	pear	uper	882822832B0B90	{"code":17,"text":"Pear"}	X.683 9.2, 9.7; X.681 14.3; X.682 10.19; X.691 19, 11.2, 13.2.5, 11.5.7.1, 30.5; X.696 16, 30, 10.3 a, 27; X.690 8.9, 8.15, 8.14, 8.23; X.691 10.3.7, 30.6, 11.9
+FruitParameterizedClasses	Labeled	pear	aper	88050450656172	{"code":17,"text":"Pear"}	X.683 9.2, 9.7; X.681 14.3; X.682 10.19; X.691 19, 11.2, 13.2.5, 11.5.7.1, 30.5; X.696 16, 30, 10.3 a, 27; X.690 8.9, 8.15, 8.14, 8.23; X.691 10.3.7, 30.6, 11.9
+FruitParameterizedClasses	Labeled	pear	oer	11050450656172	{"code":17,"text":"Pear"}	X.683 9.2, 9.7; X.681 14.3; X.682 10.19; X.691 19, 11.2, 13.2.5, 11.5.7.1, 30.5; X.696 16, 30, 10.3 a, 27; X.690 8.9, 8.15, 8.14, 8.23; X.691 10.3.7, 30.6, 11.9
+FruitParameterizedClasses	Labeled	pear	der	300B800111A1060C0450656172	{"code":17,"text":"Pear"}	X.683 9.2, 9.7; X.681 14.3; X.682 10.19; X.691 19, 11.2, 13.2.5, 11.5.7.1, 30.5; X.696 16, 30, 10.3 a, 27; X.690 8.9, 8.15, 8.14, 8.23; X.691 10.3.7, 30.6, 11.9
+FruitParameterizedClasses	Labeled	pear	cxer	<Labeled><code>17</code><text><Wide-Text>Pear</Wide-Text></text></Labeled>	{"code":17,"text":"Pear"}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type

@@ -1,0 +1,49 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- The useful classes TYPE-IDENTIFIER and ABSTRACT-SYNTAX, used with no import, and an open type
+-- whose value holds another open type.
+-- Tests X.681 clause 8.4, Annex A and Annex B; X.682 10; X.691 11.2; X.696 30; X.690 8.15.
+
+FruitTypeIdentifier { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) type-identifier(1) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+Ripeness ::= ENUMERATED { green, ripe, overripe }
+
+Weight ::= INTEGER (0..1000)
+
+ripeness-id OBJECT IDENTIFIER ::=
+   { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) type-identifier(1) ripeness(1) }
+weight-id OBJECT IDENTIFIER ::=
+   { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) type-identifier(1) weight(2) }
+
+-- Objects in the syntax of A.2
+ripeness-type TYPE-IDENTIFIER ::= { Ripeness IDENTIFIED BY ripeness-id }
+weight-type TYPE-IDENTIFIER ::= { Weight IDENTIFIED BY weight-id }
+
+Measures TYPE-IDENTIFIER ::= { ripeness-type | weight-type }
+
+Measure ::= SEQUENCE {
+   id TYPE-IDENTIFIER.&id ({Measures}),
+   value TYPE-IDENTIFIER.&Type ({Measures}{@id})
+}
+
+measure-syntax-id OBJECT IDENTIFIER ::=
+   { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) type-identifier(1) measures(3) }
+weight-syntax-id OBJECT IDENTIFIER ::=
+   { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) type-identifier(1) weights(4) }
+
+-- Objects in the syntax of B.2, with and without its optional group
+measure-syntax ABSTRACT-SYNTAX ::= { Measure IDENTIFIED BY measure-syntax-id }
+weight-syntax ABSTRACT-SYNTAX ::=
+   { Weight IDENTIFIED BY weight-syntax-id HAS PROPERTY { handles-invalid-encodings } }
+
+Orchard-Syntaxes ABSTRACT-SYNTAX ::= { measure-syntax | weight-syntax }
+
+-- A value whose open type is a Measure holds a second open type (X.682 10.13).
+Syntax-Use ::= SEQUENCE {
+   syntax ABSTRACT-SYNTAX.&id ({Orchard-Syntaxes}),
+   data ABSTRACT-SYNTAX.&Type ({Orchard-Syntaxes}{@syntax})
+}
+
+END

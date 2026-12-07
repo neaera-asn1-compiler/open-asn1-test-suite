@@ -1,0 +1,266 @@
+module	type	label	encoding	octets	jer	clause
+FruitEnumerated	Color	red	uper	80	"red"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+FruitEnumerated	Color	red	aper	80	"red"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+FruitEnumerated	Color	red	oer	02	"red"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+FruitEnumerated	Color	red	der	0A0102	"red"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+FruitEnumerated	Color	red	cxer	<Color><red/></Color>	"red"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEnumerated	Color	green	uper	00	"green"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+FruitEnumerated	Color	green	aper	00	"green"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+FruitEnumerated	Color	green	oer	00	"green"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+FruitEnumerated	Color	green	der	0A0100	"green"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+FruitEnumerated	Color	green	cxer	<Color><green/></Color>	"green"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEnumerated	Grade	lowest-number	uper	00	"compost"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+FruitEnumerated	Grade	lowest-number	aper	00	"compost"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+FruitEnumerated	Grade	lowest-number	oer	81FD	"compost"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+FruitEnumerated	Grade	lowest-number	der	0A01FD	"compost"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+FruitEnumerated	Grade	lowest-number	cxer	<Grade><compost/></Grade>	"compost"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEnumerated	Grade	highest-number	uper	C0	"premium"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+FruitEnumerated	Grade	highest-number	aper	C0	"premium"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+FruitEnumerated	Grade	highest-number	oer	0A	"premium"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+FruitEnumerated	Grade	highest-number	der	0A010A	"premium"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+FruitEnumerated	Grade	highest-number	cxer	<Grade><premium/></Grade>	"premium"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEnumerated	Stall-Fruit	unnumbered-pear	uper	40	"pear"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4; X.680 20.3
+FruitEnumerated	Stall-Fruit	unnumbered-pear	aper	40	"pear"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4; X.680 20.3
+FruitEnumerated	Stall-Fruit	unnumbered-pear	oer	02	"pear"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4; X.680 20.3
+FruitEnumerated	Stall-Fruit	unnumbered-pear	der	0A0102	"pear"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4; X.680 20.3
+FruitEnumerated	Stall-Fruit	unnumbered-pear	cxer	<Stall-Fruit><pear/></Stall-Fruit>	"pear"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEnumerated	Stall-Fruit	unnumbered-fig	uper	80	"fig"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4; X.680 20.3
+FruitEnumerated	Stall-Fruit	unnumbered-fig	aper	80	"fig"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4; X.680 20.3
+FruitEnumerated	Stall-Fruit	unnumbered-fig	oer	04	"fig"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4; X.680 20.3
+FruitEnumerated	Stall-Fruit	unnumbered-fig	der	0A0104	"fig"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4; X.680 20.3
+FruitEnumerated	Stall-Fruit	unnumbered-fig	cxer	<Stall-Fruit><fig/></Stall-Fruit>	"fig"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEnumerated	Only-Kiwi	only-item	uper	00	"kiwi"	X.691 14.2, 11.5.4, 11.1.3.1; X.696 11.3; X.690 8.4
+FruitEnumerated	Only-Kiwi	only-item	aper	00	"kiwi"	X.691 14.2, 11.5.4, 11.1.3.1; X.696 11.3; X.690 8.4
+FruitEnumerated	Only-Kiwi	only-item	oer	00	"kiwi"	X.691 14.2, 11.5.4, 11.1.3.1; X.696 11.3; X.690 8.4
+FruitEnumerated	Only-Kiwi	only-item	der	0A0100	"kiwi"	X.691 14.2, 11.5.4, 11.1.3.1; X.696 11.3; X.690 8.4
+FruitEnumerated	Only-Kiwi	only-item	cxer	<Only-Kiwi><kiwi/></Only-Kiwi>	"kiwi"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEnumerated	Warehouse	two-octets	uper	C0	"north"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+FruitEnumerated	Warehouse	two-octets	aper	C0	"north"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+FruitEnumerated	Warehouse	two-octets	oer	8203E8	"north"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+FruitEnumerated	Warehouse	two-octets	der	0A0203E8	"north"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+FruitEnumerated	Warehouse	two-octets	cxer	<Warehouse><north/></Warehouse>	"north"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEnumerated	Warehouse	negative	uper	00	"south"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+FruitEnumerated	Warehouse	negative	aper	00	"south"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+FruitEnumerated	Warehouse	negative	oer	82FC18	"south"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+FruitEnumerated	Warehouse	negative	der	0A02FC18	"south"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+FruitEnumerated	Warehouse	negative	cxer	<Warehouse><south/></Warehouse>	"south"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEnumerated	Warehouse	short-form-top	uper	40	"east"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+FruitEnumerated	Warehouse	short-form-top	aper	40	"east"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+FruitEnumerated	Warehouse	short-form-top	oer	7F	"east"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+FruitEnumerated	Warehouse	short-form-top	der	0A017F	"east"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+FruitEnumerated	Warehouse	short-form-top	cxer	<Warehouse><east/></Warehouse>	"east"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEnumerated	Warehouse	long-form-first	uper	80	"west"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+FruitEnumerated	Warehouse	long-form-first	aper	80	"west"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+FruitEnumerated	Warehouse	long-form-first	oer	820080	"west"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+FruitEnumerated	Warehouse	long-form-first	der	0A020080	"west"	X.691 14.1, 14.2, 11.5.7.1; X.696 11.3, 11.4, 31.5; X.690 8.4
+FruitEnumerated	Warehouse	long-form-first	cxer	<Warehouse><west/></Warehouse>	"west"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEnumerated	Peel	root	uper	40	"thick"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4
+FruitEnumerated	Peel	root	aper	40	"thick"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4
+FruitEnumerated	Peel	root	oer	01	"thick"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4
+FruitEnumerated	Peel	root	der	0A0101	"thick"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4
+FruitEnumerated	Peel	root	cxer	<Peel><thick/></Peel>	"thick"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEnumerated	Season	root	uper	40	"summer"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4
+FruitEnumerated	Season	root	aper	40	"summer"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4
+FruitEnumerated	Season	root	oer	01	"summer"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4
+FruitEnumerated	Season	root	der	0A0101	"summer"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4
+FruitEnumerated	Season	root	cxer	<Season><summer/></Season>	"summer"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEnumerated	Season	first-addition	uper	80	"autumn"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4; X.680 20.6
+FruitEnumerated	Season	first-addition	aper	80	"autumn"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4; X.680 20.6
+FruitEnumerated	Season	first-addition	oer	02	"autumn"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4; X.680 20.6
+FruitEnumerated	Season	first-addition	der	0A0102	"autumn"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4; X.680 20.6
+FruitEnumerated	Season	first-addition	cxer	<Season><autumn/></Season>	"autumn"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEnumerated	Season	numbered-addition	uper	81	"winter"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4
+FruitEnumerated	Season	numbered-addition	aper	81	"winter"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4
+FruitEnumerated	Season	numbered-addition	oer	07	"winter"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4
+FruitEnumerated	Season	numbered-addition	der	0A0107	"winter"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4
+FruitEnumerated	Season	numbered-addition	cxer	<Season><winter/></Season>	"winter"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEnumerated	Box-Size	addition-below-root	uper	80	"medium"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4; X.680 20.4
+FruitEnumerated	Box-Size	addition-below-root	aper	80	"medium"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4; X.680 20.4
+FruitEnumerated	Box-Size	addition-below-root	oer	05	"medium"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4; X.680 20.4
+FruitEnumerated	Box-Size	addition-below-root	der	0A0105	"medium"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4; X.680 20.4
+FruitEnumerated	Box-Size	addition-below-root	cxer	<Box-Size><medium/></Box-Size>	"medium"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEnumerated	Varietal	root	uper	00	"v0"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4
+FruitEnumerated	Varietal	root	aper	00	"v0"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4
+FruitEnumerated	Varietal	root	oer	00	"v0"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4
+FruitEnumerated	Varietal	root	der	0A0100	"v0"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4
+FruitEnumerated	Varietal	root	cxer	<Varietal><v0/></Varietal>	"v0"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEnumerated	Varietal	last-small-index	uper	BF	"a64"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4
+FruitEnumerated	Varietal	last-small-index	aper	BF	"a64"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4
+FruitEnumerated	Varietal	last-small-index	oer	40	"a64"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4
+FruitEnumerated	Varietal	last-small-index	der	0A0140	"a64"	X.691 14.3, 11.6.1; X.696 11, 31.5; X.690 8.4
+FruitEnumerated	Varietal	last-small-index	cxer	<Varietal><a64/></Varietal>	"a64"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEnumerated	Varietal	first-long-index	uper	C05000	"a65"	X.691 14.3, 11.6.2, 11.7; X.696 11, 31.5; X.690 8.4
+FruitEnumerated	Varietal	first-long-index	aper	C00140	"a65"	X.691 14.3, 11.6.2, 11.7; X.696 11, 31.5; X.690 8.4
+FruitEnumerated	Varietal	first-long-index	oer	41	"a65"	X.691 14.3, 11.6.2, 11.7; X.696 11, 31.5; X.690 8.4
+FruitEnumerated	Varietal	first-long-index	der	0A0141	"a65"	X.691 14.3, 11.6.2, 11.7; X.696 11, 31.5; X.690 8.4
+FruitEnumerated	Varietal	first-long-index	cxer	<Varietal><a65/></Varietal>	"a65"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEnumerated	Varietal	last-addition	uper	C05080	"a67"	X.691 14.3, 11.6.2, 11.7; X.696 11, 31.5; X.690 8.4
+FruitEnumerated	Varietal	last-addition	aper	C00142	"a67"	X.691 14.3, 11.6.2, 11.7; X.696 11, 31.5; X.690 8.4
+FruitEnumerated	Varietal	last-addition	oer	43	"a67"	X.691 14.3, 11.6.2, 11.7; X.696 11, 31.5; X.690 8.4
+FruitEnumerated	Varietal	last-addition	der	0A0143	"a67"	X.691 14.3, 11.6.2, 11.7; X.696 11, 31.5; X.690 8.4
+FruitEnumerated	Varietal	last-addition	cxer	<Varietal><a67/></Varietal>	"a67"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEnumerated	Warm-Color	red	uper	80	"red"	X.691 14.1, 14.2, 11.5.7.1; X.696 11; X.690 8.4
+FruitEnumerated	Warm-Color	red	aper	80	"red"	X.691 14.1, 14.2, 11.5.7.1; X.696 11; X.690 8.4
+FruitEnumerated	Warm-Color	red	oer	02	"red"	X.691 14.1, 14.2, 11.5.7.1; X.696 11; X.690 8.4
+FruitEnumerated	Warm-Color	red	der	0A0102	"red"	X.691 14.1, 14.2, 11.5.7.1; X.696 11; X.690 8.4
+FruitEnumerated	Warm-Color	red	cxer	<Warm-Color><red/></Warm-Color>	"red"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEnumerated	Stall-Sign	defaults-absent	uper	08	{"season":"summer"}	X.691 19; X.696 16; X.690 8.9
+FruitEnumerated	Stall-Sign	defaults-absent	aper	08	{"season":"summer"}	X.691 19; X.696 16; X.690 8.9
+FruitEnumerated	Stall-Sign	defaults-absent	oer	0001	{"season":"summer"}	X.691 19; X.696 16; X.690 8.9
+FruitEnumerated	Stall-Sign	defaults-absent	der	3003820101	{"season":"summer"}	X.691 19; X.696 16; X.690 8.9
+FruitEnumerated	Stall-Sign	defaults-absent	cxer	<Stall-Sign><color><green/></color><grade><standard/></grade><season><summer/></season></Stall-Sign>	{"season":"summer"}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEnumerated	Stall-Sign	defaults-given	uper	08	{"color":"green","grade":"standard","season":"summer"}	X.691 19.5; X.696 31.9; X.690 11.5
+FruitEnumerated	Stall-Sign	defaults-given	aper	08	{"color":"green","grade":"standard","season":"summer"}	X.691 19.5; X.696 31.9; X.690 11.5
+FruitEnumerated	Stall-Sign	defaults-given	oer	0001	{"color":"green","grade":"standard","season":"summer"}	X.691 19.5; X.696 31.9; X.690 11.5
+FruitEnumerated	Stall-Sign	defaults-given	der	3003820101	{"color":"green","grade":"standard","season":"summer"}	X.691 19.5; X.696 31.9; X.690 11.5
+FruitEnumerated	Stall-Sign	defaults-given	cxer	<Stall-Sign><color><green/></color><grade><standard/></grade><season><summer/></season></Stall-Sign>	{"color":"green","grade":"standard","season":"summer"}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEnumerated	Stall-Sign	all-given	uper	F70300	{"color":"red","grade":"premium","season":"winter","size":"medium"}	X.691 19, 14; X.696 16, 11; X.690 8.9, 8.4
+FruitEnumerated	Stall-Sign	all-given	aper	F70300	{"color":"red","grade":"premium","season":"winter","size":"medium"}	X.691 19, 14; X.696 16, 11; X.690 8.9, 8.4
+FruitEnumerated	Stall-Sign	all-given	oer	E0020A0705	{"color":"red","grade":"premium","season":"winter","size":"medium"}	X.691 19, 14; X.696 16, 11; X.690 8.9, 8.4
+FruitEnumerated	Stall-Sign	all-given	der	300C80010281010A820107830105	{"color":"red","grade":"premium","season":"winter","size":"medium"}	X.691 19, 14; X.696 16, 11; X.690 8.9, 8.4
+FruitEnumerated	Stall-Sign	all-given	cxer	<Stall-Sign><color><red/></color><grade><premium/></grade><season><winter/></season><size><medium/></size></Stall-Sign>	{"color":"red","grade":"premium","season":"winter","size":"medium"}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEnumerated	Color	sample-minimal	uper	00	"green"	confirmed by independent implementations
+FruitEnumerated	Color	sample-minimal	aper	00	"green"	confirmed by independent implementations
+FruitEnumerated	Color	sample-minimal	oer	00	"green"	confirmed by independent implementations
+FruitEnumerated	Color	sample-minimal	der	0A0100	"green"	confirmed by independent implementations
+FruitEnumerated	Color	sample-minimal	cxer	<Color><green/></Color>	"green"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEnumerated	Color	sample-full	uper	80	"red"	confirmed by independent implementations
+FruitEnumerated	Color	sample-full	aper	80	"red"	confirmed by independent implementations
+FruitEnumerated	Color	sample-full	oer	02	"red"	confirmed by independent implementations
+FruitEnumerated	Color	sample-full	der	0A0102	"red"	confirmed by independent implementations
+FruitEnumerated	Color	sample-full	cxer	<Color><red/></Color>	"red"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEnumerated	Color	sample-random-2	uper	40	"yellow"	confirmed by independent implementations
+FruitEnumerated	Color	sample-random-2	aper	40	"yellow"	confirmed by independent implementations
+FruitEnumerated	Color	sample-random-2	oer	01	"yellow"	confirmed by independent implementations
+FruitEnumerated	Color	sample-random-2	der	0A0101	"yellow"	confirmed by independent implementations
+FruitEnumerated	Color	sample-random-2	cxer	<Color><yellow/></Color>	"yellow"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEnumerated	Grade	sample-minimal	uper	00	"compost"	confirmed by independent implementations
+FruitEnumerated	Grade	sample-minimal	aper	00	"compost"	confirmed by independent implementations
+FruitEnumerated	Grade	sample-minimal	oer	81FD	"compost"	confirmed by independent implementations
+FruitEnumerated	Grade	sample-minimal	der	0A01FD	"compost"	confirmed by independent implementations
+FruitEnumerated	Grade	sample-minimal	cxer	<Grade><compost/></Grade>	"compost"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEnumerated	Grade	sample-full	uper	C0	"premium"	confirmed by independent implementations
+FruitEnumerated	Grade	sample-full	aper	C0	"premium"	confirmed by independent implementations
+FruitEnumerated	Grade	sample-full	oer	0A	"premium"	confirmed by independent implementations
+FruitEnumerated	Grade	sample-full	der	0A010A	"premium"	confirmed by independent implementations
+FruitEnumerated	Grade	sample-full	cxer	<Grade><premium/></Grade>	"premium"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEnumerated	Grade	sample-random-0	uper	80	"standard"	confirmed by independent implementations
+FruitEnumerated	Grade	sample-random-0	aper	80	"standard"	confirmed by independent implementations
+FruitEnumerated	Grade	sample-random-0	oer	05	"standard"	confirmed by independent implementations
+FruitEnumerated	Grade	sample-random-0	der	0A0105	"standard"	confirmed by independent implementations
+FruitEnumerated	Grade	sample-random-0	cxer	<Grade><standard/></Grade>	"standard"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEnumerated	Stall-Fruit	sample-minimal	uper	00	"plum"	confirmed by independent implementations
+FruitEnumerated	Stall-Fruit	sample-minimal	aper	00	"plum"	confirmed by independent implementations
+FruitEnumerated	Stall-Fruit	sample-minimal	oer	00	"plum"	confirmed by independent implementations
+FruitEnumerated	Stall-Fruit	sample-minimal	der	0A0100	"plum"	confirmed by independent implementations
+FruitEnumerated	Stall-Fruit	sample-minimal	cxer	<Stall-Fruit><plum/></Stall-Fruit>	"plum"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEnumerated	Stall-Fruit	sample-full	uper	80	"fig"	confirmed by independent implementations
+FruitEnumerated	Stall-Fruit	sample-full	aper	80	"fig"	confirmed by independent implementations
+FruitEnumerated	Stall-Fruit	sample-full	oer	04	"fig"	confirmed by independent implementations
+FruitEnumerated	Stall-Fruit	sample-full	der	0A0104	"fig"	confirmed by independent implementations
+FruitEnumerated	Stall-Fruit	sample-full	cxer	<Stall-Fruit><fig/></Stall-Fruit>	"fig"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEnumerated	Stall-Fruit	sample-random-4	uper	20	"apple"	confirmed by independent implementations
+FruitEnumerated	Stall-Fruit	sample-random-4	aper	20	"apple"	confirmed by independent implementations
+FruitEnumerated	Stall-Fruit	sample-random-4	oer	01	"apple"	confirmed by independent implementations
+FruitEnumerated	Stall-Fruit	sample-random-4	der	0A0101	"apple"	confirmed by independent implementations
+FruitEnumerated	Stall-Fruit	sample-random-4	cxer	<Stall-Fruit><apple/></Stall-Fruit>	"apple"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEnumerated	Only-Kiwi	sample-minimal	uper	00	"kiwi"	confirmed by independent implementations
+FruitEnumerated	Only-Kiwi	sample-minimal	aper	00	"kiwi"	confirmed by independent implementations
+FruitEnumerated	Only-Kiwi	sample-minimal	oer	00	"kiwi"	confirmed by independent implementations
+FruitEnumerated	Only-Kiwi	sample-minimal	der	0A0100	"kiwi"	confirmed by independent implementations
+FruitEnumerated	Only-Kiwi	sample-minimal	cxer	<Only-Kiwi><kiwi/></Only-Kiwi>	"kiwi"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEnumerated	Warehouse	sample-minimal	uper	00	"south"	confirmed by independent implementations
+FruitEnumerated	Warehouse	sample-minimal	aper	00	"south"	confirmed by independent implementations
+FruitEnumerated	Warehouse	sample-minimal	oer	82FC18	"south"	confirmed by independent implementations
+FruitEnumerated	Warehouse	sample-minimal	der	0A02FC18	"south"	confirmed by independent implementations
+FruitEnumerated	Warehouse	sample-minimal	cxer	<Warehouse><south/></Warehouse>	"south"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEnumerated	Warehouse	sample-full	uper	C0	"north"	confirmed by independent implementations
+FruitEnumerated	Warehouse	sample-full	aper	C0	"north"	confirmed by independent implementations
+FruitEnumerated	Warehouse	sample-full	oer	8203E8	"north"	confirmed by independent implementations
+FruitEnumerated	Warehouse	sample-full	der	0A0203E8	"north"	confirmed by independent implementations
+FruitEnumerated	Warehouse	sample-full	cxer	<Warehouse><north/></Warehouse>	"north"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEnumerated	Warehouse	sample-random-0	uper	80	"west"	confirmed by independent implementations
+FruitEnumerated	Warehouse	sample-random-0	aper	80	"west"	confirmed by independent implementations
+FruitEnumerated	Warehouse	sample-random-0	oer	820080	"west"	confirmed by independent implementations
+FruitEnumerated	Warehouse	sample-random-0	der	0A020080	"west"	confirmed by independent implementations
+FruitEnumerated	Warehouse	sample-random-0	cxer	<Warehouse><west/></Warehouse>	"west"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEnumerated	Peel	sample-minimal	uper	00	"thin"	confirmed by independent implementations
+FruitEnumerated	Peel	sample-minimal	aper	00	"thin"	confirmed by independent implementations
+FruitEnumerated	Peel	sample-minimal	oer	00	"thin"	confirmed by independent implementations
+FruitEnumerated	Peel	sample-minimal	der	0A0100	"thin"	confirmed by independent implementations
+FruitEnumerated	Peel	sample-minimal	cxer	<Peel><thin/></Peel>	"thin"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEnumerated	Peel	sample-full	uper	40	"thick"	confirmed by independent implementations
+FruitEnumerated	Peel	sample-full	aper	40	"thick"	confirmed by independent implementations
+FruitEnumerated	Peel	sample-full	oer	01	"thick"	confirmed by independent implementations
+FruitEnumerated	Peel	sample-full	der	0A0101	"thick"	confirmed by independent implementations
+FruitEnumerated	Peel	sample-full	cxer	<Peel><thick/></Peel>	"thick"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEnumerated	Season	sample-minimal	uper	00	"spring"	confirmed by independent implementations
+FruitEnumerated	Season	sample-minimal	aper	00	"spring"	confirmed by independent implementations
+FruitEnumerated	Season	sample-minimal	oer	00	"spring"	confirmed by independent implementations
+FruitEnumerated	Season	sample-minimal	der	0A0100	"spring"	confirmed by independent implementations
+FruitEnumerated	Season	sample-minimal	cxer	<Season><spring/></Season>	"spring"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEnumerated	Season	sample-full	uper	40	"summer"	confirmed by independent implementations
+FruitEnumerated	Season	sample-full	aper	40	"summer"	confirmed by independent implementations
+FruitEnumerated	Season	sample-full	oer	01	"summer"	confirmed by independent implementations
+FruitEnumerated	Season	sample-full	der	0A0101	"summer"	confirmed by independent implementations
+FruitEnumerated	Season	sample-full	cxer	<Season><summer/></Season>	"summer"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEnumerated	Box-Size	sample-minimal	uper	00	"small"	confirmed by independent implementations
+FruitEnumerated	Box-Size	sample-minimal	aper	00	"small"	confirmed by independent implementations
+FruitEnumerated	Box-Size	sample-minimal	oer	01	"small"	confirmed by independent implementations
+FruitEnumerated	Box-Size	sample-minimal	der	0A0101	"small"	confirmed by independent implementations
+FruitEnumerated	Box-Size	sample-minimal	cxer	<Box-Size><small/></Box-Size>	"small"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEnumerated	Box-Size	sample-full	uper	40	"large"	confirmed by independent implementations
+FruitEnumerated	Box-Size	sample-full	aper	40	"large"	confirmed by independent implementations
+FruitEnumerated	Box-Size	sample-full	oer	09	"large"	confirmed by independent implementations
+FruitEnumerated	Box-Size	sample-full	der	0A0109	"large"	confirmed by independent implementations
+FruitEnumerated	Box-Size	sample-full	cxer	<Box-Size><large/></Box-Size>	"large"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEnumerated	Varietal	sample-minimal	uper	00	"v0"	confirmed by independent implementations
+FruitEnumerated	Varietal	sample-minimal	aper	00	"v0"	confirmed by independent implementations
+FruitEnumerated	Varietal	sample-minimal	oer	00	"v0"	confirmed by independent implementations
+FruitEnumerated	Varietal	sample-minimal	der	0A0100	"v0"	confirmed by independent implementations
+FruitEnumerated	Varietal	sample-minimal	cxer	<Varietal><v0/></Varietal>	"v0"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEnumerated	Warm-Color	sample-minimal	uper	40	"yellow"	confirmed by independent implementations
+FruitEnumerated	Warm-Color	sample-minimal	aper	40	"yellow"	confirmed by independent implementations
+FruitEnumerated	Warm-Color	sample-minimal	oer	01	"yellow"	confirmed by independent implementations
+FruitEnumerated	Warm-Color	sample-minimal	der	0A0101	"yellow"	confirmed by independent implementations
+FruitEnumerated	Warm-Color	sample-minimal	cxer	<Warm-Color><yellow/></Warm-Color>	"yellow"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEnumerated	Warm-Color	sample-full	uper	80	"red"	confirmed by independent implementations
+FruitEnumerated	Warm-Color	sample-full	aper	80	"red"	confirmed by independent implementations
+FruitEnumerated	Warm-Color	sample-full	oer	02	"red"	confirmed by independent implementations
+FruitEnumerated	Warm-Color	sample-full	der	0A0102	"red"	confirmed by independent implementations
+FruitEnumerated	Warm-Color	sample-full	cxer	<Warm-Color><red/></Warm-Color>	"red"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEnumerated	Stall-Sign	sample-minimal	uper	00	{"season":"spring"}	confirmed by independent implementations
+FruitEnumerated	Stall-Sign	sample-minimal	aper	00	{"season":"spring"}	confirmed by independent implementations
+FruitEnumerated	Stall-Sign	sample-minimal	oer	0000	{"season":"spring"}	confirmed by independent implementations
+FruitEnumerated	Stall-Sign	sample-minimal	der	3003820100	{"season":"spring"}	confirmed by independent implementations
+FruitEnumerated	Stall-Sign	sample-minimal	cxer	<Stall-Sign><color><green/></color><grade><standard/></grade><season><spring/></season></Stall-Sign>	{"season":"spring"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEnumerated	Stall-Sign	sample-full	uper	F6A0	{"color":"red","grade":"premium","season":"summer","size":"large"}	confirmed by independent implementations
+FruitEnumerated	Stall-Sign	sample-full	aper	F6A0	{"color":"red","grade":"premium","season":"summer","size":"large"}	confirmed by independent implementations
+FruitEnumerated	Stall-Sign	sample-full	oer	E0020A0109	{"color":"red","grade":"premium","season":"summer","size":"large"}	confirmed by independent implementations
+FruitEnumerated	Stall-Sign	sample-full	der	300C80010281010A820101830109	{"color":"red","grade":"premium","season":"summer","size":"large"}	confirmed by independent implementations
+FruitEnumerated	Stall-Sign	sample-full	cxer	<Stall-Sign><color><red/></color><grade><premium/></grade><season><summer/></season><size><large/></size></Stall-Sign>	{"color":"red","grade":"premium","season":"summer","size":"large"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEnumerated	Stall-Sign	sample-random-0	uper	08	{"color":"green","grade":"standard","season":"summer"}	confirmed by independent implementations
+FruitEnumerated	Stall-Sign	sample-random-0	aper	08	{"color":"green","grade":"standard","season":"summer"}	confirmed by independent implementations
+FruitEnumerated	Stall-Sign	sample-random-0	oer	0001	{"color":"green","grade":"standard","season":"summer"}	confirmed by independent implementations
+FruitEnumerated	Stall-Sign	sample-random-0	der	3003820101	{"color":"green","grade":"standard","season":"summer"}	confirmed by independent implementations
+FruitEnumerated	Stall-Sign	sample-random-0	cxer	<Stall-Sign><color><green/></color><grade><standard/></grade><season><summer/></season></Stall-Sign>	{"color":"green","grade":"standard","season":"summer"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEnumerated	Stall-Sign	sample-random-1	uper	7A00	{"grade":"premium","season":"summer","size":"small"}	confirmed by independent implementations
+FruitEnumerated	Stall-Sign	sample-random-1	aper	7A00	{"grade":"premium","season":"summer","size":"small"}	confirmed by independent implementations
+FruitEnumerated	Stall-Sign	sample-random-1	oer	600A0101	{"grade":"premium","season":"summer","size":"small"}	confirmed by independent implementations
+FruitEnumerated	Stall-Sign	sample-random-1	der	300981010A820101830101	{"grade":"premium","season":"summer","size":"small"}	confirmed by independent implementations
+FruitEnumerated	Stall-Sign	sample-random-1	cxer	<Stall-Sign><color><green/></color><grade><premium/></grade><season><summer/></season><size><small/></size></Stall-Sign>	{"grade":"premium","season":"summer","size":"small"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEnumerated	Stall-Sign	sample-random-2	uper	6000	{"color":"green","grade":"compost","season":"spring","size":"small"}	confirmed by independent implementations
+FruitEnumerated	Stall-Sign	sample-random-2	aper	6000	{"color":"green","grade":"compost","season":"spring","size":"small"}	confirmed by independent implementations
+FruitEnumerated	Stall-Sign	sample-random-2	oer	6081FD0001	{"color":"green","grade":"compost","season":"spring","size":"small"}	confirmed by independent implementations
+FruitEnumerated	Stall-Sign	sample-random-2	der	30098101FD820100830101	{"color":"green","grade":"compost","season":"spring","size":"small"}	confirmed by independent implementations
+FruitEnumerated	Stall-Sign	sample-random-2	cxer	<Stall-Sign><color><green/></color><grade><compost/></grade><season><spring/></season><size><small/></size></Stall-Sign>	{"color":"green","grade":"compost","season":"spring","size":"small"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEnumerated	Stall-Sign	sample-random-3	uper	7880	{"color":"green","grade":"premium","season":"spring","size":"large"}	confirmed by independent implementations
+FruitEnumerated	Stall-Sign	sample-random-3	aper	7880	{"color":"green","grade":"premium","season":"spring","size":"large"}	confirmed by independent implementations
+FruitEnumerated	Stall-Sign	sample-random-3	oer	600A0009	{"color":"green","grade":"premium","season":"spring","size":"large"}	confirmed by independent implementations
+FruitEnumerated	Stall-Sign	sample-random-3	der	300981010A820100830109	{"color":"green","grade":"premium","season":"spring","size":"large"}	confirmed by independent implementations
+FruitEnumerated	Stall-Sign	sample-random-3	cxer	<Stall-Sign><color><green/></color><grade><premium/></grade><season><spring/></season><size><large/></size></Stall-Sign>	{"color":"green","grade":"premium","season":"spring","size":"large"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitEnumerated	Stall-Sign	sample-random-4	uper	08	{"season":"summer"}	confirmed by independent implementations
+FruitEnumerated	Stall-Sign	sample-random-4	aper	08	{"season":"summer"}	confirmed by independent implementations
+FruitEnumerated	Stall-Sign	sample-random-4	oer	0001	{"season":"summer"}	confirmed by independent implementations
+FruitEnumerated	Stall-Sign	sample-random-4	der	3003820101	{"season":"summer"}	confirmed by independent implementations
+FruitEnumerated	Stall-Sign	sample-random-4	cxer	<Stall-Sign><color><green/></color><grade><standard/></grade><season><summer/></season></Stall-Sign>	{"season":"summer"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type

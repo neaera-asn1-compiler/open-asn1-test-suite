@@ -1,0 +1,7 @@
+module	type	label	jer
+FruitOpenTypes	Crate	bushels	{"code":1,"contents":42}
+FruitOpenTypes	Crate	notes	{"code":2,"contents":{"grower":"Hilltop","sealed":true}}
+FruitOpenTypes	Crate	lone	{"code":3,"contents":9}
+FruitOpenTypes	Crate	labels	{"code":200,"contents":"Fig"}
+FruitOpenTypes	Crate-Code	upper-bound	255
+FruitOpenTypes	Crate-Code	lower-bound	0

@@ -1,0 +1,15 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- Two type assignments to one type reference.
+-- A compiler must reject it.
+-- Breaks X.680 clause 13.21.
+
+FruitInvalidDuplicateAssignment { joint-iso-itu-t example(999) asn1-test-suite(1) invalid(2) x680(680) duplicate-assignment(6) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+Melon-Weight ::= INTEGER (0..100)
+
+Melon-Weight ::= INTEGER (0..200)
+
+END

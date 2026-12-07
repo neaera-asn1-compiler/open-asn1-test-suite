@@ -1,0 +1,19 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A parameterized type that refers to itself with an actual parameter that wraps its dummy reference,
+-- so each level is a new type.
+-- A compiler must reject it.
+-- Breaks X.683 clause 8.7.
+
+FruitInvalidGrowingRecursion { joint-iso-itu-t example(999) asn1-test-suite(1) invalid(2) x683(683) growing-recursion(5) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+Nest {Item} ::= SEQUENCE {
+   item Item,
+   inner Nest {SEQUENCE OF Item} OPTIONAL
+}
+
+Plum-Nest ::= Nest {INTEGER}
+
+END

@@ -1,0 +1,7 @@
+module	type	label	encoding	octets	jer	clause
+FruitBooleanNull	Ripe	two-octets	ber	0102FF00		X.690 8.2.1
+FruitBooleanNull	Ripe	no-octets	ber	0100		X.690 8.2.1
+FruitBooleanNull	Pitted	with-contents	ber	050100		X.690 8.8.2
+FruitBooleanNull	Always-Fresh	false	uper	-	false	X.680 51.2
+FruitBooleanNull	Always-Fresh	false	oer	-	false	X.680 51.2
+FruitBooleanNull	Always-Fresh	false	der	-	false	X.680 51.2

@@ -1,0 +1,48 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A class with an identifier field and a type field, objects in the default syntax, an object
+-- set, and an open type whose type the identifier selects.
+-- Tests X.681 clauses 9, 11, 12 and 14; X.682 10; X.691 11.2; X.696 30; X.690 8.15; X.697 41.
+
+FruitOpenTypes { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) open-types(14) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+-- A fixed-type value field that identifies an object (9.6, 9.7), and a type field (9.5)
+CRATE-KIND ::= CLASS {
+   &code INTEGER (0..255) UNIQUE,
+   &Contents
+}
+
+Bushel-Count ::= INTEGER (0..63)
+
+-- A type with one value, whose PER encoding is empty (X.691 11.1.3.1, 11.1.4)
+Lone-Crate ::= INTEGER (9..9)
+
+Crate-Note ::= SEQUENCE {
+   grower VisibleString (SIZE (1..8)),
+   sealed BOOLEAN
+}
+
+-- Objects in the default syntax (11.5).  The last one names a built-in type, whose XML element
+-- is its xmlasn1typename (14.12).
+bushels CRATE-KIND ::= { &code 1, &Contents Bushel-Count }
+notes CRATE-KIND ::= { &code 2, &Contents Crate-Note }
+lone CRATE-KIND ::= { &code 3, &Contents Lone-Crate }
+labels CRATE-KIND ::= { &code 200, &Contents UTF8String }
+
+Crate-Kinds CRATE-KIND ::= { bushels | notes | lone | labels }
+
+-- The type of contents is the &Contents of the object whose &code is code (X.682 10.7, 10.19).
+-- A table constraint is not PER-visible (X.691 10.3.4) or OER-visible (X.696 8.2.2 d), so code is
+-- encoded as the INTEGER (0..255) of the field (14.3).  The open type gets an explicit tag
+-- (X.680 31.2.7 c).
+Crate ::= SEQUENCE {
+   code CRATE-KIND.&code ({Crate-Kinds}),
+   contents CRATE-KIND.&Contents ({Crate-Kinds}{@code})
+}
+
+-- A fixed-type value field with no table constraint is the type of the field (14.3).
+Crate-Code ::= CRATE-KIND.&code
+
+END

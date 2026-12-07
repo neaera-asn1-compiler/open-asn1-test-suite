@@ -1,0 +1,144 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- Tags: the tag defaults of a module, the tag classes, and when a tag is implicit or explicit.
+-- Tests X.680 clauses 8, 13.2 to 13.4, 25.2 to 25.10, 29.2 to 29.5, 31.1.5, 31.1.6 and 31.2;
+-- X.690 8.1.2 and 8.14; X.691 10.6.3; X.696 8.4.2.
+-- The tag of a type comes from the module that defines it, wherever the type is used.
+
+FruitTagsExplicit { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) tags(31) explicit(1) }
+DEFINITIONS EXPLICIT TAGS ::= BEGIN
+
+EXPORTS ALL;
+
+-- A tag with no keyword is explicit in this module (31.2.7 b).
+Crate-Id ::= [APPLICATION 1] INTEGER
+
+-- The keyword IMPLICIT overrides the default (31.2.1).
+Lot-Id ::= [APPLICATION 2] IMPLICIT INTEGER
+
+-- Each class of tag (31.2.1, 8.1).
+Tag-Classes ::= SEQUENCE {
+   context [0] INTEGER,
+   application [APPLICATION 3] INTEGER,
+   private [PRIVATE 4] INTEGER,
+   implicit-context [1] IMPLICIT BOOLEAN,
+   explicit-context [2] EXPLICIT BOOLEAN
+}
+
+-- Tag numbers of 31 and above take more than one octet in BER (X.690 8.1.2.4).
+Big-Tags ::= SEQUENCE {
+   t30 [30] INTEGER,
+   t31 [31] INTEGER,
+   t127 [127] INTEGER,
+   t128 [128] INTEGER,
+   t16383 [16383] INTEGER,
+   t16384 [16384] INTEGER,
+   app-large [APPLICATION 1000000] INTEGER
+}
+
+-- Two tags on one type (31.2.1).
+Double-Tagged ::= [1] [2] INTEGER
+
+-- A tag on a reference to a tagged type adds another tag.
+Wrapped-Crate ::= [3] Crate-Id
+
+END
+
+FruitTagsImplicit { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) tags(31) implicit(2) }
+DEFINITIONS IMPLICIT TAGS ::= BEGIN
+
+IMPORTS Crate-Id FROM FruitTagsExplicit;
+
+-- A tag with no keyword is implicit in this module (31.2.6).
+Bin-Id ::= [APPLICATION 5] INTEGER
+
+-- The keyword EXPLICIT overrides the default.
+Box-Id ::= [APPLICATION 6] EXPLICIT INTEGER
+
+-- A tag on an untagged CHOICE is always explicit (31.2.7 c).
+Packing ::= CHOICE { crate [0] NULL, sack [1] NULL }
+Shipment ::= SEQUENCE {
+   packing [0] Packing,
+   tagged-crate [1] Crate-Id,
+   bin [2] Bin-Id
+}
+
+-- An implicit tag on a reference to a tagged CHOICE replaces the outer tag of that CHOICE.
+Tagged-Packing ::= [APPLICATION 7] CHOICE { box [0] NULL, bag [1] NULL }
+Order ::= SEQUENCE {
+   packing [3] Tagged-Packing
+}
+
+-- Untagged OPTIONAL components need distinct tags (25.6): INTEGER, BOOLEAN and IA5String do.
+Loose-Fields ::= SEQUENCE {
+   count INTEGER OPTIONAL,
+   ripe BOOLEAN OPTIONAL,
+   note IA5String OPTIONAL
+}
+
+END
+
+FruitTagsAutomatic { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) tags(31) automatic(3) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+IMPORTS Crate-Id FROM FruitTagsExplicit;
+
+-- Components take context tags 0, 1, 2 in order (25.10).  The tags are implicit unless the
+-- component is an untagged CHOICE (31.2.7 c).
+Basket ::= SEQUENCE {
+   count INTEGER,
+   kind CHOICE { apple NULL, pear NULL },
+   crate Crate-Id
+}
+
+-- A component with a written tag turns automatic tagging off for the whole list (25.3).
+Hand-Tagged ::= SEQUENCE {
+   first INTEGER,
+   second [5] BOOLEAN,
+   third IA5String
+}
+
+-- Types defined with a tag, such as the useful types, are not written tags (25.2), so automatic
+-- tagging stays on.
+Timed-Basket ::= SEQUENCE {
+   picked GeneralizedTime,
+   label ObjectDescriptor,
+   count INTEGER
+}
+
+-- Alternatives take tags 0, 1, 2 in order (29.2 to 29.5).
+Container ::= CHOICE {
+   crate INTEGER,
+   sack BOOLEAN,
+   bin NULL
+}
+
+-- Automatic tags of the additions continue from the root (25.10 d).
+Growing-Basket ::= SEQUENCE {
+   apples INTEGER,
+   ...,
+   pears INTEGER,
+   plums INTEGER
+}
+
+END
+
+FruitTagsDefault { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) tags(31) default(4) }
+DEFINITIONS ::= BEGIN
+
+-- With no tag default, tags are explicit (13.2, 31.2.7 b).
+Seed-Id ::= [0] INTEGER
+Seed-Pair ::= SEQUENCE { left [0] Seed-Id, right [1] Seed-Id }
+
+END
+
+FruitTagsExtensible { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) tags(31) extensible(5) }
+DEFINITIONS AUTOMATIC TAGS EXTENSIBILITY IMPLIED ::= BEGIN
+
+-- EXTENSIBILITY IMPLIED puts an extension marker in every type that can take one (13.4).
+Jar ::= SEQUENCE { jam UTF8String, sealed BOOLEAN }
+Lid ::= CHOICE { screw NULL, snap NULL }
+Glass ::= ENUMERATED { clear, amber }
+
+END

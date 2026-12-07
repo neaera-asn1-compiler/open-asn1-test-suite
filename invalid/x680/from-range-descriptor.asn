@@ -1,0 +1,13 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A value range in a permitted alphabet of ObjectDescriptor, which note a of table 11 does not allow.
+-- A compiler must reject it.
+-- Breaks X.680 clause 51.1, 51.7.1.
+
+FruitInvalidFromRangeDescriptor { joint-iso-itu-t example(999) asn1-test-suite(1) invalid(2) x680(680) from-range-descriptor(21) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+Crop-Description ::= ObjectDescriptor (FROM ("a".."z"))
+
+END

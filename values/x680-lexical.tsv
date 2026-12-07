@@ -1,0 +1,12 @@
+module	type	label	jer
+FruitLexical	Currant	comment-ends-at-hyphens	9
+FruitLexical	Blood-Orange	digits-in-names	{"peel-thickness-mm2":40,"wedge-count":20}
+FruitLexical	Ripeness	names-that-differ-by-case-and-hyphen	{"ripe-pear":true,"ripePear":false,"ripe-Pear":true,"ripepear":false}
+FruitLexical	Keywords	names-of-other-languages	{"class":1,"default":false,"int":0,"object":false,"string":false,"override":false,"void":false,"null":false,"true":false,"false":false,"new":false,"delete":false,"function":false,"var":false,"self":false,"this":false,"in":false,"is":false,"when":false,"def":false,"end":false,"type":false,"package":false,"import":false,"return":false,"operator":false,"template":false,"namespace":false,"struct":false,"union":false,"enum":false,"goto":false,"local":false,"nil":false,"and":false,"or":false,"not":false,"repeat":false,"then":false,"value":false,"size":false,"length":false,"hash-code":false,"to-string":false,"equals":true}
+FruitLexical	Keyword-Items	last	"self"
+FruitLexical	A-Very-Long-Type-Reference-Name-For-A-Box-Of-Ripe-Apples-Picked-Early-In-The-Morning-From-The-East-Orchard	long-names	{"a-very-long-identifier-for-the-number-of-apples-in-the-box-counted-at-the-packing-house":500}
+FruitLexical	Crate-Weight	upper-bound	1234567890123
+FruitLexical	Crate-Weight	lower-bound	0
+FruitLexical	Seed-Pattern	spaces-in-binary	"AF00"
+FruitLexical	Peel-Code	spaces-in-hex	"DEADBEEF"
+FruitLexical	Label	quotation-marks	"Say \"cheese\" to the peach"

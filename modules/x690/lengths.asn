@@ -1,0 +1,19 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- Lengths on each side of the points where their form changes.
+-- Tests X.690 8.1.3, 10.1; X.691 11.9.3.6, 11.9.3.7; X.696 8.6, 17.2.
+
+FruitLengths { joint-iso-itu-t example(999) asn1-test-suite(1) x690(690) lengths(813) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+-- DER writes a length below 128 in one octet, and a longer one in the fewest octets after an octet
+-- that counts them (8.1.3.4, 8.1.3.5, 10.1).  PER changes form at 128 (X.691 11.9.3.6, 11.9.3.7),
+-- and OER at 128 (X.696 8.6.4, 8.6.5).
+Pressing-Log ::= OCTET STRING
+
+-- The length of a constructed encoding counts the tags and lengths inside it (8.1.3), so one item of
+-- 126 octets makes a list of 128.
+Pressing-Batch ::= SEQUENCE OF Pressing-Log
+
+END

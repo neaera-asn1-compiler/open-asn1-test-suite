@@ -1,0 +1,5 @@
+module	type	label	jer
+FruitComponentPaths	Box	weighed	{"header":{"kind":1,"lot":7},"mark":250}
+FruitComponentPaths	Box	from-france	{"header":{"kind":2,"lot":9},"mark":"FR"}
+FruitComponentPaths	Pallet	weighed	{"label":{"header":{"kind":1,"lot":200}},"body":{"mark":1000}}
+FruitComponentPaths	Pallet	from-chile	{"label":{"header":{"kind":2,"lot":0}},"body":{"mark":"CL"}}

@@ -1,0 +1,9 @@
+module	type	label	encoding	octets	jer	clause
+FruitObjectArguments	Stem-Seal	other-id	uper	-	{"id":2,"value":true}	X.681 12.8; X.682 10.3, 10.5; X.683 9.7
+FruitObjectArguments	Stem-Seal	other-id	aper	-	{"id":2,"value":true}	X.681 12.8; X.682 10.3, 10.5; X.683 9.7
+FruitObjectArguments	Stem-Seal	other-id	oer	-	{"id":2,"value":true}	X.681 12.8; X.682 10.3, 10.5; X.683 9.7
+FruitObjectArguments	Stem-Seal	other-id	der	-	{"id":2,"value":true}	X.681 12.8; X.682 10.3, 10.5; X.683 9.7
+FruitObjectArguments	Pick-Seal	other-id	uper	-	{"id":9,"value":7}	X.681 12.8; X.682 10.3, 10.5; X.683 9.7
+FruitObjectArguments	Pick-Seal	other-id	aper	-	{"id":9,"value":7}	X.681 12.8; X.682 10.3, 10.5; X.683 9.7
+FruitObjectArguments	Pick-Seal	other-id	oer	-	{"id":9,"value":7}	X.681 12.8; X.682 10.3, 10.5; X.683 9.7
+FruitObjectArguments	Pick-Seal	other-id	der	-	{"id":9,"value":7}	X.681 12.8; X.682 10.3, 10.5; X.683 9.7

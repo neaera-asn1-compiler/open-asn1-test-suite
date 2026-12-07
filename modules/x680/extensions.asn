@@ -1,0 +1,145 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- Extension markers, extension additions and addition groups in SEQUENCE, SET and CHOICE.
+-- Tests X.680 clauses 25, 27, 29, 52 and 53; X.690 8.9 and 8.13; X.691 19.6 to 19.9 and 23.8;
+-- X.696 16.3 to 16.5 and 20.2; X.697 27.3.
+-- Version numbers on groups need a module whose additions are all numbered groups (25.16), so they
+-- are in the second module.
+
+FruitExtensions { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) extensions(52) plain(1) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+-- A marker with no additions (25.1).
+Plain-Jar ::= SEQUENCE { jam UTF8String, ... }
+
+-- Single additions, mandatory and OPTIONAL (25.1, 25.15).
+Fruit-Crate ::= SEQUENCE {
+   apples INTEGER (0..99),
+   ...,
+   pears INTEGER (0..99),
+   plums INTEGER (0..99) OPTIONAL,
+   figs BOOLEAN DEFAULT FALSE
+}
+crate-root-only Fruit-Crate ::= { apples 10 }
+crate-with-pears Fruit-Crate ::= { apples 10, pears 2 }
+
+-- Addition groups (25.1, 25.13).  PER and OER write one group as one addition (X.691 19.9;
+-- X.696 16.5).
+Gift-Box ::= SEQUENCE {
+   name UTF8String,
+   ...,
+   [[ ribbon BOOLEAN, card UTF8String OPTIONAL ]],
+   [[ wrap-color ENUMERATED { red, gold } OPTIONAL ]],
+   weight INTEGER (0..5000) OPTIONAL,
+   [[ seal NULL ]]
+}
+gift-box-group Gift-Box ::= { name "Pears", ribbon TRUE }
+
+-- A group whose components are all OPTIONAL.  A value with none of them leaves the group out.
+Recipe-Card ::= SEQUENCE {
+   title UTF8String,
+   ...,
+   [[ serves INTEGER (1..12) OPTIONAL, minutes INTEGER (1..600) OPTIONAL ]]
+}
+
+-- Components after a second marker are in the root (25.1).  BER and DER write them after the
+-- additions, in the order of the definition (X.690 8.9.3).  PER and OER write them with the rest of
+-- the root, before the additions (X.691 19.4 to 19.9; X.696 16).
+Market-Ticket ::= SEQUENCE {
+   stall INTEGER (1..200),
+   ...,
+   row UTF8String OPTIONAL,
+   ...,
+   price INTEGER (0..10000)
+}
+ticket-with-row Market-Ticket ::= { stall 4, row "B", price 250 }
+
+-- An exception identifier after the marker (52.2, 53.4).
+Fruit-Basket ::= SEQUENCE {
+   items INTEGER (1..30),
+   ... ! 1,
+   note UTF8String OPTIONAL
+}
+Basket-Kind ::= CHOICE { wicker NULL, ... ! UTF8String : "unknown basket" }
+
+-- Additions in a SET (27.1).
+Stall-Report ::= SET {
+   sold INTEGER,
+   ...,
+   spoiled INTEGER OPTIONAL,
+   [[ donated INTEGER, composted INTEGER OPTIONAL ]]
+}
+
+-- Additions and groups in a CHOICE (29.1; X.691 23.8; X.696 20.2).
+Stand-Notice ::= CHOICE {
+   order UTF8String,
+   cancel NULL,
+   ...,
+   refund INTEGER,
+   [[ exchange UTF8String, credit INTEGER ]],
+   gift BOOLEAN
+}
+message-exchange Stand-Notice ::= exchange : "plums for figs"
+
+-- An extensible type as an addition of another, and an extensible type inside a group.
+Delivery-Note ::= SEQUENCE {
+   crate Fruit-Crate,
+   ...,
+   box Gift-Box OPTIONAL,
+   [[ message Stand-Notice, recipe Recipe-Card OPTIONAL ]]
+}
+
+-- An addition with an extensible constraint.
+Tray ::= SEQUENCE {
+   slots INTEGER (1..10, ...),
+   ...,
+   extra-slots INTEGER (0..5, ...) OPTIONAL
+}
+
+-- More than 64 additions: PER writes the length of the presence bitmap in the long form (X.691 19.8
+-- and 11.9.3.4).
+Long-Ledger ::= SEQUENCE {
+   id INTEGER,
+   ...,
+   a1 NULL OPTIONAL, a2 NULL OPTIONAL, a3 NULL OPTIONAL, a4 NULL OPTIONAL, a5 NULL OPTIONAL,
+   a6 NULL OPTIONAL, a7 NULL OPTIONAL, a8 NULL OPTIONAL, a9 NULL OPTIONAL, a10 NULL OPTIONAL,
+   a11 NULL OPTIONAL, a12 NULL OPTIONAL, a13 NULL OPTIONAL, a14 NULL OPTIONAL, a15 NULL OPTIONAL,
+   a16 NULL OPTIONAL, a17 NULL OPTIONAL, a18 NULL OPTIONAL, a19 NULL OPTIONAL, a20 NULL OPTIONAL,
+   a21 NULL OPTIONAL, a22 NULL OPTIONAL, a23 NULL OPTIONAL, a24 NULL OPTIONAL, a25 NULL OPTIONAL,
+   a26 NULL OPTIONAL, a27 NULL OPTIONAL, a28 NULL OPTIONAL, a29 NULL OPTIONAL, a30 NULL OPTIONAL,
+   a31 NULL OPTIONAL, a32 NULL OPTIONAL, a33 NULL OPTIONAL, a34 NULL OPTIONAL, a35 NULL OPTIONAL,
+   a36 NULL OPTIONAL, a37 NULL OPTIONAL, a38 NULL OPTIONAL, a39 NULL OPTIONAL, a40 NULL OPTIONAL,
+   a41 NULL OPTIONAL, a42 NULL OPTIONAL, a43 NULL OPTIONAL, a44 NULL OPTIONAL, a45 NULL OPTIONAL,
+   a46 NULL OPTIONAL, a47 NULL OPTIONAL, a48 NULL OPTIONAL, a49 NULL OPTIONAL, a50 NULL OPTIONAL,
+   a51 NULL OPTIONAL, a52 NULL OPTIONAL, a53 NULL OPTIONAL, a54 NULL OPTIONAL, a55 NULL OPTIONAL,
+   a56 NULL OPTIONAL, a57 NULL OPTIONAL, a58 NULL OPTIONAL, a59 NULL OPTIONAL, a60 NULL OPTIONAL,
+   a61 NULL OPTIONAL, a62 NULL OPTIONAL, a63 NULL OPTIONAL, a64 NULL OPTIONAL, a65 NULL OPTIONAL,
+   a66 NULL OPTIONAL, a67 NULL OPTIONAL, a68 NULL OPTIONAL, a69 NULL OPTIONAL, a70 NULL OPTIONAL
+}
+
+END
+
+FruitExtensionVersions { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) extensions(52) versions(2) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+-- Groups with version numbers, which must grow (25.16).
+Orchard-Survey ::= SEQUENCE {
+   trees INTEGER (0..10000),
+   ...,
+   [[2: irrigated BOOLEAN ]],
+   [[3: soil ENUMERATED { clay, loam, sand }, slope INTEGER (0..45) OPTIONAL ]],
+   [[5: organic BOOLEAN OPTIONAL ]]
+}
+survey-v3 Orchard-Survey ::= { trees 300, irrigated TRUE, soil loam }
+
+-- Version numbers on the groups of a CHOICE (29.6).
+Survey-Answer ::= CHOICE {
+   yes NULL,
+   no NULL,
+   ...,
+   [[2: maybe NULL ]],
+   [[4: later INTEGER (1..30), never NULL ]]
+}
+
+END

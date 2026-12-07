@@ -1,0 +1,41 @@
+module	type	label	encoding	octets	jer	clause
+FruitParameterizedValues	Pallet	usual	uper	391A766C	{"label":"Hill"}	X.683 9.7; X.680 25.12; X.691 19.2, 19.3, 13.2.5, 11.5.7.1, 12, 30.5; X.696 16.2, 16.3, 10.3 a, 9, 27; X.690 8.9, 11.5, 8.3, 8.2, 8.23
+FruitParameterizedValues	Pallet	usual	aper	3048696C6C	{"label":"Hill"}	X.683 9.7; X.680 25.12; X.691 19.2, 19.3, 13.2.5, 11.5.7.1, 12, 30.5; X.696 16.2, 16.3, 10.3 a, 9, 27; X.690 8.9, 11.5, 8.3, 8.2, 8.23
+FruitParameterizedValues	Pallet	usual	oer	000448696C6C	{"label":"Hill"}	X.683 9.7; X.680 25.12; X.691 19.2, 19.3, 13.2.5, 11.5.7.1, 12, 30.5; X.696 16.2, 16.3, 10.3 a, 9, 27; X.690 8.9, 11.5, 8.3, 8.2, 8.23
+FruitParameterizedValues	Pallet	usual	der	3006810448696C6C	{"label":"Hill"}	X.683 9.7; X.680 25.12; X.691 19.2, 19.3, 13.2.5, 11.5.7.1, 12, 30.5; X.696 16.2, 16.3, 10.3 a, 9, 27; X.690 8.9, 11.5, 8.3, 8.2, 8.23
+FruitParameterizedValues	Pallet	usual	cxer	<Pallet><first><count>4</count><sealed><true/></sealed></first><label>Hill</label></Pallet>	{"label":"Hill"}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedValues	Pallet	two-open	uper	9146D39C	{"first":{"count":2,"sealed":false},"label":"Fig"}	X.683 9.7; X.680 25.12; X.691 19.2, 19.3, 13.2.5, 11.5.7.1, 12, 30.5; X.696 16.2, 16.3, 10.3 a, 9, 27; X.690 8.9, 11.5, 8.3, 8.2, 8.23
+FruitParameterizedValues	Pallet	two-open	aper	9100466967	{"first":{"count":2,"sealed":false},"label":"Fig"}	X.683 9.7; X.680 25.12; X.691 19.2, 19.3, 13.2.5, 11.5.7.1, 12, 30.5; X.696 16.2, 16.3, 10.3 a, 9, 27; X.690 8.9, 11.5, 8.3, 8.2, 8.23
+FruitParameterizedValues	Pallet	two-open	oer	80020003466967	{"first":{"count":2,"sealed":false},"label":"Fig"}	X.683 9.7; X.680 25.12; X.691 19.2, 19.3, 13.2.5, 11.5.7.1, 12, 30.5; X.696 16.2, 16.3, 10.3 a, 9, 27; X.690 8.9, 11.5, 8.3, 8.2, 8.23
+FruitParameterizedValues	Pallet	two-open	der	300DA0068001028101008103466967	{"first":{"count":2,"sealed":false},"label":"Fig"}	X.683 9.7; X.680 25.12; X.691 19.2, 19.3, 13.2.5, 11.5.7.1, 12, 30.5; X.696 16.2, 16.3, 10.3 a, 9, 27; X.690 8.9, 11.5, 8.3, 8.2, 8.23
+FruitParameterizedValues	Pallet	two-open	cxer	<Pallet><first><count>2</count><sealed><false/></sealed></first><label>Fig</label></Pallet>	{"first":{"count":2,"sealed":false},"label":"Fig"}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedValues	Pack	sample-minimal	uper	00	{"count":0,"sealed":false}	confirmed by independent implementations
+FruitParameterizedValues	Pack	sample-minimal	aper	00	{"count":0,"sealed":false}	confirmed by independent implementations
+FruitParameterizedValues	Pack	sample-minimal	oer	0000	{"count":0,"sealed":false}	confirmed by independent implementations
+FruitParameterizedValues	Pack	sample-minimal	der	3006800100810100	{"count":0,"sealed":false}	confirmed by independent implementations
+FruitParameterizedValues	Pack	sample-minimal	cxer	<Pack><count>0</count><sealed><false/></sealed></Pack>	{"count":0,"sealed":false}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedValues	Pack	sample-full	uper	F8	{"count":15,"sealed":true}	confirmed by independent implementations
+FruitParameterizedValues	Pack	sample-full	aper	F8	{"count":15,"sealed":true}	confirmed by independent implementations
+FruitParameterizedValues	Pack	sample-full	oer	0FFF	{"count":15,"sealed":true}	confirmed by independent implementations
+FruitParameterizedValues	Pack	sample-full	der	300680010F8101FF	{"count":15,"sealed":true}	confirmed by independent implementations
+FruitParameterizedValues	Pack	sample-full	cxer	<Pack><count>15</count><sealed><true/></sealed></Pack>	{"count":15,"sealed":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedValues	Pack	sample-random-0	uper	80	{"count":8,"sealed":false}	confirmed by independent implementations
+FruitParameterizedValues	Pack	sample-random-0	aper	80	{"count":8,"sealed":false}	confirmed by independent implementations
+FruitParameterizedValues	Pack	sample-random-0	oer	0800	{"count":8,"sealed":false}	confirmed by independent implementations
+FruitParameterizedValues	Pack	sample-random-0	der	3006800108810100	{"count":8,"sealed":false}	confirmed by independent implementations
+FruitParameterizedValues	Pack	sample-random-0	cxer	<Pack><count>8</count><sealed><false/></sealed></Pack>	{"count":8,"sealed":false}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedValues	Pack	sample-random-1	uper	28	{"count":2,"sealed":true}	confirmed by independent implementations
+FruitParameterizedValues	Pack	sample-random-1	aper	28	{"count":2,"sealed":true}	confirmed by independent implementations
+FruitParameterizedValues	Pack	sample-random-1	oer	02FF	{"count":2,"sealed":true}	confirmed by independent implementations
+FruitParameterizedValues	Pack	sample-random-1	der	30068001028101FF	{"count":2,"sealed":true}	confirmed by independent implementations
+FruitParameterizedValues	Pack	sample-random-1	cxer	<Pack><count>2</count><sealed><true/></sealed></Pack>	{"count":2,"sealed":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedValues	Pack	sample-random-2	uper	D0	{"count":13,"sealed":false}	confirmed by independent implementations
+FruitParameterizedValues	Pack	sample-random-2	aper	D0	{"count":13,"sealed":false}	confirmed by independent implementations
+FruitParameterizedValues	Pack	sample-random-2	oer	0D00	{"count":13,"sealed":false}	confirmed by independent implementations
+FruitParameterizedValues	Pack	sample-random-2	der	300680010D810100	{"count":13,"sealed":false}	confirmed by independent implementations
+FruitParameterizedValues	Pack	sample-random-2	cxer	<Pack><count>13</count><sealed><false/></sealed></Pack>	{"count":13,"sealed":false}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitParameterizedValues	Pack	sample-random-3	uper	88	{"count":8,"sealed":true}	confirmed by independent implementations
+FruitParameterizedValues	Pack	sample-random-3	aper	88	{"count":8,"sealed":true}	confirmed by independent implementations
+FruitParameterizedValues	Pack	sample-random-3	oer	08FF	{"count":8,"sealed":true}	confirmed by independent implementations
+FruitParameterizedValues	Pack	sample-random-3	der	30068001088101FF	{"count":8,"sealed":true}	confirmed by independent implementations
+FruitParameterizedValues	Pack	sample-random-3	cxer	<Pack><count>8</count><sealed><true/></sealed></Pack>	{"count":8,"sealed":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type

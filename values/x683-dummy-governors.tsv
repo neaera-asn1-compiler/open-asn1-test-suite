@@ -1,0 +1,3 @@
+module	type	label	jer
+FruitDummyGovernors	Crate	apples	{"code":1,"contents":42}
+FruitDummyGovernors	Crate	notes	{"code":3,"contents":"Hill"}

@@ -1,0 +1,13 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- An enumeration item added after the extension marker with the number of an item of the root.
+-- A compiler must reject it.
+-- Breaks X.680 clause 20.5.
+
+FruitInvalidEnumeratedReusedNumber { joint-iso-itu-t example(999) asn1-test-suite(1) invalid(2) x680(680) enumerated-reused-number(9) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+Peel ::= ENUMERATED { thin, thick, ..., waxy(1) }
+
+END

@@ -1,0 +1,43 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- BOOLEAN and NULL.
+-- Tests X.680 clauses 18 and 24; X.690 8.2, 8.8 and 11.1; X.691 clauses 12 and 18; X.696 clauses 9
+-- and 15, and 31.3; X.697 clauses 20 and 26.
+
+FruitBooleanNull { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) boolean-null(18) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+-- A BOOLEAN alone (18.1).
+Ripe ::= BOOLEAN
+
+-- A NULL alone (24.1).
+Pitted ::= NULL
+
+-- Values of both types (18.3, 24.3).
+ripe-yes Ripe ::= TRUE
+ripe-no Ripe ::= FALSE
+pitted-value Pitted ::= NULL
+
+-- BOOLEAN constrained to one value (X.680 51.2).  PER still writes its one bit (X.691 12.1).
+Always-Fresh ::= BOOLEAN (TRUE)
+
+-- Components of each type, with DEFAULTs written as a literal and as a reference (X.680 25.12).
+Basket-Flags ::= SEQUENCE {
+   washed BOOLEAN,
+   waxed BOOLEAN DEFAULT FALSE,
+   sorted BOOLEAN DEFAULT ripe-yes,
+   lid NULL,
+   tag NULL OPTIONAL
+}
+
+basket-flags-plain Basket-Flags ::= { washed TRUE, lid NULL }
+basket-flags-full Basket-Flags ::= { washed FALSE, waxed TRUE, sorted FALSE, lid NULL, tag NULL }
+
+-- A list of NULL values: only the count carries information.
+Empty-Crates ::= SEQUENCE (SIZE (0..10)) OF NULL
+
+-- A list of BOOLEAN values.
+Ripe-Checks ::= SEQUENCE OF BOOLEAN
+
+END

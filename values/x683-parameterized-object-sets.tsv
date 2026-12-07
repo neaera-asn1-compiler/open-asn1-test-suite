@@ -1,0 +1,4 @@
+module	type	label	jer
+FruitParameterizedObjectSets	Crate	apples	{"code":1,"contents":42}
+FruitParameterizedObjectSets	Crate	pears	{"code":2,"contents":200}
+FruitParameterizedObjectSets	Crate	notes	{"code":3,"contents":"Hill"}

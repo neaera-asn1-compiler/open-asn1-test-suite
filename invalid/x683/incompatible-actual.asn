@@ -1,0 +1,15 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A BOOLEAN value given for a dummy reference governed by INTEGER.
+-- A compiler must reject it.
+-- Breaks X.683 clause 8.12.
+
+FruitInvalidIncompatibleActual { joint-iso-itu-t example(999) asn1-test-suite(1) invalid(2) x683(683) incompatible-actual(10) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+Basket {INTEGER:capacity} ::= SEQUENCE (SIZE (1..capacity)) OF INTEGER (0..255)
+
+Big-Basket ::= Basket {TRUE}
+
+END

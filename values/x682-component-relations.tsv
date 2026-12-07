@@ -1,0 +1,7 @@
+module	type	label	jer
+FruitComponentRelations	Graded-Lot	sized-large	{"grade":2,"detail":"large"}
+FruitComponentRelations	Graded-Lot	noted	{"grade":3,"detail":"Gala"}
+FruitComponentRelations	Graded-Lot	no-detail	{"grade":1}
+FruitComponentRelations	Lot-Batch	two-lots	{"market":0,"lots":[{"grade":1,"detail":3},{"grade":2,"detail":"small"}]}
+FruitComponentRelations	Lot-Report	graded	{"market":1,"lot":{"grade":3,"finding":{"graded":{"detail":"Fuji"}}}}
+FruitComponentRelations	Lot-Report	ungraded	{"market":0,"lot":{"grade":2,"finding":{"ungraded":null}}}

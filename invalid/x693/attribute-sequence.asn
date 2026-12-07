@@ -1,0 +1,16 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- An ATTRIBUTE instruction on a component that is a sequence, whose values have XML tags.
+-- A compiler must reject it.
+-- Breaks X.693 clause 20.2.1.
+
+FruitInvalidAttributeSequence { joint-iso-itu-t example(999) asn1-test-suite(1) invalid(2) x693(693) attribute-sequence(6) }
+DEFINITIONS XER INSTRUCTIONS AUTOMATIC TAGS ::= BEGIN
+
+Tray-Label ::= SEQUENCE {
+   size [ATTRIBUTE] SEQUENCE { rows INTEGER (1..6), columns INTEGER (1..6) },
+   fruit UTF8String
+}
+
+END

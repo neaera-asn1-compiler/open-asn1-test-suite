@@ -1,0 +1,546 @@
+module	type	label	encoding	octets	jer	clause
+FruitComponentsOf	Start	at-start	uper	01A7B0B5808280	{"farm":"Oak","weight":5}	X.680 25.5, 25.8; X.691 19; X.696 16; X.690 8.9
+FruitComponentsOf	Start	at-start	aper	00034F616B0105	{"farm":"Oak","weight":5}	X.680 25.5, 25.8; X.691 19; X.696 16; X.690 8.9
+FruitComponentsOf	Start	at-start	oer	00034F616B0105	{"farm":"Oak","weight":5}	X.680 25.5, 25.8; X.691 19; X.696 16; X.690 8.9
+FruitComponentsOf	Start	at-start	der	300880034F616B820105	{"farm":"Oak","weight":5}	X.680 25.5, 25.8; X.691 19; X.696 16; X.690 8.9
+FruitComponentsOf	Start	at-start	cxer	<Start><farm>Oak</farm><weight>5</weight></Start>	{"farm":"Oak","weight":5}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Start	with-lot	uper	81A7B0B5CE1E020A	{"farm":"Oak","lot":9999,"weight":5}	X.680 25.5, 25.8; X.691 19; X.696 16; X.690 8.9; X.691 11.5.7.3
+FruitComponentsOf	Start	with-lot	aper	80034F616B270F0105	{"farm":"Oak","lot":9999,"weight":5}	X.680 25.5, 25.8; X.691 19; X.696 16; X.690 8.9; X.691 11.5.7.3
+FruitComponentsOf	Start	with-lot	oer	80034F616B270F0105	{"farm":"Oak","lot":9999,"weight":5}	X.680 25.5, 25.8; X.691 19; X.696 16; X.690 8.9; X.691 11.5.7.3
+FruitComponentsOf	Start	with-lot	der	300C80034F616B8102270F820105	{"farm":"Oak","lot":9999,"weight":5}	X.680 25.5, 25.8; X.691 19; X.696 16; X.690 8.9; X.691 11.5.7.3
+FruitComponentsOf	Start	with-lot	cxer	<Start><farm>Oak</farm><lot>9999</lot><weight>5</weight></Start>	{"farm":"Oak","lot":9999,"weight":5}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Middle	in-middle	uper	00808040	{"weight":1,"farm":"","grade":true}	X.680 25.5, 25.8; X.691 19; X.696 16; X.690 8.9
+FruitComponentsOf	Middle	in-middle	aper	0001010080	{"weight":1,"farm":"","grade":true}	X.680 25.5, 25.8; X.691 19; X.696 16; X.690 8.9
+FruitComponentsOf	Middle	in-middle	oer	00010100FF	{"weight":1,"farm":"","grade":true}	X.680 25.5, 25.8; X.691 19; X.696 16; X.690 8.9
+FruitComponentsOf	Middle	in-middle	der	300880010181008301FF	{"weight":1,"farm":"","grade":true}	X.680 25.5, 25.8; X.691 19; X.696 16; X.690 8.9
+FruitComponentsOf	Middle	in-middle	cxer	<Middle><weight>1</weight><farm/><grade><true/></grade></Middle>	{"weight":1,"farm":"","grade":true}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	End	at-end	uper	808100AC0000	{"weight":2,"farm":"X","lot":0}	X.680 25.5, 25.8; X.691 19; X.696 16; X.690 8.9
+FruitComponentsOf	End	at-end	aper	80010201580000	{"weight":2,"farm":"X","lot":0}	X.680 25.5, 25.8; X.691 19; X.696 16; X.690 8.9
+FruitComponentsOf	End	at-end	oer	80010201580000	{"weight":2,"farm":"X","lot":0}	X.680 25.5, 25.8; X.691 19; X.696 16; X.690 8.9
+FruitComponentsOf	End	at-end	der	3009800102810158820100	{"weight":2,"farm":"X","lot":0}	X.680 25.5, 25.8; X.691 19; X.696 16; X.690 8.9
+FruitComponentsOf	End	at-end	cxer	<End><weight>2</weight><farm>X</farm><lot>0</lot></End>	{"weight":2,"farm":"X","lot":0}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Both	two-sources	uper	01A2B63680	{"farm":"Elm","signed":false}	X.680 25.5, 25.8; X.691 19; X.696 16; X.690 8.9
+FruitComponentsOf	Both	two-sources	aper	0003456C6D00	{"farm":"Elm","signed":false}	X.680 25.5, 25.8; X.691 19; X.696 16; X.690 8.9
+FruitComponentsOf	Both	two-sources	oer	0003456C6D00	{"farm":"Elm","signed":false}	X.680 25.5, 25.8; X.691 19; X.696 16; X.690 8.9
+FruitComponentsOf	Both	two-sources	der	30088003456C6D820100	{"farm":"Elm","signed":false}	X.680 25.5, 25.8; X.691 19; X.696 16; X.690 8.9
+FruitComponentsOf	Both	two-sources	cxer	<Both><farm>Elm</farm><signed><false/></signed></Both>	{"farm":"Elm","signed":false}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Fixed-Record	no-marker	uper	034173680107	{"farm":"Ash","count":7}	X.680 25.5, 25.8; X.691 19; X.696 16; X.690 8.9
+FruitComponentsOf	Fixed-Record	no-marker	aper	034173680107	{"farm":"Ash","count":7}	X.680 25.5, 25.8; X.691 19; X.696 16; X.690 8.9
+FruitComponentsOf	Fixed-Record	no-marker	oer	034173680107	{"farm":"Ash","count":7}	X.680 25.5, 25.8; X.691 19; X.696 16; X.690 8.9
+FruitComponentsOf	Fixed-Record	no-marker	der	30088003417368810107	{"farm":"Ash","count":7}	X.680 25.5, 25.8; X.691 19; X.696 16; X.690 8.9
+FruitComponentsOf	Fixed-Record	no-marker	cxer	<Fixed-Record><farm>Ash</farm><count>7</count></Fixed-Record>	{"farm":"Ash","count":7}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Free-Record	constraint-not-copied	uper	81A334B900060202	{"farm":"Fir","lot":3,"count":1}	X.680 25.5, 25.8; X.691 19; X.696 16; X.690 8.9
+FruitComponentsOf	Free-Record	constraint-not-copied	aper	800346697200030101	{"farm":"Fir","lot":3,"count":1}	X.680 25.5, 25.8; X.691 19; X.696 16; X.690 8.9
+FruitComponentsOf	Free-Record	constraint-not-copied	oer	800346697200030101	{"farm":"Fir","lot":3,"count":1}	X.680 25.5, 25.8; X.691 19; X.696 16; X.690 8.9
+FruitComponentsOf	Free-Record	constraint-not-copied	der	300B8003466972810103820101	{"farm":"Fir","lot":3,"count":1}	X.680 25.5, 25.8; X.691 19; X.696 16; X.690 8.9
+FruitComponentsOf	Free-Record	constraint-not-copied	cxer	<Free-Record><farm>Fir</farm><lot>3</lot><count>1</count></Free-Record>	{"farm":"Fir","lot":3,"count":1}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Extended-Record	copied-addition	uper	80808080C000	{"count":1,"signed":true}	X.680 25.5, 25.8; X.691 19; X.696 16; X.690 8.9; X.691 19.7 to 19.9; X.696 16.4, 16.5
+FruitComponentsOf	Extended-Record	copied-addition	aper	800101010180	{"count":1,"signed":true}	X.680 25.5, 25.8; X.691 19; X.696 16; X.690 8.9; X.691 19.7 to 19.9; X.696 16.4, 16.5
+FruitComponentsOf	Extended-Record	copied-addition	oer	80010102078001FF	{"count":1,"signed":true}	X.680 25.5, 25.8; X.691 19; X.696 16; X.690 8.9; X.691 19.7 to 19.9; X.696 16.4, 16.5
+FruitComponentsOf	Extended-Record	copied-addition	der	30068001018101FF	{"count":1,"signed":true}	X.680 25.5, 25.8; X.691 19; X.696 16; X.690 8.9; X.691 19.7 to 19.9; X.696 16.4, 16.5
+FruitComponentsOf	Extended-Record	copied-addition	cxer	<Extended-Record><count>1</count><signed><true/></signed></Extended-Record>	{"count":1,"signed":true}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Set-Record	set-in-set	uper	03596577808100	{"farm":"Yew","organic":true,"count":2}	X.680 27.2; X.691 21; X.696 18; X.690 8.11
+FruitComponentsOf	Set-Record	set-in-set	aper	03596577800102	{"farm":"Yew","organic":true,"count":2}	X.680 27.2; X.691 21; X.696 18; X.690 8.11
+FruitComponentsOf	Set-Record	set-in-set	oer	03596577FF0102	{"farm":"Yew","organic":true,"count":2}	X.680 27.2; X.691 21; X.696 18; X.690 8.11
+FruitComponentsOf	Set-Record	set-in-set	der	310B80035965778101FF820102	{"farm":"Yew","organic":true,"count":2}	X.680 27.2; X.691 21; X.696 18; X.690 8.11
+FruitComponentsOf	Set-Record	set-in-set	cxer	<Set-Record><farm>Yew</farm><organic><true/></organic><count>2</count></Set-Record>	{"farm":"Yew","organic":true,"count":2}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Imported-Record	copied-tags	uper	022834B732808180	{"farm":"Pine","count":3}	X.680 25.5, 25.8; X.691 19; X.696 16; X.690 8.9; X.680 25.3, 31.2.7
+FruitComponentsOf	Imported-Record	copied-tags	aper	000450696E650103	{"farm":"Pine","count":3}	X.680 25.5, 25.8; X.691 19; X.696 16; X.690 8.9; X.680 25.3, 31.2.7
+FruitComponentsOf	Imported-Record	copied-tags	oer	000450696E650103	{"farm":"Pine","count":3}	X.680 25.5, 25.8; X.691 19; X.696 16; X.690 8.9; X.680 25.3, 31.2.7
+FruitComponentsOf	Imported-Record	copied-tags	der	3009800450696E65890103	{"farm":"Pine","count":3}	X.680 25.5, 25.8; X.691 19; X.696 16; X.690 8.9; X.680 25.3, 31.2.7
+FruitComponentsOf	Imported-Record	copied-tags	cxer	<Imported-Record><farm>Pine</farm><count>3</count></Imported-Record>	{"farm":"Pine","count":3}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Header	sample-minimal	uper	0000	{"farm":""}	confirmed by independent implementations
+FruitComponentsOf	Header	sample-minimal	aper	0000	{"farm":""}	confirmed by independent implementations
+FruitComponentsOf	Header	sample-minimal	oer	0000	{"farm":""}	confirmed by independent implementations
+FruitComponentsOf	Header	sample-minimal	der	30028000	{"farm":""}	confirmed by independent implementations
+FruitComponentsOf	Header	sample-minimal	cxer	<Header><farm/></Header>	{"farm":""}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Header	sample-full	uper	8430B131B232B333B44E1E	{"farm":"abcdefgh","lot":9999}	confirmed by independent implementations
+FruitComponentsOf	Header	sample-full	aper	80086162636465666768270F	{"farm":"abcdefgh","lot":9999}	confirmed by independent implementations
+FruitComponentsOf	Header	sample-full	oer	80086162636465666768270F	{"farm":"abcdefgh","lot":9999}	confirmed by independent implementations
+FruitComponentsOf	Header	sample-full	der	300E800861626364656667688102270F	{"farm":"abcdefgh","lot":9999}	confirmed by independent implementations
+FruitComponentsOf	Header	sample-full	cxer	<Header><farm>abcdefgh</farm><lot>9999</lot></Header>	{"farm":"abcdefgh","lot":9999}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Header	sample-random-0	uper	01BA353080	{"farm":"tja"}	confirmed by independent implementations
+FruitComponentsOf	Header	sample-random-0	aper	0003746A61	{"farm":"tja"}	confirmed by independent implementations
+FruitComponentsOf	Header	sample-random-0	oer	0003746A61	{"farm":"tja"}	confirmed by independent implementations
+FruitComponentsOf	Header	sample-random-0	der	30058003746A61	{"farm":"tja"}	confirmed by independent implementations
+FruitComponentsOf	Header	sample-random-0	cxer	<Header><farm>tja</farm></Header>	{"farm":"tja"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Header	sample-random-1	uper	823BB3BB374D48	{"farm":"wgvn","lot":9892}	confirmed by independent implementations
+FruitComponentsOf	Header	sample-random-1	aper	80047767766E26A4	{"farm":"wgvn","lot":9892}	confirmed by independent implementations
+FruitComponentsOf	Header	sample-random-1	oer	80047767766E26A4	{"farm":"wgvn","lot":9892}	confirmed by independent implementations
+FruitComponentsOf	Header	sample-random-1	der	300A80047767766E810226A4	{"farm":"wgvn","lot":9892}	confirmed by independent implementations
+FruitComponentsOf	Header	sample-random-1	cxer	<Header><farm>wgvn</farm><lot>9892</lot></Header>	{"farm":"wgvn","lot":9892}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Header	sample-random-2	uper	802B86	{"farm":"","lot":5571}	confirmed by independent implementations
+FruitComponentsOf	Header	sample-random-2	aper	800015C3	{"farm":"","lot":5571}	confirmed by independent implementations
+FruitComponentsOf	Header	sample-random-2	oer	800015C3	{"farm":"","lot":5571}	confirmed by independent implementations
+FruitComponentsOf	Header	sample-random-2	der	30068000810215C3	{"farm":"","lot":5571}	confirmed by independent implementations
+FruitComponentsOf	Header	sample-random-2	cxer	<Header><farm/><lot>5571</lot></Header>	{"farm":"","lot":5571}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Header	sample-random-3	uper	833533B9B132363A96	{"farm":"jgsbdl","lot":7499}	confirmed by independent implementations
+FruitComponentsOf	Header	sample-random-3	aper	80066A677362646C1D4B	{"farm":"jgsbdl","lot":7499}	confirmed by independent implementations
+FruitComponentsOf	Header	sample-random-3	oer	80066A677362646C1D4B	{"farm":"jgsbdl","lot":7499}	confirmed by independent implementations
+FruitComponentsOf	Header	sample-random-3	der	300C80066A677362646C81021D4B	{"farm":"jgsbdl","lot":7499}	confirmed by independent implementations
+FruitComponentsOf	Header	sample-random-3	cxer	<Header><farm>jgsbdl</farm><lot>7499</lot></Header>	{"farm":"jgsbdl","lot":7499}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Header	sample-random-4	uper	813B382D94	{"farm":"vp","lot":5834}	confirmed by independent implementations
+FruitComponentsOf	Header	sample-random-4	aper	8002767016CA	{"farm":"vp","lot":5834}	confirmed by independent implementations
+FruitComponentsOf	Header	sample-random-4	oer	8002767016CA	{"farm":"vp","lot":5834}	confirmed by independent implementations
+FruitComponentsOf	Header	sample-random-4	der	300880027670810216CA	{"farm":"vp","lot":5834}	confirmed by independent implementations
+FruitComponentsOf	Header	sample-random-4	cxer	<Header><farm>vp</farm><lot>5834</lot></Header>	{"farm":"vp","lot":5834}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Start	sample-minimal	uper	00008000	{"farm":"","weight":0}	confirmed by independent implementations
+FruitComponentsOf	Start	sample-minimal	aper	00000100	{"farm":"","weight":0}	confirmed by independent implementations
+FruitComponentsOf	Start	sample-minimal	oer	00000100	{"farm":"","weight":0}	confirmed by independent implementations
+FruitComponentsOf	Start	sample-minimal	der	30058000820100	{"farm":"","weight":0}	confirmed by independent implementations
+FruitComponentsOf	Start	sample-minimal	cxer	<Start><farm/><weight>0</weight></Start>	{"farm":"","weight":0}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Start	sample-full	uper	8430B131B232B333B44E1E0254	{"farm":"abcdefgh","lot":9999,"weight":42}	confirmed by independent implementations
+FruitComponentsOf	Start	sample-full	aper	80086162636465666768270F012A	{"farm":"abcdefgh","lot":9999,"weight":42}	confirmed by independent implementations
+FruitComponentsOf	Start	sample-full	oer	80086162636465666768270F012A	{"farm":"abcdefgh","lot":9999,"weight":42}	confirmed by independent implementations
+FruitComponentsOf	Start	sample-full	der	3011800861626364656667688102270F82012A	{"farm":"abcdefgh","lot":9999,"weight":42}	confirmed by independent implementations
+FruitComponentsOf	Start	sample-full	cxer	<Start><farm>abcdefgh</farm><lot>9999</lot><weight>42</weight></Start>	{"farm":"abcdefgh","lot":9999,"weight":42}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Start	sample-random-0	uper	01BA3530817ED200	{"farm":"tja","weight":-604}	confirmed by independent implementations
+FruitComponentsOf	Start	sample-random-0	aper	0003746A6102FDA4	{"farm":"tja","weight":-604}	confirmed by independent implementations
+FruitComponentsOf	Start	sample-random-0	oer	0003746A6102FDA4	{"farm":"tja","weight":-604}	confirmed by independent implementations
+FruitComponentsOf	Start	sample-random-0	der	30098003746A618202FDA4	{"farm":"tja","weight":-604}	confirmed by independent implementations
+FruitComponentsOf	Start	sample-random-0	cxer	<Start><farm>tja</farm><weight>-604</weight></Start>	{"farm":"tja","weight":-604}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Start	sample-random-1	uper	823BB3BB374D4805FB20	{"farm":"wgvn","lot":9892,"weight":-624}	confirmed by independent implementations
+FruitComponentsOf	Start	sample-random-1	aper	80047767766E26A402FD90	{"farm":"wgvn","lot":9892,"weight":-624}	confirmed by independent implementations
+FruitComponentsOf	Start	sample-random-1	oer	80047767766E26A402FD90	{"farm":"wgvn","lot":9892,"weight":-624}	confirmed by independent implementations
+FruitComponentsOf	Start	sample-random-1	der	300E80047767766E810226A48202FD90	{"farm":"wgvn","lot":9892,"weight":-624}	confirmed by independent implementations
+FruitComponentsOf	Start	sample-random-1	cxer	<Start><farm>wgvn</farm><lot>9892</lot><weight>-624</weight></Start>	{"farm":"wgvn","lot":9892,"weight":-624}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Start	sample-random-2	uper	802B8605FE62	{"farm":"","lot":5571,"weight":-207}	confirmed by independent implementations
+FruitComponentsOf	Start	sample-random-2	aper	800015C302FF31	{"farm":"","lot":5571,"weight":-207}	confirmed by independent implementations
+FruitComponentsOf	Start	sample-random-2	oer	800015C302FF31	{"farm":"","lot":5571,"weight":-207}	confirmed by independent implementations
+FruitComponentsOf	Start	sample-random-2	der	300A8000810215C38202FF31	{"farm":"","lot":5571,"weight":-207}	confirmed by independent implementations
+FruitComponentsOf	Start	sample-random-2	cxer	<Start><farm/><lot>5571</lot><weight>-207</weight></Start>	{"farm":"","lot":5571,"weight":-207}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Start	sample-random-3	uper	833533B9B132363A96040594	{"farm":"jgsbdl","lot":7499,"weight":714}	confirmed by independent implementations
+FruitComponentsOf	Start	sample-random-3	aper	80066A677362646C1D4B0202CA	{"farm":"jgsbdl","lot":7499,"weight":714}	confirmed by independent implementations
+FruitComponentsOf	Start	sample-random-3	oer	80066A677362646C1D4B0202CA	{"farm":"jgsbdl","lot":7499,"weight":714}	confirmed by independent implementations
+FruitComponentsOf	Start	sample-random-3	der	301080066A677362646C81021D4B820202CA	{"farm":"jgsbdl","lot":7499,"weight":714}	confirmed by independent implementations
+FruitComponentsOf	Start	sample-random-3	cxer	<Start><farm>jgsbdl</farm><lot>7499</lot><weight>714</weight></Start>	{"farm":"jgsbdl","lot":7499,"weight":714}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Start	sample-random-4	uper	813B382D9405FE86	{"farm":"vp","lot":5834,"weight":-189}	confirmed by independent implementations
+FruitComponentsOf	Start	sample-random-4	aper	8002767016CA02FF43	{"farm":"vp","lot":5834,"weight":-189}	confirmed by independent implementations
+FruitComponentsOf	Start	sample-random-4	oer	8002767016CA02FF43	{"farm":"vp","lot":5834,"weight":-189}	confirmed by independent implementations
+FruitComponentsOf	Start	sample-random-4	der	300C80027670810216CA8202FF43	{"farm":"vp","lot":5834,"weight":-189}	confirmed by independent implementations
+FruitComponentsOf	Start	sample-random-4	cxer	<Start><farm>vp</farm><lot>5834</lot><weight>-189</weight></Start>	{"farm":"vp","lot":5834,"weight":-189}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Middle	sample-minimal	uper	00800000	{"weight":0,"farm":"","grade":false}	confirmed by independent implementations
+FruitComponentsOf	Middle	sample-minimal	aper	0001000000	{"weight":0,"farm":"","grade":false}	confirmed by independent implementations
+FruitComponentsOf	Middle	sample-minimal	oer	0001000000	{"weight":0,"farm":"","grade":false}	confirmed by independent implementations
+FruitComponentsOf	Middle	sample-minimal	der	30088001008100830100	{"weight":0,"farm":"","grade":false}	confirmed by independent implementations
+FruitComponentsOf	Middle	sample-minimal	cxer	<Middle><weight>0</weight><farm/><grade><false/></grade></Middle>	{"weight":0,"farm":"","grade":false}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Middle	sample-full	uper	80950430B131B232B333B44E1F	{"weight":42,"farm":"abcdefgh","lot":9999,"grade":true}	confirmed by independent implementations
+FruitComponentsOf	Middle	sample-full	aper	80012A086162636465666768270F80	{"weight":42,"farm":"abcdefgh","lot":9999,"grade":true}	confirmed by independent implementations
+FruitComponentsOf	Middle	sample-full	oer	80012A086162636465666768270FFF	{"weight":42,"farm":"abcdefgh","lot":9999,"grade":true}	confirmed by independent implementations
+FruitComponentsOf	Middle	sample-full	der	301480012A810861626364656667688202270F8301FF	{"weight":42,"farm":"abcdefgh","lot":9999,"grade":true}	confirmed by independent implementations
+FruitComponentsOf	Middle	sample-full	cxer	<Middle><weight>42</weight><farm>abcdefgh</farm><lot>9999</lot><grade><true/></grade></Middle>	{"weight":42,"farm":"abcdefgh","lot":9999,"grade":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Middle	sample-random-0	uper	8100790040B2	{"weight":242,"farm":"","lot":8281,"grade":false}	confirmed by independent implementations
+FruitComponentsOf	Middle	sample-random-0	aper	800200F200205900	{"weight":242,"farm":"","lot":8281,"grade":false}	confirmed by independent implementations
+FruitComponentsOf	Middle	sample-random-0	oer	800200F200205900	{"weight":242,"farm":"","lot":8281,"grade":false}	confirmed by independent implementations
+FruitComponentsOf	Middle	sample-random-0	der	300D800200F2810082022059830100	{"weight":242,"farm":"","lot":8281,"grade":false}	confirmed by independent implementations
+FruitComponentsOf	Middle	sample-random-0	cxer	<Middle><weight>242</weight><farm/><lot>8281</lot><grade><false/></grade></Middle>	{"weight":242,"farm":"","lot":8281,"grade":false}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Middle	sample-random-1	uper	8100F183BB37393532BA3B3EB3	{"weight":483,"farm":"vnrjetv","lot":8025,"grade":true}	confirmed by independent implementations
+FruitComponentsOf	Middle	sample-random-1	aper	800201E307766E726A6574761F5980	{"weight":483,"farm":"vnrjetv","lot":8025,"grade":true}	confirmed by independent implementations
+FruitComponentsOf	Middle	sample-random-1	oer	800201E307766E726A6574761F59FF	{"weight":483,"farm":"vnrjetv","lot":8025,"grade":true}	confirmed by independent implementations
+FruitComponentsOf	Middle	sample-random-1	der	3014800201E38107766E726A65747682021F598301FF	{"weight":483,"farm":"vnrjetv","lot":8025,"grade":true}	confirmed by independent implementations
+FruitComponentsOf	Middle	sample-random-1	cxer	<Middle><weight>483</weight><farm>vnrjetv</farm><lot>8025</lot><grade><true/></grade></Middle>	{"weight":483,"farm":"vnrjetv","lot":8025,"grade":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Middle	sample-random-2	uper	017F938040	{"weight":-217,"farm":"","grade":true}	confirmed by independent implementations
+FruitComponentsOf	Middle	sample-random-2	aper	0002FF270080	{"weight":-217,"farm":"","grade":true}	confirmed by independent implementations
+FruitComponentsOf	Middle	sample-random-2	oer	0002FF2700FF	{"weight":-217,"farm":"","grade":true}	confirmed by independent implementations
+FruitComponentsOf	Middle	sample-random-2	der	30098002FF2781008301FF	{"weight":-217,"farm":"","grade":true}	confirmed by independent implementations
+FruitComponentsOf	Middle	sample-random-2	cxer	<Middle><weight>-217</weight><farm/><grade><true/></grade></Middle>	{"weight":-217,"farm":"","grade":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Middle	sample-random-3	uper	817EEA00B9C7DF	{"weight":-556,"farm":"s","lot":9199,"grade":true}	confirmed by independent implementations
+FruitComponentsOf	Middle	sample-random-3	aper	8002FDD4017323EF80	{"weight":-556,"farm":"s","lot":9199,"grade":true}	confirmed by independent implementations
+FruitComponentsOf	Middle	sample-random-3	oer	8002FDD4017323EFFF	{"weight":-556,"farm":"s","lot":9199,"grade":true}	confirmed by independent implementations
+FruitComponentsOf	Middle	sample-random-3	der	300E8002FDD4810173820223EF8301FF	{"weight":-556,"farm":"s","lot":9199,"grade":true}	confirmed by independent implementations
+FruitComponentsOf	Middle	sample-random-3	cxer	<Middle><weight>-556</weight><farm>s</farm><lot>9199</lot><grade><true/></grade></Middle>	{"weight":-556,"farm":"s","lot":9199,"grade":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Middle	sample-random-4	uper	00B081B932B2C0	{"weight":97,"farm":"ree","grade":true}	confirmed by independent implementations
+FruitComponentsOf	Middle	sample-random-4	aper	0001610372656580	{"weight":97,"farm":"ree","grade":true}	confirmed by independent implementations
+FruitComponentsOf	Middle	sample-random-4	oer	00016103726565FF	{"weight":97,"farm":"ree","grade":true}	confirmed by independent implementations
+FruitComponentsOf	Middle	sample-random-4	der	300B80016181037265658301FF	{"weight":97,"farm":"ree","grade":true}	confirmed by independent implementations
+FruitComponentsOf	Middle	sample-random-4	cxer	<Middle><weight>97</weight><farm>ree</farm><grade><true/></grade></Middle>	{"weight":97,"farm":"ree","grade":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	End	sample-minimal	uper	00800000	{"weight":0,"farm":""}	confirmed by independent implementations
+FruitComponentsOf	End	sample-minimal	aper	00010000	{"weight":0,"farm":""}	confirmed by independent implementations
+FruitComponentsOf	End	sample-minimal	oer	00010000	{"weight":0,"farm":""}	confirmed by independent implementations
+FruitComponentsOf	End	sample-minimal	der	30058001008100	{"weight":0,"farm":""}	confirmed by independent implementations
+FruitComponentsOf	End	sample-minimal	cxer	<End><weight>0</weight><farm/></End>	{"weight":0,"farm":""}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	End	sample-full	uper	80950430B131B232B333B44E1E	{"weight":42,"farm":"abcdefgh","lot":9999}	confirmed by independent implementations
+FruitComponentsOf	End	sample-full	aper	80012A086162636465666768270F	{"weight":42,"farm":"abcdefgh","lot":9999}	confirmed by independent implementations
+FruitComponentsOf	End	sample-full	oer	80012A086162636465666768270F	{"weight":42,"farm":"abcdefgh","lot":9999}	confirmed by independent implementations
+FruitComponentsOf	End	sample-full	der	301180012A810861626364656667688202270F	{"weight":42,"farm":"abcdefgh","lot":9999}	confirmed by independent implementations
+FruitComponentsOf	End	sample-full	cxer	<End><weight>42</weight><farm>abcdefgh</farm><lot>9999</lot></End>	{"weight":42,"farm":"abcdefgh","lot":9999}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	End	sample-random-0	uper	8100790040B2	{"weight":242,"farm":"","lot":8281}	confirmed by independent implementations
+FruitComponentsOf	End	sample-random-0	aper	800200F2002059	{"weight":242,"farm":"","lot":8281}	confirmed by independent implementations
+FruitComponentsOf	End	sample-random-0	oer	800200F2002059	{"weight":242,"farm":"","lot":8281}	confirmed by independent implementations
+FruitComponentsOf	End	sample-random-0	der	300A800200F2810082022059	{"weight":242,"farm":"","lot":8281}	confirmed by independent implementations
+FruitComponentsOf	End	sample-random-0	cxer	<End><weight>242</weight><farm/><lot>8281</lot></End>	{"weight":242,"farm":"","lot":8281}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	End	sample-random-1	uper	8100F183BB37393532BA3B3EB2	{"weight":483,"farm":"vnrjetv","lot":8025}	confirmed by independent implementations
+FruitComponentsOf	End	sample-random-1	aper	800201E307766E726A6574761F59	{"weight":483,"farm":"vnrjetv","lot":8025}	confirmed by independent implementations
+FruitComponentsOf	End	sample-random-1	oer	800201E307766E726A6574761F59	{"weight":483,"farm":"vnrjetv","lot":8025}	confirmed by independent implementations
+FruitComponentsOf	End	sample-random-1	der	3011800201E38107766E726A65747682021F59	{"weight":483,"farm":"vnrjetv","lot":8025}	confirmed by independent implementations
+FruitComponentsOf	End	sample-random-1	cxer	<End><weight>483</weight><farm>vnrjetv</farm><lot>8025</lot></End>	{"weight":483,"farm":"vnrjetv","lot":8025}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	End	sample-random-2	uper	017F938000	{"weight":-217,"farm":""}	confirmed by independent implementations
+FruitComponentsOf	End	sample-random-2	aper	0002FF2700	{"weight":-217,"farm":""}	confirmed by independent implementations
+FruitComponentsOf	End	sample-random-2	oer	0002FF2700	{"weight":-217,"farm":""}	confirmed by independent implementations
+FruitComponentsOf	End	sample-random-2	der	30068002FF278100	{"weight":-217,"farm":""}	confirmed by independent implementations
+FruitComponentsOf	End	sample-random-2	cxer	<End><weight>-217</weight><farm/></End>	{"weight":-217,"farm":""}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	End	sample-random-3	uper	817EEA00B9C7DE	{"weight":-556,"farm":"s","lot":9199}	confirmed by independent implementations
+FruitComponentsOf	End	sample-random-3	aper	8002FDD4017323EF	{"weight":-556,"farm":"s","lot":9199}	confirmed by independent implementations
+FruitComponentsOf	End	sample-random-3	oer	8002FDD4017323EF	{"weight":-556,"farm":"s","lot":9199}	confirmed by independent implementations
+FruitComponentsOf	End	sample-random-3	der	300B8002FDD4810173820223EF	{"weight":-556,"farm":"s","lot":9199}	confirmed by independent implementations
+FruitComponentsOf	End	sample-random-3	cxer	<End><weight>-556</weight><farm>s</farm><lot>9199</lot></End>	{"weight":-556,"farm":"s","lot":9199}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	End	sample-random-4	uper	00B081B932B280	{"weight":97,"farm":"ree"}	confirmed by independent implementations
+FruitComponentsOf	End	sample-random-4	aper	00016103726565	{"weight":97,"farm":"ree"}	confirmed by independent implementations
+FruitComponentsOf	End	sample-random-4	oer	00016103726565	{"weight":97,"farm":"ree"}	confirmed by independent implementations
+FruitComponentsOf	End	sample-random-4	der	30088001618103726565	{"weight":97,"farm":"ree"}	confirmed by independent implementations
+FruitComponentsOf	End	sample-random-4	cxer	<End><weight>97</weight><farm>ree</farm></End>	{"weight":97,"farm":"ree"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Footer	sample-minimal	uper	00	{"signed":false}	confirmed by independent implementations
+FruitComponentsOf	Footer	sample-minimal	aper	00	{"signed":false}	confirmed by independent implementations
+FruitComponentsOf	Footer	sample-minimal	oer	00	{"signed":false}	confirmed by independent implementations
+FruitComponentsOf	Footer	sample-minimal	der	3003800100	{"signed":false}	confirmed by independent implementations
+FruitComponentsOf	Footer	sample-minimal	cxer	<Footer><signed><false/></signed></Footer>	{"signed":false}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Footer	sample-full	uper	80	{"signed":true}	confirmed by independent implementations
+FruitComponentsOf	Footer	sample-full	aper	80	{"signed":true}	confirmed by independent implementations
+FruitComponentsOf	Footer	sample-full	oer	FF	{"signed":true}	confirmed by independent implementations
+FruitComponentsOf	Footer	sample-full	der	30038001FF	{"signed":true}	confirmed by independent implementations
+FruitComponentsOf	Footer	sample-full	cxer	<Footer><signed><true/></signed></Footer>	{"signed":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Both	sample-minimal	uper	0000	{"farm":"","signed":false}	confirmed by independent implementations
+FruitComponentsOf	Both	sample-minimal	aper	000000	{"farm":"","signed":false}	confirmed by independent implementations
+FruitComponentsOf	Both	sample-minimal	oer	000000	{"farm":"","signed":false}	confirmed by independent implementations
+FruitComponentsOf	Both	sample-minimal	der	30058000820100	{"farm":"","signed":false}	confirmed by independent implementations
+FruitComponentsOf	Both	sample-minimal	cxer	<Both><farm/><signed><false/></signed></Both>	{"farm":"","signed":false}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Both	sample-full	uper	8430B131B232B333B44E1F	{"farm":"abcdefgh","lot":9999,"signed":true}	confirmed by independent implementations
+FruitComponentsOf	Both	sample-full	aper	80086162636465666768270F80	{"farm":"abcdefgh","lot":9999,"signed":true}	confirmed by independent implementations
+FruitComponentsOf	Both	sample-full	oer	80086162636465666768270FFF	{"farm":"abcdefgh","lot":9999,"signed":true}	confirmed by independent implementations
+FruitComponentsOf	Both	sample-full	der	3011800861626364656667688102270F8201FF	{"farm":"abcdefgh","lot":9999,"signed":true}	confirmed by independent implementations
+FruitComponentsOf	Both	sample-full	cxer	<Both><farm>abcdefgh</farm><lot>9999</lot><signed><true/></signed></Both>	{"farm":"abcdefgh","lot":9999,"signed":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Both	sample-random-0	uper	01BA353080	{"farm":"tja","signed":false}	confirmed by independent implementations
+FruitComponentsOf	Both	sample-random-0	aper	0003746A6100	{"farm":"tja","signed":false}	confirmed by independent implementations
+FruitComponentsOf	Both	sample-random-0	oer	0003746A6100	{"farm":"tja","signed":false}	confirmed by independent implementations
+FruitComponentsOf	Both	sample-random-0	der	30088003746A61820100	{"farm":"tja","signed":false}	confirmed by independent implementations
+FruitComponentsOf	Both	sample-random-0	cxer	<Both><farm>tja</farm><signed><false/></signed></Both>	{"farm":"tja","signed":false}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Both	sample-random-1	uper	823BB3BB374D48	{"farm":"wgvn","lot":9892,"signed":false}	confirmed by independent implementations
+FruitComponentsOf	Both	sample-random-1	aper	80047767766E26A400	{"farm":"wgvn","lot":9892,"signed":false}	confirmed by independent implementations
+FruitComponentsOf	Both	sample-random-1	oer	80047767766E26A400	{"farm":"wgvn","lot":9892,"signed":false}	confirmed by independent implementations
+FruitComponentsOf	Both	sample-random-1	der	300D80047767766E810226A4820100	{"farm":"wgvn","lot":9892,"signed":false}	confirmed by independent implementations
+FruitComponentsOf	Both	sample-random-1	cxer	<Both><farm>wgvn</farm><lot>9892</lot><signed><false/></signed></Both>	{"farm":"wgvn","lot":9892,"signed":false}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Both	sample-random-2	uper	802B87	{"farm":"","lot":5571,"signed":true}	confirmed by independent implementations
+FruitComponentsOf	Both	sample-random-2	aper	800015C380	{"farm":"","lot":5571,"signed":true}	confirmed by independent implementations
+FruitComponentsOf	Both	sample-random-2	oer	800015C3FF	{"farm":"","lot":5571,"signed":true}	confirmed by independent implementations
+FruitComponentsOf	Both	sample-random-2	der	30098000810215C38201FF	{"farm":"","lot":5571,"signed":true}	confirmed by independent implementations
+FruitComponentsOf	Both	sample-random-2	cxer	<Both><farm/><lot>5571</lot><signed><true/></signed></Both>	{"farm":"","lot":5571,"signed":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Both	sample-random-3	uper	833533B9B132363A97	{"farm":"jgsbdl","lot":7499,"signed":true}	confirmed by independent implementations
+FruitComponentsOf	Both	sample-random-3	aper	80066A677362646C1D4B80	{"farm":"jgsbdl","lot":7499,"signed":true}	confirmed by independent implementations
+FruitComponentsOf	Both	sample-random-3	oer	80066A677362646C1D4BFF	{"farm":"jgsbdl","lot":7499,"signed":true}	confirmed by independent implementations
+FruitComponentsOf	Both	sample-random-3	der	300F80066A677362646C81021D4B8201FF	{"farm":"jgsbdl","lot":7499,"signed":true}	confirmed by independent implementations
+FruitComponentsOf	Both	sample-random-3	cxer	<Both><farm>jgsbdl</farm><lot>7499</lot><signed><true/></signed></Both>	{"farm":"jgsbdl","lot":7499,"signed":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Both	sample-random-4	uper	813B382D94	{"farm":"vp","lot":5834,"signed":false}	confirmed by independent implementations
+FruitComponentsOf	Both	sample-random-4	aper	8002767016CA00	{"farm":"vp","lot":5834,"signed":false}	confirmed by independent implementations
+FruitComponentsOf	Both	sample-random-4	oer	8002767016CA00	{"farm":"vp","lot":5834,"signed":false}	confirmed by independent implementations
+FruitComponentsOf	Both	sample-random-4	der	300B80027670810216CA820100	{"farm":"vp","lot":5834,"signed":false}	confirmed by independent implementations
+FruitComponentsOf	Both	sample-random-4	cxer	<Both><farm>vp</farm><lot>5834</lot><signed><false/></signed></Both>	{"farm":"vp","lot":5834,"signed":false}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Growing-Header	sample-minimal	uper	0000	{"farm":""}	confirmed by independent implementations
+FruitComponentsOf	Growing-Header	sample-minimal	aper	0000	{"farm":""}	confirmed by independent implementations
+FruitComponentsOf	Growing-Header	sample-minimal	oer	0000	{"farm":""}	confirmed by independent implementations
+FruitComponentsOf	Growing-Header	sample-minimal	der	30028000	{"farm":""}	confirmed by independent implementations
+FruitComponentsOf	Growing-Header	sample-minimal	cxer	<Growing-Header><farm/></Growing-Header>	{"farm":""}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Growing-Header	sample-full	uper	8430B131B232B333B400848430B131B232B333B400	{"farm":"abcdefgh","region":"abcdefgh"}	confirmed by independent implementations
+FruitComponentsOf	Growing-Header	sample-full	aper	800861626364656667680109086162636465666768	{"farm":"abcdefgh","region":"abcdefgh"}	confirmed by independent implementations
+FruitComponentsOf	Growing-Header	sample-full	oer	8008616263646566676802078009086162636465666768	{"farm":"abcdefgh","region":"abcdefgh"}	confirmed by independent implementations
+FruitComponentsOf	Growing-Header	sample-full	der	30148008616263646566676881086162636465666768	{"farm":"abcdefgh","region":"abcdefgh"}	confirmed by independent implementations
+FruitComponentsOf	Growing-Header	sample-full	cxer	<Growing-Header><farm>abcdefgh</farm><region>abcdefgh</region></Growing-Header>	{"farm":"abcdefgh","region":"abcdefgh"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Growing-Header	sample-random-0	uper	01BA353080	{"farm":"tja"}	confirmed by independent implementations
+FruitComponentsOf	Growing-Header	sample-random-0	aper	0003746A61	{"farm":"tja"}	confirmed by independent implementations
+FruitComponentsOf	Growing-Header	sample-random-0	oer	0003746A61	{"farm":"tja"}	confirmed by independent implementations
+FruitComponentsOf	Growing-Header	sample-random-0	der	30058003746A61	{"farm":"tja"}	confirmed by independent implementations
+FruitComponentsOf	Growing-Header	sample-random-0	cxer	<Growing-Header><farm>tja</farm></Growing-Header>	{"farm":"tja"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Growing-Header	sample-random-1	uper	823BB3BB370081813A3B00	{"farm":"wgvn","region":"tv"}	confirmed by independent implementations
+FruitComponentsOf	Growing-Header	sample-random-1	aper	80047767766E0103027476	{"farm":"wgvn","region":"tv"}	confirmed by independent implementations
+FruitComponentsOf	Growing-Header	sample-random-1	oer	80047767766E02078003027476	{"farm":"wgvn","region":"tv"}	confirmed by independent implementations
+FruitComponentsOf	Growing-Header	sample-random-1	der	300A80047767766E81027476	{"farm":"wgvn","region":"tv"}	confirmed by independent implementations
+FruitComponentsOf	Growing-Header	sample-random-1	cxer	<Growing-Header><farm>wgvn</farm><region>tv</region></Growing-Header>	{"farm":"wgvn","region":"tv"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Growing-Header	sample-random-2	uper	80008201B5343800	{"farm":"","region":"jhp"}	confirmed by independent implementations
+FruitComponentsOf	Growing-Header	sample-random-2	aper	80000104036A6870	{"farm":"","region":"jhp"}	confirmed by independent implementations
+FruitComponentsOf	Growing-Header	sample-random-2	oer	800002078004036A6870	{"farm":"","region":"jhp"}	confirmed by independent implementations
+FruitComponentsOf	Growing-Header	sample-random-2	der	3007800081036A6870	{"farm":"","region":"jhp"}	confirmed by independent implementations
+FruitComponentsOf	Growing-Header	sample-random-2	cxer	<Growing-Header><farm/><region>jhp</region></Growing-Header>	{"farm":"","region":"jhp"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Growing-Header	sample-random-3	uper	833533B9B13236008403B63B353936BB3C80	{"farm":"jgsbdl","region":"lvjrmvy"}	confirmed by independent implementations
+FruitComponentsOf	Growing-Header	sample-random-3	aper	80066A677362646C0108076C766A726D7679	{"farm":"jgsbdl","region":"lvjrmvy"}	confirmed by independent implementations
+FruitComponentsOf	Growing-Header	sample-random-3	oer	80066A677362646C02078008076C766A726D7679	{"farm":"jgsbdl","region":"lvjrmvy"}	confirmed by independent implementations
+FruitComponentsOf	Growing-Header	sample-random-3	der	301180066A677362646C81076C766A726D7679	{"farm":"jgsbdl","region":"lvjrmvy"}	confirmed by independent implementations
+FruitComponentsOf	Growing-Header	sample-random-3	cxer	<Growing-Header><farm>jgsbdl</farm><region>lvjrmvy</region></Growing-Header>	{"farm":"jgsbdl","region":"lvjrmvy"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Growing-Header	sample-random-4	uper	813B3800818131B700	{"farm":"vp","region":"cn"}	confirmed by independent implementations
+FruitComponentsOf	Growing-Header	sample-random-4	aper	80027670010302636E	{"farm":"vp","region":"cn"}	confirmed by independent implementations
+FruitComponentsOf	Growing-Header	sample-random-4	oer	800276700207800302636E	{"farm":"vp","region":"cn"}	confirmed by independent implementations
+FruitComponentsOf	Growing-Header	sample-random-4	der	3008800276708102636E	{"farm":"vp","region":"cn"}	confirmed by independent implementations
+FruitComponentsOf	Growing-Header	sample-random-4	cxer	<Growing-Header><farm>vp</farm><region>cn</region></Growing-Header>	{"farm":"vp","region":"cn"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Fixed-Record	sample-minimal	uper	000100	{"farm":"","count":0}	confirmed by independent implementations
+FruitComponentsOf	Fixed-Record	sample-minimal	aper	000100	{"farm":"","count":0}	confirmed by independent implementations
+FruitComponentsOf	Fixed-Record	sample-minimal	oer	000100	{"farm":"","count":0}	confirmed by independent implementations
+FruitComponentsOf	Fixed-Record	sample-minimal	der	30058000810100	{"farm":"","count":0}	confirmed by independent implementations
+FruitComponentsOf	Fixed-Record	sample-minimal	cxer	<Fixed-Record><farm/><count>0</count></Fixed-Record>	{"farm":"","count":0}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Fixed-Record	sample-full	uper	086162636465666768012A	{"farm":"abcdefgh","count":42}	confirmed by independent implementations
+FruitComponentsOf	Fixed-Record	sample-full	aper	086162636465666768012A	{"farm":"abcdefgh","count":42}	confirmed by independent implementations
+FruitComponentsOf	Fixed-Record	sample-full	oer	086162636465666768012A	{"farm":"abcdefgh","count":42}	confirmed by independent implementations
+FruitComponentsOf	Fixed-Record	sample-full	der	300D8008616263646566676881012A	{"farm":"abcdefgh","count":42}	confirmed by independent implementations
+FruitComponentsOf	Fixed-Record	sample-full	cxer	<Fixed-Record><farm>abcdefgh</farm><count>42</count></Fixed-Record>	{"farm":"abcdefgh","count":42}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Fixed-Record	sample-random-0	uper	03746A6102035D	{"farm":"tja","count":861}	confirmed by independent implementations
+FruitComponentsOf	Fixed-Record	sample-random-0	aper	03746A6102035D	{"farm":"tja","count":861}	confirmed by independent implementations
+FruitComponentsOf	Fixed-Record	sample-random-0	oer	03746A6102035D	{"farm":"tja","count":861}	confirmed by independent implementations
+FruitComponentsOf	Fixed-Record	sample-random-0	der	30098003746A618102035D	{"farm":"tja","count":861}	confirmed by independent implementations
+FruitComponentsOf	Fixed-Record	sample-random-0	cxer	<Fixed-Record><farm>tja</farm><count>861</count></Fixed-Record>	{"farm":"tja","count":861}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Fixed-Record	sample-random-1	uper	047767766E0200B4	{"farm":"wgvn","count":180}	confirmed by independent implementations
+FruitComponentsOf	Fixed-Record	sample-random-1	aper	047767766E0200B4	{"farm":"wgvn","count":180}	confirmed by independent implementations
+FruitComponentsOf	Fixed-Record	sample-random-1	oer	047767766E0200B4	{"farm":"wgvn","count":180}	confirmed by independent implementations
+FruitComponentsOf	Fixed-Record	sample-random-1	der	300A80047767766E810200B4	{"farm":"wgvn","count":180}	confirmed by independent implementations
+FruitComponentsOf	Fixed-Record	sample-random-1	cxer	<Fixed-Record><farm>wgvn</farm><count>180</count></Fixed-Record>	{"farm":"wgvn","count":180}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Fixed-Record	sample-random-2	uper	0002FD26	{"farm":"","count":-730}	confirmed by independent implementations
+FruitComponentsOf	Fixed-Record	sample-random-2	aper	0002FD26	{"farm":"","count":-730}	confirmed by independent implementations
+FruitComponentsOf	Fixed-Record	sample-random-2	oer	0002FD26	{"farm":"","count":-730}	confirmed by independent implementations
+FruitComponentsOf	Fixed-Record	sample-random-2	der	300680008102FD26	{"farm":"","count":-730}	confirmed by independent implementations
+FruitComponentsOf	Fixed-Record	sample-random-2	cxer	<Fixed-Record><farm/><count>-730</count></Fixed-Record>	{"farm":"","count":-730}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Fixed-Record	sample-random-3	uper	066A677362646C02009D	{"farm":"jgsbdl","count":157}	confirmed by independent implementations
+FruitComponentsOf	Fixed-Record	sample-random-3	aper	066A677362646C02009D	{"farm":"jgsbdl","count":157}	confirmed by independent implementations
+FruitComponentsOf	Fixed-Record	sample-random-3	oer	066A677362646C02009D	{"farm":"jgsbdl","count":157}	confirmed by independent implementations
+FruitComponentsOf	Fixed-Record	sample-random-3	der	300C80066A677362646C8102009D	{"farm":"jgsbdl","count":157}	confirmed by independent implementations
+FruitComponentsOf	Fixed-Record	sample-random-3	cxer	<Fixed-Record><farm>jgsbdl</farm><count>157</count></Fixed-Record>	{"farm":"jgsbdl","count":157}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Fixed-Record	sample-random-4	uper	02767002FEAF	{"farm":"vp","count":-337}	confirmed by independent implementations
+FruitComponentsOf	Fixed-Record	sample-random-4	aper	02767002FEAF	{"farm":"vp","count":-337}	confirmed by independent implementations
+FruitComponentsOf	Fixed-Record	sample-random-4	oer	02767002FEAF	{"farm":"vp","count":-337}	confirmed by independent implementations
+FruitComponentsOf	Fixed-Record	sample-random-4	der	3008800276708102FEAF	{"farm":"vp","count":-337}	confirmed by independent implementations
+FruitComponentsOf	Fixed-Record	sample-random-4	cxer	<Fixed-Record><farm>vp</farm><count>-337</count></Fixed-Record>	{"farm":"vp","count":-337}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Restricted-Header	sample-minimal	uper	0000	{"farm":""}	confirmed by independent implementations
+FruitComponentsOf	Restricted-Header	sample-minimal	aper	0000	{"farm":""}	confirmed by independent implementations
+FruitComponentsOf	Restricted-Header	sample-minimal	oer	0000	{"farm":""}	confirmed by independent implementations
+FruitComponentsOf	Restricted-Header	sample-minimal	der	30028000	{"farm":""}	confirmed by independent implementations
+FruitComponentsOf	Restricted-Header	sample-minimal	cxer	<Restricted-Header><farm/></Restricted-Header>	{"farm":""}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Restricted-Header	sample-full	uper	0430B131B232B333B400	{"farm":"abcdefgh"}	confirmed by independent implementations
+FruitComponentsOf	Restricted-Header	sample-full	aper	00086162636465666768	{"farm":"abcdefgh"}	confirmed by independent implementations
+FruitComponentsOf	Restricted-Header	sample-full	oer	00086162636465666768	{"farm":"abcdefgh"}	confirmed by independent implementations
+FruitComponentsOf	Restricted-Header	sample-full	der	300A80086162636465666768	{"farm":"abcdefgh"}	confirmed by independent implementations
+FruitComponentsOf	Restricted-Header	sample-full	cxer	<Restricted-Header><farm>abcdefgh</farm></Restricted-Header>	{"farm":"abcdefgh"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Restricted-Header	sample-random-0	uper	01BA353080	{"farm":"tja"}	confirmed by independent implementations
+FruitComponentsOf	Restricted-Header	sample-random-0	aper	0003746A61	{"farm":"tja"}	confirmed by independent implementations
+FruitComponentsOf	Restricted-Header	sample-random-0	oer	0003746A61	{"farm":"tja"}	confirmed by independent implementations
+FruitComponentsOf	Restricted-Header	sample-random-0	der	30058003746A61	{"farm":"tja"}	confirmed by independent implementations
+FruitComponentsOf	Restricted-Header	sample-random-0	cxer	<Restricted-Header><farm>tja</farm></Restricted-Header>	{"farm":"tja"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Restricted-Header	sample-random-1	uper	023BB3BB3700	{"farm":"wgvn"}	confirmed by independent implementations
+FruitComponentsOf	Restricted-Header	sample-random-1	aper	00047767766E	{"farm":"wgvn"}	confirmed by independent implementations
+FruitComponentsOf	Restricted-Header	sample-random-1	oer	00047767766E	{"farm":"wgvn"}	confirmed by independent implementations
+FruitComponentsOf	Restricted-Header	sample-random-1	der	300680047767766E	{"farm":"wgvn"}	confirmed by independent implementations
+FruitComponentsOf	Restricted-Header	sample-random-1	cxer	<Restricted-Header><farm>wgvn</farm></Restricted-Header>	{"farm":"wgvn"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Restricted-Header	sample-random-3	uper	033533B9B1323600	{"farm":"jgsbdl"}	confirmed by independent implementations
+FruitComponentsOf	Restricted-Header	sample-random-3	aper	00066A677362646C	{"farm":"jgsbdl"}	confirmed by independent implementations
+FruitComponentsOf	Restricted-Header	sample-random-3	oer	00066A677362646C	{"farm":"jgsbdl"}	confirmed by independent implementations
+FruitComponentsOf	Restricted-Header	sample-random-3	der	300880066A677362646C	{"farm":"jgsbdl"}	confirmed by independent implementations
+FruitComponentsOf	Restricted-Header	sample-random-3	cxer	<Restricted-Header><farm>jgsbdl</farm></Restricted-Header>	{"farm":"jgsbdl"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Restricted-Header	sample-random-4	uper	013B3800	{"farm":"vp"}	confirmed by independent implementations
+FruitComponentsOf	Restricted-Header	sample-random-4	aper	00027670	{"farm":"vp"}	confirmed by independent implementations
+FruitComponentsOf	Restricted-Header	sample-random-4	oer	00027670	{"farm":"vp"}	confirmed by independent implementations
+FruitComponentsOf	Restricted-Header	sample-random-4	der	300480027670	{"farm":"vp"}	confirmed by independent implementations
+FruitComponentsOf	Restricted-Header	sample-random-4	cxer	<Restricted-Header><farm>vp</farm></Restricted-Header>	{"farm":"vp"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Free-Record	sample-minimal	uper	00008000	{"farm":"","count":0}	confirmed by independent implementations
+FruitComponentsOf	Free-Record	sample-minimal	aper	00000100	{"farm":"","count":0}	confirmed by independent implementations
+FruitComponentsOf	Free-Record	sample-minimal	oer	00000100	{"farm":"","count":0}	confirmed by independent implementations
+FruitComponentsOf	Free-Record	sample-minimal	der	30058000820100	{"farm":"","count":0}	confirmed by independent implementations
+FruitComponentsOf	Free-Record	sample-minimal	cxer	<Free-Record><farm/><count>0</count></Free-Record>	{"farm":"","count":0}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Free-Record	sample-full	uper	8430B131B232B333B44E1E0254	{"farm":"abcdefgh","lot":9999,"count":42}	confirmed by independent implementations
+FruitComponentsOf	Free-Record	sample-full	aper	80086162636465666768270F012A	{"farm":"abcdefgh","lot":9999,"count":42}	confirmed by independent implementations
+FruitComponentsOf	Free-Record	sample-full	oer	80086162636465666768270F012A	{"farm":"abcdefgh","lot":9999,"count":42}	confirmed by independent implementations
+FruitComponentsOf	Free-Record	sample-full	der	3011800861626364656667688102270F82012A	{"farm":"abcdefgh","lot":9999,"count":42}	confirmed by independent implementations
+FruitComponentsOf	Free-Record	sample-full	cxer	<Free-Record><farm>abcdefgh</farm><lot>9999</lot><count>42</count></Free-Record>	{"farm":"abcdefgh","lot":9999,"count":42}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Free-Record	sample-random-0	uper	01BA3530817ED200	{"farm":"tja","count":-604}	confirmed by independent implementations
+FruitComponentsOf	Free-Record	sample-random-0	aper	0003746A6102FDA4	{"farm":"tja","count":-604}	confirmed by independent implementations
+FruitComponentsOf	Free-Record	sample-random-0	oer	0003746A6102FDA4	{"farm":"tja","count":-604}	confirmed by independent implementations
+FruitComponentsOf	Free-Record	sample-random-0	der	30098003746A618202FDA4	{"farm":"tja","count":-604}	confirmed by independent implementations
+FruitComponentsOf	Free-Record	sample-random-0	cxer	<Free-Record><farm>tja</farm><count>-604</count></Free-Record>	{"farm":"tja","count":-604}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Free-Record	sample-random-1	uper	823BB3BB374D4805FB20	{"farm":"wgvn","lot":9892,"count":-624}	confirmed by independent implementations
+FruitComponentsOf	Free-Record	sample-random-1	aper	80047767766E26A402FD90	{"farm":"wgvn","lot":9892,"count":-624}	confirmed by independent implementations
+FruitComponentsOf	Free-Record	sample-random-1	oer	80047767766E26A402FD90	{"farm":"wgvn","lot":9892,"count":-624}	confirmed by independent implementations
+FruitComponentsOf	Free-Record	sample-random-1	der	300E80047767766E810226A48202FD90	{"farm":"wgvn","lot":9892,"count":-624}	confirmed by independent implementations
+FruitComponentsOf	Free-Record	sample-random-1	cxer	<Free-Record><farm>wgvn</farm><lot>9892</lot><count>-624</count></Free-Record>	{"farm":"wgvn","lot":9892,"count":-624}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Free-Record	sample-random-2	uper	802B8605FE62	{"farm":"","lot":5571,"count":-207}	confirmed by independent implementations
+FruitComponentsOf	Free-Record	sample-random-2	aper	800015C302FF31	{"farm":"","lot":5571,"count":-207}	confirmed by independent implementations
+FruitComponentsOf	Free-Record	sample-random-2	oer	800015C302FF31	{"farm":"","lot":5571,"count":-207}	confirmed by independent implementations
+FruitComponentsOf	Free-Record	sample-random-2	der	300A8000810215C38202FF31	{"farm":"","lot":5571,"count":-207}	confirmed by independent implementations
+FruitComponentsOf	Free-Record	sample-random-2	cxer	<Free-Record><farm/><lot>5571</lot><count>-207</count></Free-Record>	{"farm":"","lot":5571,"count":-207}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Free-Record	sample-random-3	uper	833533B9B132363A96040594	{"farm":"jgsbdl","lot":7499,"count":714}	confirmed by independent implementations
+FruitComponentsOf	Free-Record	sample-random-3	aper	80066A677362646C1D4B0202CA	{"farm":"jgsbdl","lot":7499,"count":714}	confirmed by independent implementations
+FruitComponentsOf	Free-Record	sample-random-3	oer	80066A677362646C1D4B0202CA	{"farm":"jgsbdl","lot":7499,"count":714}	confirmed by independent implementations
+FruitComponentsOf	Free-Record	sample-random-3	der	301080066A677362646C81021D4B820202CA	{"farm":"jgsbdl","lot":7499,"count":714}	confirmed by independent implementations
+FruitComponentsOf	Free-Record	sample-random-3	cxer	<Free-Record><farm>jgsbdl</farm><lot>7499</lot><count>714</count></Free-Record>	{"farm":"jgsbdl","lot":7499,"count":714}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Free-Record	sample-random-4	uper	813B382D9405FE86	{"farm":"vp","lot":5834,"count":-189}	confirmed by independent implementations
+FruitComponentsOf	Free-Record	sample-random-4	aper	8002767016CA02FF43	{"farm":"vp","lot":5834,"count":-189}	confirmed by independent implementations
+FruitComponentsOf	Free-Record	sample-random-4	oer	8002767016CA02FF43	{"farm":"vp","lot":5834,"count":-189}	confirmed by independent implementations
+FruitComponentsOf	Free-Record	sample-random-4	der	300C80027670810216CA8202FF43	{"farm":"vp","lot":5834,"count":-189}	confirmed by independent implementations
+FruitComponentsOf	Free-Record	sample-random-4	cxer	<Free-Record><farm>vp</farm><lot>5834</lot><count>-189</count></Free-Record>	{"farm":"vp","lot":5834,"count":-189}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Extended-Record	sample-minimal	uper	008000	{"count":0}	confirmed by independent implementations
+FruitComponentsOf	Extended-Record	sample-minimal	aper	000100	{"count":0}	confirmed by independent implementations
+FruitComponentsOf	Extended-Record	sample-minimal	oer	000100	{"count":0}	confirmed by independent implementations
+FruitComponentsOf	Extended-Record	sample-minimal	der	3003800100	{"count":0}	confirmed by independent implementations
+FruitComponentsOf	Extended-Record	sample-minimal	cxer	<Extended-Record><count>0</count></Extended-Record>	{"count":0}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Extended-Record	sample-full	uper	80950080C000	{"count":42,"signed":true}	confirmed by independent implementations
+FruitComponentsOf	Extended-Record	sample-full	aper	80012A010180	{"count":42,"signed":true}	confirmed by independent implementations
+FruitComponentsOf	Extended-Record	sample-full	oer	80012A02078001FF	{"count":42,"signed":true}	confirmed by independent implementations
+FruitComponentsOf	Extended-Record	sample-full	der	300680012A8101FF	{"count":42,"signed":true}	confirmed by independent implementations
+FruitComponentsOf	Extended-Record	sample-full	cxer	<Extended-Record><count>42</count><signed><true/></signed></Extended-Record>	{"count":42,"signed":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Extended-Record	sample-random-0	uper	8100790080C000	{"count":242,"signed":true}	confirmed by independent implementations
+FruitComponentsOf	Extended-Record	sample-random-0	aper	800200F2010180	{"count":242,"signed":true}	confirmed by independent implementations
+FruitComponentsOf	Extended-Record	sample-random-0	oer	800200F202078001FF	{"count":242,"signed":true}	confirmed by independent implementations
+FruitComponentsOf	Extended-Record	sample-random-0	der	3007800200F28101FF	{"count":242,"signed":true}	confirmed by independent implementations
+FruitComponentsOf	Extended-Record	sample-random-0	cxer	<Extended-Record><count>242</count><signed><true/></signed></Extended-Record>	{"count":242,"signed":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Extended-Record	sample-random-1	uper	8100F18080C000	{"count":483,"signed":true}	confirmed by independent implementations
+FruitComponentsOf	Extended-Record	sample-random-1	aper	800201E3010180	{"count":483,"signed":true}	confirmed by independent implementations
+FruitComponentsOf	Extended-Record	sample-random-1	oer	800201E302078001FF	{"count":483,"signed":true}	confirmed by independent implementations
+FruitComponentsOf	Extended-Record	sample-random-1	der	3007800201E38101FF	{"count":483,"signed":true}	confirmed by independent implementations
+FruitComponentsOf	Extended-Record	sample-random-1	cxer	<Extended-Record><count>483</count><signed><true/></signed></Extended-Record>	{"count":483,"signed":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Extended-Record	sample-random-2	uper	817F9380808000	{"count":-217,"signed":false}	confirmed by independent implementations
+FruitComponentsOf	Extended-Record	sample-random-2	aper	8002FF27010100	{"count":-217,"signed":false}	confirmed by independent implementations
+FruitComponentsOf	Extended-Record	sample-random-2	oer	8002FF270207800100	{"count":-217,"signed":false}	confirmed by independent implementations
+FruitComponentsOf	Extended-Record	sample-random-2	der	30078002FF27810100	{"count":-217,"signed":false}	confirmed by independent implementations
+FruitComponentsOf	Extended-Record	sample-random-2	cxer	<Extended-Record><count>-217</count><signed><false/></signed></Extended-Record>	{"count":-217,"signed":false}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Extended-Record	sample-random-3	uper	817EEA0080C000	{"count":-556,"signed":true}	confirmed by independent implementations
+FruitComponentsOf	Extended-Record	sample-random-3	aper	8002FDD4010180	{"count":-556,"signed":true}	confirmed by independent implementations
+FruitComponentsOf	Extended-Record	sample-random-3	oer	8002FDD402078001FF	{"count":-556,"signed":true}	confirmed by independent implementations
+FruitComponentsOf	Extended-Record	sample-random-3	der	30078002FDD48101FF	{"count":-556,"signed":true}	confirmed by independent implementations
+FruitComponentsOf	Extended-Record	sample-random-3	cxer	<Extended-Record><count>-556</count><signed><true/></signed></Extended-Record>	{"count":-556,"signed":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Extended-Record	sample-random-4	uper	80B080808000	{"count":97,"signed":false}	confirmed by independent implementations
+FruitComponentsOf	Extended-Record	sample-random-4	aper	800161010100	{"count":97,"signed":false}	confirmed by independent implementations
+FruitComponentsOf	Extended-Record	sample-random-4	oer	8001610207800100	{"count":97,"signed":false}	confirmed by independent implementations
+FruitComponentsOf	Extended-Record	sample-random-4	der	3006800161810100	{"count":97,"signed":false}	confirmed by independent implementations
+FruitComponentsOf	Extended-Record	sample-random-4	cxer	<Extended-Record><count>97</count><signed><false/></signed></Extended-Record>	{"count":97,"signed":false}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Set-Header	sample-minimal	uper	0000	{"farm":"","organic":false}	confirmed by independent implementations
+FruitComponentsOf	Set-Header	sample-minimal	aper	0000	{"farm":"","organic":false}	confirmed by independent implementations
+FruitComponentsOf	Set-Header	sample-minimal	oer	0000	{"farm":"","organic":false}	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitComponentsOf	Set-Header	sample-minimal	der	31058000810100	{"farm":"","organic":false}	confirmed by independent implementations
+FruitComponentsOf	Set-Header	sample-minimal	cxer	<Set-Header><farm/><organic><false/></organic></Set-Header>	{"farm":"","organic":false}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Set-Header	sample-full	uper	08616263646566676880	{"farm":"abcdefgh","organic":true}	confirmed by independent implementations
+FruitComponentsOf	Set-Header	sample-full	aper	08616263646566676880	{"farm":"abcdefgh","organic":true}	confirmed by independent implementations
+FruitComponentsOf	Set-Header	sample-full	oer	086162636465666768FF	{"farm":"abcdefgh","organic":true}	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitComponentsOf	Set-Header	sample-full	der	310D800861626364656667688101FF	{"farm":"abcdefgh","organic":true}	confirmed by independent implementations
+FruitComponentsOf	Set-Header	sample-full	cxer	<Set-Header><farm>abcdefgh</farm><organic><true/></organic></Set-Header>	{"farm":"abcdefgh","organic":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Set-Header	sample-random-0	uper	03746A6100	{"farm":"tja","organic":false}	confirmed by independent implementations
+FruitComponentsOf	Set-Header	sample-random-0	aper	03746A6100	{"farm":"tja","organic":false}	confirmed by independent implementations
+FruitComponentsOf	Set-Header	sample-random-0	oer	03746A6100	{"farm":"tja","organic":false}	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitComponentsOf	Set-Header	sample-random-0	der	31088003746A61810100	{"farm":"tja","organic":false}	confirmed by independent implementations
+FruitComponentsOf	Set-Header	sample-random-0	cxer	<Set-Header><farm>tja</farm><organic><false/></organic></Set-Header>	{"farm":"tja","organic":false}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Set-Header	sample-random-1	uper	047767766E80	{"farm":"wgvn","organic":true}	confirmed by independent implementations
+FruitComponentsOf	Set-Header	sample-random-1	aper	047767766E80	{"farm":"wgvn","organic":true}	confirmed by independent implementations
+FruitComponentsOf	Set-Header	sample-random-1	oer	047767766EFF	{"farm":"wgvn","organic":true}	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitComponentsOf	Set-Header	sample-random-1	der	310980047767766E8101FF	{"farm":"wgvn","organic":true}	confirmed by independent implementations
+FruitComponentsOf	Set-Header	sample-random-1	cxer	<Set-Header><farm>wgvn</farm><organic><true/></organic></Set-Header>	{"farm":"wgvn","organic":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Set-Header	sample-random-2	uper	0080	{"farm":"","organic":true}	confirmed by independent implementations
+FruitComponentsOf	Set-Header	sample-random-2	aper	0080	{"farm":"","organic":true}	confirmed by independent implementations
+FruitComponentsOf	Set-Header	sample-random-2	oer	00FF	{"farm":"","organic":true}	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitComponentsOf	Set-Header	sample-random-2	der	310580008101FF	{"farm":"","organic":true}	confirmed by independent implementations
+FruitComponentsOf	Set-Header	sample-random-2	cxer	<Set-Header><farm/><organic><true/></organic></Set-Header>	{"farm":"","organic":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Set-Header	sample-random-3	uper	066A677362646C80	{"farm":"jgsbdl","organic":true}	confirmed by independent implementations
+FruitComponentsOf	Set-Header	sample-random-3	aper	066A677362646C80	{"farm":"jgsbdl","organic":true}	confirmed by independent implementations
+FruitComponentsOf	Set-Header	sample-random-3	oer	066A677362646CFF	{"farm":"jgsbdl","organic":true}	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitComponentsOf	Set-Header	sample-random-3	der	310B80066A677362646C8101FF	{"farm":"jgsbdl","organic":true}	confirmed by independent implementations
+FruitComponentsOf	Set-Header	sample-random-3	cxer	<Set-Header><farm>jgsbdl</farm><organic><true/></organic></Set-Header>	{"farm":"jgsbdl","organic":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Set-Header	sample-random-4	uper	02767080	{"farm":"vp","organic":true}	confirmed by independent implementations
+FruitComponentsOf	Set-Header	sample-random-4	aper	02767080	{"farm":"vp","organic":true}	confirmed by independent implementations
+FruitComponentsOf	Set-Header	sample-random-4	oer	027670FF	{"farm":"vp","organic":true}	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitComponentsOf	Set-Header	sample-random-4	der	3107800276708101FF	{"farm":"vp","organic":true}	confirmed by independent implementations
+FruitComponentsOf	Set-Header	sample-random-4	cxer	<Set-Header><farm>vp</farm><organic><true/></organic></Set-Header>	{"farm":"vp","organic":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Set-Record	sample-minimal	uper	00008000	{"farm":"","organic":false,"count":0}	confirmed by independent implementations
+FruitComponentsOf	Set-Record	sample-minimal	aper	00000100	{"farm":"","organic":false,"count":0}	confirmed by independent implementations
+FruitComponentsOf	Set-Record	sample-minimal	oer	00000100	{"farm":"","organic":false,"count":0}	confirmed by independent implementations
+FruitComponentsOf	Set-Record	sample-minimal	der	31088000810100820100	{"farm":"","organic":false,"count":0}	confirmed by independent implementations
+FruitComponentsOf	Set-Record	sample-minimal	cxer	<Set-Record><farm/><organic><false/></organic><count>0</count></Set-Record>	{"farm":"","organic":false,"count":0}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Set-Record	sample-full	uper	086162636465666768809500	{"farm":"abcdefgh","organic":true,"count":42}	confirmed by independent implementations
+FruitComponentsOf	Set-Record	sample-full	aper	08616263646566676880012A	{"farm":"abcdefgh","organic":true,"count":42}	confirmed by independent implementations
+FruitComponentsOf	Set-Record	sample-full	oer	086162636465666768FF012A	{"farm":"abcdefgh","organic":true,"count":42}	confirmed by independent implementations
+FruitComponentsOf	Set-Record	sample-full	der	3110800861626364656667688101FF82012A	{"farm":"abcdefgh","organic":true,"count":42}	confirmed by independent implementations
+FruitComponentsOf	Set-Record	sample-full	cxer	<Set-Record><farm>abcdefgh</farm><organic><true/></organic><count>42</count></Set-Record>	{"farm":"abcdefgh","organic":true,"count":42}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Set-Record	sample-random-0	uper	03746A61017ED200	{"farm":"tja","organic":false,"count":-604}	confirmed by independent implementations
+FruitComponentsOf	Set-Record	sample-random-0	aper	03746A610002FDA4	{"farm":"tja","organic":false,"count":-604}	confirmed by independent implementations
+FruitComponentsOf	Set-Record	sample-random-0	oer	03746A610002FDA4	{"farm":"tja","organic":false,"count":-604}	confirmed by independent implementations
+FruitComponentsOf	Set-Record	sample-random-0	der	310C8003746A618101008202FDA4	{"farm":"tja","organic":false,"count":-604}	confirmed by independent implementations
+FruitComponentsOf	Set-Record	sample-random-0	cxer	<Set-Record><farm>tja</farm><organic><false/></organic><count>-604</count></Set-Record>	{"farm":"tja","organic":false,"count":-604}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Set-Record	sample-random-1	uper	047767766E80B800	{"farm":"wgvn","organic":true,"count":112}	confirmed by independent implementations
+FruitComponentsOf	Set-Record	sample-random-1	aper	047767766E800170	{"farm":"wgvn","organic":true,"count":112}	confirmed by independent implementations
+FruitComponentsOf	Set-Record	sample-random-1	oer	047767766EFF0170	{"farm":"wgvn","organic":true,"count":112}	confirmed by independent implementations
+FruitComponentsOf	Set-Record	sample-random-1	der	310C80047767766E8101FF820170	{"farm":"wgvn","organic":true,"count":112}	confirmed by independent implementations
+FruitComponentsOf	Set-Record	sample-random-1	cxer	<Set-Record><farm>wgvn</farm><organic><true/></organic><count>112</count></Set-Record>	{"farm":"wgvn","organic":true,"count":112}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Set-Record	sample-random-2	uper	00817E6480	{"farm":"","organic":true,"count":-823}	confirmed by independent implementations
+FruitComponentsOf	Set-Record	sample-random-2	aper	008002FCC9	{"farm":"","organic":true,"count":-823}	confirmed by independent implementations
+FruitComponentsOf	Set-Record	sample-random-2	oer	00FF02FCC9	{"farm":"","organic":true,"count":-823}	confirmed by independent implementations
+FruitComponentsOf	Set-Record	sample-random-2	der	310980008101FF8202FCC9	{"farm":"","organic":true,"count":-823}	confirmed by independent implementations
+FruitComponentsOf	Set-Record	sample-random-2	cxer	<Set-Record><farm/><organic><true/></organic><count>-823</count></Set-Record>	{"farm":"","organic":true,"count":-823}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Set-Record	sample-random-3	uper	066A677362646C817E2300	{"farm":"jgsbdl","organic":true,"count":-954}	confirmed by independent implementations
+FruitComponentsOf	Set-Record	sample-random-3	aper	066A677362646C8002FC46	{"farm":"jgsbdl","organic":true,"count":-954}	confirmed by independent implementations
+FruitComponentsOf	Set-Record	sample-random-3	oer	066A677362646CFF02FC46	{"farm":"jgsbdl","organic":true,"count":-954}	confirmed by independent implementations
+FruitComponentsOf	Set-Record	sample-random-3	der	310F80066A677362646C8101FF8202FC46	{"farm":"jgsbdl","organic":true,"count":-954}	confirmed by independent implementations
+FruitComponentsOf	Set-Record	sample-random-3	cxer	<Set-Record><farm>jgsbdl</farm><organic><true/></organic><count>-954</count></Set-Record>	{"farm":"jgsbdl","organic":true,"count":-954}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Set-Record	sample-random-4	uper	02767081007880	{"farm":"vp","organic":true,"count":241}	confirmed by independent implementations
+FruitComponentsOf	Set-Record	sample-random-4	aper	027670800200F1	{"farm":"vp","organic":true,"count":241}	confirmed by independent implementations
+FruitComponentsOf	Set-Record	sample-random-4	oer	027670FF0200F1	{"farm":"vp","organic":true,"count":241}	confirmed by independent implementations
+FruitComponentsOf	Set-Record	sample-random-4	der	310B800276708101FF820200F1	{"farm":"vp","organic":true,"count":241}	confirmed by independent implementations
+FruitComponentsOf	Set-Record	sample-random-4	cxer	<Set-Record><farm>vp</farm><organic><true/></organic><count>241</count></Set-Record>	{"farm":"vp","organic":true,"count":241}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Imported-Record	sample-minimal	uper	00008000	{"farm":"","count":0}	confirmed by independent implementations
+FruitComponentsOf	Imported-Record	sample-minimal	aper	00000100	{"farm":"","count":0}	confirmed by independent implementations
+FruitComponentsOf	Imported-Record	sample-minimal	oer	00000100	{"farm":"","count":0}	confirmed by independent implementations
+FruitComponentsOf	Imported-Record	sample-minimal	der	30058000890100	{"farm":"","count":0}	confirmed by independent implementations
+FruitComponentsOf	Imported-Record	sample-minimal	cxer	<Imported-Record><farm/><count>0</count></Imported-Record>	{"farm":"","count":0}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Imported-Record	sample-full	uper	8430B131B232B333B40095009500	{"farm":"abcdefgh","lot":42,"count":42}	confirmed by independent implementations
+FruitComponentsOf	Imported-Record	sample-full	aper	80086162636465666768012A012A	{"farm":"abcdefgh","lot":42,"count":42}	confirmed by independent implementations
+FruitComponentsOf	Imported-Record	sample-full	oer	80086162636465666768012A012A	{"farm":"abcdefgh","lot":42,"count":42}	confirmed by independent implementations
+FruitComponentsOf	Imported-Record	sample-full	der	30108008616263646566676881012A89012A	{"farm":"abcdefgh","lot":42,"count":42}	confirmed by independent implementations
+FruitComponentsOf	Imported-Record	sample-full	cxer	<Imported-Record><farm>abcdefgh</farm><lot>42</lot><count>42</count></Imported-Record>	{"farm":"abcdefgh","lot":42,"count":42}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Imported-Record	sample-random-0	uper	01BA3530817ED200	{"farm":"tja","count":-604}	confirmed by independent implementations
+FruitComponentsOf	Imported-Record	sample-random-0	aper	0003746A6102FDA4	{"farm":"tja","count":-604}	confirmed by independent implementations
+FruitComponentsOf	Imported-Record	sample-random-0	oer	0003746A6102FDA4	{"farm":"tja","count":-604}	confirmed by independent implementations
+FruitComponentsOf	Imported-Record	sample-random-0	der	30098003746A618902FDA4	{"farm":"tja","count":-604}	confirmed by independent implementations
+FruitComponentsOf	Imported-Record	sample-random-0	cxer	<Imported-Record><farm>tja</farm><count>-604</count></Imported-Record>	{"farm":"tja","count":-604}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Imported-Record	sample-random-1	uper	823BB3BB3700B8017EC800	{"farm":"wgvn","lot":112,"count":-624}	confirmed by independent implementations
+FruitComponentsOf	Imported-Record	sample-random-1	aper	80047767766E017002FD90	{"farm":"wgvn","lot":112,"count":-624}	confirmed by independent implementations
+FruitComponentsOf	Imported-Record	sample-random-1	oer	80047767766E017002FD90	{"farm":"wgvn","lot":112,"count":-624}	confirmed by independent implementations
+FruitComponentsOf	Imported-Record	sample-random-1	der	300D80047767766E8101708902FD90	{"farm":"wgvn","lot":112,"count":-624}	confirmed by independent implementations
+FruitComponentsOf	Imported-Record	sample-random-1	cxer	<Imported-Record><farm>wgvn</farm><lot>112</lot><count>-624</count></Imported-Record>	{"farm":"wgvn","lot":112,"count":-624}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Imported-Record	sample-random-2	uper	80017E64817F9880	{"farm":"","lot":-823,"count":-207}	confirmed by independent implementations
+FruitComponentsOf	Imported-Record	sample-random-2	aper	800002FCC902FF31	{"farm":"","lot":-823,"count":-207}	confirmed by independent implementations
+FruitComponentsOf	Imported-Record	sample-random-2	oer	800002FCC902FF31	{"farm":"","lot":-823,"count":-207}	confirmed by independent implementations
+FruitComponentsOf	Imported-Record	sample-random-2	der	300A80008102FCC98902FF31	{"farm":"","lot":-823,"count":-207}	confirmed by independent implementations
+FruitComponentsOf	Imported-Record	sample-random-2	cxer	<Imported-Record><farm/><lot>-823</lot><count>-207</count></Imported-Record>	{"farm":"","lot":-823,"count":-207}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Imported-Record	sample-random-3	uper	833533B9B13236017E2301016500	{"farm":"jgsbdl","lot":-954,"count":714}	confirmed by independent implementations
+FruitComponentsOf	Imported-Record	sample-random-3	aper	80066A677362646C02FC460202CA	{"farm":"jgsbdl","lot":-954,"count":714}	confirmed by independent implementations
+FruitComponentsOf	Imported-Record	sample-random-3	oer	80066A677362646C02FC460202CA	{"farm":"jgsbdl","lot":-954,"count":714}	confirmed by independent implementations
+FruitComponentsOf	Imported-Record	sample-random-3	der	301080066A677362646C8102FC46890202CA	{"farm":"jgsbdl","lot":-954,"count":714}	confirmed by independent implementations
+FruitComponentsOf	Imported-Record	sample-random-3	cxer	<Imported-Record><farm>jgsbdl</farm><lot>-954</lot><count>714</count></Imported-Record>	{"farm":"jgsbdl","lot":-954,"count":714}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOf	Imported-Record	sample-random-4	uper	813B38010078817FA180	{"farm":"vp","lot":241,"count":-189}	confirmed by independent implementations
+FruitComponentsOf	Imported-Record	sample-random-4	aper	800276700200F102FF43	{"farm":"vp","lot":241,"count":-189}	confirmed by independent implementations
+FruitComponentsOf	Imported-Record	sample-random-4	oer	800276700200F102FF43	{"farm":"vp","lot":241,"count":-189}	confirmed by independent implementations
+FruitComponentsOf	Imported-Record	sample-random-4	der	300C80027670810200F18902FF43	{"farm":"vp","lot":241,"count":-189}	confirmed by independent implementations
+FruitComponentsOf	Imported-Record	sample-random-4	cxer	<Imported-Record><farm>vp</farm><lot>241</lot><count>-189</count></Imported-Record>	{"farm":"vp","lot":241,"count":-189}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOfTagged	Tagged-Header	sample-minimal	uper	0000	{"farm":""}	confirmed by independent implementations
+FruitComponentsOfTagged	Tagged-Header	sample-minimal	aper	0000	{"farm":""}	confirmed by independent implementations
+FruitComponentsOfTagged	Tagged-Header	sample-minimal	oer	0000	{"farm":""}	confirmed by independent implementations
+FruitComponentsOfTagged	Tagged-Header	sample-minimal	der	30028000	{"farm":""}	confirmed by independent implementations
+FruitComponentsOfTagged	Tagged-Header	sample-minimal	cxer	<Tagged-Header><farm/></Tagged-Header>	{"farm":""}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOfTagged	Tagged-Header	sample-full	uper	8430B131B232B333B4009500	{"farm":"abcdefgh","lot":42}	confirmed by independent implementations
+FruitComponentsOfTagged	Tagged-Header	sample-full	aper	80086162636465666768012A	{"farm":"abcdefgh","lot":42}	confirmed by independent implementations
+FruitComponentsOfTagged	Tagged-Header	sample-full	oer	80086162636465666768012A	{"farm":"abcdefgh","lot":42}	confirmed by independent implementations
+FruitComponentsOfTagged	Tagged-Header	sample-full	der	300D8008616263646566676881012A	{"farm":"abcdefgh","lot":42}	confirmed by independent implementations
+FruitComponentsOfTagged	Tagged-Header	sample-full	cxer	<Tagged-Header><farm>abcdefgh</farm><lot>42</lot></Tagged-Header>	{"farm":"abcdefgh","lot":42}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOfTagged	Tagged-Header	sample-random-0	uper	01BA353080	{"farm":"tja"}	confirmed by independent implementations
+FruitComponentsOfTagged	Tagged-Header	sample-random-0	aper	0003746A61	{"farm":"tja"}	confirmed by independent implementations
+FruitComponentsOfTagged	Tagged-Header	sample-random-0	oer	0003746A61	{"farm":"tja"}	confirmed by independent implementations
+FruitComponentsOfTagged	Tagged-Header	sample-random-0	der	30058003746A61	{"farm":"tja"}	confirmed by independent implementations
+FruitComponentsOfTagged	Tagged-Header	sample-random-0	cxer	<Tagged-Header><farm>tja</farm></Tagged-Header>	{"farm":"tja"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOfTagged	Tagged-Header	sample-random-1	uper	823BB3BB3700B800	{"farm":"wgvn","lot":112}	confirmed by independent implementations
+FruitComponentsOfTagged	Tagged-Header	sample-random-1	aper	80047767766E0170	{"farm":"wgvn","lot":112}	confirmed by independent implementations
+FruitComponentsOfTagged	Tagged-Header	sample-random-1	oer	80047767766E0170	{"farm":"wgvn","lot":112}	confirmed by independent implementations
+FruitComponentsOfTagged	Tagged-Header	sample-random-1	der	300980047767766E810170	{"farm":"wgvn","lot":112}	confirmed by independent implementations
+FruitComponentsOfTagged	Tagged-Header	sample-random-1	cxer	<Tagged-Header><farm>wgvn</farm><lot>112</lot></Tagged-Header>	{"farm":"wgvn","lot":112}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOfTagged	Tagged-Header	sample-random-2	uper	80017E6480	{"farm":"","lot":-823}	confirmed by independent implementations
+FruitComponentsOfTagged	Tagged-Header	sample-random-2	aper	800002FCC9	{"farm":"","lot":-823}	confirmed by independent implementations
+FruitComponentsOfTagged	Tagged-Header	sample-random-2	oer	800002FCC9	{"farm":"","lot":-823}	confirmed by independent implementations
+FruitComponentsOfTagged	Tagged-Header	sample-random-2	der	300680008102FCC9	{"farm":"","lot":-823}	confirmed by independent implementations
+FruitComponentsOfTagged	Tagged-Header	sample-random-2	cxer	<Tagged-Header><farm/><lot>-823</lot></Tagged-Header>	{"farm":"","lot":-823}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOfTagged	Tagged-Header	sample-random-3	uper	833533B9B13236017E2300	{"farm":"jgsbdl","lot":-954}	confirmed by independent implementations
+FruitComponentsOfTagged	Tagged-Header	sample-random-3	aper	80066A677362646C02FC46	{"farm":"jgsbdl","lot":-954}	confirmed by independent implementations
+FruitComponentsOfTagged	Tagged-Header	sample-random-3	oer	80066A677362646C02FC46	{"farm":"jgsbdl","lot":-954}	confirmed by independent implementations
+FruitComponentsOfTagged	Tagged-Header	sample-random-3	der	300C80066A677362646C8102FC46	{"farm":"jgsbdl","lot":-954}	confirmed by independent implementations
+FruitComponentsOfTagged	Tagged-Header	sample-random-3	cxer	<Tagged-Header><farm>jgsbdl</farm><lot>-954</lot></Tagged-Header>	{"farm":"jgsbdl","lot":-954}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentsOfTagged	Tagged-Header	sample-random-4	uper	813B3801007880	{"farm":"vp","lot":241}	confirmed by independent implementations
+FruitComponentsOfTagged	Tagged-Header	sample-random-4	aper	800276700200F1	{"farm":"vp","lot":241}	confirmed by independent implementations
+FruitComponentsOfTagged	Tagged-Header	sample-random-4	oer	800276700200F1	{"farm":"vp","lot":241}	confirmed by independent implementations
+FruitComponentsOfTagged	Tagged-Header	sample-random-4	der	300880027670810200F1	{"farm":"vp","lot":241}	confirmed by independent implementations
+FruitComponentsOfTagged	Tagged-Header	sample-random-4	cxer	<Tagged-Header><farm>vp</farm><lot>241</lot></Tagged-Header>	{"farm":"vp","lot":241}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type

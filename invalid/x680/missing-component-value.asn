@@ -1,0 +1,18 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A value of a sequence type that leaves out a component that is not OPTIONAL and has no DEFAULT.
+-- A compiler must reject it.
+-- Breaks X.680 clause 25.20.
+
+FruitInvalidMissingComponentValue { joint-iso-itu-t example(999) asn1-test-suite(1) invalid(2) x680(680) missing-component-value(18) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+Crate ::= SEQUENCE {
+   count INTEGER,
+   sealed BOOLEAN
+}
+
+open-crate Crate ::= { count 12 }
+
+END

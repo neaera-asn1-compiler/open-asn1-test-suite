@@ -1,0 +1,27 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- An object parameter as the only object of the set of a table constraint, given by reference and
+-- written in place.  A component relation names an object set, never an object (X.682 10.7), so the
+-- open type has a simple table constraint, whose set has one object and so one type (X.682 10.6 a).
+-- Tests X.683 8.3, 9.5, 9.7; X.681 12.8, 12.10 a; X.682 10.
+
+FruitObjectArguments { joint-iso-itu-t example(999) asn1-test-suite(1) x683(683) object-arguments(838) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+SEAL-KIND ::= CLASS {
+   &id INTEGER (0..15) UNIQUE,
+   &Value
+}
+
+pick-day SEAL-KIND ::= { &id 2, &Value INTEGER (1..31) }
+
+One-Seal {SEAL-KIND:kind} ::= SEQUENCE {
+   id    SEAL-KIND.&id ({kind}),
+   value SEAL-KIND.&Value ({kind})
+}
+
+Pick-Seal ::= One-Seal {pick-day}
+Stem-Seal ::= One-Seal {{ &id 9, &Value BOOLEAN }}
+
+END

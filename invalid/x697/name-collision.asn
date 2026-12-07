@@ -1,0 +1,16 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A NAME instruction that gives a component the name of another.
+-- A compiler must reject it.
+-- Breaks X.697 clause 16.2.
+
+FruitInvalidNameCollision { joint-iso-itu-t example(999) asn1-test-suite(1) invalid(2) x697(697) name-collision(3) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+Date-Box ::= SEQUENCE {
+   weight INTEGER (0..100),
+   size [JER:NAME AS "weight"] INTEGER (0..9)
+}
+
+END

@@ -1,0 +1,53 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- Where APER pads to an octet and where it doesn't, and encodings that are empty.
+-- Tests X.691 11.1.3, 11.1.4, 11.2.1, 11.9.3.3, 11.9.3.6, 13.2.6 a, 23.8, 30.5.6 and 30.5.7; X.696
+-- 10.3, 20.
+
+FruitPadding { joint-iso-itu-t example(999) asn1-test-suite(1) x691(691) padding(111) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+-- A length of zero below 64K adds nothing more, so no padding: the bits before and after an empty
+-- string join (11.9.3.3 and its note 2).  A string that isn't empty starts on an octet.
+Peel-Note ::= SEQUENCE {
+   washed BOOLEAN,
+   note OCTET STRING (SIZE (0..10)),
+   waxed BOOLEAN
+}
+
+-- With no upper bound the length is an octet of its own, on an octet in APER even when it is zero
+-- (11.9.3.5, 11.9.3.6).
+Rind-Note ::= SEQUENCE {
+   washed BOOLEAN,
+   note OCTET STRING,
+   waxed BOOLEAN
+}
+
+-- Sixteen bits of characters in APER.  A fixed size of two isn't aligned (30.5.6), but a size of
+-- one to two is (30.5.7 and its note).
+Pair-Code ::= SEQUENCE {
+   washed BOOLEAN,
+   code IA5String (SIZE (2))
+}
+Pair-Code-Ranged ::= SEQUENCE {
+   washed BOOLEAN,
+   code IA5String (SIZE (1..2))
+}
+
+-- A range that needs all eight octets.  In APER the number of octets, 1 to 8, takes three bits,
+-- and the octets follow on an octet (13.2.6 a, 11.5.7.4).
+Wide-Count ::= INTEGER (1..18446744073709551615)
+
+-- An outermost value whose encoding is empty is one zero octet (11.1.3.1, 11.1.4), and so is an open
+-- type that holds such a value (11.2.1), such as an extension alternative (23.8).  In OER the
+-- empty sequence is no octets, but INTEGER (4) is one (X.696 10.3 a).
+Empty-Crate ::= SEQUENCE { }
+Crate-Slot ::= CHOICE {
+   kept NULL,
+   ...,
+   empty Empty-Crate,
+   lid INTEGER (4)
+}
+
+END

@@ -1,0 +1,23 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- An extension addition group with a version number, and an addition that is not in such a group.
+-- A compiler must reject it.
+-- Breaks X.680 clause 25.16.
+
+FruitInvalidVersionAndUnnumbered { joint-iso-itu-t example(999) asn1-test-suite(1) invalid(2) x680(680) version-and-unnumbered(17) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+Juice ::= SEQUENCE {
+   liters INTEGER,
+   ...,
+   [[2: pulp BOOLEAN ]]
+}
+
+Smoothie ::= SEQUENCE {
+   cups INTEGER,
+   ...,
+   chilled BOOLEAN
+}
+
+END

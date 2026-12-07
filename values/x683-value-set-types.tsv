@@ -1,0 +1,5 @@
+module	type	label	jer
+FruitValueSetTypes	Top-Graded	two	{"grade":2,"count":15}
+FruitValueSetTypes	Top-Graded	one	{"grade":1,"count":0}
+FruitValueSetTypes	Low-Graded	eight	{"grade":8,"count":1}
+FruitValueSetTypes	Low-Graded	nine	{"grade":9,"count":9}

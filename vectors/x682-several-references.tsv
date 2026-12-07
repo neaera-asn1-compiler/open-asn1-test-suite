@@ -1,0 +1,91 @@
+module	type	label	encoding	octets	jer	clause
+FruitSeveralReferences	Market-Lot	home-bruised	uper	080E00	{"market":0,"grade":1,"detail":12}	X.682 10.7, 10.19, 10.21; X.691 19, 11.2, 13.2.5, 11.5.7.1; X.696 16, 30, 10.3 a; X.690 8.9, 8.15, 8.14
+FruitSeveralReferences	Market-Lot	home-bruised	aper	0801C0	{"market":0,"grade":1,"detail":12}	X.682 10.7, 10.19, 10.21; X.691 19, 11.2, 13.2.5, 11.5.7.1; X.696 16, 30, 10.3 a; X.690 8.9, 8.15, 8.14
+FruitSeveralReferences	Market-Lot	home-bruised	oer	0001010C	{"market":0,"grade":1,"detail":12}	X.682 10.7, 10.19, 10.21; X.691 19, 11.2, 13.2.5, 11.5.7.1; X.696 16, 30, 10.3 a; X.690 8.9, 8.15, 8.14
+FruitSeveralReferences	Market-Lot	home-bruised	der	300B800100810101A20302010C	{"market":0,"grade":1,"detail":12}	X.682 10.7, 10.19, 10.21; X.691 19, 11.2, 13.2.5, 11.5.7.1; X.696 16, 30, 10.3 a; X.690 8.9, 8.15, 8.14
+FruitSeveralReferences	Market-Lot	home-bruised	cxer	<Market-Lot><market>0</market><grade>1</grade><detail><Bruise-Count>12</Bruise-Count></detail></Market-Lot>	{"market":0,"grade":1,"detail":12}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSeveralReferences	Market-Lot	home-sized	uper	100A00	{"market":0,"grade":2,"detail":"medium"}	X.682 10.7, 10.19, 10.21; X.691 19, 11.2, 13.2.5, 11.5.7.1; X.696 16, 30, 10.3 a; X.690 8.9, 8.15, 8.14; X.691 30.5, 14; X.696 27, 11; X.690 8.23, 8.4
+FruitSeveralReferences	Market-Lot	home-sized	aper	100140	{"market":0,"grade":2,"detail":"medium"}	X.682 10.7, 10.19, 10.21; X.691 19, 11.2, 13.2.5, 11.5.7.1; X.696 16, 30, 10.3 a; X.690 8.9, 8.15, 8.14; X.691 30.5, 14; X.696 27, 11; X.690 8.23, 8.4
+FruitSeveralReferences	Market-Lot	home-sized	oer	00020101	{"market":0,"grade":2,"detail":"medium"}	X.682 10.7, 10.19, 10.21; X.691 19, 11.2, 13.2.5, 11.5.7.1; X.696 16, 30, 10.3 a; X.690 8.9, 8.15, 8.14; X.691 30.5, 14; X.696 27, 11; X.690 8.23, 8.4
+FruitSeveralReferences	Market-Lot	home-sized	der	300B800100810102A2030A0101	{"market":0,"grade":2,"detail":"medium"}	X.682 10.7, 10.19, 10.21; X.691 19, 11.2, 13.2.5, 11.5.7.1; X.696 16, 30, 10.3 a; X.690 8.9, 8.15, 8.14; X.691 30.5, 14; X.696 27, 11; X.690 8.23, 8.4
+FruitSeveralReferences	Market-Lot	home-sized	cxer	<Market-Lot><market>0</market><grade>2</grade><detail><Fruit-Size><medium/></Fruit-Size></detail></Market-Lot>	{"market":0,"grade":2,"detail":"medium"}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSeveralReferences	Market-Lot	export-bruised	uper	48238F876610	{"market":1,"grade":1,"detail":"Gala"}	X.682 10.7, 10.19, 10.21; X.691 19, 11.2, 13.2.5, 11.5.7.1; X.696 16, 30, 10.3 a; X.690 8.9, 8.15, 8.14; X.691 30.5, 14; X.696 27, 11; X.690 8.23, 8.4
+FruitSeveralReferences	Market-Lot	export-bruised	aper	48056047616C61	{"market":1,"grade":1,"detail":"Gala"}	X.682 10.7, 10.19, 10.21; X.691 19, 11.2, 13.2.5, 11.5.7.1; X.696 16, 30, 10.3 a; X.690 8.9, 8.15, 8.14; X.691 30.5, 14; X.696 27, 11; X.690 8.23, 8.4
+FruitSeveralReferences	Market-Lot	export-bruised	oer	0101050447616C61	{"market":1,"grade":1,"detail":"Gala"}	X.682 10.7, 10.19, 10.21; X.691 19, 11.2, 13.2.5, 11.5.7.1; X.696 16, 30, 10.3 a; X.690 8.9, 8.15, 8.14; X.691 30.5, 14; X.696 27, 11; X.690 8.23, 8.4
+FruitSeveralReferences	Market-Lot	export-bruised	der	300E800101810101A2061A0447616C61	{"market":1,"grade":1,"detail":"Gala"}	X.682 10.7, 10.19, 10.21; X.691 19, 11.2, 13.2.5, 11.5.7.1; X.696 16, 30, 10.3 a; X.690 8.9, 8.15, 8.14; X.691 30.5, 14; X.696 27, 11; X.690 8.23, 8.4
+FruitSeveralReferences	Market-Lot	export-bruised	cxer	<Market-Lot><market>1</market><grade>1</grade><detail><Export-Note>Gala</Export-Note></detail></Market-Lot>	{"market":1,"grade":1,"detail":"Gala"}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSeveralReferences	Bruise-Count	sample-minimal	uper	00	0	confirmed by independent implementations
+FruitSeveralReferences	Bruise-Count	sample-minimal	aper	00	0	confirmed by independent implementations
+FruitSeveralReferences	Bruise-Count	sample-minimal	oer	00	0	confirmed by independent implementations
+FruitSeveralReferences	Bruise-Count	sample-minimal	der	020100	0	confirmed by independent implementations
+FruitSeveralReferences	Bruise-Count	sample-minimal	cxer	<Bruise-Count>0</Bruise-Count>	0	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSeveralReferences	Bruise-Count	sample-full	uper	F0	15	confirmed by independent implementations
+FruitSeveralReferences	Bruise-Count	sample-full	aper	F0	15	confirmed by independent implementations
+FruitSeveralReferences	Bruise-Count	sample-full	oer	0F	15	confirmed by independent implementations
+FruitSeveralReferences	Bruise-Count	sample-full	der	02010F	15	confirmed by independent implementations
+FruitSeveralReferences	Bruise-Count	sample-full	cxer	<Bruise-Count>15</Bruise-Count>	15	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSeveralReferences	Bruise-Count	sample-random-0	uper	80	8	confirmed by independent implementations
+FruitSeveralReferences	Bruise-Count	sample-random-0	aper	80	8	confirmed by independent implementations
+FruitSeveralReferences	Bruise-Count	sample-random-0	oer	08	8	confirmed by independent implementations
+FruitSeveralReferences	Bruise-Count	sample-random-0	der	020108	8	confirmed by independent implementations
+FruitSeveralReferences	Bruise-Count	sample-random-0	cxer	<Bruise-Count>8</Bruise-Count>	8	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSeveralReferences	Bruise-Count	sample-random-1	uper	20	2	confirmed by independent implementations
+FruitSeveralReferences	Bruise-Count	sample-random-1	aper	20	2	confirmed by independent implementations
+FruitSeveralReferences	Bruise-Count	sample-random-1	oer	02	2	confirmed by independent implementations
+FruitSeveralReferences	Bruise-Count	sample-random-1	der	020102	2	confirmed by independent implementations
+FruitSeveralReferences	Bruise-Count	sample-random-1	cxer	<Bruise-Count>2</Bruise-Count>	2	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSeveralReferences	Bruise-Count	sample-random-2	uper	D0	13	confirmed by independent implementations
+FruitSeveralReferences	Bruise-Count	sample-random-2	aper	D0	13	confirmed by independent implementations
+FruitSeveralReferences	Bruise-Count	sample-random-2	oer	0D	13	confirmed by independent implementations
+FruitSeveralReferences	Bruise-Count	sample-random-2	der	02010D	13	confirmed by independent implementations
+FruitSeveralReferences	Bruise-Count	sample-random-2	cxer	<Bruise-Count>13</Bruise-Count>	13	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSeveralReferences	Fruit-Size	sample-minimal	uper	00	"small"	confirmed by independent implementations
+FruitSeveralReferences	Fruit-Size	sample-minimal	aper	00	"small"	confirmed by independent implementations
+FruitSeveralReferences	Fruit-Size	sample-minimal	oer	00	"small"	confirmed by independent implementations
+FruitSeveralReferences	Fruit-Size	sample-minimal	der	0A0100	"small"	confirmed by independent implementations
+FruitSeveralReferences	Fruit-Size	sample-minimal	cxer	<Fruit-Size><small/></Fruit-Size>	"small"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSeveralReferences	Fruit-Size	sample-full	uper	80	"large"	confirmed by independent implementations
+FruitSeveralReferences	Fruit-Size	sample-full	aper	80	"large"	confirmed by independent implementations
+FruitSeveralReferences	Fruit-Size	sample-full	oer	02	"large"	confirmed by independent implementations
+FruitSeveralReferences	Fruit-Size	sample-full	der	0A0102	"large"	confirmed by independent implementations
+FruitSeveralReferences	Fruit-Size	sample-full	cxer	<Fruit-Size><large/></Fruit-Size>	"large"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSeveralReferences	Fruit-Size	sample-random-2	uper	40	"medium"	confirmed by independent implementations
+FruitSeveralReferences	Fruit-Size	sample-random-2	aper	40	"medium"	confirmed by independent implementations
+FruitSeveralReferences	Fruit-Size	sample-random-2	oer	01	"medium"	confirmed by independent implementations
+FruitSeveralReferences	Fruit-Size	sample-random-2	der	0A0101	"medium"	confirmed by independent implementations
+FruitSeveralReferences	Fruit-Size	sample-random-2	cxer	<Fruit-Size><medium/></Fruit-Size>	"medium"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSeveralReferences	Export-Note	sample-minimal	uper	0C00	"0"	confirmed by independent implementations
+FruitSeveralReferences	Export-Note	sample-minimal	aper	0030	"0"	confirmed by independent implementations
+FruitSeveralReferences	Export-Note	sample-minimal	oer	0130	"0"	confirmed by independent implementations
+FruitSeveralReferences	Export-Note	sample-minimal	der	1A0130	"0"	confirmed by independent implementations
+FruitSeveralReferences	Export-Note	sample-minimal	cxer	<Export-Note>0</Export-Note>	"0"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSeveralReferences	Export-Note	sample-full	uper	EC18B266D1AB66E0	"01234567"	confirmed by independent implementations
+FruitSeveralReferences	Export-Note	sample-full	aper	E03031323334353637	"01234567"	confirmed by independent implementations
+FruitSeveralReferences	Export-Note	sample-full	oer	083031323334353637	"01234567"	confirmed by independent implementations
+FruitSeveralReferences	Export-Note	sample-full	der	1A083031323334353637	"01234567"	confirmed by independent implementations
+FruitSeveralReferences	Export-Note	sample-full	cxer	<Export-Note>01234567</Export-Note>	"01234567"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSeveralReferences	Export-Note	sample-random-0	uper	99E94464E4	"gRD29"	confirmed by independent implementations
+FruitSeveralReferences	Export-Note	sample-random-0	aper	806752443239	"gRD29"	confirmed by independent implementations
+FruitSeveralReferences	Export-Note	sample-random-0	oer	056752443239	"gRD29"	confirmed by independent implementations
+FruitSeveralReferences	Export-Note	sample-random-0	der	1A056752443239	"gRD29"	confirmed by independent implementations
+FruitSeveralReferences	Export-Note	sample-random-0	cxer	<Export-Note>gRD29</Export-Note>	"gRD29"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSeveralReferences	Export-Note	sample-random-1	uper	31E180	"GC"	confirmed by independent implementations
+FruitSeveralReferences	Export-Note	sample-random-1	aper	204743	"GC"	confirmed by independent implementations
+FruitSeveralReferences	Export-Note	sample-random-1	oer	024743	"GC"	confirmed by independent implementations
+FruitSeveralReferences	Export-Note	sample-random-1	der	1A024743	"GC"	confirmed by independent implementations
+FruitSeveralReferences	Export-Note	sample-random-1	cxer	<Export-Note>GC</Export-Note>	"GC"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSeveralReferences	Export-Note	sample-random-2	uper	D1B5E8C4C764A0	"Fkhb1lJ"	confirmed by independent implementations
+FruitSeveralReferences	Export-Note	sample-random-2	aper	C0466B6862316C4A	"Fkhb1lJ"	confirmed by independent implementations
+FruitSeveralReferences	Export-Note	sample-random-2	oer	07466B6862316C4A	"Fkhb1lJ"	confirmed by independent implementations
+FruitSeveralReferences	Export-Note	sample-random-2	der	1A07466B6862316C4A	"Fkhb1lJ"	confirmed by independent implementations
+FruitSeveralReferences	Export-Note	sample-random-2	cxer	<Export-Note>Fkhb1lJ</Export-Note>	"Fkhb1lJ"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSeveralReferences	Export-Note	sample-random-3	uper	932379DB68	"LFymZ"	confirmed by independent implementations
+FruitSeveralReferences	Export-Note	sample-random-3	aper	804C46796D5A	"LFymZ"	confirmed by independent implementations
+FruitSeveralReferences	Export-Note	sample-random-3	oer	054C46796D5A	"LFymZ"	confirmed by independent implementations
+FruitSeveralReferences	Export-Note	sample-random-3	der	1A054C46796D5A	"LFymZ"	confirmed by independent implementations
+FruitSeveralReferences	Export-Note	sample-random-3	cxer	<Export-Note>LFymZ</Export-Note>	"LFymZ"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitSeveralReferences	Export-Note	sample-random-4	uper	0C80	"2"	confirmed by independent implementations
+FruitSeveralReferences	Export-Note	sample-random-4	aper	0032	"2"	confirmed by independent implementations
+FruitSeveralReferences	Export-Note	sample-random-4	oer	0132	"2"	confirmed by independent implementations
+FruitSeveralReferences	Export-Note	sample-random-4	der	1A0132	"2"	confirmed by independent implementations
+FruitSeveralReferences	Export-Note	sample-random-4	cxer	<Export-Note>2</Export-Note>	"2"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type

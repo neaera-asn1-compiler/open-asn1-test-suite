@@ -1,0 +1,20 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A GLOBAL-DEFAULTS MODIFIED-ENCODINGS after another instruction of the control section.
+-- A compiler must reject it.
+-- Breaks X.693 clause 26.2.1, 26.2.3.
+
+FruitInvalidGlobalDefaultsLate { joint-iso-itu-t example(999) asn1-test-suite(1) invalid(2) x693(693) global-defaults-late(3) }
+DEFINITIONS XER INSTRUCTIONS AUTOMATIC TAGS ::= BEGIN
+
+Plum-Box ::= SEQUENCE {
+   count INTEGER (0..50),
+   lid BOOLEAN
+}
+
+ENCODING-CONTROL XER
+   [ATTRIBUTE] Plum-Box.count
+   [GLOBAL-DEFAULTS MODIFIED-ENCODINGS]
+
+END

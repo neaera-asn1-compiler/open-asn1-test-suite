@@ -1,0 +1,3 @@
+module	type	label	encoding	octets	jer	clause
+FruitEnumerated	Color	long-form	oer	8102	"red"	X.696 11.4 note 2, 31.5
+FruitEnumerated	Color	long-form-two-octets	oer	820002	"red"	X.696 11.4 note 2, 31.5

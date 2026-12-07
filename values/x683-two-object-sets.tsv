@@ -1,0 +1,3 @@
+module	type	label	jer
+FruitTwoObjectSets	Fruit-Pair	apples-and-note	{"fruit-code":1,"fruit":42,"paper-code":1,"paperwork":"Hill"}
+FruitTwoObjectSets	Fruit-Pair	pears-and-note	{"fruit-code":2,"fruit":200,"paper-code":1,"paperwork":"Fig"}

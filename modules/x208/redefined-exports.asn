@@ -1,0 +1,19 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A module of X.208 (1988) that defines a string type that X.680 has since built in, and lists it
+-- among its exports.
+-- Tests X.208 clauses 9, 18 and 26.3.
+--
+-- The UTF8String here is an OCTET STRING, so a value is given in hex.
+
+FruitExportedStrings1988 { joint-iso-itu-t example(999) asn1-test-suite(1) x208(208) redefined-exports(11) }
+DEFINITIONS IMPLICIT TAGS ::= BEGIN
+
+EXPORTS UTF8String, Crop-Note;
+
+UTF8String ::= [UNIVERSAL 12] IMPLICIT OCTET STRING
+
+Crop-Note ::= UTF8String
+
+END

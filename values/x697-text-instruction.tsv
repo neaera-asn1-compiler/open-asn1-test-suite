@@ -1,0 +1,7 @@
+module	type	label	jer
+FruitJerText	Ripeness	new-string	"green"
+FruitJerText	Ripeness	upper-cased	"RIPE"
+FruitJerText	Ripeness	upper-cased-hyphen	"OVER-RIPE"
+FruitJerText	Skin	capitalized	"Smooth"
+FruitJerText	Skin	new-string	"Fuzz"
+FruitJerText	Skin	unchanged-addition	"waxy"

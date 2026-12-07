@@ -1,0 +1,29 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A list of open types as a component, each item of the type that one component relation selects.
+-- Tests X.681 clauses 14.1, 14.11; X.682 10.10, 10.13; X.680 26.
+
+FruitOpenTypeLists { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) open-type-lists(17) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+CRATE-KIND ::= CLASS {
+   &code INTEGER (0..15) UNIQUE,
+   &Contents
+}
+
+Apple-Count ::= INTEGER (0..63)
+Crate-Note ::= VisibleString (SIZE (1..8))
+
+apples CRATE-KIND ::= { &code 1, &Contents Apple-Count }
+notes CRATE-KIND ::= { &code 3, &Contents Crate-Note }
+
+Crate-Kinds CRATE-KIND ::= { apples | notes }
+
+-- Every item of contents is of the type that code selects (10.10).
+Crate-Row ::= SEQUENCE {
+   code CRATE-KIND.&code ({Crate-Kinds}),
+   contents SEQUENCE (SIZE (1..3)) OF CRATE-KIND.&Contents ({Crate-Kinds}{@code})
+}
+
+END

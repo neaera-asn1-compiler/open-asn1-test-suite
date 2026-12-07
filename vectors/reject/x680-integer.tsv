@@ -1,0 +1,10 @@
+module	type	label	encoding	octets	jer	clause
+FruitInteger	Harvest-Total	leading-zero	ber	02020005		X.690 8.3.2 b
+FruitInteger	Harvest-Total	leading-ones	ber	0202FF80		X.690 8.3.2 a
+FruitInteger	Harvest-Total	no-octets	ber	0200		X.690 8.3.1
+FruitInteger	Box-Count	past-upper-bound	uper	C4		X.680 51.4; X.691 13.2.5, 11.5.6
+FruitInteger	Box-Count	past-upper-bound	oer	31		X.680 51.4; X.696 10.3 a
+FruitInteger	Box-Count	past-upper-bound	ber	020131		X.680 51.4; X.690 8.3
+FruitInteger	Box-Count	value-49	uper	-	49	X.680 51.4
+FruitInteger	Box-Count	value-49	oer	-	49	X.680 51.4
+FruitInteger	Box-Count	value-49	der	-	49	X.680 51.4

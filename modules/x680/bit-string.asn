@@ -1,0 +1,62 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- BIT STRING types: named bits, sizes and values.
+-- Tests X.680 clause 22 and 51.5; X.690 8.6, 10.2 and 11.2; X.691 clause 16; X.696 clause 13 and
+-- 31.6; X.697 clause 24.
+
+FruitBitString { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) bit-string(22) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+-- No constraint (22.1).
+Seed-Map ::= BIT STRING
+
+-- Values as binary, hexadecimal and empty (22.9, 22.14, 22.16 to 22.18).
+seed-map-binary Seed-Map ::= '10110'B
+seed-map-hex Seed-Map ::= 'A5F'H
+seed-map-empty Seed-Map ::= ''B
+
+-- Named bits (22.1, 22.4).  The numbers need not be in order or consecutive.
+Flavor ::= BIT STRING { sweet(0), sour(1), bitter(2), tart(5), floral(3) }
+
+-- Named-bit values (22.15).  Encodings leave out trailing zero bits (22.7; X.690 11.2.2; X.696 31.6).
+flavor-none Flavor ::= {}
+flavor-sweet-sour Flavor ::= { sweet, sour }
+flavor-tart Flavor ::= { tart }
+flavor-binary Flavor ::= '0100'B
+
+-- A named bit given by a value reference (22.3).
+spicy-bit INTEGER ::= 9
+Heat ::= BIT STRING { mild(0), spicy(spicy-bit) }
+
+-- Named bits with a fixed size.  Trailing zero bits stay, to keep the size (22.7; X.691 16.3).
+Fixed-Flavor ::= BIT STRING { sweet(0), sour(1), bitter(2) } (SIZE (8))
+
+-- Named bits with a size range.
+Ranged-Flavor ::= BIT STRING { sweet(0), sour(1), bitter(2) } (SIZE (2..12))
+
+-- Fixed sizes on each side of the PER limits (X.691 16.8 to 16.10).
+Empty-Bits ::= BIT STRING (SIZE (0))
+Short-Bits ::= BIT STRING (SIZE (16))
+Long-Bits ::= BIT STRING (SIZE (17))
+Wide-Bits ::= BIT STRING (SIZE (65536))
+
+-- A size range, an extensible size, and a lower bound only (51.5; X.691 16.6 and 16.11).
+Pit-Bits ::= BIT STRING (SIZE (1..24))
+Pit-Bits-Extensible ::= BIT STRING (SIZE (4..8, ...))
+Pit-Bits-At-Least ::= BIT STRING (SIZE (3..MAX))
+
+-- A single value (51.2), and a union of two values.
+Fixed-Signal ::= BIT STRING ('1010'B)
+Two-Signals ::= BIT STRING ('11'B | '0011'B)
+
+-- Components, with DEFAULTs written as named bits, empty, binary and hexadecimal.
+Flavor-Card ::= SEQUENCE {
+   flavor Flavor DEFAULT { sweet },
+   heat Heat DEFAULT {},
+   fixed Fixed-Flavor DEFAULT '00000000'B,
+   pattern Short-Bits DEFAULT 'FFFF'H,
+   pits Pit-Bits OPTIONAL
+}
+
+END

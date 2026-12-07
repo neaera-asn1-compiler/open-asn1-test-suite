@@ -1,0 +1,29 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- Types from objects: the type field of an object as a type assignment and as components.
+-- Tests X.681 clause 15 (Table 1).
+
+FruitTypeFromObject { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) information-from-objects(15) types(1) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+CRATE-KIND ::= CLASS {
+   &code INTEGER (0..15) UNIQUE,
+   &Contents
+}
+
+Apple-Count ::= INTEGER (0..63)
+Crate-Note ::= VisibleString (SIZE (1..8))
+
+apples CRATE-KIND ::= { &code 1, &Contents Apple-Count }
+notes CRATE-KIND ::= { &code 3, &Contents Crate-Note }
+
+-- Apple-Count
+Apple-Contents ::= apples.&Contents
+
+Crate-Order ::= SEQUENCE {
+   count apples.&Contents,
+   note notes.&Contents
+}
+
+END

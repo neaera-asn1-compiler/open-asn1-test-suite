@@ -1,0 +1,9 @@
+module	type	label	jer
+FruitCanonicalOrder	Stall-Phone	space-between	"1 3"
+FruitCanonicalOrder	Stall-Phone	ends	" 4"
+FruitCanonicalOrder	Tray-Marks	no-asterisk	"(+)"
+FruitCanonicalOrder	Tray-Marks	ends	"'/"
+FruitCanonicalOrder	Grade-Marks	gaps	"9=A"
+FruitCanonicalOrder	Grade-Marks	question-mark	"?:B"
+FruitCanonicalOrder	Bracket-Marks	braces	"{x}"
+FruitCanonicalOrder	Tail-Codes	delete	"~\u007f}"

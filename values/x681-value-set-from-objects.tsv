@@ -1,0 +1,4 @@
+module	type	label	jer
+FruitValueSetFromObjects	Crate-Code	apples	1
+FruitValueSetFromObjects	Crate-Code	notes	3
+FruitValueSetFromObjects	Crate-Label	notes	{"code":3,"ripe":true}

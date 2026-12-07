@@ -1,0 +1,5 @@
+module	type	label	jer
+FruitEncodingControl	Pear-Grade	first	"firm"
+FruitEncodingControl	Pear-Grade	last	"soft"
+FruitEncodingControl	Pear-Tally	with-remark	{"orchard":7,"grade":"ripe","counts":[120,999],"remark":"bruised"}
+FruitEncodingControl	Pear-Tally	no-remark	{"orchard":255,"grade":"soft","counts":[0]}

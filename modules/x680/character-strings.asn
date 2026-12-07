@@ -1,0 +1,93 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- Restricted character string types, with size and alphabet constraints.
+-- Tests X.680 clauses 39, 40 and 41, and 51.5 and 51.7; X.690 8.23 and 10.2; X.691 clause 30 and
+-- 10.3; X.696 clause 27; X.697 clause 38 and 7.6.3.
+
+FruitCharacterStrings { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) character-strings(41) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+-- Each restricted character string type, with no constraint (41.1, table 8).
+Every-String ::= SEQUENCE {
+   bmp BMPString,
+   general GeneralString,
+   graphic GraphicString,
+   ia5 IA5String,
+   iso646 ISO646String,
+   numeric NumericString,
+   printable PrintableString,
+   t61 T61String,
+   teletex TeletexString,
+   universal UniversalString,
+   utf8 UTF8String,
+   videotex VideotexString,
+   visible VisibleString
+}
+
+-- Values in each notation (41.8): a cstring, a list, a tuple for IA5String, and a quadruple for
+-- UTF8String, BMPString and UniversalString.
+Note ::= IA5String
+note-plain Note ::= "Peaches"
+note-list Note ::= { "Peach", "es" }
+note-tuple Note ::= { 4, 1 }
+note-list-tuple Note ::= { "Peach", { 6, 5 }, "s" }
+note-reference Note ::= { note-plain, "!" }
+Name ::= UTF8String
+name-plain Name ::= "Pomme de terre"
+name-quadruple Name ::= { 0, 0, 0, 233 }
+name-mixed Name ::= { "Caf", { 0, 0, 0, 233 } }
+name-astral Name ::= { 0, 1, 243, 81 }
+name-unicode Name ::= "Mandarina, 橘子, μήλο"
+Wide-Name ::= BMPString
+wide-name Wide-Name ::= { "Kiwi ", { 0, 0, 32, 172 } }
+Universal-Name ::= UniversalString
+universal-name Universal-Name ::= { "Grape ", { 0, 1, 243, 71 } }
+
+-- Fixed sizes and size ranges on the known-multiplier types (51.5; X.691 30.1 and 30.5.6).
+Grade-Code ::= PrintableString (SIZE (2))
+Plot-Number ::= NumericString (SIZE (1..6))
+Short-Name ::= VisibleString (SIZE (0..12))
+Wide-Code ::= BMPString (SIZE (3))
+Full-Code ::= UniversalString (SIZE (1..2))
+
+-- A size that PER cannot see on a type that is not known-multiplier (X.691 10.3.7, 30.6).
+Short-Utf8 ::= UTF8String (SIZE (1..16))
+Short-General ::= GeneralString (SIZE (4))
+
+-- Permitted alphabets (51.7).  PER packs each character into the fewest bits (X.691 30.5.2 to 30.5.4).
+Dna-Base ::= IA5String (FROM ("ACGT"))
+Digits ::= IA5String (FROM ("0".."9"))
+Upper-Letters ::= VisibleString (FROM ("A".."Z"))
+Hex-Digits ::= PrintableString (FROM ("0".."9" | "A".."F"))
+Wide-Letters ::= BMPString (FROM ({ 0, 0, 0, 65 }..{ 0, 0, 0, 90 }))
+
+-- An alphabet whose values fit in fewer bits without being renumbered (X.691 30.5.4).
+Low-Ascii ::= IA5String (FROM ({ 0, 0 }..{ 3, 15 }))
+
+-- An alphabet and a size together, in both orders (X.680 50).
+Plu-Code ::= NumericString (SIZE (4..5) ^ FROM ("0".."9"))
+Bin-Code ::= IA5String (FROM ("A".."Z") ^ SIZE (6))
+Tray-Code ::= PrintableString (SIZE (3)) (FROM ("A".."H"))
+
+-- A size and an alphabet inside one another (51.5, 51.7).
+Lot-Code ::= IA5String (SIZE (2..4) INTERSECTION FROM ("A".."F" | "0".."9"))
+
+-- Extensible size and extensible alphabet.  PER ignores an extensible alphabet (X.691 10.3.11).
+Brand ::= VisibleString (SIZE (1..20, ...))
+Sticker ::= IA5String (FROM ("a".."z", ...))
+
+-- Single values: not visible to PER (X.691 10.3.17).
+Fruit-Word ::= PrintableString ("apple" | "pear" | "plum")
+
+-- Components, with DEFAULTs.
+Label-Set ::= SEQUENCE {
+   grade Grade-Code DEFAULT "AA",
+   plot Plot-Number DEFAULT "1",
+   name Name DEFAULT "",
+   wide Wide-Name DEFAULT "Fig",
+   dna Dna-Base OPTIONAL,
+   word Fruit-Word OPTIONAL
+}
+
+END

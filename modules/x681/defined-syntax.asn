@@ -1,0 +1,47 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- Objects written in the syntax that their class defines, with a comma among the literals and
+-- optional groups, one inside the other.
+-- Tests X.681 clauses 7.9, 7.10, 9.5, 9.6, 10 and 11.6; X.682 10.17.
+
+FruitDefinedSyntax { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) defined-syntax(10) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+-- An optional value field and an optional type field (9.5, 9.6), set only in optional groups
+-- (10.10).  The comma is a literal (10.7).
+SHELF ::= CLASS {
+   &slot INTEGER (0..15) UNIQUE,
+   &Holds,
+   &limit INTEGER (1..99) OPTIONAL,
+   &Label OPTIONAL
+}
+WITH SYNTAX {
+   SLOT &slot, HOLDS &Holds
+   [LIMIT &limit [LABELED &Label]]
+}
+
+Jar-Count ::= INTEGER (0..63)
+
+Jar-Note ::= SEQUENCE {
+   grower VisibleString (SIZE (1..8)),
+   sealed BOOLEAN
+}
+
+Shelf-Label ::= VisibleString
+
+-- No optional group, the outer group alone, and both groups (10.10)
+top-shelf SHELF ::= { SLOT 1, HOLDS Jar-Count }
+middle-shelf SHELF ::= { SLOT 2, HOLDS Jar-Note LIMIT 12 }
+bottom-shelf SHELF ::= { SLOT 3, HOLDS BOOLEAN LIMIT 5 LABELED Shelf-Label }
+
+Shelves SHELF ::= { top-shelf | middle-shelf | bottom-shelf }
+
+-- label is present only where the object sets &Label (X.682 10.17, 10.21).
+Shelf-Item ::= SEQUENCE {
+   slot SHELF.&slot ({Shelves}),
+   item SHELF.&Holds ({Shelves}{@slot}),
+   label SHELF.&Label ({Shelves}{@slot}) OPTIONAL
+}
+
+END

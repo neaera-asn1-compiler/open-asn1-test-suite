@@ -1,0 +1,86 @@
+module	type	label	encoding	octets	jer	clause
+FruitClassAlias	Box	apples	uper	101A80	{"code":1,"contents":42}	X.681 9.2; X.682 10.19; X.681 14.3; X.691 19, 11.2, 13.2.5, 11.5.7.1; X.696 16, 30, 10.3 a; X.690 8.9, 8.15, 8.14, 8.3
+FruitClassAlias	Box	apples	aper	1001A8	{"code":1,"contents":42}	X.681 9.2; X.682 10.19; X.681 14.3; X.691 19, 11.2, 13.2.5, 11.5.7.1; X.696 16, 30, 10.3 a; X.690 8.9, 8.15, 8.14, 8.3
+FruitClassAlias	Box	apples	oer	01012A	{"code":1,"contents":42}	X.681 9.2; X.682 10.19; X.681 14.3; X.691 19, 11.2, 13.2.5, 11.5.7.1; X.696 16, 30, 10.3 a; X.690 8.9, 8.15, 8.14, 8.3
+FruitClassAlias	Box	apples	der	3008800101A10302012A	{"code":1,"contents":42}	X.681 9.2; X.682 10.19; X.681 14.3; X.691 19, 11.2, 13.2.5, 11.5.7.1; X.696 16, 30, 10.3 a; X.690 8.9, 8.15, 8.14, 8.3
+FruitClassAlias	Box	apples	cxer	<Box><code>1</code><contents><Apple-Count>42</Apple-Count></contents></Box>	{"code":1,"contents":42}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitClassAlias	Box	pears	uper	201C80	{"code":2,"contents":200}	X.681 9.2; X.682 10.19; X.681 14.3; X.691 19, 11.2, 13.2.5, 11.5.7.1; X.696 16, 30, 10.3 a; X.690 8.9, 8.15, 8.14, 8.3
+FruitClassAlias	Box	pears	aper	2001C8	{"code":2,"contents":200}	X.681 9.2; X.682 10.19; X.681 14.3; X.691 19, 11.2, 13.2.5, 11.5.7.1; X.696 16, 30, 10.3 a; X.690 8.9, 8.15, 8.14, 8.3
+FruitClassAlias	Box	pears	oer	0201C8	{"code":2,"contents":200}	X.681 9.2; X.682 10.19; X.681 14.3; X.691 19, 11.2, 13.2.5, 11.5.7.1; X.696 16, 30, 10.3 a; X.690 8.9, 8.15, 8.14, 8.3
+FruitClassAlias	Box	pears	der	3009800102A104020200C8	{"code":2,"contents":200}	X.681 9.2; X.682 10.19; X.681 14.3; X.691 19, 11.2, 13.2.5, 11.5.7.1; X.696 16, 30, 10.3 a; X.690 8.9, 8.15, 8.14, 8.3
+FruitClassAlias	Box	pears	cxer	<Box><code>2</code><contents><Pear-Count>200</Pear-Count></contents></Box>	{"code":2,"contents":200}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitClassAlias	Measured	weight	uper	0788370185295B0101C8	{"id":"2.999.1.681.91.1","value":200}	X.681 9.2, Annex A; X.682 10.19; X.691 19, 24, 11.2; X.696 16, 22, 30; X.690 8.9, 8.19, 8.15, 8.14, 8.3
+FruitClassAlias	Measured	weight	aper	0788370185295B0101C8	{"id":"2.999.1.681.91.1","value":200}	X.681 9.2, Annex A; X.682 10.19; X.691 19, 24, 11.2; X.696 16, 22, 30; X.690 8.9, 8.19, 8.15, 8.14, 8.3
+FruitClassAlias	Measured	weight	oer	0788370185295B0101C8	{"id":"2.999.1.681.91.1","value":200}	X.681 9.2, Annex A; X.682 10.19; X.691 19, 24, 11.2; X.696 16, 22, 30; X.690 8.9, 8.19, 8.15, 8.14, 8.3
+FruitClassAlias	Measured	weight	der	300F800788370185295B01A104020200C8	{"id":"2.999.1.681.91.1","value":200}	X.681 9.2, Annex A; X.682 10.19; X.691 19, 24, 11.2; X.696 16, 22, 30; X.690 8.9, 8.19, 8.15, 8.14, 8.3
+FruitClassAlias	Measured	weight	cxer	<Measured><id>2.999.1.681.91.1</id><value><Pear-Count>200</Pear-Count></value></Measured>	{"id":"2.999.1.681.91.1","value":200}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitClassAlias	Apple-Count	sample-minimal	uper	00	0	confirmed by independent implementations
+FruitClassAlias	Apple-Count	sample-minimal	aper	00	0	confirmed by independent implementations
+FruitClassAlias	Apple-Count	sample-minimal	oer	00	0	confirmed by independent implementations
+FruitClassAlias	Apple-Count	sample-minimal	der	020100	0	confirmed by independent implementations
+FruitClassAlias	Apple-Count	sample-minimal	cxer	<Apple-Count>0</Apple-Count>	0	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitClassAlias	Apple-Count	sample-full	uper	FC	63	confirmed by independent implementations
+FruitClassAlias	Apple-Count	sample-full	aper	FC	63	confirmed by independent implementations
+FruitClassAlias	Apple-Count	sample-full	oer	3F	63	confirmed by independent implementations
+FruitClassAlias	Apple-Count	sample-full	der	02013F	63	confirmed by independent implementations
+FruitClassAlias	Apple-Count	sample-full	cxer	<Apple-Count>63</Apple-Count>	63	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitClassAlias	Apple-Count	sample-random-0	uper	8C	35	confirmed by independent implementations
+FruitClassAlias	Apple-Count	sample-random-0	aper	8C	35	confirmed by independent implementations
+FruitClassAlias	Apple-Count	sample-random-0	oer	23	35	confirmed by independent implementations
+FruitClassAlias	Apple-Count	sample-random-0	der	020123	35	confirmed by independent implementations
+FruitClassAlias	Apple-Count	sample-random-0	cxer	<Apple-Count>35</Apple-Count>	35	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitClassAlias	Apple-Count	sample-random-1	uper	20	8	confirmed by independent implementations
+FruitClassAlias	Apple-Count	sample-random-1	aper	20	8	confirmed by independent implementations
+FruitClassAlias	Apple-Count	sample-random-1	oer	08	8	confirmed by independent implementations
+FruitClassAlias	Apple-Count	sample-random-1	der	020108	8	confirmed by independent implementations
+FruitClassAlias	Apple-Count	sample-random-1	cxer	<Apple-Count>8</Apple-Count>	8	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitClassAlias	Apple-Count	sample-random-2	uper	D8	54	confirmed by independent implementations
+FruitClassAlias	Apple-Count	sample-random-2	aper	D8	54	confirmed by independent implementations
+FruitClassAlias	Apple-Count	sample-random-2	oer	36	54	confirmed by independent implementations
+FruitClassAlias	Apple-Count	sample-random-2	der	020136	54	confirmed by independent implementations
+FruitClassAlias	Apple-Count	sample-random-2	cxer	<Apple-Count>54</Apple-Count>	54	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitClassAlias	Apple-Count	sample-random-3	uper	80	32	confirmed by independent implementations
+FruitClassAlias	Apple-Count	sample-random-3	aper	80	32	confirmed by independent implementations
+FruitClassAlias	Apple-Count	sample-random-3	oer	20	32	confirmed by independent implementations
+FruitClassAlias	Apple-Count	sample-random-3	der	020120	32	confirmed by independent implementations
+FruitClassAlias	Apple-Count	sample-random-3	cxer	<Apple-Count>32</Apple-Count>	32	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitClassAlias	Apple-Count	sample-random-4	uper	08	2	confirmed by independent implementations
+FruitClassAlias	Apple-Count	sample-random-4	aper	08	2	confirmed by independent implementations
+FruitClassAlias	Apple-Count	sample-random-4	oer	02	2	confirmed by independent implementations
+FruitClassAlias	Apple-Count	sample-random-4	der	020102	2	confirmed by independent implementations
+FruitClassAlias	Apple-Count	sample-random-4	cxer	<Apple-Count>2</Apple-Count>	2	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitClassAlias	Pear-Count	sample-minimal	uper	00	0	confirmed by independent implementations
+FruitClassAlias	Pear-Count	sample-minimal	aper	00	0	confirmed by independent implementations
+FruitClassAlias	Pear-Count	sample-minimal	oer	00	0	confirmed by independent implementations
+FruitClassAlias	Pear-Count	sample-minimal	der	020100	0	confirmed by independent implementations
+FruitClassAlias	Pear-Count	sample-minimal	cxer	<Pear-Count>0</Pear-Count>	0	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitClassAlias	Pear-Count	sample-full	uper	FF	255	confirmed by independent implementations
+FruitClassAlias	Pear-Count	sample-full	aper	FF	255	confirmed by independent implementations
+FruitClassAlias	Pear-Count	sample-full	oer	FF	255	confirmed by independent implementations
+FruitClassAlias	Pear-Count	sample-full	der	020200FF	255	confirmed by independent implementations
+FruitClassAlias	Pear-Count	sample-full	cxer	<Pear-Count>255</Pear-Count>	255	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitClassAlias	Pear-Count	sample-random-0	uper	8C	140	confirmed by independent implementations
+FruitClassAlias	Pear-Count	sample-random-0	aper	8C	140	confirmed by independent implementations
+FruitClassAlias	Pear-Count	sample-random-0	oer	8C	140	confirmed by independent implementations
+FruitClassAlias	Pear-Count	sample-random-0	der	0202008C	140	confirmed by independent implementations
+FruitClassAlias	Pear-Count	sample-random-0	cxer	<Pear-Count>140</Pear-Count>	140	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitClassAlias	Pear-Count	sample-random-1	uper	23	35	confirmed by independent implementations
+FruitClassAlias	Pear-Count	sample-random-1	aper	23	35	confirmed by independent implementations
+FruitClassAlias	Pear-Count	sample-random-1	oer	23	35	confirmed by independent implementations
+FruitClassAlias	Pear-Count	sample-random-1	der	020123	35	confirmed by independent implementations
+FruitClassAlias	Pear-Count	sample-random-1	cxer	<Pear-Count>35</Pear-Count>	35	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitClassAlias	Pear-Count	sample-random-2	uper	D8	216	confirmed by independent implementations
+FruitClassAlias	Pear-Count	sample-random-2	aper	D8	216	confirmed by independent implementations
+FruitClassAlias	Pear-Count	sample-random-2	oer	D8	216	confirmed by independent implementations
+FruitClassAlias	Pear-Count	sample-random-2	der	020200D8	216	confirmed by independent implementations
+FruitClassAlias	Pear-Count	sample-random-2	cxer	<Pear-Count>216</Pear-Count>	216	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitClassAlias	Pear-Count	sample-random-3	uper	81	129	confirmed by independent implementations
+FruitClassAlias	Pear-Count	sample-random-3	aper	81	129	confirmed by independent implementations
+FruitClassAlias	Pear-Count	sample-random-3	oer	81	129	confirmed by independent implementations
+FruitClassAlias	Pear-Count	sample-random-3	der	02020081	129	confirmed by independent implementations
+FruitClassAlias	Pear-Count	sample-random-3	cxer	<Pear-Count>129</Pear-Count>	129	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitClassAlias	Pear-Count	sample-random-4	uper	08	8	confirmed by independent implementations
+FruitClassAlias	Pear-Count	sample-random-4	aper	08	8	confirmed by independent implementations
+FruitClassAlias	Pear-Count	sample-random-4	oer	08	8	confirmed by independent implementations
+FruitClassAlias	Pear-Count	sample-random-4	der	020108	8	confirmed by independent implementations
+FruitClassAlias	Pear-Count	sample-random-4	cxer	<Pear-Count>8</Pear-Count>	8	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type

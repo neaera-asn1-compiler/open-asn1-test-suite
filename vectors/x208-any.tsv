@@ -1,0 +1,63 @@
+module	type	label	encoding	octets	jer	clause
+FruitAny1988	Loose-Item	ia5-string	der	16046B697769	"16046B697769"	X.208 27; X.690 8.23
+FruitAny1988	Loose-Item	null	der	0500	"0500"	X.208 27; X.690 8.8
+FruitAny1988	Bin-Label	kind-1	der	30080201011603666967	{"kind":1,"contents":"1603666967"}	X.208 27; X.690 8.9, 8.3, 8.23
+FruitAny1988	Bin-Label	kind-3	der	300B0201033006020102020109	{"kind":3,"contents":"3006020102020109"}	X.208 27; X.690 8.9, 8.3, 8.23
+FruitAny1988	Tagged-Label	note	der	3008020102A003020107	{"kind":2,"note":"020107"}	X.208 26.7 c, 27; X.690 8.14, 8.9, 8.3, 8.23
+FruitAny1988	Tagged-Label	extra	der	300B020101A10616046C696D65	{"kind":1,"extra":"16046C696D65"}	X.208 26.7 c, 27; X.690 8.14, 8.9, 8.3, 8.23
+FruitAny1988	Loose-Items	two	der	30060201040101FF	["020104","0101FF"]	X.208 21, 27; X.690 8.10, 8.3, 8.2
+FruitAny1988	Loose-Items	empty	der	3000	[]	X.208 21, 27; X.690 8.10, 8.3, 8.2
+FruitAny1988	Crate-Weight	sample-minimal	uper	01000100	{"pounds":0,"ounces":0}	confirmed by independent implementations
+FruitAny1988	Crate-Weight	sample-minimal	aper	01000100	{"pounds":0,"ounces":0}	confirmed by independent implementations
+FruitAny1988	Crate-Weight	sample-minimal	oer	01000100	{"pounds":0,"ounces":0}	confirmed by independent implementations
+FruitAny1988	Crate-Weight	sample-minimal	der	3006020100020100	{"pounds":0,"ounces":0}	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitAny1988	Crate-Weight	sample-full	uper	012A012A	{"pounds":42,"ounces":42}	confirmed by independent implementations
+FruitAny1988	Crate-Weight	sample-full	aper	012A012A	{"pounds":42,"ounces":42}	confirmed by independent implementations
+FruitAny1988	Crate-Weight	sample-full	oer	012A012A	{"pounds":42,"ounces":42}	confirmed by independent implementations
+FruitAny1988	Crate-Weight	sample-full	der	300602012A02012A	{"pounds":42,"ounces":42}	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitAny1988	Crate-Weight	sample-random-0	uper	0200F20202DB	{"pounds":242,"ounces":731}	confirmed by independent implementations
+FruitAny1988	Crate-Weight	sample-random-0	aper	0200F20202DB	{"pounds":242,"ounces":731}	confirmed by independent implementations
+FruitAny1988	Crate-Weight	sample-random-0	oer	0200F20202DB	{"pounds":242,"ounces":731}	confirmed by independent implementations
+FruitAny1988	Crate-Weight	sample-random-0	der	3008020200F2020202DB	{"pounds":242,"ounces":731}	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitAny1988	Crate-Weight	sample-random-1	uper	0201E302FE11	{"pounds":483,"ounces":-495}	confirmed by independent implementations
+FruitAny1988	Crate-Weight	sample-random-1	aper	0201E302FE11	{"pounds":483,"ounces":-495}	confirmed by independent implementations
+FruitAny1988	Crate-Weight	sample-random-1	oer	0201E302FE11	{"pounds":483,"ounces":-495}	confirmed by independent implementations
+FruitAny1988	Crate-Weight	sample-random-1	der	3008020201E30202FE11	{"pounds":483,"ounces":-495}	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitAny1988	Crate-Weight	sample-random-2	uper	02FF2702FD26	{"pounds":-217,"ounces":-730}	confirmed by independent implementations
+FruitAny1988	Crate-Weight	sample-random-2	aper	02FF2702FD26	{"pounds":-217,"ounces":-730}	confirmed by independent implementations
+FruitAny1988	Crate-Weight	sample-random-2	oer	02FF2702FD26	{"pounds":-217,"ounces":-730}	confirmed by independent implementations
+FruitAny1988	Crate-Weight	sample-random-2	der	30080202FF270202FD26	{"pounds":-217,"ounces":-730}	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitAny1988	Crate-Weight	sample-random-3	uper	02FDD40203CC	{"pounds":-556,"ounces":972}	confirmed by independent implementations
+FruitAny1988	Crate-Weight	sample-random-3	aper	02FDD40203CC	{"pounds":-556,"ounces":972}	confirmed by independent implementations
+FruitAny1988	Crate-Weight	sample-random-3	oer	02FDD40203CC	{"pounds":-556,"ounces":972}	confirmed by independent implementations
+FruitAny1988	Crate-Weight	sample-random-3	der	30080202FDD4020203CC	{"pounds":-556,"ounces":972}	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitAny1988	Crate-Weight	sample-random-4	uper	016102FF30	{"pounds":97,"ounces":-208}	confirmed by independent implementations
+FruitAny1988	Crate-Weight	sample-random-4	aper	016102FF30	{"pounds":97,"ounces":-208}	confirmed by independent implementations
+FruitAny1988	Crate-Weight	sample-random-4	oer	016102FF30	{"pounds":97,"ounces":-208}	confirmed by independent implementations
+FruitAny1988	Crate-Weight	sample-random-4	der	30070201610202FF30	{"pounds":97,"ounces":-208}	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitAny1988	Tagged-Label	sample-minimal	der	3003020100	{"kind":0}	confirmed by independent implementations
+FruitAny1988	Loose-Items	sample-minimal	der	3000	[]	confirmed by independent implementations
+FruitAny1988	Bin-Label	*	aper	-		X.691, X.696 and X.693 give no encoding of the any type of X.208
+FruitAny1988	Bin-Label	*	cxer	-		X.691, X.696 and X.693 give no encoding of the any type of X.208
+FruitAny1988	Bin-Label	*	oer	-		X.691, X.696 and X.693 give no encoding of the any type of X.208
+FruitAny1988	Bin-Label	*	uper	-		X.691, X.696 and X.693 give no encoding of the any type of X.208
+FruitAny1988	Bin-Label	kind-1	cxer	-	{"kind":1,"contents":"1603666967"}	X.208 27; X.690 8.9, 8.3, 8.23
+FruitAny1988	Bin-Label	kind-3	cxer	-	{"kind":3,"contents":"3006020102020109"}	X.208 27; X.690 8.9, 8.3, 8.23
+FruitAny1988	Loose-Item	*	aper	-		X.691, X.696 and X.693 give no encoding of the any type of X.208
+FruitAny1988	Loose-Item	*	cxer	-		X.691, X.696 and X.693 give no encoding of the any type of X.208
+FruitAny1988	Loose-Item	*	oer	-		X.691, X.696 and X.693 give no encoding of the any type of X.208
+FruitAny1988	Loose-Item	*	uper	-		X.691, X.696 and X.693 give no encoding of the any type of X.208
+FruitAny1988	Loose-Item	ia5-string	cxer	-	"16046B697769"	X.208 27; X.690 8.23
+FruitAny1988	Loose-Item	null	cxer	-	"0500"	X.208 27; X.690 8.8
+FruitAny1988	Loose-Items	*	aper	-		X.691, X.696 and X.693 give no encoding of the any type of X.208
+FruitAny1988	Loose-Items	*	cxer	-		X.691, X.696 and X.693 give no encoding of the any type of X.208
+FruitAny1988	Loose-Items	*	oer	-		X.691, X.696 and X.693 give no encoding of the any type of X.208
+FruitAny1988	Loose-Items	*	uper	-		X.691, X.696 and X.693 give no encoding of the any type of X.208
+FruitAny1988	Loose-Items	empty	cxer	-	[]	X.208 21, 27; X.690 8.10, 8.3, 8.2
+FruitAny1988	Loose-Items	two	cxer	-	["020104","0101FF"]	X.208 21, 27; X.690 8.10, 8.3, 8.2
+FruitAny1988	Tagged-Label	*	aper	-		X.691, X.696 and X.693 give no encoding of the any type of X.208
+FruitAny1988	Tagged-Label	*	cxer	-		X.691, X.696 and X.693 give no encoding of the any type of X.208
+FruitAny1988	Tagged-Label	*	oer	-		X.691, X.696 and X.693 give no encoding of the any type of X.208
+FruitAny1988	Tagged-Label	*	uper	-		X.691, X.696 and X.693 give no encoding of the any type of X.208
+FruitAny1988	Tagged-Label	extra	cxer	-	{"kind":1,"extra":"16046C696D65"}	X.208 26.7 c, 27; X.690 8.14, 8.9, 8.3, 8.23
+FruitAny1988	Tagged-Label	note	cxer	-	{"kind":2,"note":"020107"}	X.208 26.7 c, 27; X.690 8.14, 8.9, 8.3, 8.23

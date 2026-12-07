@@ -1,0 +1,4 @@
+module	type	label	jer
+FruitClassAlias	Box	apples	{"code":1,"contents":42}
+FruitClassAlias	Box	pears	{"code":2,"contents":200}
+FruitClassAlias	Measured	weight	{"id":"2.999.1.681.91.1","value":200}

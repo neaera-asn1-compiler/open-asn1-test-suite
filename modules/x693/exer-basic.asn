@@ -1,0 +1,22 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- EXTENDED-XER of a module with no XER instructions: each BASIC-XER encoding, with the encoder's
+-- options that EXTENDED-XER adds, which a decoder has to accept.
+-- Tests X.693 8.2, 10.1.3, 10.2.2, 10.2.5, 10.2.6, 10.2.9, 10.2.10, 10.3.5.
+
+FruitExerBasic { joint-iso-itu-t example(999) asn1-test-suite(1) x693(693) exer-basic(94) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+-- An integer with named numbers, and a bit string with named bits, which EXTENDED-XER may write as
+-- empty elements (10.2.6).
+Crate ::= SEQUENCE {
+   lot INTEGER (0..9999),
+   size INTEGER { small(1), large(2) } (1..2),
+   ripe BOOLEAN,
+   flavors BIT STRING { sweet(0), sour(1), tart(2) },
+   note UTF8String (SIZE (0..20)),
+   bins SEQUENCE (SIZE (0..3)) OF INTEGER (0..99)
+}
+
+END

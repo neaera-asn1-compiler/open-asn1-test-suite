@@ -1,0 +1,4 @@
+module	type	label	jer
+FruitObjectArguments	Pick-Seal	first-day	{"id":2,"value":1}
+FruitObjectArguments	Pick-Seal	last-day	{"id":2,"value":31}
+FruitObjectArguments	Stem-Seal	in-place	{"id":9,"value":true}

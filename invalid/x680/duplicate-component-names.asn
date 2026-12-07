@@ -1,0 +1,17 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A sequence with two components of the same identifier.
+-- A compiler must reject it.
+-- Breaks X.680 clause 25.14.
+
+FruitInvalidDuplicateComponentNames { joint-iso-itu-t example(999) asn1-test-suite(1) invalid(2) x680(680) duplicate-component-names(11) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+Crate ::= SEQUENCE {
+   count INTEGER,
+   label IA5String,
+   count BOOLEAN
+}
+
+END

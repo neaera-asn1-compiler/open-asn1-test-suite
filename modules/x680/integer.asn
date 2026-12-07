@@ -1,0 +1,106 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- INTEGER types and their value constraints.
+-- Tests X.680 clause 19, and 51.2 and 51.4 for single values and ranges; X.690 8.3; X.691 clause 13
+-- and 11.3 to 11.8; X.696 clause 10 and 31.4; X.697 clause 21.
+--
+-- The ranges sit at the edges where the encodings change size: PER at a range of 1, 255, 256, 257,
+-- 64K and above; OER at bounds of 2^8, 2^16, 2^32 and 2^64, signed and unsigned.
+
+FruitInteger { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) integer(19) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+-- Named numbers (19.1).  A value need not be one of them (19.3).
+Seed-Count ::= INTEGER { none(0), one(1), dozen(12), lost(-1) }
+seed-count-dozen Seed-Count ::= dozen
+seed-count-other Seed-Count ::= 7
+
+-- A named number may be defined by a value reference (19.4).
+max-box INTEGER ::= 48
+Box-Count ::= INTEGER { empty(0), full(max-box) } (0..max-box)
+
+-- No constraint: the length is in the encoding (X.691 11.8, X.696 10.4 e).
+Harvest-Total ::= INTEGER
+
+-- A single value (51.2).  PER writes nothing for it (X.691 13.2.1).
+Crate-Version ::= INTEGER (3)
+
+-- Ranges by PER size (X.691 11.5.7).
+Pick-Range-One ::= INTEGER (7..7)
+Pick-Range-2 ::= INTEGER (0..1)
+Pick-Range-255 ::= INTEGER (1..255)
+Pick-Range-256 ::= INTEGER (0..255)
+Pick-Range-257 ::= INTEGER (0..256)
+Pick-Range-64K ::= INTEGER (0..65535)
+Pick-Range-Above-64K ::= INTEGER (0..65536)
+Pick-Range-Offset ::= INTEGER (1000..1255)
+
+-- Unsigned OER words (X.696 10.3).
+Oer-Unsigned-1 ::= INTEGER (0..255)
+Oer-Unsigned-2 ::= INTEGER (0..256)
+Oer-Unsigned-2-Top ::= INTEGER (0..65535)
+Oer-Unsigned-4 ::= INTEGER (0..65536)
+Oer-Unsigned-4-Top ::= INTEGER (0..4294967295)
+Oer-Unsigned-8 ::= INTEGER (0..4294967296)
+Oer-Unsigned-8-Top ::= INTEGER (0..18446744073709551615)
+Oer-Unsigned-Beyond ::= INTEGER (0..18446744073709551616)
+
+-- Signed OER words (X.696 10.4).
+Oer-Signed-1 ::= INTEGER (-128..127)
+Oer-Signed-2 ::= INTEGER (-129..127)
+Oer-Signed-2-Top ::= INTEGER (-32768..32767)
+Oer-Signed-4 ::= INTEGER (-32768..32768)
+Oer-Signed-4-Top ::= INTEGER (-2147483648..2147483647)
+Oer-Signed-8 ::= INTEGER (-2147483649..2147483647)
+Oer-Signed-8-Top ::= INTEGER (-9223372036854775808..9223372036854775807)
+Oer-Signed-Beyond ::= INTEGER (-9223372036854775809..0)
+
+-- A range wholly below zero.
+Frost-Depth ::= INTEGER (-60..-1)
+
+-- A lower bound only: semi-constrained (51.4; X.691 11.7; X.696 10.3 e).
+Seeds-Planted ::= INTEGER (0..MAX)
+Degrees-Above-Freezing ::= INTEGER (-40..MAX)
+Grams-From-Target ::= INTEGER (5..MAX)
+
+-- An upper bound only: PER writes it as unconstrained (X.691 13.2.4), OER as a signed number with a
+-- length (X.696 10.4).
+Days-Late ::= INTEGER (MIN..30)
+
+-- Bounds that leave out their end values (51.4).
+Open-Ended ::= INTEGER (0<..<10)
+Lower-Open ::= INTEGER (0<..10)
+Upper-Open ::= INTEGER (0..<10)
+
+-- Bounds given by value references (51.4).
+lowest-shelf INTEGER ::= 2
+highest-shelf INTEGER ::= 9
+Shelf ::= INTEGER (lowest-shelf..highest-shelf)
+
+-- Extensible ranges (X.680 clause 52; X.691 13.1).  Values outside the root are written as unconstrained.
+Tray-Slots ::= INTEGER (0..15, ...)
+Tray-Slots-Added ::= INTEGER (0..15, ..., 16..31)
+Tray-Slots-Unbounded ::= INTEGER (0..MAX, ...)
+
+-- A union of ranges.  PER and OER encode the range from the lowest to the highest bound (X.696 8.2.7).
+Sizes-Sold ::= INTEGER (1..3 | 10..12 | 20)
+
+-- Values at the edges of 32-bit and 64-bit integers, in an unconstrained type.
+int32-low Harvest-Total ::= -2147483648
+int32-high Harvest-Total ::= 2147483647
+int64-low Harvest-Total ::= -9223372036854775808
+int64-high Harvest-Total ::= 9223372036854775807
+uint64-high Harvest-Total ::= 18446744073709551615
+beyond-uint64 Harvest-Total ::= 340282366920938463463374607431768211456
+
+-- A component of each kind, with DEFAULTs given by a number, a name and a reference.
+Orchard-Count ::= SEQUENCE {
+   trees Pick-Range-257,
+   seeds Seed-Count DEFAULT dozen,
+   shelf Shelf DEFAULT lowest-shelf,
+   slots Tray-Slots DEFAULT 4,
+   total Harvest-Total OPTIONAL
+}
+
+END

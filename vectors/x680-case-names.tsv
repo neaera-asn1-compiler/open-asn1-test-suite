@@ -1,0 +1,46 @@
+module	type	label	encoding	octets	jer	clause
+FruitCaseNames	Lime	case-differs	uper	A0	10	X.680 12; X.691 13.2.2, 11.5; X.696 10.3; X.690 8.3; X.680 12.2
+FruitCaseNames	Lime	case-differs	aper	A0	10	X.680 12; X.691 13.2.2, 11.5; X.696 10.3; X.690 8.3; X.680 12.2
+FruitCaseNames	Lime	case-differs	oer	0A	10	X.680 12; X.691 13.2.2, 11.5; X.696 10.3; X.690 8.3; X.680 12.2
+FruitCaseNames	Lime	case-differs	der	02010A	10	X.680 12; X.691 13.2.2, 11.5; X.696 10.3; X.690 8.3; X.680 12.2
+FruitCaseNames	Lime	case-differs	cxer	<Lime>10</Lime>	10	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCaseNames	LIME	case-differs	uper	80	true	X.680 12.2
+FruitCaseNames	LIME	case-differs	aper	80	true	X.680 12.2
+FruitCaseNames	LIME	case-differs	oer	FF	true	X.680 12.2
+FruitCaseNames	LIME	case-differs	der	0101FF	true	X.680 12.2
+FruitCaseNames	LIME	case-differs	cxer	<LIME><true/></LIME>	true	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCaseNames	Lime	sample-minimal	uper	00	0	confirmed by independent implementations
+FruitCaseNames	Lime	sample-minimal	aper	00	0	confirmed by independent implementations
+FruitCaseNames	Lime	sample-minimal	oer	00	0	confirmed by independent implementations
+FruitCaseNames	Lime	sample-minimal	der	020100	0	confirmed by independent implementations
+FruitCaseNames	Lime	sample-minimal	cxer	<Lime>0</Lime>	0	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCaseNames	Lime	sample-full	uper	A0	10	confirmed by independent implementations
+FruitCaseNames	Lime	sample-full	aper	A0	10	confirmed by independent implementations
+FruitCaseNames	Lime	sample-full	oer	0A	10	confirmed by independent implementations
+FruitCaseNames	Lime	sample-full	der	02010A	10	confirmed by independent implementations
+FruitCaseNames	Lime	sample-full	cxer	<Lime>10</Lime>	10	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCaseNames	Lime	sample-random-0	uper	30	3	confirmed by independent implementations
+FruitCaseNames	Lime	sample-random-0	aper	30	3	confirmed by independent implementations
+FruitCaseNames	Lime	sample-random-0	oer	03	3	confirmed by independent implementations
+FruitCaseNames	Lime	sample-random-0	der	020103	3	confirmed by independent implementations
+FruitCaseNames	Lime	sample-random-0	cxer	<Lime>3</Lime>	3	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCaseNames	Lime	sample-random-2	uper	90	9	confirmed by independent implementations
+FruitCaseNames	Lime	sample-random-2	aper	90	9	confirmed by independent implementations
+FruitCaseNames	Lime	sample-random-2	oer	09	9	confirmed by independent implementations
+FruitCaseNames	Lime	sample-random-2	der	020109	9	confirmed by independent implementations
+FruitCaseNames	Lime	sample-random-2	cxer	<Lime>9</Lime>	9	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCaseNames	LIME	sample-minimal	uper	00	false	confirmed by independent implementations
+FruitCaseNames	LIME	sample-minimal	aper	00	false	confirmed by independent implementations
+FruitCaseNames	LIME	sample-minimal	oer	00	false	confirmed by independent implementations
+FruitCaseNames	LIME	sample-minimal	der	010100	false	confirmed by independent implementations
+FruitCaseNames	LIME	sample-minimal	cxer	<LIME><false/></LIME>	false	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCaseNames	LIME	sample-full	uper	80	true	confirmed by independent implementations
+FruitCaseNames	LIME	sample-full	aper	80	true	confirmed by independent implementations
+FruitCaseNames	LIME	sample-full	oer	FF	true	confirmed by independent implementations
+FruitCaseNames	LIME	sample-full	der	0101FF	true	confirmed by independent implementations
+FruitCaseNames	LIME	sample-full	cxer	<LIME><true/></LIME>	true	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitCaseNames	LiMe	sample-minimal	uper	00	null	confirmed by independent implementations
+FruitCaseNames	LiMe	sample-minimal	aper	00	null	confirmed by independent implementations
+FruitCaseNames	LiMe	sample-minimal	oer		null	unsettled: two independent implementations agree, and no row of the type worked out by hand shows the rule
+FruitCaseNames	LiMe	sample-minimal	der	0500	null	confirmed by independent implementations
+FruitCaseNames	LiMe	sample-minimal	cxer	<LiMe/>	null	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type

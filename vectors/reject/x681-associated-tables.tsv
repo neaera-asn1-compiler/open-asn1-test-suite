@@ -1,0 +1,5 @@
+module	type	label	encoding	octets	jer	clause
+FruitAssociatedTables	Sighting	code-of-other-row	uper	-	{"crop":4,"code":1,"report":"web"}	X.681 13.4 b; X.682 10.7, 10.12
+FruitAssociatedTables	Sighting	code-of-other-row	aper	-	{"crop":4,"code":1,"report":"web"}	X.681 13.4 b; X.682 10.7, 10.12
+FruitAssociatedTables	Sighting	code-of-other-row	oer	-	{"crop":4,"code":1,"report":"web"}	X.681 13.4 b; X.682 10.7, 10.12
+FruitAssociatedTables	Sighting	code-of-other-row	der	-	{"crop":4,"code":1,"report":"web"}	X.681 13.4 b; X.682 10.7, 10.12

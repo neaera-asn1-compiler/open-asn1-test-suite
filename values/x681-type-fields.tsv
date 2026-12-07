@@ -1,0 +1,4 @@
+module	type	label	jer
+FruitTypeFields	Pair	flag-and-name	{"id":1,"first":true,"second":"Gala"}
+FruitTypeFields	Pair	count-and-name	{"id":2,"first":9,"second":"Fig"}
+FruitTypeFields	Pair	count-and-flag	{"id":3,"first":15,"second":false}

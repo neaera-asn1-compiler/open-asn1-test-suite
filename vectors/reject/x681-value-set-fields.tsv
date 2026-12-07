@@ -1,0 +1,13 @@
+module	type	label	encoding	octets	jer	clause
+FruitValueSetFields	Apple-Size	in-the-gap	uper	-	7	X.681 9.9, 9.10, 15; X.680 51
+FruitValueSetFields	Apple-Size	in-the-gap	aper	-	7	X.681 9.9, 9.10, 15; X.680 51
+FruitValueSetFields	Apple-Size	in-the-gap	oer	-	7	X.681 9.9, 9.10, 15; X.680 51
+FruitValueSetFields	Apple-Size	in-the-gap	der	-	7	X.681 9.9, 9.10, 15; X.680 51
+FruitValueSetFields	Apple-Size	in-the-parent-only	uper	-	12	X.681 9.9, 9.10, 15; X.680 51
+FruitValueSetFields	Apple-Size	in-the-parent-only	aper	-	12	X.681 9.9, 9.10, 15; X.680 51
+FruitValueSetFields	Apple-Size	in-the-parent-only	oer	-	12	X.681 9.9, 9.10, 15; X.680 51
+FruitValueSetFields	Apple-Size	in-the-parent-only	der	-	12	X.681 9.9, 9.10, 15; X.680 51
+FruitValueSetFields	Apple-Word	not-allowed	uper	-	"good"	X.681 9.9, 9.10, 15; X.680 51
+FruitValueSetFields	Apple-Word	not-allowed	aper	-	"good"	X.681 9.9, 9.10, 15; X.680 51
+FruitValueSetFields	Apple-Word	not-allowed	oer	-	"good"	X.681 9.9, 9.10, 15; X.680 51
+FruitValueSetFields	Apple-Word	not-allowed	der	-	"good"	X.681 9.9, 9.10, 15; X.680 51

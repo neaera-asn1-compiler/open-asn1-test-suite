@@ -1,0 +1,9 @@
+module	type	label	jer
+FruitEncodingPrefixes	Crate-Photo	one-octet	"A5"
+FruitEncodingPrefixes	Crate-Photo	eight-octets	"0102030405060708"
+FruitEncodingPrefixes	Crate-Label	no-photo	{"lot":12,"grower":"Ann","weights":[3,4]}
+FruitEncodingPrefixes	Crate-Label	with-photo	{"lot":999,"grower":"Orchard Lane","weights":[],"photo":"BEEF"}
+FruitEncodingPrefixes	Bin-Tag	full	{"bin":42,"row":true}
+FruitEncodingPrefixes	Bin-Tag	empty-row	{"bin":0,"row":false}
+FruitEncodingPrefixes	Seed-Line	three	[7,0,9]
+FruitEncodingPrefixes	Seed-Line	one	[5]

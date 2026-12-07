@@ -1,0 +1,3 @@
+module	type	label	jer
+FruitFieldDefaults	Crate	defaults	{"code":1,"limit":60,"contents":42}
+FruitFieldDefaults	Crate	settings	{"code":3,"limit":8,"contents":"Hill"}

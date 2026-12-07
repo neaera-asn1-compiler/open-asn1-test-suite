@@ -1,0 +1,3 @@
+module	type	label	jer
+FruitParameterizedClasses	Labeled	apple	{"code":1,"text":"Fig"}
+FruitParameterizedClasses	Labeled	pear	{"code":17,"text":"Pear"}

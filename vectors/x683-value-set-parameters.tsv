@@ -1,0 +1,36 @@
+module	type	label	encoding	octets	jer	clause
+FruitValueSetParameters	Ripe-Days	eleven	uper	B0	11	X.683 9.7; X.680 51.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2, 10.3 a; X.690 8.3
+FruitValueSetParameters	Ripe-Days	eleven	aper	B0	11	X.683 9.7; X.680 51.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2, 10.3 a; X.690 8.3
+FruitValueSetParameters	Ripe-Days	eleven	oer	0B	11	X.683 9.7; X.680 51.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2, 10.3 a; X.690 8.3
+FruitValueSetParameters	Ripe-Days	eleven	der	02010B	11	X.683 9.7; X.680 51.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2, 10.3 a; X.690 8.3
+FruitValueSetParameters	Ripe-Days	eleven	cxer	<Ripe-Days>11</Ripe-Days>	11	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitValueSetParameters	Ripe-Days	zero	uper	00	0	X.683 9.7; X.680 51.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2, 10.3 a; X.690 8.3
+FruitValueSetParameters	Ripe-Days	zero	aper	00	0	X.683 9.7; X.680 51.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2, 10.3 a; X.690 8.3
+FruitValueSetParameters	Ripe-Days	zero	oer	00	0	X.683 9.7; X.680 51.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2, 10.3 a; X.690 8.3
+FruitValueSetParameters	Ripe-Days	zero	der	020100	0	X.683 9.7; X.680 51.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2, 10.3 a; X.690 8.3
+FruitValueSetParameters	Ripe-Days	zero	cxer	<Ripe-Days>0</Ripe-Days>	0	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitValueSetParameters	Ripe-Days	thirteen	uper	D0	13	X.683 9.7; X.680 51.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2, 10.3 a; X.690 8.3
+FruitValueSetParameters	Ripe-Days	thirteen	aper	D0	13	X.683 9.7; X.680 51.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2, 10.3 a; X.690 8.3
+FruitValueSetParameters	Ripe-Days	thirteen	oer	0D	13	X.683 9.7; X.680 51.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2, 10.3 a; X.690 8.3
+FruitValueSetParameters	Ripe-Days	thirteen	der	02010D	13	X.683 9.7; X.680 51.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2, 10.3 a; X.690 8.3
+FruitValueSetParameters	Ripe-Days	thirteen	cxer	<Ripe-Days>13</Ripe-Days>	13	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitValueSetParameters	Low-Days	nine	uper	80	9	X.683 9.7; X.680 51.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2, 10.3 a; X.690 8.3; X.680 16.7
+FruitValueSetParameters	Low-Days	nine	aper	80	9	X.683 9.7; X.680 51.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2, 10.3 a; X.690 8.3; X.680 16.7
+FruitValueSetParameters	Low-Days	nine	oer	09	9	X.683 9.7; X.680 51.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2, 10.3 a; X.690 8.3; X.680 16.7
+FruitValueSetParameters	Low-Days	nine	der	020109	9	X.683 9.7; X.680 51.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2, 10.3 a; X.690 8.3; X.680 16.7
+FruitValueSetParameters	Low-Days	nine	cxer	<Low-Days>9</Low-Days>	9	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitValueSetParameters	Low-Days	seven	uper	00	7	X.683 9.7; X.680 51.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2, 10.3 a; X.690 8.3; X.680 16.7
+FruitValueSetParameters	Low-Days	seven	aper	00	7	X.683 9.7; X.680 51.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2, 10.3 a; X.690 8.3; X.680 16.7
+FruitValueSetParameters	Low-Days	seven	oer	07	7	X.683 9.7; X.680 51.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2, 10.3 a; X.690 8.3; X.680 16.7
+FruitValueSetParameters	Low-Days	seven	der	020107	7	X.683 9.7; X.680 51.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2, 10.3 a; X.690 8.3; X.680 16.7
+FruitValueSetParameters	Low-Days	seven	cxer	<Low-Days>7</Low-Days>	7	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitValueSetParameters	One-Day	twelve	uper	00	12	X.683 9.7; X.691 13.2.5, 11.5.4, 11.1.3.1, 11.1.4; X.696 10.3 a; X.690 8.3
+FruitValueSetParameters	One-Day	twelve	aper	00	12	X.683 9.7; X.691 13.2.5, 11.5.4, 11.1.3.1, 11.1.4; X.696 10.3 a; X.690 8.3
+FruitValueSetParameters	One-Day	twelve	oer	0C	12	X.683 9.7; X.691 13.2.5, 11.5.4, 11.1.3.1, 11.1.4; X.696 10.3 a; X.690 8.3
+FruitValueSetParameters	One-Day	twelve	der	02010C	12	X.683 9.7; X.691 13.2.5, 11.5.4, 11.1.3.1, 11.1.4; X.696 10.3 a; X.690 8.3
+FruitValueSetParameters	One-Day	twelve	cxer	<One-Day>12</One-Day>	12	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitValueSetParameters	Ripe-Days	sample-minimal	uper	00	0	confirmed by independent implementations
+FruitValueSetParameters	Ripe-Days	sample-minimal	aper	00	0	confirmed by independent implementations
+FruitValueSetParameters	Ripe-Days	sample-minimal	oer	00	0	confirmed by independent implementations
+FruitValueSetParameters	Ripe-Days	sample-minimal	der	020100	0	confirmed by independent implementations
+FruitValueSetParameters	Ripe-Days	sample-minimal	cxer	<Ripe-Days>0</Ripe-Days>	0	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type

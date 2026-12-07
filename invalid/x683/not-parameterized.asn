@@ -1,0 +1,17 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- An actual parameter list given to a type that has no parameters.
+-- A compiler must reject it.
+-- Breaks X.683 clause 9.3.
+
+FruitInvalidNotParameterized { joint-iso-itu-t example(999) asn1-test-suite(1) invalid(2) x683(683) not-parameterized(11) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+Box ::= SEQUENCE {
+   count INTEGER (0..24)
+}
+
+Fig-Box ::= Box {INTEGER}
+
+END

@@ -1,0 +1,26 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- The ARRAY instruction: a sequence as a JSON array.
+-- Tests X.697 10, 14, 27.2; X.680 31.3; X.691 10.6.4, 19; X.696 8.4.3, 16; X.690 8.9.
+
+FruitJerArray { joint-iso-itu-t example(999) asn1-test-suite(1) x697(697) array-instruction(14) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+-- One element for each component in textual order, and null for one that is absent (27.2.1).  The
+-- nulls at the end may be left out (27.2.2).
+Box-Size ::= [JER:ARRAY] SEQUENCE {
+   width INTEGER (0..500),
+   height INTEGER (0..500),
+   depth INTEGER (0..500) OPTIONAL,
+   lid BOOLEAN OPTIONAL
+}
+
+-- The extension additions follow the root (27.2.1).
+Box-Label ::= [JER:ARRAY] SEQUENCE {
+   lot INTEGER (0..99),
+   ...,
+   grade VisibleString (SIZE (1..4)) OPTIONAL
+}
+
+END

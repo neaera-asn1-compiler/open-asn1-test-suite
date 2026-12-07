@@ -1,0 +1,5 @@
+module	type	label	jer
+FruitPestSightings	Sighting	imported-object	{"code":1,"report":true}
+FruitPestSightings	Sighting	local-object	{"code":3,"report":42}
+FruitPestSightings	Any-Pest	imported-set	{"code":2,"report":"mite"}
+FruitPestSightings	Any-Pest	imported-set-first	{"code":1,"report":true}

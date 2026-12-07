@@ -1,0 +1,25 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A module of X.208 (1988) that defines string types that X.680 has since built in, with their
+-- universal tags, as a specification of the time could.  A new specification should not.
+-- Tests X.208 clauses 18, 26.3 and 26.4.
+--
+-- UTF8String and BMPString are words of X.680 but not of X.208, so here they are type references,
+-- and each type is an OCTET STRING whatever octets it holds: a value is given in hex, and PER counts
+-- its length in octets.
+
+FruitStrings1988 { joint-iso-itu-t example(999) asn1-test-suite(1) x208(208) redefined-strings(26) }
+DEFINITIONS IMPLICIT TAGS ::= BEGIN
+
+UTF8String ::= [UNIVERSAL 12] IMPLICIT OCTET STRING
+
+BMPString ::= [UNIVERSAL 30] IMPLICIT OCTET STRING
+
+Sticker ::= SEQUENCE {
+   brand UTF8String,
+   wide-brand BMPString OPTIONAL,
+   size INTEGER
+}
+
+END

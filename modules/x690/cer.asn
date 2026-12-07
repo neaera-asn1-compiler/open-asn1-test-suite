@@ -1,0 +1,50 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- The canonical encoding rules, beside DER where the two differ.
+-- Tests X.690 9.1, 9.2, 9.3, 11.1, 11.2, 11.5, 11.6; 10.1, 10.2, 10.3.
+
+FruitCer { joint-iso-itu-t example(999) asn1-test-suite(1) x690(690) cer(9) }
+DEFINITIONS IMPLICIT TAGS ::= BEGIN
+
+-- A constructed encoding has the indefinite length form, a primitive one the fewest length octets
+-- (9.1).  TRUE is all ones (11.1), and a component equal to its default is left out (11.5).
+Basket ::= SEQUENCE {
+    count [0] INTEGER,
+    ripe  [1] BOOLEAN DEFAULT FALSE,
+    label [2] IA5String OPTIONAL
+}
+
+-- Each constructed level, an explicit tag among them, has its own end-of-contents octets.
+Crate ::= SEQUENCE {
+    baskets [0] SEQUENCE OF Basket,
+    stamp   [1] EXPLICIT INTEGER
+}
+
+-- A string of more than 1000 contents octets is constructed, in primitive fragments of 1000
+-- contents octets with a shorter last one (9.2).  The fragments keep the universal tag of their
+-- type, under an implicit tag too.
+Peel ::= OCTET STRING
+Rind-Note ::= IA5String
+Wrapped-Peel ::= [5] OCTET STRING
+
+-- The contents octets of a bit string count its initial octet, so a fragment holds 999 octets of
+-- bits, and the unused bits of the last one are zero (9.2, 11.2.1).
+Seed-Map ::= BIT STRING
+
+-- CER orders an untagged choice by the smallest tag in it, nested choices included, whatever
+-- alternative the value takes (9.3); DER by the tag of the alternative taken (10.3).
+Stand ::= SET {
+    price  [4] INTEGER,
+    grade  CHOICE { plain [7] BOOLEAN, scored [2] INTEGER },
+    origin CHOICE {
+        local    CHOICE { farm [9] IA5String, orchard [1] IA5String },
+        imported [6] NULL
+    },
+    weight [3] INTEGER
+}
+
+-- The elements are ordered by their encodings, which in CER have indefinite lengths (11.6).
+Baskets ::= SET OF Basket
+
+END

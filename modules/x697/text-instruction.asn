@@ -1,0 +1,16 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- The TEXT instruction: new strings for enumeration items.
+-- Tests X.697 10, 18, 22.2; X.680 31.3; X.691 10.6.4, 14; X.696 8.4.3, 11; X.690 8.4.
+
+FruitJerText { joint-iso-itu-t example(999) asn1-test-suite(1) x697(697) text-instruction(18) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+-- A new string for one item, and a change of case for all the others (18.1.4, 18.1.5).
+Ripeness ::= [JER:TEXT unripe AS "green", ALL AS UPPERCASED] ENUMERATED { unripe, ripe, over-ripe }
+
+-- Each item changed on its own, with an extension (18.1.5).
+Skin ::= [JER:TEXT smooth AS CAPITALIZED, fuzzy AS "Fuzz"] ENUMERATED { smooth, fuzzy, ..., waxy }
+
+END

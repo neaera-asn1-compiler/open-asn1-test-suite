@@ -1,0 +1,3 @@
+module	type	label	jer
+FruitOpenTypeAdditions	Crate	apples	{"code":1,"contents":42}
+FruitOpenTypeAdditions	Crate	note	{"code":3,"contents":"Hill"}

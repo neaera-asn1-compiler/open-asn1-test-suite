@@ -1,0 +1,13 @@
+module	type	label	encoding	octets	jer	clause
+FruitBareCollections1988	Mixed-Crate	two	der	30060201040101FF	["020104","0101FF"]	X.208 21.2, 27; X.690 8.10, 8.3, 8.2
+FruitBareCollections1988	Mixed-Bag	two	der	31060101FF020104	["020104","0101FF"]	X.208 23.2, 27; X.690 8.12, 11.6, 8.3, 8.2
+FruitBareCollections1988	Mixed-Bag	*	aper	-		X.691, X.696 and X.693 give no encoding of the any type of X.208
+FruitBareCollections1988	Mixed-Bag	*	cxer	-		X.691, X.696 and X.693 give no encoding of the any type of X.208
+FruitBareCollections1988	Mixed-Bag	*	oer	-		X.691, X.696 and X.693 give no encoding of the any type of X.208
+FruitBareCollections1988	Mixed-Bag	*	uper	-		X.691, X.696 and X.693 give no encoding of the any type of X.208
+FruitBareCollections1988	Mixed-Bag	two	cxer	-	["020104","0101FF"]	X.208 23.2, 27; X.690 8.12, 11.6, 8.3, 8.2
+FruitBareCollections1988	Mixed-Crate	*	aper	-		X.691, X.696 and X.693 give no encoding of the any type of X.208
+FruitBareCollections1988	Mixed-Crate	*	cxer	-		X.691, X.696 and X.693 give no encoding of the any type of X.208
+FruitBareCollections1988	Mixed-Crate	*	oer	-		X.691, X.696 and X.693 give no encoding of the any type of X.208
+FruitBareCollections1988	Mixed-Crate	*	uper	-		X.691, X.696 and X.693 give no encoding of the any type of X.208
+FruitBareCollections1988	Mixed-Crate	two	cxer	-	["020104","0101FF"]	X.208 21.2, 27; X.690 8.10, 8.3, 8.2

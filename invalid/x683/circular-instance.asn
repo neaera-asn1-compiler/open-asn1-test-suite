@@ -1,0 +1,18 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A parameterized type that refers to itself through a mandatory component, so no value can end.
+-- A compiler must reject it.
+-- Breaks X.683 clause 8.8.
+
+FruitInvalidCircularInstance { joint-iso-itu-t example(999) asn1-test-suite(1) invalid(2) x683(683) circular-instance(6) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+Ring {Item} ::= SEQUENCE {
+   item Item,
+   next Ring {Item}
+}
+
+Grape-Ring ::= Ring {IA5String}
+
+END

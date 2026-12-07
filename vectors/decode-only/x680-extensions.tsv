@@ -1,0 +1,5 @@
+module	type	label	encoding	octets	jer	clause
+FruitExtensions	Plain-Jar	unknown-addition	uper	81B334B38080C000	{"jam":"fig"}	X.680 6; X.691 19.1, 19.7, 19.8, 19.9, 11.2.1, 11.9.3.4
+FruitExtensions	Plain-Jar	unknown-addition	aper	8003666967010180	{"jam":"fig"}	X.680 6; X.691 19.1, 19.7, 19.8, 19.9, 11.2.1, 11.9.3.4
+FruitExtensions	Plain-Jar	unknown-addition	oer	800366696702078001FF	{"jam":"fig"}	X.680 6; X.696 16.2.2, 16.4.1, 16.4.2, 16.4.3, 16.5.1, 30
+FruitExtensions	Plain-Jar	unknown-addition	ber	300880036669678101FF	{"jam":"fig"}	X.680 6; X.690 8.9

@@ -1,0 +1,1356 @@
+module	type	label	encoding	octets	jer	clause
+FruitConstraints	Union-Count	low-part	uper	10	2	X.680 50.2 b; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Union-Count	low-part	aper	10	2	X.680 50.2 b; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Union-Count	low-part	oer	02	2	X.680 50.2 b; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Union-Count	low-part	der	020102	2	X.680 50.2 b; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Union-Count	low-part	cxer	<Union-Count>2</Union-Count>	2	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Union-Count	high-part	uper	90	10	X.680 50.2 b; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Union-Count	high-part	aper	90	10	X.680 50.2 b; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Union-Count	high-part	oer	0A	10	X.680 50.2 b; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Union-Count	high-part	der	02010A	10	X.680 50.2 b; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Union-Count	high-part	cxer	<Union-Count>10</Union-Count>	10	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Union-Words	last	uper	C0	7	X.680 50.1; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Union-Words	last	aper	C0	7	X.680 50.1; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Union-Words	last	oer	07	7	X.680 50.1; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Union-Words	last	der	020107	7	X.680 50.1; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Union-Words	last	cxer	<Union-Words>7</Union-Words>	7	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Union-Words	middle	uper	60	4	X.680 50.1; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Union-Words	middle	aper	60	4	X.680 50.1; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Union-Words	middle	oer	04	4	X.680 50.1; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Union-Words	middle	der	020104	4	X.680 50.1; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Union-Words	middle	cxer	<Union-Words>4</Union-Words>	4	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Overlap-Count	lower-bound	uper	00	10	X.680 50.2 c; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Overlap-Count	lower-bound	aper	00	10	X.680 50.2 c; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Overlap-Count	lower-bound	oer	0A	10	X.680 50.2 c; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Overlap-Count	lower-bound	der	02010A	10	X.680 50.2 c; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Overlap-Count	lower-bound	cxer	<Overlap-Count>10</Overlap-Count>	10	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Overlap-Count	upper-bound	uper	A0	20	X.680 50.2 c; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Overlap-Count	upper-bound	aper	A0	20	X.680 50.2 c; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Overlap-Count	upper-bound	oer	14	20	X.680 50.2 c; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Overlap-Count	upper-bound	der	020114	20	X.680 50.2 c; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Overlap-Count	upper-bound	cxer	<Overlap-Count>20</Overlap-Count>	20	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Mixed-Count	single-value	uper	FA	300	X.680 50.1 note 2; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Mixed-Count	single-value	aper	FA	300	X.680 50.1 note 2; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Mixed-Count	single-value	oer	012C	300	X.680 50.1 note 2; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Mixed-Count	single-value	der	0202012C	300	X.680 50.1 note 2; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Mixed-Count	single-value	cxer	<Mixed-Count>300</Mixed-Count>	300	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Mixed-Count	lower-bound	uper	00	50	X.680 50.1 note 2; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Mixed-Count	lower-bound	aper	00	50	X.680 50.1 note 2; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Mixed-Count	lower-bound	oer	0032	50	X.680 50.1 note 2; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Mixed-Count	lower-bound	der	020132	50	X.680 50.1 note 2; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Mixed-Count	lower-bound	cxer	<Mixed-Count>50</Mixed-Count>	50	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Mixed-Count	end-of-intersection	uper	32	100	X.680 50.1 note 2; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Mixed-Count	end-of-intersection	aper	32	100	X.680 50.1 note 2; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Mixed-Count	end-of-intersection	oer	0064	100	X.680 50.1 note 2; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Mixed-Count	end-of-intersection	der	020164	100	X.680 50.1 note 2; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Mixed-Count	end-of-intersection	cxer	<Mixed-Count>100</Mixed-Count>	100	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Grouped-Count	upper-bound	uper	C8	100	X.680 50.6 c; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Grouped-Count	upper-bound	aper	C8	100	X.680 50.6 c; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Grouped-Count	upper-bound	oer	64	100	X.680 50.6 c; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Grouped-Count	upper-bound	der	020164	100	X.680 50.6 c; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Grouped-Count	upper-bound	cxer	<Grouped-Count>100</Grouped-Count>	100	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Grouped-Count	lower-bound	uper	00	50	X.680 50.6 c; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Grouped-Count	lower-bound	aper	00	50	X.680 50.6 c; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Grouped-Count	lower-bound	oer	32	50	X.680 50.6 c; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Grouped-Count	lower-bound	der	020132	50	X.680 50.6 c; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Grouped-Count	lower-bound	cxer	<Grouped-Count>50</Grouped-Count>	50	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Holes	after-the-hole	uper	80	8	X.680 50.2 d; X.691 10.3.21; X.696 8.2.6; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Holes	after-the-hole	aper	80	8	X.680 50.2 d; X.691 10.3.21; X.696 8.2.6; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Holes	after-the-hole	oer	08	8	X.680 50.2 d; X.691 10.3.21; X.696 8.2.6; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Holes	after-the-hole	der	020108	8	X.680 50.2 d; X.691 10.3.21; X.696 8.2.6; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Holes	after-the-hole	cxer	<Holes>8</Holes>	8	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Holes	upper-bound	uper	F0	15	X.680 50.2 d; X.691 10.3.21; X.696 8.2.6; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Holes	upper-bound	aper	F0	15	X.680 50.2 d; X.691 10.3.21; X.696 8.2.6; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Holes	upper-bound	oer	0F	15	X.680 50.2 d; X.691 10.3.21; X.696 8.2.6; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Holes	upper-bound	der	02010F	15	X.680 50.2 d; X.691 10.3.21; X.696 8.2.6; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Holes	upper-bound	cxer	<Holes>15</Holes>	15	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Sparse-Count	single-value	uper	A0	40	X.680 50.1 note 2; X.691 10.3.21; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Sparse-Count	single-value	aper	A0	40	X.680 50.1 note 2; X.691 10.3.21; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Sparse-Count	single-value	oer	28	40	X.680 50.1 note 2; X.691 10.3.21; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Sparse-Count	single-value	der	020128	40	X.680 50.1 note 2; X.691 10.3.21; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Sparse-Count	single-value	cxer	<Sparse-Count>40</Sparse-Count>	40	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Sparse-Count	upper-part	uper	64	25	X.680 50.1 note 2; X.691 10.3.21; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Sparse-Count	upper-part	aper	64	25	X.680 50.1 note 2; X.691 10.3.21; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Sparse-Count	upper-part	oer	19	25	X.680 50.1 note 2; X.691 10.3.21; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Sparse-Count	upper-part	der	020119	25	X.680 50.1 note 2; X.691 10.3.21; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Sparse-Count	upper-part	cxer	<Sparse-Count>25</Sparse-Count>	25	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Not-Zero	positive	uper	0105	5	X.680 50.2 a; X.691 10.3.21, 13.2.6 b; X.696 8.2.6, 10.4 e
+FruitConstraints	Not-Zero	positive	aper	0105	5	X.680 50.2 a; X.691 10.3.21, 13.2.6 b; X.696 8.2.6, 10.4 e
+FruitConstraints	Not-Zero	positive	oer	0105	5	X.680 50.2 a; X.691 10.3.21, 13.2.6 b; X.696 8.2.6, 10.4 e
+FruitConstraints	Not-Zero	positive	der	020105	5	X.680 50.2 a; X.691 10.3.21, 13.2.6 b; X.696 8.2.6, 10.4 e
+FruitConstraints	Not-Zero	positive	cxer	<Not-Zero>5</Not-Zero>	5	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Not-Zero	negative	uper	01FF	-1	X.680 50.2 a; X.691 10.3.21, 13.2.6 b; X.696 8.2.6, 10.4 e
+FruitConstraints	Not-Zero	negative	aper	01FF	-1	X.680 50.2 a; X.691 10.3.21, 13.2.6 b; X.696 8.2.6, 10.4 e
+FruitConstraints	Not-Zero	negative	oer	01FF	-1	X.680 50.2 a; X.691 10.3.21, 13.2.6 b; X.696 8.2.6, 10.4 e
+FruitConstraints	Not-Zero	negative	der	0201FF	-1	X.680 50.2 a; X.691 10.3.21, 13.2.6 b; X.696 8.2.6, 10.4 e
+FruitConstraints	Not-Zero	negative	cxer	<Not-Zero>-1</Not-Zero>	-1	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Not-Zero	two-octets	uper	0203E8	1000	X.680 50.2 a; X.691 10.3.21, 13.2.6 b; X.696 8.2.6, 10.4 e
+FruitConstraints	Not-Zero	two-octets	aper	0203E8	1000	X.680 50.2 a; X.691 10.3.21, 13.2.6 b; X.696 8.2.6, 10.4 e
+FruitConstraints	Not-Zero	two-octets	oer	0203E8	1000	X.680 50.2 a; X.691 10.3.21, 13.2.6 b; X.696 8.2.6, 10.4 e
+FruitConstraints	Not-Zero	two-octets	der	020203E8	1000	X.680 50.2 a; X.691 10.3.21, 13.2.6 b; X.696 8.2.6, 10.4 e
+FruitConstraints	Not-Zero	two-octets	cxer	<Not-Zero>1000</Not-Zero>	1000	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Growing-Count	root-single-value	uper	40	9	X.680 50.4 a, 50.5; X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+FruitConstraints	Growing-Count	root-single-value	aper	40	9	X.680 50.4 a, 50.5; X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+FruitConstraints	Growing-Count	root-single-value	oer	0109	9	X.680 50.4 a, 50.5; X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+FruitConstraints	Growing-Count	root-single-value	der	020109	9	X.680 50.4 a, 50.5; X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+FruitConstraints	Growing-Count	root-single-value	cxer	<Growing-Count>9</Growing-Count>	9	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Growing-Count	root-range	uper	20	5	X.680 50.4 a, 50.5; X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+FruitConstraints	Growing-Count	root-range	aper	20	5	X.680 50.4 a, 50.5; X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+FruitConstraints	Growing-Count	root-range	oer	0105	5	X.680 50.4 a, 50.5; X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+FruitConstraints	Growing-Count	root-range	der	020105	5	X.680 50.4 a, 50.5; X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+FruitConstraints	Growing-Count	root-range	cxer	<Growing-Count>5</Growing-Count>	5	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Growing-Count	extension-addition	uper	808C80	25	X.680 50.5; X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+FruitConstraints	Growing-Count	extension-addition	aper	800119	25	X.680 50.5; X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+FruitConstraints	Growing-Count	extension-addition	oer	0119	25	X.680 50.5; X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+FruitConstraints	Growing-Count	extension-addition	der	020119	25	X.680 50.5; X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+FruitConstraints	Growing-Count	extension-addition	cxer	<Growing-Count>25</Growing-Count>	25	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Crate-Size	root-upper-bound	uper	50	12	X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+FruitConstraints	Crate-Size	root-upper-bound	aper	50	12	X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+FruitConstraints	Crate-Size	root-upper-bound	oer	010C	12	X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+FruitConstraints	Crate-Size	root-upper-bound	der	02010C	12	X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+FruitConstraints	Crate-Size	root-upper-bound	cxer	<Crate-Size>12</Crate-Size>	12	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Crate-Size	extension-addition	uper	808A00	20	X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+FruitConstraints	Crate-Size	extension-addition	aper	800114	20	X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+FruitConstraints	Crate-Size	extension-addition	oer	0114	20	X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+FruitConstraints	Crate-Size	extension-addition	der	020114	20	X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+FruitConstraints	Crate-Size	extension-addition	cxer	<Crate-Size>20</Crate-Size>	20	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Fixed-Crate	upper-bound	uper	A0	12	X.680 51.3.3, 52.4; X.691 10.3.18, 11.5.7.1; X.690 8.3
+FruitConstraints	Fixed-Crate	upper-bound	aper	A0	12	X.680 51.3.3, 52.4; X.691 10.3.18, 11.5.7.1; X.690 8.3
+FruitConstraints	Fixed-Crate	upper-bound	der	02010C	12	X.680 51.3.3, 52.4; X.691 10.3.18, 11.5.7.1; X.690 8.3
+FruitConstraints	Fixed-Crate	upper-bound	cxer	<Fixed-Crate>12</Fixed-Crate>	12	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Fixed-Crate	lower-bound	uper	00	2	X.680 51.3.3, 52.4; X.691 10.3.18, 11.5.7.1; X.690 8.3
+FruitConstraints	Fixed-Crate	lower-bound	aper	00	2	X.680 51.3.3, 52.4; X.691 10.3.18, 11.5.7.1; X.690 8.3
+FruitConstraints	Fixed-Crate	lower-bound	der	020102	2	X.680 51.3.3, 52.4; X.691 10.3.18, 11.5.7.1; X.690 8.3
+FruitConstraints	Fixed-Crate	lower-bound	cxer	<Fixed-Crate>2</Fixed-Crate>	2	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Open-Crate	root-upper-bound	uper	50	12	X.680 52.4; X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+FruitConstraints	Open-Crate	root-upper-bound	aper	50	12	X.680 52.4; X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+FruitConstraints	Open-Crate	root-upper-bound	oer	010C	12	X.680 52.4; X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+FruitConstraints	Open-Crate	root-upper-bound	der	02010C	12	X.680 52.4; X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+FruitConstraints	Open-Crate	root-upper-bound	cxer	<Open-Crate>12</Open-Crate>	12	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Small-Crate	upper-bound	uper	80	6	X.680 51.3.1, 50.2 c; X.691 10.3.21; X.696 8.2.4; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Small-Crate	upper-bound	aper	80	6	X.680 51.3.1, 50.2 c; X.691 10.3.21; X.696 8.2.4; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Small-Crate	upper-bound	oer	06	6	X.680 51.3.1, 50.2 c; X.691 10.3.21; X.696 8.2.4; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Small-Crate	upper-bound	der	020106	6	X.680 51.3.1, 50.2 c; X.691 10.3.21; X.696 8.2.4; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Small-Crate	upper-bound	cxer	<Small-Crate>6</Small-Crate>	6	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Small-Crate	lower-bound	uper	00	2	X.680 51.3.1, 50.2 c; X.691 10.3.21; X.696 8.2.4; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Small-Crate	lower-bound	aper	00	2	X.680 51.3.1, 50.2 c; X.691 10.3.21; X.696 8.2.4; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Small-Crate	lower-bound	oer	02	2	X.680 51.3.1, 50.2 c; X.691 10.3.21; X.696 8.2.4; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Small-Crate	lower-bound	der	020102	2	X.680 51.3.1, 50.2 c; X.691 10.3.21; X.696 8.2.4; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Small-Crate	lower-bound	cxer	<Small-Crate>2</Small-Crate>	2	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Narrow-Crate	upper-bound	uper	80	5	X.680 50.11, 52.5; X.691 10.3.20; X.696 8.2.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Narrow-Crate	upper-bound	aper	80	5	X.680 50.11, 52.5; X.691 10.3.20; X.696 8.2.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Narrow-Crate	upper-bound	oer	05	5	X.680 50.11, 52.5; X.691 10.3.20; X.696 8.2.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Narrow-Crate	upper-bound	der	020105	5	X.680 50.11, 52.5; X.691 10.3.20; X.696 8.2.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Narrow-Crate	upper-bound	cxer	<Narrow-Crate>5</Narrow-Crate>	5	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Narrow-Crate	lower-bound	uper	00	3	X.680 50.11, 52.5; X.691 10.3.20; X.696 8.2.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Narrow-Crate	lower-bound	aper	00	3	X.680 50.11, 52.5; X.691 10.3.20; X.696 8.2.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Narrow-Crate	lower-bound	oer	03	3	X.680 50.11, 52.5; X.691 10.3.20; X.696 8.2.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Narrow-Crate	lower-bound	der	020103	3	X.680 50.11, 52.5; X.691 10.3.20; X.696 8.2.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Narrow-Crate	lower-bound	cxer	<Narrow-Crate>3</Narrow-Crate>	3	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Same-Crate	extension-addition	uper	808A00	20	X.680 52.5; X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+FruitConstraints	Same-Crate	extension-addition	aper	800114	20	X.680 52.5; X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+FruitConstraints	Same-Crate	extension-addition	oer	0114	20	X.680 52.5; X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+FruitConstraints	Same-Crate	extension-addition	der	020114	20	X.680 52.5; X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+FruitConstraints	Same-Crate	extension-addition	cxer	<Same-Crate>20</Same-Crate>	20	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Between	lower-bound	uper	00	1	X.680 51.4.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Between	lower-bound	aper	00	1	X.680 51.4.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Between	lower-bound	oer	01	1	X.680 51.4.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Between	lower-bound	der	020101	1	X.680 51.4.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Between	lower-bound	cxer	<Between>1</Between>	1	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Between	upper-bound	uper	80	9	X.680 51.4.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Between	upper-bound	aper	80	9	X.680 51.4.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Between	upper-bound	oer	09	9	X.680 51.4.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Between	upper-bound	der	020109	9	X.680 51.4.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Between	upper-bound	cxer	<Between>9</Between>	9	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Below-Zero	upper-bound	uper	01FF	-1	X.680 51.4.3, 51.4.4; X.691 13.2.6 b; X.696 10.4 e; X.690 8.3
+FruitConstraints	Below-Zero	upper-bound	aper	01FF	-1	X.680 51.4.3, 51.4.4; X.691 13.2.6 b; X.696 10.4 e; X.690 8.3
+FruitConstraints	Below-Zero	upper-bound	oer	01FF	-1	X.680 51.4.3, 51.4.4; X.691 13.2.6 b; X.696 10.4 e; X.690 8.3
+FruitConstraints	Below-Zero	upper-bound	der	0201FF	-1	X.680 51.4.3, 51.4.4; X.691 13.2.6 b; X.696 10.4 e; X.690 8.3
+FruitConstraints	Below-Zero	upper-bound	cxer	<Below-Zero>-1</Below-Zero>	-1	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Below-Zero	two-octets	uper	02FED4	-300	X.680 51.4.4; X.691 13.2.6 b; X.696 10.4 e; X.690 8.3
+FruitConstraints	Below-Zero	two-octets	aper	02FED4	-300	X.680 51.4.4; X.691 13.2.6 b; X.696 10.4 e; X.690 8.3
+FruitConstraints	Below-Zero	two-octets	oer	02FED4	-300	X.680 51.4.4; X.691 13.2.6 b; X.696 10.4 e; X.690 8.3
+FruitConstraints	Below-Zero	two-octets	der	0202FED4	-300	X.680 51.4.4; X.691 13.2.6 b; X.696 10.4 e; X.690 8.3
+FruitConstraints	Below-Zero	two-octets	cxer	<Below-Zero>-300</Below-Zero>	-300	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Above-Five	lower-bound	uper	0100	6	X.680 51.4.3, 51.4.4; X.691 13.2.6 a, 11.7; X.696 10.4 c; X.690 8.3
+FruitConstraints	Above-Five	lower-bound	aper	0100	6	X.680 51.4.3, 51.4.4; X.691 13.2.6 a, 11.7; X.696 10.4 c; X.690 8.3
+FruitConstraints	Above-Five	lower-bound	oer	0106	6	X.680 51.4.3, 51.4.4; X.691 13.2.6 a, 11.7; X.696 10.4 c; X.690 8.3
+FruitConstraints	Above-Five	lower-bound	der	020106	6	X.680 51.4.3, 51.4.4; X.691 13.2.6 a, 11.7; X.696 10.4 c; X.690 8.3
+FruitConstraints	Above-Five	lower-bound	cxer	<Above-Five>6</Above-Five>	6	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Above-Five	two-octets	uper	020126	300	X.680 51.4.4; X.691 13.2.6 a, 11.7; X.696 10.4 c; X.690 8.3
+FruitConstraints	Above-Five	two-octets	aper	020126	300	X.680 51.4.4; X.691 13.2.6 a, 11.7; X.696 10.4 c; X.690 8.3
+FruitConstraints	Above-Five	two-octets	oer	02012C	300	X.680 51.4.4; X.691 13.2.6 a, 11.7; X.696 10.4 c; X.690 8.3
+FruitConstraints	Above-Five	two-octets	der	0202012C	300	X.680 51.4.4; X.691 13.2.6 a, 11.7; X.696 10.4 c; X.690 8.3
+FruitConstraints	Above-Five	two-octets	cxer	<Above-Five>300</Above-Five>	300	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Always-Ripe	single-value	uper	80	true	X.680 51.2; X.691 10.3.18, 12; X.696 9; X.690 8.2
+FruitConstraints	Always-Ripe	single-value	aper	80	true	X.680 51.2; X.691 10.3.18, 12; X.696 9; X.690 8.2
+FruitConstraints	Always-Ripe	single-value	oer	FF	true	X.680 51.2; X.691 10.3.18, 12; X.696 9; X.690 8.2
+FruitConstraints	Always-Ripe	single-value	der	0101FF	true	X.680 51.2; X.691 10.3.18, 12; X.696 9; X.690 8.2
+FruitConstraints	Always-Ripe	single-value	cxer	<Always-Ripe><true/></Always-Ripe>	true	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Ripe-Too	contained-subtype	uper	80	true	X.680 51.3; X.691 10.3.18, 12; X.696 9; X.690 8.2
+FruitConstraints	Ripe-Too	contained-subtype	aper	80	true	X.680 51.3; X.691 10.3.18, 12; X.696 9; X.690 8.2
+FruitConstraints	Ripe-Too	contained-subtype	oer	FF	true	X.680 51.3; X.691 10.3.18, 12; X.696 9; X.690 8.2
+FruitConstraints	Ripe-Too	contained-subtype	der	0101FF	true	X.680 51.3; X.691 10.3.18, 12; X.696 9; X.690 8.2
+FruitConstraints	Ripe-Too	contained-subtype	cxer	<Ripe-Too><true/></Ripe-Too>	true	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Sweet-Only	single-value	uper	40	"sweet"	X.680 51.2; X.691 10.3.18, 14; X.696 11; X.690 8.4
+FruitConstraints	Sweet-Only	single-value	aper	40	"sweet"	X.680 51.2; X.691 10.3.18, 14; X.696 11; X.690 8.4
+FruitConstraints	Sweet-Only	single-value	oer	01	"sweet"	X.680 51.2; X.691 10.3.18, 14; X.696 11; X.690 8.4
+FruitConstraints	Sweet-Only	single-value	der	0A0101	"sweet"	X.680 51.2; X.691 10.3.18, 14; X.696 11; X.690 8.4
+FruitConstraints	Sweet-Only	single-value	cxer	<Sweet-Only><sweet/></Sweet-Only>	"sweet"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Size-Choices	middle-size	uper	5579A02460	"ABCD0123"	X.680 51.5; X.691 17.6, 17.8, 10.3.10; X.696 14.2; X.690 8.7
+FruitConstraints	Size-Choices	middle-size	aper	40ABCD0123	"ABCD0123"	X.680 51.5; X.691 17.6, 17.8, 10.3.10; X.696 14.2; X.690 8.7
+FruitConstraints	Size-Choices	middle-size	oer	04ABCD0123	"ABCD0123"	X.680 51.5; X.691 17.6, 17.8, 10.3.10; X.696 14.2; X.690 8.7
+FruitConstraints	Size-Choices	middle-size	der	0404ABCD0123	"ABCD0123"	X.680 51.5; X.691 17.6, 17.8, 10.3.10; X.696 14.2; X.690 8.7
+FruitConstraints	Size-Choices	middle-size	cxer	<Size-Choices>ABCD0123</Size-Choices>	"ABCD0123"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Size-Choices	least-size	uper	17DDE0	"BEEF"	X.680 51.5; X.691 17.6, 17.8, 10.3.10; X.696 14.2; X.690 8.7
+FruitConstraints	Size-Choices	least-size	aper	00BEEF	"BEEF"	X.680 51.5; X.691 17.6, 17.8, 10.3.10; X.696 14.2; X.690 8.7
+FruitConstraints	Size-Choices	least-size	oer	02BEEF	"BEEF"	X.680 51.5; X.691 17.6, 17.8, 10.3.10; X.696 14.2; X.690 8.7
+FruitConstraints	Size-Choices	least-size	der	0402BEEF	"BEEF"	X.680 51.5; X.691 17.6, 17.8, 10.3.10; X.696 14.2; X.690 8.7
+FruitConstraints	Size-Choices	least-size	cxer	<Size-Choices>BEEF</Size-Choices>	"BEEF"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Size-Pair	greatest-size	uper	C04080C10140	"0102030405"	X.680 51.5, 50.2 b; X.691 17.6, 17.8, 10.3.10; X.696 14.2; X.690 8.7
+FruitConstraints	Size-Pair	greatest-size	aper	C00102030405	"0102030405"	X.680 51.5, 50.2 b; X.691 17.6, 17.8, 10.3.10; X.696 14.2; X.690 8.7
+FruitConstraints	Size-Pair	greatest-size	oer	050102030405	"0102030405"	X.680 51.5, 50.2 b; X.691 17.6, 17.8, 10.3.10; X.696 14.2; X.690 8.7
+FruitConstraints	Size-Pair	greatest-size	der	04050102030405	"0102030405"	X.680 51.5, 50.2 b; X.691 17.6, 17.8, 10.3.10; X.696 14.2; X.690 8.7
+FruitConstraints	Size-Pair	greatest-size	cxer	<Size-Pair>0102030405</Size-Pair>	"0102030405"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Size-Gap	below-the-gap	uper	37DDE0	"BEEF"	X.680 51.5, 50.2 d; X.691 10.3.21; X.691 17.6, 17.8, 10.3.10; X.696 14.2; X.690 8.7
+FruitConstraints	Size-Gap	below-the-gap	aper	20BEEF	"BEEF"	X.680 51.5, 50.2 d; X.691 10.3.21; X.691 17.6, 17.8, 10.3.10; X.696 14.2; X.690 8.7
+FruitConstraints	Size-Gap	below-the-gap	oer	02BEEF	"BEEF"	X.680 51.5, 50.2 d; X.691 10.3.21; X.691 17.6, 17.8, 10.3.10; X.696 14.2; X.690 8.7
+FruitConstraints	Size-Gap	below-the-gap	der	0402BEEF	"BEEF"	X.680 51.5, 50.2 d; X.691 10.3.21; X.691 17.6, 17.8, 10.3.10; X.696 14.2; X.690 8.7
+FruitConstraints	Size-Gap	below-the-gap	cxer	<Size-Gap>BEEF</Size-Gap>	"BEEF"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Size-Gap	above-the-gap	uper	E020406080A0C0E100	"0102030405060708"	X.680 51.5, 50.2 d; X.691 10.3.21; X.691 17.6, 17.8, 10.3.10; X.696 14.2; X.690 8.7
+FruitConstraints	Size-Gap	above-the-gap	aper	E00102030405060708	"0102030405060708"	X.680 51.5, 50.2 d; X.691 10.3.21; X.691 17.6, 17.8, 10.3.10; X.696 14.2; X.690 8.7
+FruitConstraints	Size-Gap	above-the-gap	oer	080102030405060708	"0102030405060708"	X.680 51.5, 50.2 d; X.691 10.3.21; X.691 17.6, 17.8, 10.3.10; X.696 14.2; X.690 8.7
+FruitConstraints	Size-Gap	above-the-gap	der	04080102030405060708	"0102030405060708"	X.680 51.5, 50.2 d; X.691 10.3.21; X.691 17.6, 17.8, 10.3.10; X.696 14.2; X.690 8.7
+FruitConstraints	Size-Gap	above-the-gap	cxer	<Size-Gap>0102030405060708</Size-Gap>	"0102030405060708"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Seed-Codes	items-of-two	uper	02C38B1E40	["ab","cd"]	X.680 49.2; X.691 20.6, 30.5.6; X.696 17, 27.1; X.690 8.10
+FruitConstraints	Seed-Codes	items-of-two	aper	0261626364	["ab","cd"]	X.680 49.2; X.691 20.6, 30.5.6; X.696 17, 27.1; X.690 8.10
+FruitConstraints	Seed-Codes	items-of-two	oer	010261626364	["ab","cd"]	X.680 49.2; X.691 20.6, 30.5.6; X.696 17, 27.1; X.690 8.10
+FruitConstraints	Seed-Codes	items-of-two	der	30081A0261621A026364	["ab","cd"]	X.680 49.2; X.691 20.6, 30.5.6; X.696 17, 27.1; X.690 8.10
+FruitConstraints	Seed-Codes	items-of-two	cxer	<Seed-Codes><VisibleString>ab</VisibleString><VisibleString>cd</VisibleString></Seed-Codes>	["ab","cd"]	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Seed-Codes	empty	uper	00	[]	X.680 49.2; X.691 20.6; X.696 17; X.690 8.10
+FruitConstraints	Seed-Codes	empty	aper	00	[]	X.680 49.2; X.691 20.6; X.696 17; X.690 8.10
+FruitConstraints	Seed-Codes	empty	oer	0100	[]	X.680 49.2; X.691 20.6; X.696 17; X.690 8.10
+FruitConstraints	Seed-Codes	empty	der	3000	[]	X.680 49.2; X.691 20.6; X.696 17; X.690 8.10
+FruitConstraints	Seed-Codes	empty	cxer	<Seed-Codes/>	[]	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Seed-Pair	fixed-count	uper	02C3880718	["ab","c"]	X.680 49.5; X.691 20.6, 11.9.3.3; X.696 17; X.690 8.10
+FruitConstraints	Seed-Pair	fixed-count	aper	0261620163	["ab","c"]	X.680 49.5; X.691 20.6, 11.9.3.3; X.696 17; X.690 8.10
+FruitConstraints	Seed-Pair	fixed-count	oer	01020261620163	["ab","c"]	X.680 49.5; X.691 20.6, 11.9.3.3; X.696 17; X.690 8.10
+FruitConstraints	Seed-Pair	fixed-count	der	30071A0261621A0163	["ab","c"]	X.680 49.5; X.691 20.6, 11.9.3.3; X.696 17; X.690 8.10
+FruitConstraints	Seed-Pair	fixed-count	cxer	<Seed-Pair><VisibleString>ab</VisibleString><VisibleString>c</VisibleString></Seed-Pair>	["ab","c"]	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Seed-Few	one-item	uper	30E2	["ab"]	X.680 49.5; X.691 20.6, 30.5.6; X.696 17, 27.1; X.690 8.10
+FruitConstraints	Seed-Few	one-item	aper	185880	["ab"]	X.680 49.5; X.691 20.6, 30.5.6; X.696 17, 27.1; X.690 8.10
+FruitConstraints	Seed-Few	one-item	oer	01016162	["ab"]	X.680 49.5; X.691 20.6, 30.5.6; X.696 17, 27.1; X.690 8.10
+FruitConstraints	Seed-Few	one-item	der	30041A026162	["ab"]	X.680 49.5; X.691 20.6, 30.5.6; X.696 17, 27.1; X.690 8.10
+FruitConstraints	Seed-Few	one-item	cxer	<Seed-Few><VisibleString>ab</VisibleString></Seed-Few>	["ab"]	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Seed-Few	three-items	uper	B0E2C7932E60	["ab","cd","ef"]	X.680 49.5; X.691 20.6, 30.5.6; X.696 17, 27.1; X.690 8.10
+FruitConstraints	Seed-Few	three-items	aper	985898D9195980	["ab","cd","ef"]	X.680 49.5; X.691 20.6, 30.5.6; X.696 17, 27.1; X.690 8.10
+FruitConstraints	Seed-Few	three-items	oer	0103616263646566	["ab","cd","ef"]	X.680 49.5; X.691 20.6, 30.5.6; X.696 17, 27.1; X.690 8.10
+FruitConstraints	Seed-Few	three-items	der	300C1A0261621A0263641A026566	["ab","cd","ef"]	X.680 49.5; X.691 20.6, 30.5.6; X.696 17, 27.1; X.690 8.10
+FruitConstraints	Seed-Few	three-items	cxer	<Seed-Few><VisibleString>ab</VisibleString><VisibleString>cd</VisibleString><VisibleString>ef</VisibleString></Seed-Few>	["ab","cd","ef"]	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Odd-Flags	three	uper	A8	[true,false,true]	X.680 49.5, 51.5; X.691 10.3.10, 20.6; X.696 17; X.690 8.10
+FruitConstraints	Odd-Flags	three	aper	A8	[true,false,true]	X.680 49.5, 51.5; X.691 10.3.10, 20.6; X.696 17; X.690 8.10
+FruitConstraints	Odd-Flags	three	oer	0103FF00FF	[true,false,true]	X.680 49.5, 51.5; X.691 10.3.10, 20.6; X.696 17; X.690 8.10
+FruitConstraints	Odd-Flags	three	der	30090101FF0101000101FF	[true,false,true]	X.680 49.5, 51.5; X.691 10.3.10, 20.6; X.696 17; X.690 8.10
+FruitConstraints	Odd-Flags	three	cxer	<Odd-Flags><true/><false/><true/></Odd-Flags>	[true,false,true]	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Odd-Flags	one	uper	00	[false]	X.680 49.5, 51.5; X.691 10.3.10, 20.6; X.696 17; X.690 8.10
+FruitConstraints	Odd-Flags	one	aper	00	[false]	X.680 49.5, 51.5; X.691 10.3.10, 20.6; X.696 17; X.690 8.10
+FruitConstraints	Odd-Flags	one	oer	010100	[false]	X.680 49.5, 51.5; X.691 10.3.10, 20.6; X.696 17; X.690 8.10
+FruitConstraints	Odd-Flags	one	der	3003010100	[false]	X.680 49.5, 51.5; X.691 10.3.10, 20.6; X.696 17; X.690 8.10
+FruitConstraints	Odd-Flags	one	cxer	<Odd-Flags><false/></Odd-Flags>	[false]	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	No-Q-Letters	before-q	uper	045A1840	"lime"	X.680 51.7, 50.2 d; X.691 10.3.21, 30.5.4; X.696 8.2.2 j, 27; X.690 8.23
+FruitConstraints	No-Q-Letters	before-q	aper	046C696D65	"lime"	X.680 51.7, 50.2 d; X.691 10.3.21, 30.5.4; X.696 8.2.2 j, 27; X.690 8.23
+FruitConstraints	No-Q-Letters	before-q	oer	046C696D65	"lime"	X.680 51.7, 50.2 d; X.691 10.3.21, 30.5.4; X.696 8.2.2 j, 27; X.690 8.23
+FruitConstraints	No-Q-Letters	before-q	der	16046C696D65	"lime"	X.680 51.7, 50.2 d; X.691 10.3.21, 30.5.4; X.696 8.2.2 j, 27; X.690 8.23
+FruitConstraints	No-Q-Letters	before-q	cxer	<No-Q-Letters>lime</No-Q-Letters>	"lime"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	No-Q-Letters	last-before-q	uper	037B9E	"pop"	X.680 51.7, 50.2 d; X.691 10.3.21, 30.5.4; X.696 8.2.2 j, 27; X.690 8.23
+FruitConstraints	No-Q-Letters	last-before-q	aper	03706F70	"pop"	X.680 51.7, 50.2 d; X.691 10.3.21, 30.5.4; X.696 8.2.2 j, 27; X.690 8.23
+FruitConstraints	No-Q-Letters	last-before-q	oer	03706F70	"pop"	X.680 51.7, 50.2 d; X.691 10.3.21, 30.5.4; X.696 8.2.2 j, 27; X.690 8.23
+FruitConstraints	No-Q-Letters	last-before-q	der	1603706F70	"pop"	X.680 51.7, 50.2 d; X.691 10.3.21, 30.5.4; X.696 8.2.2 j, 27; X.690 8.23
+FruitConstraints	No-Q-Letters	last-before-q	cxer	<No-Q-Letters>pop</No-Q-Letters>	"pop"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Crate-Label	empty	uper	00	{}	X.691 19; X.696 16; X.690 8.9
+FruitConstraints	Crate-Label	empty	aper	00	{}	X.691 19; X.696 16; X.690 8.9
+FruitConstraints	Crate-Label	empty	oer	00	{}	X.691 19; X.696 16; X.690 8.9
+FruitConstraints	Crate-Label	empty	der	3000	{}	X.691 19; X.696 16; X.690 8.9
+FruitConstraints	Crate-Label	empty	cxer	<Crate-Label/>	{}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Crate-Label	every-component	uper	E09234ECD991	{"grower":"Hill","weight":200,"organic":true}	X.691 19, 11.5.7.2; X.696 16, 10.3 a; X.690 8.9
+FruitConstraints	Crate-Label	every-component	aper	E00448696C6CC880	{"grower":"Hill","weight":200,"organic":true}	X.691 19, 11.5.7.2; X.696 16, 10.3 a; X.690 8.9
+FruitConstraints	Crate-Label	every-component	oer	E00448696C6CC8FF	{"grower":"Hill","weight":200,"organic":true}	X.691 19, 11.5.7.2; X.696 16, 10.3 a; X.690 8.9
+FruitConstraints	Crate-Label	every-component	der	300D800448696C6C810200C88201FF	{"grower":"Hill","weight":200,"organic":true}	X.691 19, 11.5.7.2; X.696 16, 10.3 a; X.690 8.9
+FruitConstraints	Crate-Label	every-component	cxer	<Crate-Label><grower>Hill</grower><weight>200</weight><organic><true/></organic></Crate-Label>	{"grower":"Hill","weight":200,"organic":true}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Weighed-Label	weight-only	uper	4500	{"weight":40}	X.680 51.8.10.1; X.691 10.3.18, 19.2, 11.5.7.2; X.696 16.2; X.690 8.9
+FruitConstraints	Weighed-Label	weight-only	aper	4028	{"weight":40}	X.680 51.8.10.1; X.691 10.3.18, 19.2, 11.5.7.2; X.696 16.2; X.690 8.9
+FruitConstraints	Weighed-Label	weight-only	oer	4028	{"weight":40}	X.680 51.8.10.1; X.691 10.3.18, 19.2, 11.5.7.2; X.696 16.2; X.690 8.9
+FruitConstraints	Weighed-Label	weight-only	der	3003810128	{"weight":40}	X.680 51.8.10.1; X.691 10.3.18, 19.2, 11.5.7.2; X.696 16.2; X.690 8.9
+FruitConstraints	Weighed-Label	weight-only	cxer	<Weighed-Label><weight>40</weight></Weighed-Label>	{"weight":40}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Strict-Label	full-specification	uper	C09234ECD8C6	{"grower":"Hill","weight":99}	X.680 51.8.7, 51.8.10.3 a; X.691 10.3.18, 19.2; X.696 16.2; X.690 8.9
+FruitConstraints	Strict-Label	full-specification	aper	C00448696C6C63	{"grower":"Hill","weight":99}	X.680 51.8.7, 51.8.10.3 a; X.691 10.3.18, 19.2; X.696 16.2; X.690 8.9
+FruitConstraints	Strict-Label	full-specification	oer	C00448696C6C63	{"grower":"Hill","weight":99}	X.680 51.8.7, 51.8.10.3 a; X.691 10.3.18, 19.2; X.696 16.2; X.690 8.9
+FruitConstraints	Strict-Label	full-specification	der	3009800448696C6C810163	{"grower":"Hill","weight":99}	X.680 51.8.7, 51.8.10.3 a; X.691 10.3.18, 19.2; X.696 16.2; X.690 8.9
+FruitConstraints	Strict-Label	full-specification	cxer	<Strict-Label><grower>Hill</grower><weight>99</weight></Strict-Label>	{"grower":"Hill","weight":99}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Fruit-Only	present-alternative	uper	00F369CE	{"fruit":"fig"}	X.680 51.8.10.2; X.691 10.3.18, 23.6; X.696 20; X.690 8.13
+FruitConstraints	Fruit-Only	present-alternative	aper	0003666967	{"fruit":"fig"}	X.680 51.8.10.2; X.691 10.3.18, 23.6; X.696 20; X.690 8.13
+FruitConstraints	Fruit-Only	present-alternative	oer	8003666967	{"fruit":"fig"}	X.680 51.8.10.2; X.691 10.3.18, 23.6; X.696 20; X.690 8.13
+FruitConstraints	Fruit-Only	present-alternative	der	8003666967	{"fruit":"fig"}	X.680 51.8.10.2; X.691 10.3.18, 23.6; X.696 20; X.690 8.13
+FruitConstraints	Fruit-Only	present-alternative	cxer	<Fruit-Only><fruit>fig</fruit></Fruit-Only>	{"fruit":"fig"}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	No-Seed	allowed-alternative	uper	5C	{"nut":7}	X.680 51.8.10.2; X.691 10.3.18, 23.6; X.696 20; X.690 8.13
+FruitConstraints	No-Seed	allowed-alternative	aper	5C	{"nut":7}	X.680 51.8.10.2; X.691 10.3.18, 23.6; X.696 20; X.690 8.13
+FruitConstraints	No-Seed	allowed-alternative	oer	8107	{"nut":7}	X.680 51.8.10.2; X.691 10.3.18, 23.6; X.696 20; X.690 8.13
+FruitConstraints	No-Seed	allowed-alternative	der	810107	{"nut":7}	X.680 51.8.10.2; X.691 10.3.18, 23.6; X.696 20; X.690 8.13
+FruitConstraints	No-Seed	allowed-alternative	cxer	<No-Seed><nut>7</nut></No-Seed>	{"nut":7}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Stall-Mark	matches	uper	0683098B266D00	"AB1234"	X.680 51.9; X.691 10.3.8, 30.5.7; X.696 8.2.2 k, 27; X.690 8.23
+FruitConstraints	Stall-Mark	matches	aper	06414231323334	"AB1234"	X.680 51.9; X.691 10.3.8, 30.5.7; X.696 8.2.2 k, 27; X.690 8.23
+FruitConstraints	Stall-Mark	matches	oer	06414231323334	"AB1234"	X.680 51.9; X.691 10.3.8, 30.5.7; X.696 8.2.2 k, 27; X.690 8.23
+FruitConstraints	Stall-Mark	matches	der	1A06414231323334	"AB1234"	X.680 51.9; X.691 10.3.8, 30.5.7; X.696 8.2.2 k, 27; X.690 8.23
+FruitConstraints	Stall-Mark	matches	cxer	<Stall-Mark>AB1234</Stall-Mark>	"AB1234"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Stall-Mark-Sized	serial-size	uper	83098B266D00	"AB1234"	X.680 51.9; X.691 10.3.20, 30.5.6; X.696 8.2.3, 27.1; X.690 8.23
+FruitConstraints	Stall-Mark-Sized	serial-size	aper	414231323334	"AB1234"	X.680 51.9; X.691 10.3.20, 30.5.6; X.696 8.2.3, 27.1; X.690 8.23
+FruitConstraints	Stall-Mark-Sized	serial-size	oer	414231323334	"AB1234"	X.680 51.9; X.691 10.3.20, 30.5.6; X.696 8.2.3, 27.1; X.690 8.23
+FruitConstraints	Stall-Mark-Sized	serial-size	der	1A06414231323334	"AB1234"	X.680 51.9; X.691 10.3.20, 30.5.6; X.696 8.2.3, 27.1; X.690 8.23
+FruitConstraints	Stall-Mark-Sized	serial-size	cxer	<Stall-Mark-Sized>AB1234</Stall-Mark-Sized>	"AB1234"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Stall-Mark-Both	intersected-size	uper	8711AB66EE00	"CD5678"	X.680 51.9, 50.2 c; X.691 10.3.21, 30.5.6; X.696 8.2.4, 27.1; X.690 8.23
+FruitConstraints	Stall-Mark-Both	intersected-size	aper	434435363738	"CD5678"	X.680 51.9, 50.2 c; X.691 10.3.21, 30.5.6; X.696 8.2.4, 27.1; X.690 8.23
+FruitConstraints	Stall-Mark-Both	intersected-size	oer	434435363738	"CD5678"	X.680 51.9, 50.2 c; X.691 10.3.21, 30.5.6; X.696 8.2.4, 27.1; X.690 8.23
+FruitConstraints	Stall-Mark-Both	intersected-size	der	1A06434435363738	"CD5678"	X.680 51.9, 50.2 c; X.691 10.3.21, 30.5.6; X.696 8.2.4, 27.1; X.690 8.23
+FruitConstraints	Stall-Mark-Both	intersected-size	cxer	<Stall-Mark-Both>CD5678</Stall-Mark-Both>	"CD5678"	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Shelf-Size	root-upper-bound	uper	4C	20	X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+FruitConstraints	Shelf-Size	root-upper-bound	aper	4C	20	X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+FruitConstraints	Shelf-Size	root-upper-bound	oer	0114	20	X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+FruitConstraints	Shelf-Size	root-upper-bound	der	020114	20	X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+FruitConstraints	Shelf-Size	root-upper-bound	cxer	<Shelf-Size>20</Shelf-Size>	20	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Shelf-Size	extension-addition	uper	808A80	21	X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+FruitConstraints	Shelf-Size	extension-addition	aper	800115	21	X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+FruitConstraints	Shelf-Size	extension-addition	oer	0115	21	X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+FruitConstraints	Shelf-Size	extension-addition	der	020115	21	X.691 13.2.1, 13.2.6 b; X.696 8.2.2 g, 10.4 e; X.690 8.3
+FruitConstraints	Shelf-Size	extension-addition	cxer	<Shelf-Size>21</Shelf-Size>	21	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Shelf-Small	upper-bound	uper	90	10	X.680 50.11; X.691 10.3.20; X.696 8.2.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Shelf-Small	upper-bound	aper	90	10	X.680 50.11; X.691 10.3.20; X.696 8.2.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Shelf-Small	upper-bound	oer	0A	10	X.680 50.11; X.691 10.3.20; X.696 8.2.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Shelf-Small	upper-bound	der	02010A	10	X.680 50.11; X.691 10.3.20; X.696 8.2.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Shelf-Small	upper-bound	cxer	<Shelf-Small>10</Shelf-Small>	10	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Shelf-Small	lower-bound	uper	00	1	X.680 50.11; X.691 10.3.20; X.696 8.2.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Shelf-Small	lower-bound	aper	00	1	X.680 50.11; X.691 10.3.20; X.696 8.2.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Shelf-Small	lower-bound	oer	01	1	X.680 50.11; X.691 10.3.20; X.696 8.2.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Shelf-Small	lower-bound	der	020101	1	X.680 50.11; X.691 10.3.20; X.696 8.2.3; X.691 10.3, 13.2.5, 11.5.7.1; X.696 8.2.7, 10.3; X.690 8.3
+FruitConstraints	Shelf-Small	lower-bound	cxer	<Shelf-Small>1</Shelf-Small>	1	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Union-Count	sample-minimal	uper	00	1	confirmed by independent implementations
+FruitConstraints	Union-Count	sample-minimal	aper	00	1	confirmed by independent implementations
+FruitConstraints	Union-Count	sample-minimal	oer	01	1	confirmed by independent implementations
+FruitConstraints	Union-Count	sample-minimal	der	020101	1	confirmed by independent implementations
+FruitConstraints	Union-Count	sample-minimal	cxer	<Union-Count>1</Union-Count>	1	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Union-Count	sample-full	uper	90	10	confirmed by independent implementations
+FruitConstraints	Union-Count	sample-full	aper	90	10	confirmed by independent implementations
+FruitConstraints	Union-Count	sample-full	oer	0A	10	confirmed by independent implementations
+FruitConstraints	Union-Count	sample-full	der	02010A	10	confirmed by independent implementations
+FruitConstraints	Union-Count	sample-full	cxer	<Union-Count>10</Union-Count>	10	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Union-Count	sample-random-0	uper	20	3	confirmed by independent implementations
+FruitConstraints	Union-Count	sample-random-0	aper	20	3	confirmed by independent implementations
+FruitConstraints	Union-Count	sample-random-0	oer	03	3	confirmed by independent implementations
+FruitConstraints	Union-Count	sample-random-0	der	020103	3	confirmed by independent implementations
+FruitConstraints	Union-Count	sample-random-0	cxer	<Union-Count>3</Union-Count>	3	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Union-Count	sample-random-1	uper	80	9	confirmed by independent implementations
+FruitConstraints	Union-Count	sample-random-1	aper	80	9	confirmed by independent implementations
+FruitConstraints	Union-Count	sample-random-1	oer	09	9	confirmed by independent implementations
+FruitConstraints	Union-Count	sample-random-1	der	020109	9	confirmed by independent implementations
+FruitConstraints	Union-Count	sample-random-1	cxer	<Union-Count>9</Union-Count>	9	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Union-Count	sample-random-2	uper	10	2	confirmed by independent implementations
+FruitConstraints	Union-Count	sample-random-2	aper	10	2	confirmed by independent implementations
+FruitConstraints	Union-Count	sample-random-2	oer	02	2	confirmed by independent implementations
+FruitConstraints	Union-Count	sample-random-2	der	020102	2	confirmed by independent implementations
+FruitConstraints	Union-Count	sample-random-2	cxer	<Union-Count>2</Union-Count>	2	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Union-Words	sample-minimal	uper	00	1	confirmed by independent implementations
+FruitConstraints	Union-Words	sample-minimal	aper	00	1	confirmed by independent implementations
+FruitConstraints	Union-Words	sample-minimal	oer	01	1	confirmed by independent implementations
+FruitConstraints	Union-Words	sample-minimal	der	020101	1	confirmed by independent implementations
+FruitConstraints	Union-Words	sample-minimal	cxer	<Union-Words>1</Union-Words>	1	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Union-Words	sample-full	uper	C0	7	confirmed by independent implementations
+FruitConstraints	Union-Words	sample-full	aper	C0	7	confirmed by independent implementations
+FruitConstraints	Union-Words	sample-full	oer	07	7	confirmed by independent implementations
+FruitConstraints	Union-Words	sample-full	der	020107	7	confirmed by independent implementations
+FruitConstraints	Union-Words	sample-full	cxer	<Union-Words>7</Union-Words>	7	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Union-Words	sample-random-2	uper	60	4	confirmed by independent implementations
+FruitConstraints	Union-Words	sample-random-2	aper	60	4	confirmed by independent implementations
+FruitConstraints	Union-Words	sample-random-2	oer	04	4	confirmed by independent implementations
+FruitConstraints	Union-Words	sample-random-2	der	020104	4	confirmed by independent implementations
+FruitConstraints	Union-Words	sample-random-2	cxer	<Union-Words>4</Union-Words>	4	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Overlap-Count	sample-minimal	uper	00	10	confirmed by independent implementations
+FruitConstraints	Overlap-Count	sample-minimal	aper	00	10	confirmed by independent implementations
+FruitConstraints	Overlap-Count	sample-minimal	oer	0A	10	confirmed by independent implementations
+FruitConstraints	Overlap-Count	sample-minimal	der	02010A	10	confirmed by independent implementations
+FruitConstraints	Overlap-Count	sample-minimal	cxer	<Overlap-Count>10</Overlap-Count>	10	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Overlap-Count	sample-full	uper	A0	20	confirmed by independent implementations
+FruitConstraints	Overlap-Count	sample-full	aper	A0	20	confirmed by independent implementations
+FruitConstraints	Overlap-Count	sample-full	oer	14	20	confirmed by independent implementations
+FruitConstraints	Overlap-Count	sample-full	der	020114	20	confirmed by independent implementations
+FruitConstraints	Overlap-Count	sample-full	cxer	<Overlap-Count>20</Overlap-Count>	20	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Overlap-Count	sample-random-0	uper	30	13	confirmed by independent implementations
+FruitConstraints	Overlap-Count	sample-random-0	aper	30	13	confirmed by independent implementations
+FruitConstraints	Overlap-Count	sample-random-0	oer	0D	13	confirmed by independent implementations
+FruitConstraints	Overlap-Count	sample-random-0	der	02010D	13	confirmed by independent implementations
+FruitConstraints	Overlap-Count	sample-random-0	cxer	<Overlap-Count>13</Overlap-Count>	13	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Overlap-Count	sample-random-2	uper	90	19	confirmed by independent implementations
+FruitConstraints	Overlap-Count	sample-random-2	aper	90	19	confirmed by independent implementations
+FruitConstraints	Overlap-Count	sample-random-2	oer	13	19	confirmed by independent implementations
+FruitConstraints	Overlap-Count	sample-random-2	der	020113	19	confirmed by independent implementations
+FruitConstraints	Overlap-Count	sample-random-2	cxer	<Overlap-Count>19</Overlap-Count>	19	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Mixed-Count	sample-minimal	uper	00	50	confirmed by independent implementations
+FruitConstraints	Mixed-Count	sample-minimal	aper	00	50	confirmed by independent implementations
+FruitConstraints	Mixed-Count	sample-minimal	oer	0032	50	confirmed by independent implementations
+FruitConstraints	Mixed-Count	sample-minimal	der	020132	50	confirmed by independent implementations
+FruitConstraints	Mixed-Count	sample-minimal	cxer	<Mixed-Count>50</Mixed-Count>	50	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Mixed-Count	sample-full	uper	FA	300	confirmed by independent implementations
+FruitConstraints	Mixed-Count	sample-full	aper	FA	300	confirmed by independent implementations
+FruitConstraints	Mixed-Count	sample-full	oer	012C	300	confirmed by independent implementations
+FruitConstraints	Mixed-Count	sample-full	der	0202012C	300	confirmed by independent implementations
+FruitConstraints	Mixed-Count	sample-full	cxer	<Mixed-Count>300</Mixed-Count>	300	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Mixed-Count	sample-random-0	uper	32	100	confirmed by independent implementations
+FruitConstraints	Mixed-Count	sample-random-0	aper	32	100	confirmed by independent implementations
+FruitConstraints	Mixed-Count	sample-random-0	oer	0064	100	confirmed by independent implementations
+FruitConstraints	Mixed-Count	sample-random-0	der	020164	100	confirmed by independent implementations
+FruitConstraints	Mixed-Count	sample-random-0	cxer	<Mixed-Count>100</Mixed-Count>	100	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Grouped-Count	sample-minimal	uper	00	50	confirmed by independent implementations
+FruitConstraints	Grouped-Count	sample-minimal	aper	00	50	confirmed by independent implementations
+FruitConstraints	Grouped-Count	sample-minimal	oer	32	50	confirmed by independent implementations
+FruitConstraints	Grouped-Count	sample-minimal	der	020132	50	confirmed by independent implementations
+FruitConstraints	Grouped-Count	sample-minimal	cxer	<Grouped-Count>50</Grouped-Count>	50	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Grouped-Count	sample-full	uper	C8	100	confirmed by independent implementations
+FruitConstraints	Grouped-Count	sample-full	aper	C8	100	confirmed by independent implementations
+FruitConstraints	Grouped-Count	sample-full	oer	64	100	confirmed by independent implementations
+FruitConstraints	Grouped-Count	sample-full	der	020164	100	confirmed by independent implementations
+FruitConstraints	Grouped-Count	sample-full	cxer	<Grouped-Count>100</Grouped-Count>	100	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Grouped-Count	sample-random-0	uper	9C	89	confirmed by independent implementations
+FruitConstraints	Grouped-Count	sample-random-0	aper	9C	89	confirmed by independent implementations
+FruitConstraints	Grouped-Count	sample-random-0	oer	59	89	confirmed by independent implementations
+FruitConstraints	Grouped-Count	sample-random-0	der	020159	89	confirmed by independent implementations
+FruitConstraints	Grouped-Count	sample-random-0	cxer	<Grouped-Count>89</Grouped-Count>	89	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Grouped-Count	sample-random-1	uper	70	78	confirmed by independent implementations
+FruitConstraints	Grouped-Count	sample-random-1	aper	70	78	confirmed by independent implementations
+FruitConstraints	Grouped-Count	sample-random-1	oer	4E	78	confirmed by independent implementations
+FruitConstraints	Grouped-Count	sample-random-1	der	02014E	78	confirmed by independent implementations
+FruitConstraints	Grouped-Count	sample-random-1	cxer	<Grouped-Count>78</Grouped-Count>	78	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Grouped-Count	sample-random-2	uper	A8	92	confirmed by independent implementations
+FruitConstraints	Grouped-Count	sample-random-2	aper	A8	92	confirmed by independent implementations
+FruitConstraints	Grouped-Count	sample-random-2	oer	5C	92	confirmed by independent implementations
+FruitConstraints	Grouped-Count	sample-random-2	der	02015C	92	confirmed by independent implementations
+FruitConstraints	Grouped-Count	sample-random-2	cxer	<Grouped-Count>92</Grouped-Count>	92	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Grouped-Count	sample-random-3	uper	24	59	confirmed by independent implementations
+FruitConstraints	Grouped-Count	sample-random-3	aper	24	59	confirmed by independent implementations
+FruitConstraints	Grouped-Count	sample-random-3	oer	3B	59	confirmed by independent implementations
+FruitConstraints	Grouped-Count	sample-random-3	der	02013B	59	confirmed by independent implementations
+FruitConstraints	Grouped-Count	sample-random-3	cxer	<Grouped-Count>59</Grouped-Count>	59	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Grouped-Count	sample-random-4	uper	80	82	confirmed by independent implementations
+FruitConstraints	Grouped-Count	sample-random-4	aper	80	82	confirmed by independent implementations
+FruitConstraints	Grouped-Count	sample-random-4	oer	52	82	confirmed by independent implementations
+FruitConstraints	Grouped-Count	sample-random-4	der	020152	82	confirmed by independent implementations
+FruitConstraints	Grouped-Count	sample-random-4	cxer	<Grouped-Count>82</Grouped-Count>	82	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Holes	sample-minimal	uper	00	0	confirmed by independent implementations
+FruitConstraints	Holes	sample-minimal	aper	00	0	confirmed by independent implementations
+FruitConstraints	Holes	sample-minimal	oer	00	0	confirmed by independent implementations
+FruitConstraints	Holes	sample-minimal	der	020100	0	confirmed by independent implementations
+FruitConstraints	Holes	sample-minimal	cxer	<Holes>0</Holes>	0	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Holes	sample-full	uper	F0	15	confirmed by independent implementations
+FruitConstraints	Holes	sample-full	aper	F0	15	confirmed by independent implementations
+FruitConstraints	Holes	sample-full	oer	0F	15	confirmed by independent implementations
+FruitConstraints	Holes	sample-full	der	02010F	15	confirmed by independent implementations
+FruitConstraints	Holes	sample-full	cxer	<Holes>15</Holes>	15	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Holes	sample-random-0	uper	80	8	confirmed by independent implementations
+FruitConstraints	Holes	sample-random-0	aper	80	8	confirmed by independent implementations
+FruitConstraints	Holes	sample-random-0	oer	08	8	confirmed by independent implementations
+FruitConstraints	Holes	sample-random-0	der	020108	8	confirmed by independent implementations
+FruitConstraints	Holes	sample-random-0	cxer	<Holes>8</Holes>	8	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Holes	sample-random-1	uper	20	2	confirmed by independent implementations
+FruitConstraints	Holes	sample-random-1	aper	20	2	confirmed by independent implementations
+FruitConstraints	Holes	sample-random-1	oer	02	2	confirmed by independent implementations
+FruitConstraints	Holes	sample-random-1	der	020102	2	confirmed by independent implementations
+FruitConstraints	Holes	sample-random-1	cxer	<Holes>2</Holes>	2	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Holes	sample-random-2	uper	D0	13	confirmed by independent implementations
+FruitConstraints	Holes	sample-random-2	aper	D0	13	confirmed by independent implementations
+FruitConstraints	Holes	sample-random-2	oer	0D	13	confirmed by independent implementations
+FruitConstraints	Holes	sample-random-2	der	02010D	13	confirmed by independent implementations
+FruitConstraints	Holes	sample-random-2	cxer	<Holes>13</Holes>	13	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Sparse-Count	sample-minimal	uper	00	0	confirmed by independent implementations
+FruitConstraints	Sparse-Count	sample-minimal	aper	00	0	confirmed by independent implementations
+FruitConstraints	Sparse-Count	sample-minimal	oer	00	0	confirmed by independent implementations
+FruitConstraints	Sparse-Count	sample-minimal	der	020100	0	confirmed by independent implementations
+FruitConstraints	Sparse-Count	sample-minimal	cxer	<Sparse-Count>0</Sparse-Count>	0	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Sparse-Count	sample-full	uper	A0	40	confirmed by independent implementations
+FruitConstraints	Sparse-Count	sample-full	aper	A0	40	confirmed by independent implementations
+FruitConstraints	Sparse-Count	sample-full	oer	28	40	confirmed by independent implementations
+FruitConstraints	Sparse-Count	sample-full	der	020128	40	confirmed by independent implementations
+FruitConstraints	Sparse-Count	sample-full	cxer	<Sparse-Count>40</Sparse-Count>	40	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Sparse-Count	sample-random-0	uper	08	2	confirmed by independent implementations
+FruitConstraints	Sparse-Count	sample-random-0	aper	08	2	confirmed by independent implementations
+FruitConstraints	Sparse-Count	sample-random-0	oer	02	2	confirmed by independent implementations
+FruitConstraints	Sparse-Count	sample-random-0	der	020102	2	confirmed by independent implementations
+FruitConstraints	Sparse-Count	sample-random-0	cxer	<Sparse-Count>2</Sparse-Count>	2	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Sparse-Count	sample-random-1	uper	64	25	confirmed by independent implementations
+FruitConstraints	Sparse-Count	sample-random-1	aper	64	25	confirmed by independent implementations
+FruitConstraints	Sparse-Count	sample-random-1	oer	19	25	confirmed by independent implementations
+FruitConstraints	Sparse-Count	sample-random-1	der	020119	25	confirmed by independent implementations
+FruitConstraints	Sparse-Count	sample-random-1	cxer	<Sparse-Count>25</Sparse-Count>	25	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Sparse-Count	sample-random-2	uper	14	5	confirmed by independent implementations
+FruitConstraints	Sparse-Count	sample-random-2	aper	14	5	confirmed by independent implementations
+FruitConstraints	Sparse-Count	sample-random-2	oer	05	5	confirmed by independent implementations
+FruitConstraints	Sparse-Count	sample-random-2	der	020105	5	confirmed by independent implementations
+FruitConstraints	Sparse-Count	sample-random-2	cxer	<Sparse-Count>5</Sparse-Count>	5	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Sparse-Count	sample-random-4	uper	54	21	confirmed by independent implementations
+FruitConstraints	Sparse-Count	sample-random-4	aper	54	21	confirmed by independent implementations
+FruitConstraints	Sparse-Count	sample-random-4	oer	15	21	confirmed by independent implementations
+FruitConstraints	Sparse-Count	sample-random-4	der	020115	21	confirmed by independent implementations
+FruitConstraints	Sparse-Count	sample-random-4	cxer	<Sparse-Count>21</Sparse-Count>	21	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Not-Zero	sample-minimal	uper	0101	1	confirmed by independent implementations
+FruitConstraints	Not-Zero	sample-minimal	aper	0101	1	confirmed by independent implementations
+FruitConstraints	Not-Zero	sample-minimal	oer	0101	1	confirmed by independent implementations
+FruitConstraints	Not-Zero	sample-minimal	der	020101	1	confirmed by independent implementations
+FruitConstraints	Not-Zero	sample-minimal	cxer	<Not-Zero>1</Not-Zero>	1	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Not-Zero	sample-full	uper	012A	42	confirmed by independent implementations
+FruitConstraints	Not-Zero	sample-full	aper	012A	42	confirmed by independent implementations
+FruitConstraints	Not-Zero	sample-full	oer	012A	42	confirmed by independent implementations
+FruitConstraints	Not-Zero	sample-full	der	02012A	42	confirmed by independent implementations
+FruitConstraints	Not-Zero	sample-full	cxer	<Not-Zero>42</Not-Zero>	42	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Not-Zero	sample-random-0	uper	0200F2	242	confirmed by independent implementations
+FruitConstraints	Not-Zero	sample-random-0	aper	0200F2	242	confirmed by independent implementations
+FruitConstraints	Not-Zero	sample-random-0	oer	0200F2	242	confirmed by independent implementations
+FruitConstraints	Not-Zero	sample-random-0	der	020200F2	242	confirmed by independent implementations
+FruitConstraints	Not-Zero	sample-random-0	cxer	<Not-Zero>242</Not-Zero>	242	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Not-Zero	sample-random-1	uper	0201E3	483	confirmed by independent implementations
+FruitConstraints	Not-Zero	sample-random-1	aper	0201E3	483	confirmed by independent implementations
+FruitConstraints	Not-Zero	sample-random-1	oer	0201E3	483	confirmed by independent implementations
+FruitConstraints	Not-Zero	sample-random-1	der	020201E3	483	confirmed by independent implementations
+FruitConstraints	Not-Zero	sample-random-1	cxer	<Not-Zero>483</Not-Zero>	483	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Not-Zero	sample-random-2	uper	02FF27	-217	confirmed by independent implementations
+FruitConstraints	Not-Zero	sample-random-2	aper	02FF27	-217	confirmed by independent implementations
+FruitConstraints	Not-Zero	sample-random-2	oer	02FF27	-217	confirmed by independent implementations
+FruitConstraints	Not-Zero	sample-random-2	der	0202FF27	-217	confirmed by independent implementations
+FruitConstraints	Not-Zero	sample-random-2	cxer	<Not-Zero>-217</Not-Zero>	-217	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Not-Zero	sample-random-3	uper	02FDD4	-556	confirmed by independent implementations
+FruitConstraints	Not-Zero	sample-random-3	aper	02FDD4	-556	confirmed by independent implementations
+FruitConstraints	Not-Zero	sample-random-3	oer	02FDD4	-556	confirmed by independent implementations
+FruitConstraints	Not-Zero	sample-random-3	der	0202FDD4	-556	confirmed by independent implementations
+FruitConstraints	Not-Zero	sample-random-3	cxer	<Not-Zero>-556</Not-Zero>	-556	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Not-Zero	sample-random-4	uper	0161	97	confirmed by independent implementations
+FruitConstraints	Not-Zero	sample-random-4	aper	0161	97	confirmed by independent implementations
+FruitConstraints	Not-Zero	sample-random-4	oer	0161	97	confirmed by independent implementations
+FruitConstraints	Not-Zero	sample-random-4	der	020161	97	confirmed by independent implementations
+FruitConstraints	Not-Zero	sample-random-4	cxer	<Not-Zero>97</Not-Zero>	97	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Growing-Count	sample-minimal	uper	00	1	confirmed by independent implementations
+FruitConstraints	Growing-Count	sample-minimal	aper	00	1	confirmed by independent implementations
+FruitConstraints	Growing-Count	sample-minimal	oer	0101	1	confirmed by independent implementations
+FruitConstraints	Growing-Count	sample-minimal	der	020101	1	confirmed by independent implementations
+FruitConstraints	Growing-Count	sample-minimal	cxer	<Growing-Count>1</Growing-Count>	1	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Growing-Count	sample-full	uper	40	9	confirmed by independent implementations
+FruitConstraints	Growing-Count	sample-full	aper	40	9	confirmed by independent implementations
+FruitConstraints	Growing-Count	sample-full	oer	0109	9	confirmed by independent implementations
+FruitConstraints	Growing-Count	sample-full	der	020109	9	confirmed by independent implementations
+FruitConstraints	Growing-Count	sample-full	cxer	<Growing-Count>9</Growing-Count>	9	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Growing-Count	sample-random-0	uper	18	4	confirmed by independent implementations
+FruitConstraints	Growing-Count	sample-random-0	aper	18	4	confirmed by independent implementations
+FruitConstraints	Growing-Count	sample-random-0	oer	0104	4	confirmed by independent implementations
+FruitConstraints	Growing-Count	sample-random-0	der	020104	4	confirmed by independent implementations
+FruitConstraints	Growing-Count	sample-random-0	cxer	<Growing-Count>4</Growing-Count>	4	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Growing-Count	sample-random-1	uper	20	5	confirmed by independent implementations
+FruitConstraints	Growing-Count	sample-random-1	aper	20	5	confirmed by independent implementations
+FruitConstraints	Growing-Count	sample-random-1	oer	0105	5	confirmed by independent implementations
+FruitConstraints	Growing-Count	sample-random-1	der	020105	5	confirmed by independent implementations
+FruitConstraints	Growing-Count	sample-random-1	cxer	<Growing-Count>5</Growing-Count>	5	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Growing-Count	sample-random-4	uper	10	3	confirmed by independent implementations
+FruitConstraints	Growing-Count	sample-random-4	aper	10	3	confirmed by independent implementations
+FruitConstraints	Growing-Count	sample-random-4	oer	0103	3	confirmed by independent implementations
+FruitConstraints	Growing-Count	sample-random-4	der	020103	3	confirmed by independent implementations
+FruitConstraints	Growing-Count	sample-random-4	cxer	<Growing-Count>3</Growing-Count>	3	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Crate-Size	sample-minimal	uper	00	2	confirmed by independent implementations
+FruitConstraints	Crate-Size	sample-minimal	aper	00	2	confirmed by independent implementations
+FruitConstraints	Crate-Size	sample-minimal	oer	0102	2	confirmed by independent implementations
+FruitConstraints	Crate-Size	sample-minimal	der	020102	2	confirmed by independent implementations
+FruitConstraints	Crate-Size	sample-minimal	cxer	<Crate-Size>2</Crate-Size>	2	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Crate-Size	sample-full	uper	50	12	confirmed by independent implementations
+FruitConstraints	Crate-Size	sample-full	aper	50	12	confirmed by independent implementations
+FruitConstraints	Crate-Size	sample-full	oer	010C	12	confirmed by independent implementations
+FruitConstraints	Crate-Size	sample-full	der	02010C	12	confirmed by independent implementations
+FruitConstraints	Crate-Size	sample-full	cxer	<Crate-Size>12</Crate-Size>	12	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Crate-Size	sample-random-0	uper	18	5	confirmed by independent implementations
+FruitConstraints	Crate-Size	sample-random-0	aper	18	5	confirmed by independent implementations
+FruitConstraints	Crate-Size	sample-random-0	oer	0105	5	confirmed by independent implementations
+FruitConstraints	Crate-Size	sample-random-0	der	020105	5	confirmed by independent implementations
+FruitConstraints	Crate-Size	sample-random-0	cxer	<Crate-Size>5</Crate-Size>	5	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Crate-Size	sample-random-2	uper	48	11	confirmed by independent implementations
+FruitConstraints	Crate-Size	sample-random-2	aper	48	11	confirmed by independent implementations
+FruitConstraints	Crate-Size	sample-random-2	oer	010B	11	confirmed by independent implementations
+FruitConstraints	Crate-Size	sample-random-2	der	02010B	11	confirmed by independent implementations
+FruitConstraints	Crate-Size	sample-random-2	cxer	<Crate-Size>11</Crate-Size>	11	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Fixed-Crate	sample-minimal	uper	00	2	confirmed by independent implementations
+FruitConstraints	Fixed-Crate	sample-minimal	aper	00	2	confirmed by independent implementations
+FruitConstraints	Fixed-Crate	sample-minimal	der	020102	2	confirmed by independent implementations
+FruitConstraints	Fixed-Crate	sample-minimal	cxer	<Fixed-Crate>2</Fixed-Crate>	2	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Fixed-Crate	sample-full	uper	A0	12	confirmed by independent implementations
+FruitConstraints	Fixed-Crate	sample-full	aper	A0	12	confirmed by independent implementations
+FruitConstraints	Fixed-Crate	sample-full	der	02010C	12	confirmed by independent implementations
+FruitConstraints	Fixed-Crate	sample-full	cxer	<Fixed-Crate>12</Fixed-Crate>	12	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Fixed-Crate	sample-random-0	uper	30	5	confirmed by independent implementations
+FruitConstraints	Fixed-Crate	sample-random-0	aper	30	5	confirmed by independent implementations
+FruitConstraints	Fixed-Crate	sample-random-0	der	020105	5	confirmed by independent implementations
+FruitConstraints	Fixed-Crate	sample-random-0	cxer	<Fixed-Crate>5</Fixed-Crate>	5	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Fixed-Crate	sample-random-2	uper	90	11	confirmed by independent implementations
+FruitConstraints	Fixed-Crate	sample-random-2	aper	90	11	confirmed by independent implementations
+FruitConstraints	Fixed-Crate	sample-random-2	der	02010B	11	confirmed by independent implementations
+FruitConstraints	Fixed-Crate	sample-random-2	cxer	<Fixed-Crate>11</Fixed-Crate>	11	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Open-Crate	sample-minimal	uper	00	2	confirmed by independent implementations
+FruitConstraints	Open-Crate	sample-minimal	aper	00	2	confirmed by independent implementations
+FruitConstraints	Open-Crate	sample-minimal	oer	0102	2	confirmed by independent implementations
+FruitConstraints	Open-Crate	sample-minimal	der	020102	2	confirmed by independent implementations
+FruitConstraints	Open-Crate	sample-minimal	cxer	<Open-Crate>2</Open-Crate>	2	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Open-Crate	sample-full	uper	50	12	confirmed by independent implementations
+FruitConstraints	Open-Crate	sample-full	aper	50	12	confirmed by independent implementations
+FruitConstraints	Open-Crate	sample-full	oer	010C	12	confirmed by independent implementations
+FruitConstraints	Open-Crate	sample-full	der	02010C	12	confirmed by independent implementations
+FruitConstraints	Open-Crate	sample-full	cxer	<Open-Crate>12</Open-Crate>	12	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Open-Crate	sample-random-0	uper	18	5	confirmed by independent implementations
+FruitConstraints	Open-Crate	sample-random-0	aper	18	5	confirmed by independent implementations
+FruitConstraints	Open-Crate	sample-random-0	oer	0105	5	confirmed by independent implementations
+FruitConstraints	Open-Crate	sample-random-0	der	020105	5	confirmed by independent implementations
+FruitConstraints	Open-Crate	sample-random-0	cxer	<Open-Crate>5</Open-Crate>	5	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Open-Crate	sample-random-2	uper	48	11	confirmed by independent implementations
+FruitConstraints	Open-Crate	sample-random-2	aper	48	11	confirmed by independent implementations
+FruitConstraints	Open-Crate	sample-random-2	oer	010B	11	confirmed by independent implementations
+FruitConstraints	Open-Crate	sample-random-2	der	02010B	11	confirmed by independent implementations
+FruitConstraints	Open-Crate	sample-random-2	cxer	<Open-Crate>11</Open-Crate>	11	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Small-Crate	sample-minimal	uper	00	2	confirmed by independent implementations
+FruitConstraints	Small-Crate	sample-minimal	aper	00	2	confirmed by independent implementations
+FruitConstraints	Small-Crate	sample-minimal	oer	02	2	confirmed by independent implementations
+FruitConstraints	Small-Crate	sample-minimal	der	020102	2	confirmed by independent implementations
+FruitConstraints	Small-Crate	sample-minimal	cxer	<Small-Crate>2</Small-Crate>	2	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Small-Crate	sample-full	uper	80	6	confirmed by independent implementations
+FruitConstraints	Small-Crate	sample-full	aper	80	6	confirmed by independent implementations
+FruitConstraints	Small-Crate	sample-full	oer	06	6	confirmed by independent implementations
+FruitConstraints	Small-Crate	sample-full	der	020106	6	confirmed by independent implementations
+FruitConstraints	Small-Crate	sample-full	cxer	<Small-Crate>6</Small-Crate>	6	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Small-Crate	sample-random-0	uper	40	4	confirmed by independent implementations
+FruitConstraints	Small-Crate	sample-random-0	aper	40	4	confirmed by independent implementations
+FruitConstraints	Small-Crate	sample-random-0	oer	04	4	confirmed by independent implementations
+FruitConstraints	Small-Crate	sample-random-0	der	020104	4	confirmed by independent implementations
+FruitConstraints	Small-Crate	sample-random-0	cxer	<Small-Crate>4</Small-Crate>	4	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Small-Crate	sample-random-1	uper	60	5	confirmed by independent implementations
+FruitConstraints	Small-Crate	sample-random-1	aper	60	5	confirmed by independent implementations
+FruitConstraints	Small-Crate	sample-random-1	oer	05	5	confirmed by independent implementations
+FruitConstraints	Small-Crate	sample-random-1	der	020105	5	confirmed by independent implementations
+FruitConstraints	Small-Crate	sample-random-1	cxer	<Small-Crate>5</Small-Crate>	5	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Small-Crate	sample-random-2	uper	20	3	confirmed by independent implementations
+FruitConstraints	Small-Crate	sample-random-2	aper	20	3	confirmed by independent implementations
+FruitConstraints	Small-Crate	sample-random-2	oer	03	3	confirmed by independent implementations
+FruitConstraints	Small-Crate	sample-random-2	der	020103	3	confirmed by independent implementations
+FruitConstraints	Small-Crate	sample-random-2	cxer	<Small-Crate>3</Small-Crate>	3	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Narrow-Crate	sample-minimal	uper	00	3	confirmed by independent implementations
+FruitConstraints	Narrow-Crate	sample-minimal	aper	00	3	confirmed by independent implementations
+FruitConstraints	Narrow-Crate	sample-minimal	oer	03	3	confirmed by independent implementations
+FruitConstraints	Narrow-Crate	sample-minimal	der	020103	3	confirmed by independent implementations
+FruitConstraints	Narrow-Crate	sample-minimal	cxer	<Narrow-Crate>3</Narrow-Crate>	3	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Narrow-Crate	sample-full	uper	80	5	confirmed by independent implementations
+FruitConstraints	Narrow-Crate	sample-full	aper	80	5	confirmed by independent implementations
+FruitConstraints	Narrow-Crate	sample-full	oer	05	5	confirmed by independent implementations
+FruitConstraints	Narrow-Crate	sample-full	der	020105	5	confirmed by independent implementations
+FruitConstraints	Narrow-Crate	sample-full	cxer	<Narrow-Crate>5</Narrow-Crate>	5	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Narrow-Crate	sample-random-1	uper	40	4	confirmed by independent implementations
+FruitConstraints	Narrow-Crate	sample-random-1	aper	40	4	confirmed by independent implementations
+FruitConstraints	Narrow-Crate	sample-random-1	oer	04	4	confirmed by independent implementations
+FruitConstraints	Narrow-Crate	sample-random-1	der	020104	4	confirmed by independent implementations
+FruitConstraints	Narrow-Crate	sample-random-1	cxer	<Narrow-Crate>4</Narrow-Crate>	4	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Same-Crate	sample-minimal	uper	00	2	confirmed by independent implementations
+FruitConstraints	Same-Crate	sample-minimal	aper	00	2	confirmed by independent implementations
+FruitConstraints	Same-Crate	sample-minimal	oer	0102	2	confirmed by independent implementations
+FruitConstraints	Same-Crate	sample-minimal	der	020102	2	confirmed by independent implementations
+FruitConstraints	Same-Crate	sample-minimal	cxer	<Same-Crate>2</Same-Crate>	2	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Same-Crate	sample-full	uper	50	12	confirmed by independent implementations
+FruitConstraints	Same-Crate	sample-full	aper	50	12	confirmed by independent implementations
+FruitConstraints	Same-Crate	sample-full	oer	010C	12	confirmed by independent implementations
+FruitConstraints	Same-Crate	sample-full	der	02010C	12	confirmed by independent implementations
+FruitConstraints	Same-Crate	sample-full	cxer	<Same-Crate>12</Same-Crate>	12	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Same-Crate	sample-random-0	uper	18	5	confirmed by independent implementations
+FruitConstraints	Same-Crate	sample-random-0	aper	18	5	confirmed by independent implementations
+FruitConstraints	Same-Crate	sample-random-0	oer	0105	5	confirmed by independent implementations
+FruitConstraints	Same-Crate	sample-random-0	der	020105	5	confirmed by independent implementations
+FruitConstraints	Same-Crate	sample-random-0	cxer	<Same-Crate>5</Same-Crate>	5	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Same-Crate	sample-random-2	uper	48	11	confirmed by independent implementations
+FruitConstraints	Same-Crate	sample-random-2	aper	48	11	confirmed by independent implementations
+FruitConstraints	Same-Crate	sample-random-2	oer	010B	11	confirmed by independent implementations
+FruitConstraints	Same-Crate	sample-random-2	der	02010B	11	confirmed by independent implementations
+FruitConstraints	Same-Crate	sample-random-2	cxer	<Same-Crate>11</Same-Crate>	11	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Between	sample-minimal	uper	00	1	confirmed by independent implementations
+FruitConstraints	Between	sample-minimal	aper	00	1	confirmed by independent implementations
+FruitConstraints	Between	sample-minimal	oer	01	1	confirmed by independent implementations
+FruitConstraints	Between	sample-minimal	der	020101	1	confirmed by independent implementations
+FruitConstraints	Between	sample-minimal	cxer	<Between>1</Between>	1	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Between	sample-full	uper	80	9	confirmed by independent implementations
+FruitConstraints	Between	sample-full	aper	80	9	confirmed by independent implementations
+FruitConstraints	Between	sample-full	oer	09	9	confirmed by independent implementations
+FruitConstraints	Between	sample-full	der	020109	9	confirmed by independent implementations
+FruitConstraints	Between	sample-full	cxer	<Between>9</Between>	9	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Between	sample-random-0	uper	30	4	confirmed by independent implementations
+FruitConstraints	Between	sample-random-0	aper	30	4	confirmed by independent implementations
+FruitConstraints	Between	sample-random-0	oer	04	4	confirmed by independent implementations
+FruitConstraints	Between	sample-random-0	der	020104	4	confirmed by independent implementations
+FruitConstraints	Between	sample-random-0	cxer	<Between>4</Between>	4	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Between	sample-random-1	uper	40	5	confirmed by independent implementations
+FruitConstraints	Between	sample-random-1	aper	40	5	confirmed by independent implementations
+FruitConstraints	Between	sample-random-1	oer	05	5	confirmed by independent implementations
+FruitConstraints	Between	sample-random-1	der	020105	5	confirmed by independent implementations
+FruitConstraints	Between	sample-random-1	cxer	<Between>5</Between>	5	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Between	sample-random-3	uper	60	7	confirmed by independent implementations
+FruitConstraints	Between	sample-random-3	aper	60	7	confirmed by independent implementations
+FruitConstraints	Between	sample-random-3	oer	07	7	confirmed by independent implementations
+FruitConstraints	Between	sample-random-3	der	020107	7	confirmed by independent implementations
+FruitConstraints	Between	sample-random-3	cxer	<Between>7</Between>	7	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Between	sample-random-4	uper	20	3	confirmed by independent implementations
+FruitConstraints	Between	sample-random-4	aper	20	3	confirmed by independent implementations
+FruitConstraints	Between	sample-random-4	oer	03	3	confirmed by independent implementations
+FruitConstraints	Between	sample-random-4	der	020103	3	confirmed by independent implementations
+FruitConstraints	Between	sample-random-4	cxer	<Between>3</Between>	3	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Below-Zero	sample-minimal	uper	01FF	-1	confirmed by independent implementations
+FruitConstraints	Below-Zero	sample-minimal	aper	01FF	-1	confirmed by independent implementations
+FruitConstraints	Below-Zero	sample-minimal	oer	01FF	-1	confirmed by independent implementations
+FruitConstraints	Below-Zero	sample-minimal	der	0201FF	-1	confirmed by independent implementations
+FruitConstraints	Below-Zero	sample-minimal	cxer	<Below-Zero>-1</Below-Zero>	-1	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Below-Zero	sample-random-0	uper	02FD09	-759	confirmed by independent implementations
+FruitConstraints	Below-Zero	sample-random-0	aper	02FD09	-759	confirmed by independent implementations
+FruitConstraints	Below-Zero	sample-random-0	oer	02FD09	-759	confirmed by independent implementations
+FruitConstraints	Below-Zero	sample-random-0	der	0202FD09	-759	confirmed by independent implementations
+FruitConstraints	Below-Zero	sample-random-0	cxer	<Below-Zero>-759</Below-Zero>	-759	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Below-Zero	sample-random-1	uper	02FDFA	-518	confirmed by independent implementations
+FruitConstraints	Below-Zero	sample-random-1	aper	02FDFA	-518	confirmed by independent implementations
+FruitConstraints	Below-Zero	sample-random-1	oer	02FDFA	-518	confirmed by independent implementations
+FruitConstraints	Below-Zero	sample-random-1	der	0202FDFA	-518	confirmed by independent implementations
+FruitConstraints	Below-Zero	sample-random-1	cxer	<Below-Zero>-518</Below-Zero>	-518	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Below-Zero	sample-random-2	uper	02FB3E	-1218	confirmed by independent implementations
+FruitConstraints	Below-Zero	sample-random-2	aper	02FB3E	-1218	confirmed by independent implementations
+FruitConstraints	Below-Zero	sample-random-2	oer	02FB3E	-1218	confirmed by independent implementations
+FruitConstraints	Below-Zero	sample-random-2	der	0202FB3E	-1218	confirmed by independent implementations
+FruitConstraints	Below-Zero	sample-random-2	cxer	<Below-Zero>-1218</Below-Zero>	-1218	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Below-Zero	sample-random-3	uper	02F9EB	-1557	confirmed by independent implementations
+FruitConstraints	Below-Zero	sample-random-3	aper	02F9EB	-1557	confirmed by independent implementations
+FruitConstraints	Below-Zero	sample-random-3	oer	02F9EB	-1557	confirmed by independent implementations
+FruitConstraints	Below-Zero	sample-random-3	der	0202F9EB	-1557	confirmed by independent implementations
+FruitConstraints	Below-Zero	sample-random-3	cxer	<Below-Zero>-1557</Below-Zero>	-1557	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Below-Zero	sample-random-4	uper	02FC78	-904	confirmed by independent implementations
+FruitConstraints	Below-Zero	sample-random-4	aper	02FC78	-904	confirmed by independent implementations
+FruitConstraints	Below-Zero	sample-random-4	oer	02FC78	-904	confirmed by independent implementations
+FruitConstraints	Below-Zero	sample-random-4	der	0202FC78	-904	confirmed by independent implementations
+FruitConstraints	Below-Zero	sample-random-4	cxer	<Below-Zero>-904</Below-Zero>	-904	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Above-Five	sample-minimal	uper	0100	6	confirmed by independent implementations
+FruitConstraints	Above-Five	sample-minimal	aper	0100	6	confirmed by independent implementations
+FruitConstraints	Above-Five	sample-minimal	oer	0106	6	confirmed by independent implementations
+FruitConstraints	Above-Five	sample-minimal	der	020106	6	confirmed by independent implementations
+FruitConstraints	Above-Five	sample-minimal	cxer	<Above-Five>6</Above-Five>	6	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Above-Five	sample-full	uper	0124	42	confirmed by independent implementations
+FruitConstraints	Above-Five	sample-full	aper	0124	42	confirmed by independent implementations
+FruitConstraints	Above-Five	sample-full	oer	012A	42	confirmed by independent implementations
+FruitConstraints	Above-Five	sample-full	der	02012A	42	confirmed by independent implementations
+FruitConstraints	Above-Five	sample-full	cxer	<Above-Five>42</Above-Five>	42	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Above-Five	sample-random-0	uper	0204DA	1248	confirmed by independent implementations
+FruitConstraints	Above-Five	sample-random-0	aper	0204DA	1248	confirmed by independent implementations
+FruitConstraints	Above-Five	sample-random-0	oer	0204E0	1248	confirmed by independent implementations
+FruitConstraints	Above-Five	sample-random-0	der	020204E0	1248	confirmed by independent implementations
+FruitConstraints	Above-Five	sample-random-0	cxer	<Above-Five>1248</Above-Five>	1248	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Above-Five	sample-random-1	uper	0205CB	1489	confirmed by independent implementations
+FruitConstraints	Above-Five	sample-random-1	aper	0205CB	1489	confirmed by independent implementations
+FruitConstraints	Above-Five	sample-random-1	oer	0205D1	1489	confirmed by independent implementations
+FruitConstraints	Above-Five	sample-random-1	der	020205D1	1489	confirmed by independent implementations
+FruitConstraints	Above-Five	sample-random-1	cxer	<Above-Five>1489</Above-Five>	1489	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Above-Five	sample-random-2	uper	02030F	789	confirmed by independent implementations
+FruitConstraints	Above-Five	sample-random-2	aper	02030F	789	confirmed by independent implementations
+FruitConstraints	Above-Five	sample-random-2	oer	020315	789	confirmed by independent implementations
+FruitConstraints	Above-Five	sample-random-2	der	02020315	789	confirmed by independent implementations
+FruitConstraints	Above-Five	sample-random-2	cxer	<Above-Five>789</Above-Five>	789	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Above-Five	sample-random-3	uper	0201BC	450	confirmed by independent implementations
+FruitConstraints	Above-Five	sample-random-3	aper	0201BC	450	confirmed by independent implementations
+FruitConstraints	Above-Five	sample-random-3	oer	0201C2	450	confirmed by independent implementations
+FruitConstraints	Above-Five	sample-random-3	der	020201C2	450	confirmed by independent implementations
+FruitConstraints	Above-Five	sample-random-3	cxer	<Above-Five>450</Above-Five>	450	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Above-Five	sample-random-4	uper	020449	1103	confirmed by independent implementations
+FruitConstraints	Above-Five	sample-random-4	aper	020449	1103	confirmed by independent implementations
+FruitConstraints	Above-Five	sample-random-4	oer	02044F	1103	confirmed by independent implementations
+FruitConstraints	Above-Five	sample-random-4	der	0202044F	1103	confirmed by independent implementations
+FruitConstraints	Above-Five	sample-random-4	cxer	<Above-Five>1103</Above-Five>	1103	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Always-Ripe	sample-minimal	uper	80	true	confirmed by independent implementations
+FruitConstraints	Always-Ripe	sample-minimal	aper	80	true	confirmed by independent implementations
+FruitConstraints	Always-Ripe	sample-minimal	oer	FF	true	confirmed by independent implementations
+FruitConstraints	Always-Ripe	sample-minimal	der	0101FF	true	confirmed by independent implementations
+FruitConstraints	Always-Ripe	sample-minimal	cxer	<Always-Ripe><true/></Always-Ripe>	true	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Ripe-Too	sample-minimal	uper	80	true	confirmed by independent implementations
+FruitConstraints	Ripe-Too	sample-minimal	aper	80	true	confirmed by independent implementations
+FruitConstraints	Ripe-Too	sample-minimal	oer	FF	true	confirmed by independent implementations
+FruitConstraints	Ripe-Too	sample-minimal	der	0101FF	true	confirmed by independent implementations
+FruitConstraints	Ripe-Too	sample-minimal	cxer	<Ripe-Too><true/></Ripe-Too>	true	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Taste	sample-minimal	uper	00	"sour"	confirmed by independent implementations
+FruitConstraints	Taste	sample-minimal	aper	00	"sour"	confirmed by independent implementations
+FruitConstraints	Taste	sample-minimal	oer	00	"sour"	confirmed by independent implementations
+FruitConstraints	Taste	sample-minimal	der	0A0100	"sour"	confirmed by independent implementations
+FruitConstraints	Taste	sample-minimal	cxer	<Taste><sour/></Taste>	"sour"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Taste	sample-full	uper	80	"bitter"	confirmed by independent implementations
+FruitConstraints	Taste	sample-full	aper	80	"bitter"	confirmed by independent implementations
+FruitConstraints	Taste	sample-full	oer	02	"bitter"	confirmed by independent implementations
+FruitConstraints	Taste	sample-full	der	0A0102	"bitter"	confirmed by independent implementations
+FruitConstraints	Taste	sample-full	cxer	<Taste><bitter/></Taste>	"bitter"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Taste	sample-random-2	uper	40	"sweet"	confirmed by independent implementations
+FruitConstraints	Taste	sample-random-2	aper	40	"sweet"	confirmed by independent implementations
+FruitConstraints	Taste	sample-random-2	oer	01	"sweet"	confirmed by independent implementations
+FruitConstraints	Taste	sample-random-2	der	0A0101	"sweet"	confirmed by independent implementations
+FruitConstraints	Taste	sample-random-2	cxer	<Taste><sweet/></Taste>	"sweet"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Sweet-Only	sample-minimal	uper	40	"sweet"	confirmed by independent implementations
+FruitConstraints	Sweet-Only	sample-minimal	aper	40	"sweet"	confirmed by independent implementations
+FruitConstraints	Sweet-Only	sample-minimal	oer	01	"sweet"	confirmed by independent implementations
+FruitConstraints	Sweet-Only	sample-minimal	der	0A0101	"sweet"	confirmed by independent implementations
+FruitConstraints	Sweet-Only	sample-minimal	cxer	<Sweet-Only><sweet/></Sweet-Only>	"sweet"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Size-Choices	sample-minimal	uper	000000	"0000"	confirmed by independent implementations
+FruitConstraints	Size-Choices	sample-minimal	aper	000000	"0000"	confirmed by independent implementations
+FruitConstraints	Size-Choices	sample-minimal	oer	020000	"0000"	confirmed by independent implementations
+FruitConstraints	Size-Choices	sample-minimal	der	04020000	"0000"	confirmed by independent implementations
+FruitConstraints	Size-Choices	sample-minimal	cxer	<Size-Choices>0000</Size-Choices>	"0000"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Size-Choices	sample-full	uper	8020406080A0C0	"010203040506"	confirmed by independent implementations
+FruitConstraints	Size-Choices	sample-full	aper	80010203040506	"010203040506"	confirmed by independent implementations
+FruitConstraints	Size-Choices	sample-full	oer	06010203040506	"010203040506"	confirmed by independent implementations
+FruitConstraints	Size-Choices	sample-full	der	0406010203040506	"010203040506"	confirmed by independent implementations
+FruitConstraints	Size-Choices	sample-full	cxer	<Size-Choices>010203040506</Size-Choices>	"010203040506"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Size-Choices	sample-random-0	uper	5672E9DB20	"B3974ED9"	confirmed by independent implementations
+FruitConstraints	Size-Choices	sample-random-0	aper	40B3974ED9	"B3974ED9"	confirmed by independent implementations
+FruitConstraints	Size-Choices	sample-random-0	oer	04B3974ED9	"B3974ED9"	confirmed by independent implementations
+FruitConstraints	Size-Choices	sample-random-0	der	0404B3974ED9	"B3974ED9"	confirmed by independent implementations
+FruitConstraints	Size-Choices	sample-random-0	cxer	<Size-Choices>B3974ED9</Size-Choices>	"B3974ED9"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Size-Choices	sample-random-1	uper	175BE0	"BADF"	confirmed by independent implementations
+FruitConstraints	Size-Choices	sample-random-1	aper	00BADF	"BADF"	confirmed by independent implementations
+FruitConstraints	Size-Choices	sample-random-1	oer	02BADF	"BADF"	confirmed by independent implementations
+FruitConstraints	Size-Choices	sample-random-1	der	0402BADF	"BADF"	confirmed by independent implementations
+FruitConstraints	Size-Choices	sample-random-1	cxer	<Size-Choices>BADF</Size-Choices>	"BADF"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Size-Choices	sample-random-2	uper	1D4000	"EA00"	confirmed by independent implementations
+FruitConstraints	Size-Choices	sample-random-2	aper	00EA00	"EA00"	confirmed by independent implementations
+FruitConstraints	Size-Choices	sample-random-2	oer	02EA00	"EA00"	confirmed by independent implementations
+FruitConstraints	Size-Choices	sample-random-2	der	0402EA00	"EA00"	confirmed by independent implementations
+FruitConstraints	Size-Choices	sample-random-2	cxer	<Size-Choices>EA00</Size-Choices>	"EA00"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Size-Choices	sample-random-3	uper	163E00	"B1F0"	confirmed by independent implementations
+FruitConstraints	Size-Choices	sample-random-3	aper	00B1F0	"B1F0"	confirmed by independent implementations
+FruitConstraints	Size-Choices	sample-random-3	oer	02B1F0	"B1F0"	confirmed by independent implementations
+FruitConstraints	Size-Choices	sample-random-3	der	0402B1F0	"B1F0"	confirmed by independent implementations
+FruitConstraints	Size-Choices	sample-random-3	cxer	<Size-Choices>B1F0</Size-Choices>	"B1F0"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Size-Choices	sample-random-4	uper	415CF51660	"0AE7A8B3"	confirmed by independent implementations
+FruitConstraints	Size-Choices	sample-random-4	aper	400AE7A8B3	"0AE7A8B3"	confirmed by independent implementations
+FruitConstraints	Size-Choices	sample-random-4	oer	040AE7A8B3	"0AE7A8B3"	confirmed by independent implementations
+FruitConstraints	Size-Choices	sample-random-4	der	04040AE7A8B3	"0AE7A8B3"	confirmed by independent implementations
+FruitConstraints	Size-Choices	sample-random-4	cxer	<Size-Choices>0AE7A8B3</Size-Choices>	"0AE7A8B3"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Size-Pair	sample-minimal	uper	000000	"0000"	confirmed by independent implementations
+FruitConstraints	Size-Pair	sample-minimal	aper	000000	"0000"	confirmed by independent implementations
+FruitConstraints	Size-Pair	sample-minimal	oer	020000	"0000"	confirmed by independent implementations
+FruitConstraints	Size-Pair	sample-minimal	der	04020000	"0000"	confirmed by independent implementations
+FruitConstraints	Size-Pair	sample-minimal	cxer	<Size-Pair>0000</Size-Pair>	"0000"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Size-Pair	sample-full	uper	C04080C10140	"0102030405"	confirmed by independent implementations
+FruitConstraints	Size-Pair	sample-full	aper	C00102030405	"0102030405"	confirmed by independent implementations
+FruitConstraints	Size-Pair	sample-full	oer	050102030405	"0102030405"	confirmed by independent implementations
+FruitConstraints	Size-Pair	sample-full	der	04050102030405	"0102030405"	confirmed by independent implementations
+FruitConstraints	Size-Pair	sample-full	cxer	<Size-Pair>0102030405</Size-Pair>	"0102030405"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Size-Pair	sample-random-0	uper	13AA40	"4EA9"	confirmed by independent implementations
+FruitConstraints	Size-Pair	sample-random-0	aper	004EA9	"4EA9"	confirmed by independent implementations
+FruitConstraints	Size-Pair	sample-random-0	oer	024EA9	"4EA9"	confirmed by independent implementations
+FruitConstraints	Size-Pair	sample-random-0	der	04024EA9	"4EA9"	confirmed by independent implementations
+FruitConstraints	Size-Pair	sample-random-0	cxer	<Size-Pair>4EA9</Size-Pair>	"4EA9"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Size-Pair	sample-random-1	uper	2C6900	"B1A4"	confirmed by independent implementations
+FruitConstraints	Size-Pair	sample-random-1	aper	00B1A4	"B1A4"	confirmed by independent implementations
+FruitConstraints	Size-Pair	sample-random-1	oer	02B1A4	"B1A4"	confirmed by independent implementations
+FruitConstraints	Size-Pair	sample-random-1	der	0402B1A4	"B1A4"	confirmed by independent implementations
+FruitConstraints	Size-Pair	sample-random-1	cxer	<Size-Pair>B1A4</Size-Pair>	"B1A4"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Size-Pair	sample-random-2	uper	C18434523A40	"0610D148E9"	confirmed by independent implementations
+FruitConstraints	Size-Pair	sample-random-2	aper	C00610D148E9	"0610D148E9"	confirmed by independent implementations
+FruitConstraints	Size-Pair	sample-random-2	oer	050610D148E9	"0610D148E9"	confirmed by independent implementations
+FruitConstraints	Size-Pair	sample-random-2	der	04050610D148E9	"0610D148E9"	confirmed by independent implementations
+FruitConstraints	Size-Pair	sample-random-2	cxer	<Size-Pair>0610D148E9</Size-Pair>	"0610D148E9"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Size-Pair	sample-random-3	uper	04B240	"12C9"	confirmed by independent implementations
+FruitConstraints	Size-Pair	sample-random-3	aper	0012C9	"12C9"	confirmed by independent implementations
+FruitConstraints	Size-Pair	sample-random-3	oer	0212C9	"12C9"	confirmed by independent implementations
+FruitConstraints	Size-Pair	sample-random-3	der	040212C9	"12C9"	confirmed by independent implementations
+FruitConstraints	Size-Pair	sample-random-3	cxer	<Size-Pair>12C9</Size-Pair>	"12C9"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Size-Pair	sample-random-4	uper	354700	"D51C"	confirmed by independent implementations
+FruitConstraints	Size-Pair	sample-random-4	aper	00D51C	"D51C"	confirmed by independent implementations
+FruitConstraints	Size-Pair	sample-random-4	oer	02D51C	"D51C"	confirmed by independent implementations
+FruitConstraints	Size-Pair	sample-random-4	der	0402D51C	"D51C"	confirmed by independent implementations
+FruitConstraints	Size-Pair	sample-random-4	cxer	<Size-Pair>D51C</Size-Pair>	"D51C"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Size-Gap	sample-minimal	uper	0000	"00"	confirmed by independent implementations
+FruitConstraints	Size-Gap	sample-minimal	aper	0000	"00"	confirmed by independent implementations
+FruitConstraints	Size-Gap	sample-minimal	oer	0100	"00"	confirmed by independent implementations
+FruitConstraints	Size-Gap	sample-minimal	der	040100	"00"	confirmed by independent implementations
+FruitConstraints	Size-Gap	sample-minimal	cxer	<Size-Gap>00</Size-Gap>	"00"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Size-Gap	sample-full	uper	E020406080A0C0E100	"0102030405060708"	confirmed by independent implementations
+FruitConstraints	Size-Gap	sample-full	aper	E00102030405060708	"0102030405060708"	confirmed by independent implementations
+FruitConstraints	Size-Gap	sample-full	oer	080102030405060708	"0102030405060708"	confirmed by independent implementations
+FruitConstraints	Size-Gap	sample-full	der	04080102030405060708	"0102030405060708"	confirmed by independent implementations
+FruitConstraints	Size-Gap	sample-full	cxer	<Size-Gap>0102030405060708</Size-Gap>	"0102030405060708"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Size-Gap	sample-random-0	uper	8A15DFCA7B20	"50AEFE53D9"	confirmed by independent implementations
+FruitConstraints	Size-Gap	sample-random-0	aper	8050AEFE53D9	"50AEFE53D9"	confirmed by independent implementations
+FruitConstraints	Size-Gap	sample-random-0	oer	0550AEFE53D9	"50AEFE53D9"	confirmed by independent implementations
+FruitConstraints	Size-Gap	sample-random-0	der	040550AEFE53D9	"50AEFE53D9"	confirmed by independent implementations
+FruitConstraints	Size-Gap	sample-random-0	cxer	<Size-Gap>50AEFE53D9</Size-Gap>	"50AEFE53D9"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Size-Gap	sample-random-1	uper	363480	"B1A4"	confirmed by independent implementations
+FruitConstraints	Size-Gap	sample-random-1	aper	20B1A4	"B1A4"	confirmed by independent implementations
+FruitConstraints	Size-Gap	sample-random-1	oer	02B1A4	"B1A4"	confirmed by independent implementations
+FruitConstraints	Size-Gap	sample-random-1	der	0402B1A4	"B1A4"	confirmed by independent implementations
+FruitConstraints	Size-Gap	sample-random-1	cxer	<Size-Gap>B1A4</Size-Gap>	"B1A4"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Size-Gap	sample-random-2	uper	C0C21A290C46DD20	"0610D1486236E9"	confirmed by independent implementations
+FruitConstraints	Size-Gap	sample-random-2	aper	C00610D1486236E9	"0610D1486236E9"	confirmed by independent implementations
+FruitConstraints	Size-Gap	sample-random-2	oer	070610D1486236E9	"0610D1486236E9"	confirmed by independent implementations
+FruitConstraints	Size-Gap	sample-random-2	der	04070610D1486236E9	"0610D1486236E9"	confirmed by independent implementations
+FruitConstraints	Size-Gap	sample-random-2	cxer	<Size-Gap>0610D1486236E9</Size-Gap>	"0610D1486236E9"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Size-Gap	sample-random-3	uper	84D6E3D71E00	"26B71EB8F0"	confirmed by independent implementations
+FruitConstraints	Size-Gap	sample-random-3	aper	8026B71EB8F0	"26B71EB8F0"	confirmed by independent implementations
+FruitConstraints	Size-Gap	sample-random-3	oer	0526B71EB8F0	"26B71EB8F0"	confirmed by independent implementations
+FruitConstraints	Size-Gap	sample-random-3	der	040526B71EB8F0	"26B71EB8F0"	confirmed by independent implementations
+FruitConstraints	Size-Gap	sample-random-3	cxer	<Size-Gap>26B71EB8F0</Size-Gap>	"26B71EB8F0"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Size-Gap	sample-random-4	uper	0380	"1C"	confirmed by independent implementations
+FruitConstraints	Size-Gap	sample-random-4	aper	001C	"1C"	confirmed by independent implementations
+FruitConstraints	Size-Gap	sample-random-4	oer	011C	"1C"	confirmed by independent implementations
+FruitConstraints	Size-Gap	sample-random-4	der	04011C	"1C"	confirmed by independent implementations
+FruitConstraints	Size-Gap	sample-random-4	cxer	<Size-Gap>1C</Size-Gap>	"1C"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Seed-Codes	sample-minimal	uper	00	[]	confirmed by independent implementations
+FruitConstraints	Seed-Codes	sample-minimal	aper	00	[]	confirmed by independent implementations
+FruitConstraints	Seed-Codes	sample-minimal	oer	0100	[]	confirmed by independent implementations
+FruitConstraints	Seed-Codes	sample-minimal	der	3000	[]	confirmed by independent implementations
+FruitConstraints	Seed-Codes	sample-minimal	cxer	<Seed-Codes/>	[]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Seed-Codes	sample-full	uper	0360C583160C40	["01","01","01"]	confirmed by independent implementations
+FruitConstraints	Seed-Codes	sample-full	aper	03303130313031	["01","01","01"]	confirmed by independent implementations
+FruitConstraints	Seed-Codes	sample-full	oer	0103303130313031	["01","01","01"]	confirmed by independent implementations
+FruitConstraints	Seed-Codes	sample-full	der	300C1A0230311A0230311A023031	["01","01","01"]	confirmed by independent implementations
+FruitConstraints	Seed-Codes	sample-full	cxer	<Seed-Codes><VisibleString>01</VisibleString><VisibleString>01</VisibleString><VisibleString>01</VisibleString></Seed-Codes>	["01","01","01"]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Seed-Codes	sample-random-0	uper	02CF4A2320	["gR","D2"]	confirmed by independent implementations
+FruitConstraints	Seed-Codes	sample-random-0	aper	0267524432	["gR","D2"]	confirmed by independent implementations
+FruitConstraints	Seed-Codes	sample-random-0	oer	010267524432	["gR","D2"]	confirmed by independent implementations
+FruitConstraints	Seed-Codes	sample-random-0	der	30081A0267521A024432	["gR","D2"]	confirmed by independent implementations
+FruitConstraints	Seed-Codes	sample-random-0	cxer	<Seed-Codes><VisibleString>gR</VisibleString><VisibleString>D2</VisibleString></Seed-Codes>	["gR","D2"]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Seed-Codes	sample-random-2	uper	038DAF46263B00	["Fk","hb","1l"]	confirmed by independent implementations
+FruitConstraints	Seed-Codes	sample-random-2	aper	03466B6862316C	["Fk","hb","1l"]	confirmed by independent implementations
+FruitConstraints	Seed-Codes	sample-random-2	oer	0103466B6862316C	["Fk","hb","1l"]	confirmed by independent implementations
+FruitConstraints	Seed-Codes	sample-random-2	der	300C1A02466B1A0268621A02316C	["Fk","hb","1l"]	confirmed by independent implementations
+FruitConstraints	Seed-Codes	sample-random-2	cxer	<Seed-Codes><VisibleString>Fk</VisibleString><VisibleString>hb</VisibleString><VisibleString>1l</VisibleString></Seed-Codes>	["Fk","hb","1l"]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Seed-Codes	sample-random-3	uper	02991BCED0	["LF","ym"]	confirmed by independent implementations
+FruitConstraints	Seed-Codes	sample-random-3	aper	024C46796D	["LF","ym"]	confirmed by independent implementations
+FruitConstraints	Seed-Codes	sample-random-3	oer	01024C46796D	["LF","ym"]	confirmed by independent implementations
+FruitConstraints	Seed-Codes	sample-random-3	der	30081A024C461A02796D	["LF","ym"]	confirmed by independent implementations
+FruitConstraints	Seed-Codes	sample-random-3	cxer	<Seed-Codes><VisibleString>LF</VisibleString><VisibleString>ym</VisibleString></Seed-Codes>	["LF","ym"]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Seed-Pair	sample-minimal	uper	0000	["",""]	confirmed by independent implementations
+FruitConstraints	Seed-Pair	sample-minimal	aper	0000	["",""]	confirmed by independent implementations
+FruitConstraints	Seed-Pair	sample-minimal	oer	01020000	["",""]	confirmed by independent implementations
+FruitConstraints	Seed-Pair	sample-minimal	der	30041A001A00	["",""]	confirmed by independent implementations
+FruitConstraints	Seed-Pair	sample-minimal	cxer	<Seed-Pair><VisibleString/><VisibleString/></Seed-Pair>	["",""]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Seed-Pair	sample-full	uper	0860C593368D5B370860C593368D5B37	["01234567","01234567"]	confirmed by independent implementations
+FruitConstraints	Seed-Pair	sample-full	aper	083031323334353637083031323334353637	["01234567","01234567"]	confirmed by independent implementations
+FruitConstraints	Seed-Pair	sample-full	oer	0102083031323334353637083031323334353637	["01234567","01234567"]	confirmed by independent implementations
+FruitConstraints	Seed-Pair	sample-full	der	30141A0830313233343536371A083031323334353637	["01234567","01234567"]	confirmed by independent implementations
+FruitConstraints	Seed-Pair	sample-full	cxer	<Seed-Pair><VisibleString>01234567</VisibleString><VisibleString>01234567</VisibleString></Seed-Pair>	["01234567","01234567"]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Seed-Pair	sample-random-0	uper	03A511900E40	["RD2","d"]	confirmed by independent implementations
+FruitConstraints	Seed-Pair	sample-random-0	aper	035244320164	["RD2","d"]	confirmed by independent implementations
+FruitConstraints	Seed-Pair	sample-random-0	oer	0102035244320164	["RD2","d"]	confirmed by independent implementations
+FruitConstraints	Seed-Pair	sample-random-0	der	30081A035244321A0164	["RD2","d"]	confirmed by independent implementations
+FruitConstraints	Seed-Pair	sample-random-0	cxer	<Seed-Pair><VisibleString>RD2</VisibleString><VisibleString>d</VisibleString></Seed-Pair>	["RD2","d"]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Seed-Pair	sample-random-1	uper	0487AE47007EAD6A54830B98	["CkHp","u5TTABs"]	confirmed by independent implementations
+FruitConstraints	Seed-Pair	sample-random-1	aper	04436B48700775355454414273	["CkHp","u5TTABs"]	confirmed by independent implementations
+FruitConstraints	Seed-Pair	sample-random-1	oer	010204436B48700775355454414273	["CkHp","u5TTABs"]	confirmed by independent implementations
+FruitConstraints	Seed-Pair	sample-random-1	der	300F1A04436B48701A0775355454414273	["CkHp","u5TTABs"]	confirmed by independent implementations
+FruitConstraints	Seed-Pair	sample-random-1	cxer	<Seed-Pair><VisibleString>CkHp</VisibleString><VisibleString>u5TTABs</VisibleString></Seed-Pair>	["CkHp","u5TTABs"]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Seed-Pair	sample-random-3	uper	068DE76DAEDB00A878	["FymZvl","Px"]	confirmed by independent implementations
+FruitConstraints	Seed-Pair	sample-random-3	aper	0646796D5A766C025078	["FymZvl","Px"]	confirmed by independent implementations
+FruitConstraints	Seed-Pair	sample-random-3	oer	01020646796D5A766C025078	["FymZvl","Px"]	confirmed by independent implementations
+FruitConstraints	Seed-Pair	sample-random-3	der	300C1A0646796D5A766C1A025078	["FymZvl","Px"]	confirmed by independent implementations
+FruitConstraints	Seed-Pair	sample-random-3	cxer	<Seed-Pair><VisibleString>FymZvl</VisibleString><VisibleString>Px</VisibleString></Seed-Pair>	["FymZvl","Px"]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Seed-Pair	sample-random-4	uper	02DD3000	["nL",""]	confirmed by independent implementations
+FruitConstraints	Seed-Pair	sample-random-4	aper	026E4C00	["nL",""]	confirmed by independent implementations
+FruitConstraints	Seed-Pair	sample-random-4	oer	0102026E4C00	["nL",""]	confirmed by independent implementations
+FruitConstraints	Seed-Pair	sample-random-4	der	30061A026E4C1A00	["nL",""]	confirmed by independent implementations
+FruitConstraints	Seed-Pair	sample-random-4	cxer	<Seed-Pair><VisibleString>nL</VisibleString><VisibleString/></Seed-Pair>	["nL",""]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Seed-Few	sample-minimal	uper	1831	["01"]	confirmed by independent implementations
+FruitConstraints	Seed-Few	sample-minimal	aper	0C0C40	["01"]	confirmed by independent implementations
+FruitConstraints	Seed-Few	sample-minimal	oer	01013031	["01"]	confirmed by independent implementations
+FruitConstraints	Seed-Few	sample-minimal	der	30041A023031	["01"]	confirmed by independent implementations
+FruitConstraints	Seed-Few	sample-minimal	cxer	<Seed-Few><VisibleString>01</VisibleString></Seed-Few>	["01"]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Seed-Few	sample-full	uper	983160C58310	["01","01","01"]	confirmed by independent implementations
+FruitConstraints	Seed-Few	sample-full	aper	8C0C4C0C4C0C40	["01","01","01"]	confirmed by independent implementations
+FruitConstraints	Seed-Few	sample-full	oer	0103303130313031	["01","01","01"]	confirmed by independent implementations
+FruitConstraints	Seed-Few	sample-full	der	300C1A0230311A0230311A023031	["01","01","01"]	confirmed by independent implementations
+FruitConstraints	Seed-Few	sample-full	cxer	<Seed-Few><VisibleString>01</VisibleString><VisibleString>01</VisibleString><VisibleString>01</VisibleString></Seed-Few>	["01","01","01"]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Seed-Few	sample-random-0	uper	2944	["RD"]	confirmed by independent implementations
+FruitConstraints	Seed-Few	sample-random-0	aper	149100	["RD"]	confirmed by independent implementations
+FruitConstraints	Seed-Few	sample-random-0	oer	01015244	["RD"]	confirmed by independent implementations
+FruitConstraints	Seed-Few	sample-random-0	der	30041A025244	["RD"]	confirmed by independent implementations
+FruitConstraints	Seed-Few	sample-random-0	cxer	<Seed-Few><VisibleString>RD</VisibleString></Seed-Few>	["RD"]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Seed-Few	sample-random-1	uper	61EB91C0	["Ck","Hp"]	confirmed by independent implementations
+FruitConstraints	Seed-Few	sample-random-1	aper	50DAD21C00	["Ck","Hp"]	confirmed by independent implementations
+FruitConstraints	Seed-Few	sample-random-1	oer	0102436B4870	["Ck","Hp"]	confirmed by independent implementations
+FruitConstraints	Seed-Few	sample-random-1	der	30081A02436B1A024870	["Ck","Hp"]	confirmed by independent implementations
+FruitConstraints	Seed-Few	sample-random-1	cxer	<Seed-Few><VisibleString>Ck</VisibleString><VisibleString>Hp</VisibleString></Seed-Few>	["Ck","Hp"]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Seed-Few	sample-random-2	uper	35E8	["kh"]	confirmed by independent implementations
+FruitConstraints	Seed-Few	sample-random-2	aper	1ADA00	["kh"]	confirmed by independent implementations
+FruitConstraints	Seed-Few	sample-random-2	oer	01016B68	["kh"]	confirmed by independent implementations
+FruitConstraints	Seed-Few	sample-random-2	der	30041A026B68	["kh"]	confirmed by independent implementations
+FruitConstraints	Seed-Few	sample-random-2	cxer	<Seed-Few><VisibleString>kh</VisibleString></Seed-Few>	["kh"]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Seed-Few	sample-random-3	uper	2379	["Fy"]	confirmed by independent implementations
+FruitConstraints	Seed-Few	sample-random-3	aper	119E40	["Fy"]	confirmed by independent implementations
+FruitConstraints	Seed-Few	sample-random-3	oer	01014679	["Fy"]	confirmed by independent implementations
+FruitConstraints	Seed-Few	sample-random-3	der	30041A024679	["Fy"]	confirmed by independent implementations
+FruitConstraints	Seed-Few	sample-random-3	cxer	<Seed-Few><VisibleString>Fy</VisibleString></Seed-Few>	["Fy"]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Seed-Few	sample-random-4	uper	B74CB1B69B40	["nL","Xm","S4"]	confirmed by independent implementations
+FruitConstraints	Seed-Few	sample-random-4	aper	9B93161B54CD00	["nL","Xm","S4"]	confirmed by independent implementations
+FruitConstraints	Seed-Few	sample-random-4	oer	01036E4C586D5334	["nL","Xm","S4"]	confirmed by independent implementations
+FruitConstraints	Seed-Few	sample-random-4	der	300C1A026E4C1A02586D1A025334	["nL","Xm","S4"]	confirmed by independent implementations
+FruitConstraints	Seed-Few	sample-random-4	cxer	<Seed-Few><VisibleString>nL</VisibleString><VisibleString>Xm</VisibleString><VisibleString>S4</VisibleString></Seed-Few>	["nL","Xm","S4"]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Odd-Flags	sample-minimal	uper	00	[false]	confirmed by independent implementations
+FruitConstraints	Odd-Flags	sample-minimal	aper	00	[false]	confirmed by independent implementations
+FruitConstraints	Odd-Flags	sample-minimal	oer	010100	[false]	confirmed by independent implementations
+FruitConstraints	Odd-Flags	sample-minimal	der	3003010100	[false]	confirmed by independent implementations
+FruitConstraints	Odd-Flags	sample-minimal	cxer	<Odd-Flags><false/></Odd-Flags>	[false]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Odd-Flags	sample-full	uper	B8	[true,true,true]	confirmed by independent implementations
+FruitConstraints	Odd-Flags	sample-full	aper	B8	[true,true,true]	confirmed by independent implementations
+FruitConstraints	Odd-Flags	sample-full	oer	0103FFFFFF	[true,true,true]	confirmed by independent implementations
+FruitConstraints	Odd-Flags	sample-full	der	30090101FF0101FF0101FF	[true,true,true]	confirmed by independent implementations
+FruitConstraints	Odd-Flags	sample-full	cxer	<Odd-Flags><true/><true/><true/></Odd-Flags>	[true,true,true]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Odd-Flags	sample-random-0	uper	20	[true]	confirmed by independent implementations
+FruitConstraints	Odd-Flags	sample-random-0	aper	20	[true]	confirmed by independent implementations
+FruitConstraints	Odd-Flags	sample-random-0	oer	0101FF	[true]	confirmed by independent implementations
+FruitConstraints	Odd-Flags	sample-random-0	der	30030101FF	[true]	confirmed by independent implementations
+FruitConstraints	Odd-Flags	sample-random-0	cxer	<Odd-Flags><true/></Odd-Flags>	[true]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Odd-Flags	sample-random-4	uper	A8	[true,false,true]	confirmed by independent implementations
+FruitConstraints	Odd-Flags	sample-random-4	aper	A8	[true,false,true]	confirmed by independent implementations
+FruitConstraints	Odd-Flags	sample-random-4	oer	0103FF00FF	[true,false,true]	confirmed by independent implementations
+FruitConstraints	Odd-Flags	sample-random-4	der	30090101FF0101000101FF	[true,false,true]	confirmed by independent implementations
+FruitConstraints	Odd-Flags	sample-random-4	cxer	<Odd-Flags><true/><false/><true/></Odd-Flags>	[true,false,true]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Crate-Label	sample-minimal	uper	00	{}	confirmed by independent implementations
+FruitConstraints	Crate-Label	sample-minimal	aper	00	{}	confirmed by independent implementations
+FruitConstraints	Crate-Label	sample-minimal	oer	00	{}	confirmed by independent implementations
+FruitConstraints	Crate-Label	sample-minimal	der	3000	{}	confirmed by independent implementations
+FruitConstraints	Crate-Label	sample-minimal	cxer	<Crate-Label/>	{}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Crate-Label	sample-full	uper	E10C18B266D1AB66FFF0	{"grower":"01234567","weight":255,"organic":true}	confirmed by independent implementations
+FruitConstraints	Crate-Label	sample-full	aper	E0083031323334353637FF80	{"grower":"01234567","weight":255,"organic":true}	confirmed by independent implementations
+FruitConstraints	Crate-Label	sample-full	oer	E0083031323334353637FFFF	{"grower":"01234567","weight":255,"organic":true}	confirmed by independent implementations
+FruitConstraints	Crate-Label	sample-full	der	301180083031323334353637810200FF8201FF	{"grower":"01234567","weight":255,"organic":true}	confirmed by independent implementations
+FruitConstraints	Crate-Label	sample-full	cxer	<Crate-Label><grower>01234567</grower><weight>255</weight><organic><true/></organic></Crate-Label>	{"grower":"01234567","weight":255,"organic":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Crate-Label	sample-random-0	uper	C0310BC0	{"grower":"D","weight":47}	confirmed by independent implementations
+FruitConstraints	Crate-Label	sample-random-0	aper	C001442F	{"grower":"D","weight":47}	confirmed by independent implementations
+FruitConstraints	Crate-Label	sample-random-0	oer	C001442F	{"grower":"D","weight":47}	confirmed by independent implementations
+FruitConstraints	Crate-Label	sample-random-0	der	300680014481012F	{"grower":"D","weight":47}	confirmed by independent implementations
+FruitConstraints	Crate-Label	sample-random-0	cxer	<Crate-Label><grower>D</grower><weight>47</weight></Crate-Label>	{"grower":"D","weight":47}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Crate-Label	sample-random-1	uper	7C10	{"weight":224,"organic":true}	confirmed by independent implementations
+FruitConstraints	Crate-Label	sample-random-1	aper	60E080	{"weight":224,"organic":true}	confirmed by independent implementations
+FruitConstraints	Crate-Label	sample-random-1	oer	60E0FF	{"weight":224,"organic":true}	confirmed by independent implementations
+FruitConstraints	Crate-Label	sample-random-1	der	3007810200E08201FF	{"weight":224,"organic":true}	confirmed by independent implementations
+FruitConstraints	Crate-Label	sample-random-1	cxer	<Crate-Label><weight>224</weight><organic><true/></organic></Crate-Label>	{"weight":224,"organic":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Crate-Label	sample-random-2	uper	8000	{"grower":""}	confirmed by independent implementations
+FruitConstraints	Crate-Label	sample-random-2	aper	8000	{"grower":""}	confirmed by independent implementations
+FruitConstraints	Crate-Label	sample-random-2	oer	8000	{"grower":""}	confirmed by independent implementations
+FruitConstraints	Crate-Label	sample-random-2	der	30028000	{"grower":""}	confirmed by independent implementations
+FruitConstraints	Crate-Label	sample-random-2	cxer	<Crate-Label><grower/></Crate-Label>	{"grower":""}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Crate-Label	sample-random-3	uper	E05E76FC40	{"grower":"ym","weight":248,"organic":true}	confirmed by independent implementations
+FruitConstraints	Crate-Label	sample-random-3	aper	E002796DF880	{"grower":"ym","weight":248,"organic":true}	confirmed by independent implementations
+FruitConstraints	Crate-Label	sample-random-3	oer	E002796DF8FF	{"grower":"ym","weight":248,"organic":true}	confirmed by independent implementations
+FruitConstraints	Crate-Label	sample-random-3	der	300B8002796D810200F88201FF	{"grower":"ym","weight":248,"organic":true}	confirmed by independent implementations
+FruitConstraints	Crate-Label	sample-random-3	cxer	<Crate-Label><grower>ym</grower><weight>248</weight><organic><true/></organic></Crate-Label>	{"grower":"ym","weight":248,"organic":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Crate-Label	sample-random-4	uper	20	{"organic":false}	confirmed by independent implementations
+FruitConstraints	Crate-Label	sample-random-4	aper	20	{"organic":false}	confirmed by independent implementations
+FruitConstraints	Crate-Label	sample-random-4	oer	2000	{"organic":false}	confirmed by independent implementations
+FruitConstraints	Crate-Label	sample-random-4	der	3003820100	{"organic":false}	confirmed by independent implementations
+FruitConstraints	Crate-Label	sample-random-4	cxer	<Crate-Label><organic><false/></organic></Crate-Label>	{"organic":false}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Weighed-Label	sample-minimal	uper	4000	{"weight":0}	confirmed by independent implementations
+FruitConstraints	Weighed-Label	sample-minimal	aper	4000	{"weight":0}	confirmed by independent implementations
+FruitConstraints	Weighed-Label	sample-minimal	oer	4000	{"weight":0}	confirmed by independent implementations
+FruitConstraints	Weighed-Label	sample-minimal	der	3003810100	{"weight":0}	confirmed by independent implementations
+FruitConstraints	Weighed-Label	sample-minimal	cxer	<Weighed-Label><weight>0</weight></Weighed-Label>	{"weight":0}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Weighed-Label	sample-full	uper	C10C18B266D1AB66FFE0	{"grower":"01234567","weight":255}	confirmed by independent implementations
+FruitConstraints	Weighed-Label	sample-full	aper	C0083031323334353637FF	{"grower":"01234567","weight":255}	confirmed by independent implementations
+FruitConstraints	Weighed-Label	sample-full	oer	C0083031323334353637FF	{"grower":"01234567","weight":255}	confirmed by independent implementations
+FruitConstraints	Weighed-Label	sample-full	der	300E80083031323334353637810200FF	{"grower":"01234567","weight":255}	confirmed by independent implementations
+FruitConstraints	Weighed-Label	sample-full	cxer	<Weighed-Label><grower>01234567</grower><weight>255</weight></Weighed-Label>	{"grower":"01234567","weight":255}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Weighed-Label	sample-random-0	uper	C0312A00	{"grower":"D","weight":168}	confirmed by independent implementations
+FruitConstraints	Weighed-Label	sample-random-0	aper	C00144A8	{"grower":"D","weight":168}	confirmed by independent implementations
+FruitConstraints	Weighed-Label	sample-random-0	oer	C00144A8	{"grower":"D","weight":168}	confirmed by independent implementations
+FruitConstraints	Weighed-Label	sample-random-0	der	3007800144810200A8	{"grower":"D","weight":168}	confirmed by independent implementations
+FruitConstraints	Weighed-Label	sample-random-0	cxer	<Weighed-Label><grower>D</grower><weight>168</weight></Weighed-Label>	{"grower":"D","weight":168}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Weighed-Label	sample-random-1	uper	5480	{"weight":164}	confirmed by independent implementations
+FruitConstraints	Weighed-Label	sample-random-1	aper	40A4	{"weight":164}	confirmed by independent implementations
+FruitConstraints	Weighed-Label	sample-random-1	oer	40A4	{"weight":164}	confirmed by independent implementations
+FruitConstraints	Weighed-Label	sample-random-1	der	3004810200A4	{"weight":164}	confirmed by independent implementations
+FruitConstraints	Weighed-Label	sample-random-1	cxer	<Weighed-Label><weight>164</weight></Weighed-Label>	{"weight":164}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Weighed-Label	sample-random-2	uper	C00000	{"grower":"","weight":0}	confirmed by independent implementations
+FruitConstraints	Weighed-Label	sample-random-2	aper	C00000	{"grower":"","weight":0}	confirmed by independent implementations
+FruitConstraints	Weighed-Label	sample-random-2	oer	C00000	{"grower":"","weight":0}	confirmed by independent implementations
+FruitConstraints	Weighed-Label	sample-random-2	der	30058000810100	{"grower":"","weight":0}	confirmed by independent implementations
+FruitConstraints	Weighed-Label	sample-random-2	cxer	<Weighed-Label><grower/><weight>0</weight></Weighed-Label>	{"grower":"","weight":0}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Weighed-Label	sample-random-3	uper	C05E76DF80	{"grower":"ym","weight":191}	confirmed by independent implementations
+FruitConstraints	Weighed-Label	sample-random-3	aper	C002796DBF	{"grower":"ym","weight":191}	confirmed by independent implementations
+FruitConstraints	Weighed-Label	sample-random-3	oer	C002796DBF	{"grower":"ym","weight":191}	confirmed by independent implementations
+FruitConstraints	Weighed-Label	sample-random-3	der	30088002796D810200BF	{"grower":"ym","weight":191}	confirmed by independent implementations
+FruitConstraints	Weighed-Label	sample-random-3	cxer	<Weighed-Label><grower>ym</grower><weight>191</weight></Weighed-Label>	{"grower":"ym","weight":191}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Weighed-Label	sample-random-4	uper	4380	{"weight":28}	confirmed by independent implementations
+FruitConstraints	Weighed-Label	sample-random-4	aper	401C	{"weight":28}	confirmed by independent implementations
+FruitConstraints	Weighed-Label	sample-random-4	oer	401C	{"weight":28}	confirmed by independent implementations
+FruitConstraints	Weighed-Label	sample-random-4	der	300381011C	{"weight":28}	confirmed by independent implementations
+FruitConstraints	Weighed-Label	sample-random-4	cxer	<Weighed-Label><weight>28</weight></Weighed-Label>	{"weight":28}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Strict-Label	sample-minimal	uper	C00000	{"grower":"","weight":0}	confirmed by independent implementations
+FruitConstraints	Strict-Label	sample-minimal	aper	C00000	{"grower":"","weight":0}	confirmed by independent implementations
+FruitConstraints	Strict-Label	sample-minimal	oer	C00000	{"grower":"","weight":0}	confirmed by independent implementations
+FruitConstraints	Strict-Label	sample-minimal	der	30058000810100	{"grower":"","weight":0}	confirmed by independent implementations
+FruitConstraints	Strict-Label	sample-minimal	cxer	<Strict-Label><grower/><weight>0</weight></Strict-Label>	{"grower":"","weight":0}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Strict-Label	sample-full	uper	C10C18B266D1AB66EC80	{"grower":"01234567","weight":100}	confirmed by independent implementations
+FruitConstraints	Strict-Label	sample-full	aper	C008303132333435363764	{"grower":"01234567","weight":100}	confirmed by independent implementations
+FruitConstraints	Strict-Label	sample-full	oer	C008303132333435363764	{"grower":"01234567","weight":100}	confirmed by independent implementations
+FruitConstraints	Strict-Label	sample-full	der	300D80083031323334353637810164	{"grower":"01234567","weight":100}	confirmed by independent implementations
+FruitConstraints	Strict-Label	sample-full	cxer	<Strict-Label><grower>01234567</grower><weight>100</weight></Strict-Label>	{"grower":"01234567","weight":100}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Strict-Label	sample-random-0	uper	C074A23218	{"grower":"RD2","weight":24}	confirmed by independent implementations
+FruitConstraints	Strict-Label	sample-random-0	aper	C00352443218	{"grower":"RD2","weight":24}	confirmed by independent implementations
+FruitConstraints	Strict-Label	sample-random-0	oer	C00352443218	{"grower":"RD2","weight":24}	confirmed by independent implementations
+FruitConstraints	Strict-Label	sample-random-0	der	30088003524432810118	{"grower":"RD2","weight":24}	confirmed by independent implementations
+FruitConstraints	Strict-Label	sample-random-0	cxer	<Strict-Label><grower>RD2</grower><weight>24</weight></Strict-Label>	{"grower":"RD2","weight":24}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Strict-Label	sample-random-1	uper	C090F5C8E076	{"grower":"CkHp","weight":59}	confirmed by independent implementations
+FruitConstraints	Strict-Label	sample-random-1	aper	C004436B48703B	{"grower":"CkHp","weight":59}	confirmed by independent implementations
+FruitConstraints	Strict-Label	sample-random-1	oer	C004436B48703B	{"grower":"CkHp","weight":59}	confirmed by independent implementations
+FruitConstraints	Strict-Label	sample-random-1	der	30098004436B487081013B	{"grower":"CkHp","weight":59}	confirmed by independent implementations
+FruitConstraints	Strict-Label	sample-random-1	cxer	<Strict-Label><grower>CkHp</grower><weight>59</weight></Strict-Label>	{"grower":"CkHp","weight":59}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Strict-Label	sample-random-2	uper	C00AE0	{"grower":"","weight":87}	confirmed by independent implementations
+FruitConstraints	Strict-Label	sample-random-2	aper	C00057	{"grower":"","weight":87}	confirmed by independent implementations
+FruitConstraints	Strict-Label	sample-random-2	oer	C00057	{"grower":"","weight":87}	confirmed by independent implementations
+FruitConstraints	Strict-Label	sample-random-2	der	30058000810157	{"grower":"","weight":87}	confirmed by independent implementations
+FruitConstraints	Strict-Label	sample-random-2	cxer	<Strict-Label><grower/><weight>87</weight></Strict-Label>	{"grower":"","weight":87}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Strict-Label	sample-random-3	uper	C0D1BCEDB5DB60E8	{"grower":"FymZvl","weight":29}	confirmed by independent implementations
+FruitConstraints	Strict-Label	sample-random-3	aper	C00646796D5A766C1D	{"grower":"FymZvl","weight":29}	confirmed by independent implementations
+FruitConstraints	Strict-Label	sample-random-3	oer	C00646796D5A766C1D	{"grower":"FymZvl","weight":29}	confirmed by independent implementations
+FruitConstraints	Strict-Label	sample-random-3	der	300B800646796D5A766C81011D	{"grower":"FymZvl","weight":29}	confirmed by independent implementations
+FruitConstraints	Strict-Label	sample-random-3	cxer	<Strict-Label><grower>FymZvl</grower><weight>29</weight></Strict-Label>	{"grower":"FymZvl","weight":29}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Strict-Label	sample-random-4	uper	C05BA61C00	{"grower":"nL","weight":56}	confirmed by independent implementations
+FruitConstraints	Strict-Label	sample-random-4	aper	C0026E4C38	{"grower":"nL","weight":56}	confirmed by independent implementations
+FruitConstraints	Strict-Label	sample-random-4	oer	C0026E4C38	{"grower":"nL","weight":56}	confirmed by independent implementations
+FruitConstraints	Strict-Label	sample-random-4	der	300780026E4C810138	{"grower":"nL","weight":56}	confirmed by independent implementations
+FruitConstraints	Strict-Label	sample-random-4	cxer	<Strict-Label><grower>nL</grower><weight>56</weight></Strict-Label>	{"grower":"nL","weight":56}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Fruit-Or-Nut	sample-minimal	uper	0000	{"fruit":""}	confirmed by independent implementations
+FruitConstraints	Fruit-Or-Nut	sample-minimal	aper	0000	{"fruit":""}	confirmed by independent implementations
+FruitConstraints	Fruit-Or-Nut	sample-minimal	oer	8000	{"fruit":""}	confirmed by independent implementations
+FruitConstraints	Fruit-Or-Nut	sample-minimal	der	8000	{"fruit":""}	confirmed by independent implementations
+FruitConstraints	Fruit-Or-Nut	sample-minimal	cxer	<Fruit-Or-Nut><fruit/></Fruit-Or-Nut>	{"fruit":""}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Fruit-Or-Nut	sample-full	uper	02183164CDA356CDC0	{"fruit":"01234567"}	confirmed by independent implementations
+FruitConstraints	Fruit-Or-Nut	sample-full	aper	00083031323334353637	{"fruit":"01234567"}	confirmed by independent implementations
+FruitConstraints	Fruit-Or-Nut	sample-full	oer	80083031323334353637	{"fruit":"01234567"}	confirmed by independent implementations
+FruitConstraints	Fruit-Or-Nut	sample-full	der	80083031323334353637	{"fruit":"01234567"}	confirmed by independent implementations
+FruitConstraints	Fruit-Or-Nut	sample-full	cxer	<Fruit-Or-Nut><fruit>01234567</fruit></Fruit-Or-Nut>	{"fruit":"01234567"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Fruit-Or-Nut	sample-random-0	uper	64	{"nut":9}	confirmed by independent implementations
+FruitConstraints	Fruit-Or-Nut	sample-random-0	aper	64	{"nut":9}	confirmed by independent implementations
+FruitConstraints	Fruit-Or-Nut	sample-random-0	oer	8109	{"nut":9}	confirmed by independent implementations
+FruitConstraints	Fruit-Or-Nut	sample-random-0	der	810109	{"nut":9}	confirmed by independent implementations
+FruitConstraints	Fruit-Or-Nut	sample-random-0	cxer	<Fruit-Or-Nut><nut>9</nut></Fruit-Or-Nut>	{"nut":9}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Fruit-Or-Nut	sample-random-1	uper	A0	{"seed":true}	confirmed by independent implementations
+FruitConstraints	Fruit-Or-Nut	sample-random-1	aper	A0	{"seed":true}	confirmed by independent implementations
+FruitConstraints	Fruit-Or-Nut	sample-random-1	oer	82FF	{"seed":true}	confirmed by independent implementations
+FruitConstraints	Fruit-Or-Nut	sample-random-1	der	8201FF	{"seed":true}	confirmed by independent implementations
+FruitConstraints	Fruit-Or-Nut	sample-random-1	cxer	<Fruit-Or-Nut><seed><true/></seed></Fruit-Or-Nut>	{"seed":true}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Fruit-Only	sample-minimal	uper	0000	{"fruit":""}	confirmed by independent implementations
+FruitConstraints	Fruit-Only	sample-minimal	aper	0000	{"fruit":""}	confirmed by independent implementations
+FruitConstraints	Fruit-Only	sample-minimal	oer	8000	{"fruit":""}	confirmed by independent implementations
+FruitConstraints	Fruit-Only	sample-minimal	der	8000	{"fruit":""}	confirmed by independent implementations
+FruitConstraints	Fruit-Only	sample-minimal	cxer	<Fruit-Only><fruit/></Fruit-Only>	{"fruit":""}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Fruit-Only	sample-full	uper	02183164CDA356CDC0	{"fruit":"01234567"}	confirmed by independent implementations
+FruitConstraints	Fruit-Only	sample-full	aper	00083031323334353637	{"fruit":"01234567"}	confirmed by independent implementations
+FruitConstraints	Fruit-Only	sample-full	oer	80083031323334353637	{"fruit":"01234567"}	confirmed by independent implementations
+FruitConstraints	Fruit-Only	sample-full	der	80083031323334353637	{"fruit":"01234567"}	confirmed by independent implementations
+FruitConstraints	Fruit-Only	sample-full	cxer	<Fruit-Only><fruit>01234567</fruit></Fruit-Only>	{"fruit":"01234567"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Fruit-Only	sample-random-0	uper	00E94464	{"fruit":"RD2"}	confirmed by independent implementations
+FruitConstraints	Fruit-Only	sample-random-0	aper	0003524432	{"fruit":"RD2"}	confirmed by independent implementations
+FruitConstraints	Fruit-Only	sample-random-0	oer	8003524432	{"fruit":"RD2"}	confirmed by independent implementations
+FruitConstraints	Fruit-Only	sample-random-0	der	8003524432	{"fruit":"RD2"}	confirmed by independent implementations
+FruitConstraints	Fruit-Only	sample-random-0	cxer	<Fruit-Only><fruit>RD2</fruit></Fruit-Only>	{"fruit":"RD2"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Fruit-Only	sample-random-1	uper	0121EB91C0	{"fruit":"CkHp"}	confirmed by independent implementations
+FruitConstraints	Fruit-Only	sample-random-1	aper	0004436B4870	{"fruit":"CkHp"}	confirmed by independent implementations
+FruitConstraints	Fruit-Only	sample-random-1	oer	8004436B4870	{"fruit":"CkHp"}	confirmed by independent implementations
+FruitConstraints	Fruit-Only	sample-random-1	der	8004436B4870	{"fruit":"CkHp"}	confirmed by independent implementations
+FruitConstraints	Fruit-Only	sample-random-1	cxer	<Fruit-Only><fruit>CkHp</fruit></Fruit-Only>	{"fruit":"CkHp"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Fruit-Only	sample-random-3	uper	01A379DB6BB6C0	{"fruit":"FymZvl"}	confirmed by independent implementations
+FruitConstraints	Fruit-Only	sample-random-3	aper	000646796D5A766C	{"fruit":"FymZvl"}	confirmed by independent implementations
+FruitConstraints	Fruit-Only	sample-random-3	oer	800646796D5A766C	{"fruit":"FymZvl"}	confirmed by independent implementations
+FruitConstraints	Fruit-Only	sample-random-3	der	800646796D5A766C	{"fruit":"FymZvl"}	confirmed by independent implementations
+FruitConstraints	Fruit-Only	sample-random-3	cxer	<Fruit-Only><fruit>FymZvl</fruit></Fruit-Only>	{"fruit":"FymZvl"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Fruit-Only	sample-random-4	uper	00B74C	{"fruit":"nL"}	confirmed by independent implementations
+FruitConstraints	Fruit-Only	sample-random-4	aper	00026E4C	{"fruit":"nL"}	confirmed by independent implementations
+FruitConstraints	Fruit-Only	sample-random-4	oer	80026E4C	{"fruit":"nL"}	confirmed by independent implementations
+FruitConstraints	Fruit-Only	sample-random-4	der	80026E4C	{"fruit":"nL"}	confirmed by independent implementations
+FruitConstraints	Fruit-Only	sample-random-4	cxer	<Fruit-Only><fruit>nL</fruit></Fruit-Only>	{"fruit":"nL"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	No-Seed	sample-minimal	uper	0000	{"fruit":""}	confirmed by independent implementations
+FruitConstraints	No-Seed	sample-minimal	aper	0000	{"fruit":""}	confirmed by independent implementations
+FruitConstraints	No-Seed	sample-minimal	oer	8000	{"fruit":""}	confirmed by independent implementations
+FruitConstraints	No-Seed	sample-minimal	der	8000	{"fruit":""}	confirmed by independent implementations
+FruitConstraints	No-Seed	sample-minimal	cxer	<No-Seed><fruit/></No-Seed>	{"fruit":""}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	No-Seed	sample-full	uper	02183164CDA356CDC0	{"fruit":"01234567"}	confirmed by independent implementations
+FruitConstraints	No-Seed	sample-full	aper	00083031323334353637	{"fruit":"01234567"}	confirmed by independent implementations
+FruitConstraints	No-Seed	sample-full	oer	80083031323334353637	{"fruit":"01234567"}	confirmed by independent implementations
+FruitConstraints	No-Seed	sample-full	der	80083031323334353637	{"fruit":"01234567"}	confirmed by independent implementations
+FruitConstraints	No-Seed	sample-full	cxer	<No-Seed><fruit>01234567</fruit></No-Seed>	{"fruit":"01234567"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	No-Seed	sample-random-0	uper	006200	{"fruit":"D"}	confirmed by independent implementations
+FruitConstraints	No-Seed	sample-random-0	aper	000144	{"fruit":"D"}	confirmed by independent implementations
+FruitConstraints	No-Seed	sample-random-0	oer	800144	{"fruit":"D"}	confirmed by independent implementations
+FruitConstraints	No-Seed	sample-random-0	der	800144	{"fruit":"D"}	confirmed by independent implementations
+FruitConstraints	No-Seed	sample-random-0	cxer	<No-Seed><fruit>D</fruit></No-Seed>	{"fruit":"D"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	No-Seed	sample-random-1	uper	40	{"nut":0}	confirmed by independent implementations
+FruitConstraints	No-Seed	sample-random-1	aper	40	{"nut":0}	confirmed by independent implementations
+FruitConstraints	No-Seed	sample-random-1	oer	8100	{"nut":0}	confirmed by independent implementations
+FruitConstraints	No-Seed	sample-random-1	der	810100	{"nut":0}	confirmed by independent implementations
+FruitConstraints	No-Seed	sample-random-1	cxer	<No-Seed><nut>0</nut></No-Seed>	{"nut":0}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	No-Seed	sample-random-3	uper	00BCED	{"fruit":"ym"}	confirmed by independent implementations
+FruitConstraints	No-Seed	sample-random-3	aper	0002796D	{"fruit":"ym"}	confirmed by independent implementations
+FruitConstraints	No-Seed	sample-random-3	oer	8002796D	{"fruit":"ym"}	confirmed by independent implementations
+FruitConstraints	No-Seed	sample-random-3	der	8002796D	{"fruit":"ym"}	confirmed by independent implementations
+FruitConstraints	No-Seed	sample-random-3	cxer	<No-Seed><fruit>ym</fruit></No-Seed>	{"fruit":"ym"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	No-Seed	sample-random-4	uper	64	{"nut":9}	confirmed by independent implementations
+FruitConstraints	No-Seed	sample-random-4	aper	64	{"nut":9}	confirmed by independent implementations
+FruitConstraints	No-Seed	sample-random-4	oer	8109	{"nut":9}	confirmed by independent implementations
+FruitConstraints	No-Seed	sample-random-4	der	810109	{"nut":9}	confirmed by independent implementations
+FruitConstraints	No-Seed	sample-random-4	cxer	<No-Seed><nut>9</nut></No-Seed>	{"nut":9}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Stall-Mark	sample-minimal	uper	00	""	confirmed by independent implementations
+FruitConstraints	Stall-Mark	sample-minimal	aper	00	""	confirmed by independent implementations
+FruitConstraints	Stall-Mark	sample-minimal	oer	00	""	confirmed by independent implementations
+FruitConstraints	Stall-Mark	sample-minimal	der	1A00	""	confirmed by independent implementations
+FruitConstraints	Stall-Mark	sample-minimal	cxer	<Stall-Mark/>	""	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Stall-Mark	sample-full	uper	0860C593368D5B37	"01234567"	confirmed by independent implementations
+FruitConstraints	Stall-Mark	sample-full	aper	083031323334353637	"01234567"	confirmed by independent implementations
+FruitConstraints	Stall-Mark	sample-full	oer	083031323334353637	"01234567"	confirmed by independent implementations
+FruitConstraints	Stall-Mark	sample-full	der	1A083031323334353637	"01234567"	confirmed by independent implementations
+FruitConstraints	Stall-Mark	sample-full	cxer	<Stall-Mark>01234567</Stall-Mark>	"01234567"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Stall-Mark	sample-random-0	uper	03A51190	"RD2"	confirmed by independent implementations
+FruitConstraints	Stall-Mark	sample-random-0	aper	03524432	"RD2"	confirmed by independent implementations
+FruitConstraints	Stall-Mark	sample-random-0	oer	03524432	"RD2"	confirmed by independent implementations
+FruitConstraints	Stall-Mark	sample-random-0	der	1A03524432	"RD2"	confirmed by independent implementations
+FruitConstraints	Stall-Mark	sample-random-0	cxer	<Stall-Mark>RD2</Stall-Mark>	"RD2"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Stall-Mark	sample-random-1	uper	0487AE4700	"CkHp"	confirmed by independent implementations
+FruitConstraints	Stall-Mark	sample-random-1	aper	04436B4870	"CkHp"	confirmed by independent implementations
+FruitConstraints	Stall-Mark	sample-random-1	oer	04436B4870	"CkHp"	confirmed by independent implementations
+FruitConstraints	Stall-Mark	sample-random-1	der	1A04436B4870	"CkHp"	confirmed by independent implementations
+FruitConstraints	Stall-Mark	sample-random-1	cxer	<Stall-Mark>CkHp</Stall-Mark>	"CkHp"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Stall-Mark	sample-random-3	uper	068DE76DAEDB00	"FymZvl"	confirmed by independent implementations
+FruitConstraints	Stall-Mark	sample-random-3	aper	0646796D5A766C	"FymZvl"	confirmed by independent implementations
+FruitConstraints	Stall-Mark	sample-random-3	oer	0646796D5A766C	"FymZvl"	confirmed by independent implementations
+FruitConstraints	Stall-Mark	sample-random-3	der	1A0646796D5A766C	"FymZvl"	confirmed by independent implementations
+FruitConstraints	Stall-Mark	sample-random-3	cxer	<Stall-Mark>FymZvl</Stall-Mark>	"FymZvl"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Stall-Mark	sample-random-4	uper	02DD30	"nL"	confirmed by independent implementations
+FruitConstraints	Stall-Mark	sample-random-4	aper	026E4C	"nL"	confirmed by independent implementations
+FruitConstraints	Stall-Mark	sample-random-4	oer	026E4C	"nL"	confirmed by independent implementations
+FruitConstraints	Stall-Mark	sample-random-4	der	1A026E4C	"nL"	confirmed by independent implementations
+FruitConstraints	Stall-Mark	sample-random-4	cxer	<Stall-Mark>nL</Stall-Mark>	"nL"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Stall-Mark-Sized	sample-minimal	uper	60C593368D40	"012345"	confirmed by independent implementations
+FruitConstraints	Stall-Mark-Sized	sample-minimal	aper	303132333435	"012345"	confirmed by independent implementations
+FruitConstraints	Stall-Mark-Sized	sample-minimal	oer	303132333435	"012345"	confirmed by independent implementations
+FruitConstraints	Stall-Mark-Sized	sample-minimal	der	1A06303132333435	"012345"	confirmed by independent implementations
+FruitConstraints	Stall-Mark-Sized	sample-minimal	cxer	<Stall-Mark-Sized>012345</Stall-Mark-Sized>	"012345"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Stall-Mark-Sized	sample-random-0	uper	E39E94464E40	"qgRD29"	confirmed by independent implementations
+FruitConstraints	Stall-Mark-Sized	sample-random-0	aper	716752443239	"qgRD29"	confirmed by independent implementations
+FruitConstraints	Stall-Mark-Sized	sample-random-0	oer	716752443239	"qgRD29"	confirmed by independent implementations
+FruitConstraints	Stall-Mark-Sized	sample-random-0	der	1A06716752443239	"qgRD29"	confirmed by independent implementations
+FruitConstraints	Stall-Mark-Sized	sample-random-0	cxer	<Stall-Mark-Sized>qgRD29</Stall-Mark-Sized>	"qgRD29"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Stall-Mark-Sized	sample-random-1	uper	6F1E1EB91C00	"7GCkHp"	confirmed by independent implementations
+FruitConstraints	Stall-Mark-Sized	sample-random-1	aper	3747436B4870	"7GCkHp"	confirmed by independent implementations
+FruitConstraints	Stall-Mark-Sized	sample-random-1	oer	3747436B4870	"7GCkHp"	confirmed by independent implementations
+FruitConstraints	Stall-Mark-Sized	sample-random-1	der	1A063747436B4870	"7GCkHp"	confirmed by independent implementations
+FruitConstraints	Stall-Mark-Sized	sample-random-1	cxer	<Stall-Mark-Sized>7GCkHp</Stall-Mark-Sized>	"7GCkHp"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Stall-Mark-Sized	sample-random-2	uper	671B5E8C4C40	"3Fkhb1"	confirmed by independent implementations
+FruitConstraints	Stall-Mark-Sized	sample-random-2	aper	33466B686231	"3Fkhb1"	confirmed by independent implementations
+FruitConstraints	Stall-Mark-Sized	sample-random-2	oer	33466B686231	"3Fkhb1"	confirmed by independent implementations
+FruitConstraints	Stall-Mark-Sized	sample-random-2	der	1A0633466B686231	"3Fkhb1"	confirmed by independent implementations
+FruitConstraints	Stall-Mark-Sized	sample-random-2	cxer	<Stall-Mark-Sized>3Fkhb1</Stall-Mark-Sized>	"3Fkhb1"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Stall-Mark-Sized	sample-random-3	uper	7132379DB680	"8LFymZ"	confirmed by independent implementations
+FruitConstraints	Stall-Mark-Sized	sample-random-3	aper	384C46796D5A	"8LFymZ"	confirmed by independent implementations
+FruitConstraints	Stall-Mark-Sized	sample-random-3	oer	384C46796D5A	"8LFymZ"	confirmed by independent implementations
+FruitConstraints	Stall-Mark-Sized	sample-random-3	der	1A06384C46796D5A	"8LFymZ"	confirmed by independent implementations
+FruitConstraints	Stall-Mark-Sized	sample-random-3	cxer	<Stall-Mark-Sized>8LFymZ</Stall-Mark-Sized>	"8LFymZ"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Stall-Mark-Sized	sample-random-4	uper	9ACB74CB1B40	"M2nLXm"	confirmed by independent implementations
+FruitConstraints	Stall-Mark-Sized	sample-random-4	aper	4D326E4C586D	"M2nLXm"	confirmed by independent implementations
+FruitConstraints	Stall-Mark-Sized	sample-random-4	oer	4D326E4C586D	"M2nLXm"	confirmed by independent implementations
+FruitConstraints	Stall-Mark-Sized	sample-random-4	der	1A064D326E4C586D	"M2nLXm"	confirmed by independent implementations
+FruitConstraints	Stall-Mark-Sized	sample-random-4	cxer	<Stall-Mark-Sized>M2nLXm</Stall-Mark-Sized>	"M2nLXm"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Stall-Mark-Both	sample-minimal	uper	60C593368D40	"012345"	confirmed by independent implementations
+FruitConstraints	Stall-Mark-Both	sample-minimal	aper	303132333435	"012345"	confirmed by independent implementations
+FruitConstraints	Stall-Mark-Both	sample-minimal	oer	303132333435	"012345"	confirmed by independent implementations
+FruitConstraints	Stall-Mark-Both	sample-minimal	der	1A06303132333435	"012345"	confirmed by independent implementations
+FruitConstraints	Stall-Mark-Both	sample-minimal	cxer	<Stall-Mark-Both>012345</Stall-Mark-Both>	"012345"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Stall-Mark-Both	sample-random-0	uper	E39E94464E40	"qgRD29"	confirmed by independent implementations
+FruitConstraints	Stall-Mark-Both	sample-random-0	aper	716752443239	"qgRD29"	confirmed by independent implementations
+FruitConstraints	Stall-Mark-Both	sample-random-0	oer	716752443239	"qgRD29"	confirmed by independent implementations
+FruitConstraints	Stall-Mark-Both	sample-random-0	der	1A06716752443239	"qgRD29"	confirmed by independent implementations
+FruitConstraints	Stall-Mark-Both	sample-random-0	cxer	<Stall-Mark-Both>qgRD29</Stall-Mark-Both>	"qgRD29"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Stall-Mark-Both	sample-random-1	uper	6F1E1EB91C00	"7GCkHp"	confirmed by independent implementations
+FruitConstraints	Stall-Mark-Both	sample-random-1	aper	3747436B4870	"7GCkHp"	confirmed by independent implementations
+FruitConstraints	Stall-Mark-Both	sample-random-1	oer	3747436B4870	"7GCkHp"	confirmed by independent implementations
+FruitConstraints	Stall-Mark-Both	sample-random-1	der	1A063747436B4870	"7GCkHp"	confirmed by independent implementations
+FruitConstraints	Stall-Mark-Both	sample-random-1	cxer	<Stall-Mark-Both>7GCkHp</Stall-Mark-Both>	"7GCkHp"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Stall-Mark-Both	sample-random-2	uper	671B5E8C4C40	"3Fkhb1"	confirmed by independent implementations
+FruitConstraints	Stall-Mark-Both	sample-random-2	aper	33466B686231	"3Fkhb1"	confirmed by independent implementations
+FruitConstraints	Stall-Mark-Both	sample-random-2	oer	33466B686231	"3Fkhb1"	confirmed by independent implementations
+FruitConstraints	Stall-Mark-Both	sample-random-2	der	1A0633466B686231	"3Fkhb1"	confirmed by independent implementations
+FruitConstraints	Stall-Mark-Both	sample-random-2	cxer	<Stall-Mark-Both>3Fkhb1</Stall-Mark-Both>	"3Fkhb1"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Stall-Mark-Both	sample-random-3	uper	7132379DB680	"8LFymZ"	confirmed by independent implementations
+FruitConstraints	Stall-Mark-Both	sample-random-3	aper	384C46796D5A	"8LFymZ"	confirmed by independent implementations
+FruitConstraints	Stall-Mark-Both	sample-random-3	oer	384C46796D5A	"8LFymZ"	confirmed by independent implementations
+FruitConstraints	Stall-Mark-Both	sample-random-3	der	1A06384C46796D5A	"8LFymZ"	confirmed by independent implementations
+FruitConstraints	Stall-Mark-Both	sample-random-3	cxer	<Stall-Mark-Both>8LFymZ</Stall-Mark-Both>	"8LFymZ"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Stall-Mark-Both	sample-random-4	uper	9ACB74CB1B40	"M2nLXm"	confirmed by independent implementations
+FruitConstraints	Stall-Mark-Both	sample-random-4	aper	4D326E4C586D	"M2nLXm"	confirmed by independent implementations
+FruitConstraints	Stall-Mark-Both	sample-random-4	oer	4D326E4C586D	"M2nLXm"	confirmed by independent implementations
+FruitConstraints	Stall-Mark-Both	sample-random-4	der	1A064D326E4C586D	"M2nLXm"	confirmed by independent implementations
+FruitConstraints	Stall-Mark-Both	sample-random-4	cxer	<Stall-Mark-Both>M2nLXm</Stall-Mark-Both>	"M2nLXm"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Shelf-Size	sample-minimal	uper	00	1	confirmed by independent implementations
+FruitConstraints	Shelf-Size	sample-minimal	aper	00	1	confirmed by independent implementations
+FruitConstraints	Shelf-Size	sample-minimal	oer	0101	1	confirmed by independent implementations
+FruitConstraints	Shelf-Size	sample-minimal	der	020101	1	confirmed by independent implementations
+FruitConstraints	Shelf-Size	sample-minimal	cxer	<Shelf-Size>1</Shelf-Size>	1	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Shelf-Size	sample-full	uper	4C	20	confirmed by independent implementations
+FruitConstraints	Shelf-Size	sample-full	aper	4C	20	confirmed by independent implementations
+FruitConstraints	Shelf-Size	sample-full	oer	0114	20	confirmed by independent implementations
+FruitConstraints	Shelf-Size	sample-full	der	020114	20	confirmed by independent implementations
+FruitConstraints	Shelf-Size	sample-full	cxer	<Shelf-Size>20</Shelf-Size>	20	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Shelf-Size	sample-random-0	uper	30	13	confirmed by independent implementations
+FruitConstraints	Shelf-Size	sample-random-0	aper	30	13	confirmed by independent implementations
+FruitConstraints	Shelf-Size	sample-random-0	oer	010D	13	confirmed by independent implementations
+FruitConstraints	Shelf-Size	sample-random-0	der	02010D	13	confirmed by independent implementations
+FruitConstraints	Shelf-Size	sample-random-0	cxer	<Shelf-Size>13</Shelf-Size>	13	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Shelf-Size	sample-random-1	uper	20	9	confirmed by independent implementations
+FruitConstraints	Shelf-Size	sample-random-1	aper	20	9	confirmed by independent implementations
+FruitConstraints	Shelf-Size	sample-random-1	oer	0109	9	confirmed by independent implementations
+FruitConstraints	Shelf-Size	sample-random-1	der	020109	9	confirmed by independent implementations
+FruitConstraints	Shelf-Size	sample-random-1	cxer	<Shelf-Size>9</Shelf-Size>	9	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Shelf-Size	sample-random-2	uper	2C	12	confirmed by independent implementations
+FruitConstraints	Shelf-Size	sample-random-2	aper	2C	12	confirmed by independent implementations
+FruitConstraints	Shelf-Size	sample-random-2	oer	010C	12	confirmed by independent implementations
+FruitConstraints	Shelf-Size	sample-random-2	der	02010C	12	confirmed by independent implementations
+FruitConstraints	Shelf-Size	sample-random-2	cxer	<Shelf-Size>12</Shelf-Size>	12	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Shelf-Size	sample-random-3	uper	3C	16	confirmed by independent implementations
+FruitConstraints	Shelf-Size	sample-random-3	aper	3C	16	confirmed by independent implementations
+FruitConstraints	Shelf-Size	sample-random-3	oer	0110	16	confirmed by independent implementations
+FruitConstraints	Shelf-Size	sample-random-3	der	020110	16	confirmed by independent implementations
+FruitConstraints	Shelf-Size	sample-random-3	cxer	<Shelf-Size>16</Shelf-Size>	16	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Shelf-Size	sample-random-4	uper	08	3	confirmed by independent implementations
+FruitConstraints	Shelf-Size	sample-random-4	aper	08	3	confirmed by independent implementations
+FruitConstraints	Shelf-Size	sample-random-4	oer	0103	3	confirmed by independent implementations
+FruitConstraints	Shelf-Size	sample-random-4	der	020103	3	confirmed by independent implementations
+FruitConstraints	Shelf-Size	sample-random-4	cxer	<Shelf-Size>3</Shelf-Size>	3	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Shelf-Small	sample-minimal	uper	00	1	confirmed by independent implementations
+FruitConstraints	Shelf-Small	sample-minimal	aper	00	1	confirmed by independent implementations
+FruitConstraints	Shelf-Small	sample-minimal	oer	01	1	confirmed by independent implementations
+FruitConstraints	Shelf-Small	sample-minimal	der	020101	1	confirmed by independent implementations
+FruitConstraints	Shelf-Small	sample-minimal	cxer	<Shelf-Small>1</Shelf-Small>	1	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Shelf-Small	sample-full	uper	90	10	confirmed by independent implementations
+FruitConstraints	Shelf-Small	sample-full	aper	90	10	confirmed by independent implementations
+FruitConstraints	Shelf-Small	sample-full	oer	0A	10	confirmed by independent implementations
+FruitConstraints	Shelf-Small	sample-full	der	02010A	10	confirmed by independent implementations
+FruitConstraints	Shelf-Small	sample-full	cxer	<Shelf-Small>10</Shelf-Small>	10	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Shelf-Small	sample-random-0	uper	20	3	confirmed by independent implementations
+FruitConstraints	Shelf-Small	sample-random-0	aper	20	3	confirmed by independent implementations
+FruitConstraints	Shelf-Small	sample-random-0	oer	03	3	confirmed by independent implementations
+FruitConstraints	Shelf-Small	sample-random-0	der	020103	3	confirmed by independent implementations
+FruitConstraints	Shelf-Small	sample-random-0	cxer	<Shelf-Small>3</Shelf-Small>	3	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Shelf-Small	sample-random-1	uper	80	9	confirmed by independent implementations
+FruitConstraints	Shelf-Small	sample-random-1	aper	80	9	confirmed by independent implementations
+FruitConstraints	Shelf-Small	sample-random-1	oer	09	9	confirmed by independent implementations
+FruitConstraints	Shelf-Small	sample-random-1	der	020109	9	confirmed by independent implementations
+FruitConstraints	Shelf-Small	sample-random-1	cxer	<Shelf-Small>9</Shelf-Small>	9	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Shelf-Small	sample-random-2	uper	10	2	confirmed by independent implementations
+FruitConstraints	Shelf-Small	sample-random-2	aper	10	2	confirmed by independent implementations
+FruitConstraints	Shelf-Small	sample-random-2	oer	02	2	confirmed by independent implementations
+FruitConstraints	Shelf-Small	sample-random-2	der	020102	2	confirmed by independent implementations
+FruitConstraints	Shelf-Small	sample-random-2	cxer	<Shelf-Small>2</Shelf-Small>	2	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Shelf-Small	sample-random-3	uper	50	6	confirmed by independent implementations
+FruitConstraints	Shelf-Small	sample-random-3	aper	50	6	confirmed by independent implementations
+FruitConstraints	Shelf-Small	sample-random-3	oer	06	6	confirmed by independent implementations
+FruitConstraints	Shelf-Small	sample-random-3	der	020106	6	confirmed by independent implementations
+FruitConstraints	Shelf-Small	sample-random-3	cxer	<Shelf-Small>6</Shelf-Small>	6	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitConstraints	Fixed-Crate	*	oer	-		X.696 8.2.1 g sees a contained subtype whose type has an extensible constraint, which OER doesn't see (8.2.2 g)

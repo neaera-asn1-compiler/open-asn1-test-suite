@@ -1,0 +1,55 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- Component relation constraints: a reference from the outermost sequence, a relative reference
+-- from a nested sequence, one that climbs out of a CHOICE, and an absent referencing component.
+-- Tests X.682 clauses 8, 10.7 to 10.20.
+
+FruitComponentRelations { joint-iso-itu-t example(999) asn1-test-suite(1) x682(682) component-relations(10) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+GRADE ::= CLASS {
+   &grade INTEGER (0..7) UNIQUE,
+   &Detail
+}
+
+Bruise-Count ::= INTEGER (0..15)
+Fruit-Size ::= ENUMERATED { small, medium, large }
+Export-Note ::= VisibleString (SIZE (1..8))
+
+bruised GRADE ::= { &grade 1, &Detail Bruise-Count }
+sized GRADE ::= { &grade 2, &Detail Fruit-Size }
+noted GRADE ::= { &grade 3, &Detail Export-Note }
+
+Grades GRADE ::= { bruised | sized | noted }
+
+-- @grade starts at the outermost sequence (10.10 a); detail may be absent (10.17).
+Graded-Lot ::= SEQUENCE {
+   grade GRADE.&grade ({Grades}),
+   detail GRADE.&Detail ({Grades}{@grade}) OPTIONAL
+}
+
+-- @.grade starts at the innermost sequence (10.10 b).
+Lot-Batch ::= SEQUENCE {
+   market INTEGER (0..3),
+   lots SEQUENCE (SIZE (1..4)) OF SEQUENCE {
+      grade GRADE.&grade ({Grades}),
+      detail GRADE.&Detail ({Grades}{@.grade})
+   }
+}
+
+-- @...grade climbs two levels from the innermost sequence, out of a CHOICE (10.10 b, 10.14).
+Lot-Report ::= SEQUENCE {
+   market INTEGER (0..3),
+   lot SEQUENCE {
+      grade GRADE.&grade ({Grades}),
+      finding CHOICE {
+         graded SEQUENCE {
+            detail GRADE.&Detail ({Grades}{@...grade})
+         },
+         ungraded NULL
+      }
+   }
+}
+
+END

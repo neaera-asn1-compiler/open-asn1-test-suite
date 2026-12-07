@@ -1,0 +1,18 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- An implicit tag on a choice type that has no tag of its own.
+-- A compiler must reject it.
+-- Breaks X.680 clause 31.2.9.
+
+FruitInvalidImplicitUntaggedChoice { joint-iso-itu-t example(999) asn1-test-suite(1) invalid(2) x680(680) implicit-untagged-choice(15) }
+DEFINITIONS EXPLICIT TAGS ::= BEGIN
+
+Pick-Kind ::= CHOICE {
+   whole [0] NULL,
+   sliced [1] NULL
+}
+
+Pick ::= [2] IMPLICIT Pick-Kind
+
+END

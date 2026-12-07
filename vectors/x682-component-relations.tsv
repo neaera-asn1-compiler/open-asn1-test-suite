@@ -1,0 +1,114 @@
+module	type	label	encoding	octets	jer	clause
+FruitComponentRelations	Graded-Lot	sized-large	uper	A01800	{"grade":2,"detail":"large"}	X.682 10.7, 10.10, 10.19; X.691 19, 11.2, 13.2.5, 11.5.7.1; X.696 16, 30, 10.3 a; X.690 8.9, 8.15, 8.14; X.691 30.5, 14; X.696 27, 11; X.690 8.23, 8.4
+FruitComponentRelations	Graded-Lot	sized-large	aper	A00180	{"grade":2,"detail":"large"}	X.682 10.7, 10.10, 10.19; X.691 19, 11.2, 13.2.5, 11.5.7.1; X.696 16, 30, 10.3 a; X.690 8.9, 8.15, 8.14; X.691 30.5, 14; X.696 27, 11; X.690 8.23, 8.4
+FruitComponentRelations	Graded-Lot	sized-large	oer	80020102	{"grade":2,"detail":"large"}	X.682 10.7, 10.10, 10.19; X.691 19, 11.2, 13.2.5, 11.5.7.1; X.696 16, 30, 10.3 a; X.690 8.9, 8.15, 8.14; X.691 30.5, 14; X.696 27, 11; X.690 8.23, 8.4
+FruitComponentRelations	Graded-Lot	sized-large	der	3008800102A1030A0102	{"grade":2,"detail":"large"}	X.682 10.7, 10.10, 10.19; X.691 19, 11.2, 13.2.5, 11.5.7.1; X.696 16, 30, 10.3 a; X.690 8.9, 8.15, 8.14; X.691 30.5, 14; X.696 27, 11; X.690 8.23, 8.4
+FruitComponentRelations	Graded-Lot	sized-large	cxer	<Graded-Lot><grade>2</grade><detail><Fruit-Size><large/></Fruit-Size></detail></Graded-Lot>	{"grade":2,"detail":"large"}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentRelations	Graded-Lot	noted	uper	B0471F0ECC20	{"grade":3,"detail":"Gala"}	X.682 10.7, 10.10, 10.19; X.691 19, 11.2, 13.2.5, 11.5.7.1; X.696 16, 30, 10.3 a; X.690 8.9, 8.15, 8.14; X.691 30.5, 14; X.696 27, 11; X.690 8.23, 8.4
+FruitComponentRelations	Graded-Lot	noted	aper	B0056047616C61	{"grade":3,"detail":"Gala"}	X.682 10.7, 10.10, 10.19; X.691 19, 11.2, 13.2.5, 11.5.7.1; X.696 16, 30, 10.3 a; X.690 8.9, 8.15, 8.14; X.691 30.5, 14; X.696 27, 11; X.690 8.23, 8.4
+FruitComponentRelations	Graded-Lot	noted	oer	8003050447616C61	{"grade":3,"detail":"Gala"}	X.682 10.7, 10.10, 10.19; X.691 19, 11.2, 13.2.5, 11.5.7.1; X.696 16, 30, 10.3 a; X.690 8.9, 8.15, 8.14; X.691 30.5, 14; X.696 27, 11; X.690 8.23, 8.4
+FruitComponentRelations	Graded-Lot	noted	der	300B800103A1061A0447616C61	{"grade":3,"detail":"Gala"}	X.682 10.7, 10.10, 10.19; X.691 19, 11.2, 13.2.5, 11.5.7.1; X.696 16, 30, 10.3 a; X.690 8.9, 8.15, 8.14; X.691 30.5, 14; X.696 27, 11; X.690 8.23, 8.4
+FruitComponentRelations	Graded-Lot	noted	cxer	<Graded-Lot><grade>3</grade><detail><Export-Note>Gala</Export-Note></detail></Graded-Lot>	{"grade":3,"detail":"Gala"}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentRelations	Graded-Lot	no-detail	uper	10	{"grade":1}	X.682 10.17; X.691 19, 13.2.5; X.696 16, 10.3 a; X.690 8.9
+FruitComponentRelations	Graded-Lot	no-detail	aper	10	{"grade":1}	X.682 10.17; X.691 19, 13.2.5; X.696 16, 10.3 a; X.690 8.9
+FruitComponentRelations	Graded-Lot	no-detail	oer	0001	{"grade":1}	X.682 10.17; X.691 19, 13.2.5; X.696 16, 10.3 a; X.690 8.9
+FruitComponentRelations	Graded-Lot	no-detail	der	3003800101	{"grade":1}	X.682 10.17; X.691 19, 13.2.5; X.696 16, 10.3 a; X.690 8.9
+FruitComponentRelations	Graded-Lot	no-detail	cxer	<Graded-Lot><grade>1</grade></Graded-Lot>	{"grade":1}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentRelations	Lot-Batch	two-lots	uper	120260804000	{"market":0,"lots":[{"grade":1,"detail":3},{"grade":2,"detail":"small"}]}	X.682 10.7, 10.10, 10.19; X.691 19, 11.2, 13.2.5, 11.5.7.1; X.696 16, 30, 10.3 a; X.690 8.9, 8.15, 8.14; X.691 20.6, 11.9.3.3; X.696 17.1, 17.2; X.690 8.10; X.691 30.5, 14; X.696 27, 11; X.690 8.23, 8.4
+FruitComponentRelations	Lot-Batch	two-lots	aper	120130400100	{"market":0,"lots":[{"grade":1,"detail":3},{"grade":2,"detail":"small"}]}	X.682 10.7, 10.10, 10.19; X.691 19, 11.2, 13.2.5, 11.5.7.1; X.696 16, 30, 10.3 a; X.690 8.9, 8.15, 8.14; X.691 20.6, 11.9.3.3; X.696 17.1, 17.2; X.690 8.10; X.691 30.5, 14; X.696 27, 11; X.690 8.23, 8.4
+FruitComponentRelations	Lot-Batch	two-lots	oer	000102010103020100	{"market":0,"lots":[{"grade":1,"detail":3},{"grade":2,"detail":"small"}]}	X.682 10.7, 10.10, 10.19; X.691 19, 11.2, 13.2.5, 11.5.7.1; X.696 16, 30, 10.3 a; X.690 8.9, 8.15, 8.14; X.691 20.6, 11.9.3.3; X.696 17.1, 17.2; X.690 8.10; X.691 30.5, 14; X.696 27, 11; X.690 8.23, 8.4
+FruitComponentRelations	Lot-Batch	two-lots	der	3019800100A1143008800101A1030201033008800102A1030A0100	{"market":0,"lots":[{"grade":1,"detail":3},{"grade":2,"detail":"small"}]}	X.682 10.7, 10.10, 10.19; X.691 19, 11.2, 13.2.5, 11.5.7.1; X.696 16, 30, 10.3 a; X.690 8.9, 8.15, 8.14; X.691 20.6, 11.9.3.3; X.696 17.1, 17.2; X.690 8.10; X.691 30.5, 14; X.696 27, 11; X.690 8.23, 8.4
+FruitComponentRelations	Lot-Batch	two-lots	cxer	<Lot-Batch><market>0</market><lots><SEQUENCE><grade>1</grade><detail><Bruise-Count>3</Bruise-Count></detail></SEQUENCE><SEQUENCE><grade>2</grade><detail><Fruit-Size><small/></Fruit-Size></detail></SEQUENCE></lots></Lot-Batch>	{"market":0,"lots":[{"grade":1,"detail":3},{"grade":2,"detail":"small"}]}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentRelations	Lot-Report	graded	uper	5811C6EBAB48	{"market":1,"lot":{"grade":3,"finding":{"graded":{"detail":"Fuji"}}}}	X.682 10.7, 10.10, 10.19; X.691 19, 11.2, 13.2.5, 11.5.7.1; X.696 16, 30, 10.3 a; X.690 8.9, 8.15, 8.14; X.691 23.6; X.696 20.1; X.690 8.13; X.680 31.2.7 c; X.691 30.5, 14; X.696 27, 11; X.690 8.23, 8.4
+FruitComponentRelations	Lot-Report	graded	aper	58056046756A69	{"market":1,"lot":{"grade":3,"finding":{"graded":{"detail":"Fuji"}}}}	X.682 10.7, 10.10, 10.19; X.691 19, 11.2, 13.2.5, 11.5.7.1; X.696 16, 30, 10.3 a; X.690 8.9, 8.15, 8.14; X.691 23.6; X.696 20.1; X.690 8.13; X.680 31.2.7 c; X.691 30.5, 14; X.696 27, 11; X.690 8.23, 8.4
+FruitComponentRelations	Lot-Report	graded	oer	010380050446756A69	{"market":1,"lot":{"grade":3,"finding":{"graded":{"detail":"Fuji"}}}}	X.682 10.7, 10.10, 10.19; X.691 19, 11.2, 13.2.5, 11.5.7.1; X.696 16, 30, 10.3 a; X.690 8.9, 8.15, 8.14; X.691 23.6; X.696 20.1; X.690 8.13; X.680 31.2.7 c; X.691 30.5, 14; X.696 27, 11; X.690 8.23, 8.4
+FruitComponentRelations	Lot-Report	graded	der	3014800101A10F800103A10AA008A0061A0446756A69	{"market":1,"lot":{"grade":3,"finding":{"graded":{"detail":"Fuji"}}}}	X.682 10.7, 10.10, 10.19; X.691 19, 11.2, 13.2.5, 11.5.7.1; X.696 16, 30, 10.3 a; X.690 8.9, 8.15, 8.14; X.691 23.6; X.696 20.1; X.690 8.13; X.680 31.2.7 c; X.691 30.5, 14; X.696 27, 11; X.690 8.23, 8.4
+FruitComponentRelations	Lot-Report	graded	cxer	<Lot-Report><market>1</market><lot><grade>3</grade><finding><graded><detail><Export-Note>Fuji</Export-Note></detail></graded></finding></lot></Lot-Report>	{"market":1,"lot":{"grade":3,"finding":{"graded":{"detail":"Fuji"}}}}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentRelations	Lot-Report	ungraded	uper	14	{"market":0,"lot":{"grade":2,"finding":{"ungraded":null}}}	X.682 10.17; X.691 19, 13.2.5, 23.6; X.696 16, 10.3 a, 20.1; X.690 8.9, 8.13, 8.8
+FruitComponentRelations	Lot-Report	ungraded	aper	14	{"market":0,"lot":{"grade":2,"finding":{"ungraded":null}}}	X.682 10.17; X.691 19, 13.2.5, 23.6; X.696 16, 10.3 a, 20.1; X.690 8.9, 8.13, 8.8
+FruitComponentRelations	Lot-Report	ungraded	oer	000281	{"market":0,"lot":{"grade":2,"finding":{"ungraded":null}}}	X.682 10.17; X.691 19, 13.2.5, 23.6; X.696 16, 10.3 a, 20.1; X.690 8.9, 8.13, 8.8
+FruitComponentRelations	Lot-Report	ungraded	der	300C800100A107800102A1028100	{"market":0,"lot":{"grade":2,"finding":{"ungraded":null}}}	X.682 10.17; X.691 19, 13.2.5, 23.6; X.696 16, 10.3 a, 20.1; X.690 8.9, 8.13, 8.8
+FruitComponentRelations	Lot-Report	ungraded	cxer	<Lot-Report><market>0</market><lot><grade>2</grade><finding><ungraded/></finding></lot></Lot-Report>	{"market":0,"lot":{"grade":2,"finding":{"ungraded":null}}}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentRelations	Bruise-Count	sample-minimal	uper	00	0	confirmed by independent implementations
+FruitComponentRelations	Bruise-Count	sample-minimal	aper	00	0	confirmed by independent implementations
+FruitComponentRelations	Bruise-Count	sample-minimal	oer	00	0	confirmed by independent implementations
+FruitComponentRelations	Bruise-Count	sample-minimal	der	020100	0	confirmed by independent implementations
+FruitComponentRelations	Bruise-Count	sample-minimal	cxer	<Bruise-Count>0</Bruise-Count>	0	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentRelations	Bruise-Count	sample-full	uper	F0	15	confirmed by independent implementations
+FruitComponentRelations	Bruise-Count	sample-full	aper	F0	15	confirmed by independent implementations
+FruitComponentRelations	Bruise-Count	sample-full	oer	0F	15	confirmed by independent implementations
+FruitComponentRelations	Bruise-Count	sample-full	der	02010F	15	confirmed by independent implementations
+FruitComponentRelations	Bruise-Count	sample-full	cxer	<Bruise-Count>15</Bruise-Count>	15	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentRelations	Bruise-Count	sample-random-0	uper	80	8	confirmed by independent implementations
+FruitComponentRelations	Bruise-Count	sample-random-0	aper	80	8	confirmed by independent implementations
+FruitComponentRelations	Bruise-Count	sample-random-0	oer	08	8	confirmed by independent implementations
+FruitComponentRelations	Bruise-Count	sample-random-0	der	020108	8	confirmed by independent implementations
+FruitComponentRelations	Bruise-Count	sample-random-0	cxer	<Bruise-Count>8</Bruise-Count>	8	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentRelations	Bruise-Count	sample-random-1	uper	20	2	confirmed by independent implementations
+FruitComponentRelations	Bruise-Count	sample-random-1	aper	20	2	confirmed by independent implementations
+FruitComponentRelations	Bruise-Count	sample-random-1	oer	02	2	confirmed by independent implementations
+FruitComponentRelations	Bruise-Count	sample-random-1	der	020102	2	confirmed by independent implementations
+FruitComponentRelations	Bruise-Count	sample-random-1	cxer	<Bruise-Count>2</Bruise-Count>	2	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentRelations	Bruise-Count	sample-random-2	uper	D0	13	confirmed by independent implementations
+FruitComponentRelations	Bruise-Count	sample-random-2	aper	D0	13	confirmed by independent implementations
+FruitComponentRelations	Bruise-Count	sample-random-2	oer	0D	13	confirmed by independent implementations
+FruitComponentRelations	Bruise-Count	sample-random-2	der	02010D	13	confirmed by independent implementations
+FruitComponentRelations	Bruise-Count	sample-random-2	cxer	<Bruise-Count>13</Bruise-Count>	13	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentRelations	Fruit-Size	sample-minimal	uper	00	"small"	confirmed by independent implementations
+FruitComponentRelations	Fruit-Size	sample-minimal	aper	00	"small"	confirmed by independent implementations
+FruitComponentRelations	Fruit-Size	sample-minimal	oer	00	"small"	confirmed by independent implementations
+FruitComponentRelations	Fruit-Size	sample-minimal	der	0A0100	"small"	confirmed by independent implementations
+FruitComponentRelations	Fruit-Size	sample-minimal	cxer	<Fruit-Size><small/></Fruit-Size>	"small"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentRelations	Fruit-Size	sample-full	uper	80	"large"	confirmed by independent implementations
+FruitComponentRelations	Fruit-Size	sample-full	aper	80	"large"	confirmed by independent implementations
+FruitComponentRelations	Fruit-Size	sample-full	oer	02	"large"	confirmed by independent implementations
+FruitComponentRelations	Fruit-Size	sample-full	der	0A0102	"large"	confirmed by independent implementations
+FruitComponentRelations	Fruit-Size	sample-full	cxer	<Fruit-Size><large/></Fruit-Size>	"large"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentRelations	Fruit-Size	sample-random-2	uper	40	"medium"	confirmed by independent implementations
+FruitComponentRelations	Fruit-Size	sample-random-2	aper	40	"medium"	confirmed by independent implementations
+FruitComponentRelations	Fruit-Size	sample-random-2	oer	01	"medium"	confirmed by independent implementations
+FruitComponentRelations	Fruit-Size	sample-random-2	der	0A0101	"medium"	confirmed by independent implementations
+FruitComponentRelations	Fruit-Size	sample-random-2	cxer	<Fruit-Size><medium/></Fruit-Size>	"medium"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentRelations	Export-Note	sample-minimal	uper	0C00	"0"	confirmed by independent implementations
+FruitComponentRelations	Export-Note	sample-minimal	aper	0030	"0"	confirmed by independent implementations
+FruitComponentRelations	Export-Note	sample-minimal	oer	0130	"0"	confirmed by independent implementations
+FruitComponentRelations	Export-Note	sample-minimal	der	1A0130	"0"	confirmed by independent implementations
+FruitComponentRelations	Export-Note	sample-minimal	cxer	<Export-Note>0</Export-Note>	"0"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentRelations	Export-Note	sample-full	uper	EC18B266D1AB66E0	"01234567"	confirmed by independent implementations
+FruitComponentRelations	Export-Note	sample-full	aper	E03031323334353637	"01234567"	confirmed by independent implementations
+FruitComponentRelations	Export-Note	sample-full	oer	083031323334353637	"01234567"	confirmed by independent implementations
+FruitComponentRelations	Export-Note	sample-full	der	1A083031323334353637	"01234567"	confirmed by independent implementations
+FruitComponentRelations	Export-Note	sample-full	cxer	<Export-Note>01234567</Export-Note>	"01234567"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentRelations	Export-Note	sample-random-0	uper	99E94464E4	"gRD29"	confirmed by independent implementations
+FruitComponentRelations	Export-Note	sample-random-0	aper	806752443239	"gRD29"	confirmed by independent implementations
+FruitComponentRelations	Export-Note	sample-random-0	oer	056752443239	"gRD29"	confirmed by independent implementations
+FruitComponentRelations	Export-Note	sample-random-0	der	1A056752443239	"gRD29"	confirmed by independent implementations
+FruitComponentRelations	Export-Note	sample-random-0	cxer	<Export-Note>gRD29</Export-Note>	"gRD29"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentRelations	Export-Note	sample-random-1	uper	31E180	"GC"	confirmed by independent implementations
+FruitComponentRelations	Export-Note	sample-random-1	aper	204743	"GC"	confirmed by independent implementations
+FruitComponentRelations	Export-Note	sample-random-1	oer	024743	"GC"	confirmed by independent implementations
+FruitComponentRelations	Export-Note	sample-random-1	der	1A024743	"GC"	confirmed by independent implementations
+FruitComponentRelations	Export-Note	sample-random-1	cxer	<Export-Note>GC</Export-Note>	"GC"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentRelations	Export-Note	sample-random-2	uper	D1B5E8C4C764A0	"Fkhb1lJ"	confirmed by independent implementations
+FruitComponentRelations	Export-Note	sample-random-2	aper	C0466B6862316C4A	"Fkhb1lJ"	confirmed by independent implementations
+FruitComponentRelations	Export-Note	sample-random-2	oer	07466B6862316C4A	"Fkhb1lJ"	confirmed by independent implementations
+FruitComponentRelations	Export-Note	sample-random-2	der	1A07466B6862316C4A	"Fkhb1lJ"	confirmed by independent implementations
+FruitComponentRelations	Export-Note	sample-random-2	cxer	<Export-Note>Fkhb1lJ</Export-Note>	"Fkhb1lJ"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentRelations	Export-Note	sample-random-3	uper	932379DB68	"LFymZ"	confirmed by independent implementations
+FruitComponentRelations	Export-Note	sample-random-3	aper	804C46796D5A	"LFymZ"	confirmed by independent implementations
+FruitComponentRelations	Export-Note	sample-random-3	oer	054C46796D5A	"LFymZ"	confirmed by independent implementations
+FruitComponentRelations	Export-Note	sample-random-3	der	1A054C46796D5A	"LFymZ"	confirmed by independent implementations
+FruitComponentRelations	Export-Note	sample-random-3	cxer	<Export-Note>LFymZ</Export-Note>	"LFymZ"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentRelations	Export-Note	sample-random-4	uper	0C80	"2"	confirmed by independent implementations
+FruitComponentRelations	Export-Note	sample-random-4	aper	0032	"2"	confirmed by independent implementations
+FruitComponentRelations	Export-Note	sample-random-4	oer	0132	"2"	confirmed by independent implementations
+FruitComponentRelations	Export-Note	sample-random-4	der	1A0132	"2"	confirmed by independent implementations
+FruitComponentRelations	Export-Note	sample-random-4	cxer	<Export-Note>2</Export-Note>	"2"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentRelations	Graded-Lot	sample-random-0	cxer	<Graded-Lot><grade>2</grade><detail><Fruit-Size><small/></Fruit-Size></detail></Graded-Lot>	{"grade":2,"detail":"small"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentRelations	Graded-Lot	sample-random-1	cxer	<Graded-Lot><grade>3</grade><detail><Export-Note>kHphtu5T</Export-Note></detail></Graded-Lot>	{"grade":3,"detail":"kHphtu5T"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentRelations	Graded-Lot	sample-random-2	cxer	<Graded-Lot><grade>3</grade><detail><Export-Note>hb1lJ7Tk</Export-Note></detail></Graded-Lot>	{"grade":3,"detail":"hb1lJ7Tk"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentRelations	Graded-Lot	sample-random-3	cxer	<Graded-Lot><grade>3</grade><detail><Export-Note>ymZvl9hP</Export-Note></detail></Graded-Lot>	{"grade":3,"detail":"ymZvl9hP"}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentRelations	Lot-Batch	sample-random-0	cxer	<Lot-Batch><market>2</market><lots><SEQUENCE><grade>3</grade><detail><Export-Note>nd</Export-Note></detail></SEQUENCE><SEQUENCE><grade>3</grade><detail><Export-Note>W</Export-Note></detail></SEQUENCE></lots></Lot-Batch>	{"market":2,"lots":[{"grade":3,"detail":"nd"},{"grade":3,"detail":"W"}]}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentRelations	Lot-Batch	sample-random-1	cxer	<Lot-Batch><market>0</market><lots><SEQUENCE><grade>3</grade><detail><Export-Note>htu</Export-Note></detail></SEQUENCE><SEQUENCE><grade>2</grade><detail><Fruit-Size><medium/></Fruit-Size></detail></SEQUENCE><SEQUENCE><grade>2</grade><detail><Fruit-Size><medium/></Fruit-Size></detail></SEQUENCE></lots></Lot-Batch>	{"market":0,"lots":[{"grade":3,"detail":"htu"},{"grade":2,"detail":"medium"},{"grade":2,"detail":"medium"}]}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentRelations	Lot-Batch	sample-random-2	cxer	<Lot-Batch><market>3</market><lots><SEQUENCE><grade>2</grade><detail><Fruit-Size><large/></Fruit-Size></detail></SEQUENCE></lots></Lot-Batch>	{"market":3,"lots":[{"grade":2,"detail":"large"}]}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitComponentRelations	Lot-Batch	sample-random-4	cxer	<Lot-Batch><market>0</market><lots><SEQUENCE><grade>3</grade><detail><Export-Note>S4</Export-Note></detail></SEQUENCE><SEQUENCE><grade>2</grade><detail><Fruit-Size><medium/></Fruit-Size></detail></SEQUENCE></lots></Lot-Batch>	{"market":0,"lots":[{"grade":3,"detail":"S4"},{"grade":2,"detail":"medium"}]}	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type

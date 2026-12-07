@@ -1,0 +1,91 @@
+module	type	label	encoding	octets	jer	clause
+FruitObjectParameters	Apple-Single	usual-code	uper	0A	{"contents":5}	X.683 9.7; X.681 15; X.680 31.2.7 b; X.691 19.2, 19.3, 13.2.5, 11.5.7.1; X.696 16.2, 16.3, 10.3 a; X.690 8.9, 11.5, 8.14, 8.3
+FruitObjectParameters	Apple-Single	usual-code	aper	0A	{"contents":5}	X.683 9.7; X.681 15; X.680 31.2.7 b; X.691 19.2, 19.3, 13.2.5, 11.5.7.1; X.696 16.2, 16.3, 10.3 a; X.690 8.9, 11.5, 8.14, 8.3
+FruitObjectParameters	Apple-Single	usual-code	oer	0005	{"contents":5}	X.683 9.7; X.681 15; X.680 31.2.7 b; X.691 19.2, 19.3, 13.2.5, 11.5.7.1; X.696 16.2, 16.3, 10.3 a; X.690 8.9, 11.5, 8.14, 8.3
+FruitObjectParameters	Apple-Single	usual-code	der	3005A103020105	{"contents":5}	X.683 9.7; X.681 15; X.680 31.2.7 b; X.691 19.2, 19.3, 13.2.5, 11.5.7.1; X.696 16.2, 16.3, 10.3 a; X.690 8.9, 11.5, 8.14, 8.3
+FruitObjectParameters	Apple-Single	usual-code	cxer	<Apple-Single><code>1</code><contents>5</contents></Apple-Single>	{"contents":5}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitObjectParameters	Apple-Single	other-code	uper	BFE0	{"code":7,"contents":63}	X.683 9.7; X.681 15; X.680 31.2.7 b; X.691 19.2, 19.3, 13.2.5, 11.5.7.1; X.696 16.2, 16.3, 10.3 a; X.690 8.9, 11.5, 8.14, 8.3
+FruitObjectParameters	Apple-Single	other-code	aper	BFE0	{"code":7,"contents":63}	X.683 9.7; X.681 15; X.680 31.2.7 b; X.691 19.2, 19.3, 13.2.5, 11.5.7.1; X.696 16.2, 16.3, 10.3 a; X.690 8.9, 11.5, 8.14, 8.3
+FruitObjectParameters	Apple-Single	other-code	oer	80073F	{"code":7,"contents":63}	X.683 9.7; X.681 15; X.680 31.2.7 b; X.691 19.2, 19.3, 13.2.5, 11.5.7.1; X.696 16.2, 16.3, 10.3 a; X.690 8.9, 11.5, 8.14, 8.3
+FruitObjectParameters	Apple-Single	other-code	der	300AA003020107A10302013F	{"code":7,"contents":63}	X.683 9.7; X.681 15; X.680 31.2.7 b; X.691 19.2, 19.3, 13.2.5, 11.5.7.1; X.696 16.2, 16.3, 10.3 a; X.690 8.9, 11.5, 8.14, 8.3
+FruitObjectParameters	Apple-Single	other-code	cxer	<Apple-Single><code>7</code><contents>63</contents></Apple-Single>	{"code":7,"contents":63}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitObjectParameters	Note-Single	usual-code	uper	191A40	{"contents":"Hi"}	X.683 9.7; X.681 15; X.680 31.2.7 b; X.691 19.2, 19.3, 13.2.5, 11.5.7.1; X.696 16.2, 16.3, 10.3 a; X.690 8.9, 11.5, 8.14, 8.3; X.691 30.5; X.696 27; X.690 8.23
+FruitObjectParameters	Note-Single	usual-code	aper	104869	{"contents":"Hi"}	X.683 9.7; X.681 15; X.680 31.2.7 b; X.691 19.2, 19.3, 13.2.5, 11.5.7.1; X.696 16.2, 16.3, 10.3 a; X.690 8.9, 11.5, 8.14, 8.3; X.691 30.5; X.696 27; X.690 8.23
+FruitObjectParameters	Note-Single	usual-code	oer	00024869	{"contents":"Hi"}	X.683 9.7; X.681 15; X.680 31.2.7 b; X.691 19.2, 19.3, 13.2.5, 11.5.7.1; X.696 16.2, 16.3, 10.3 a; X.690 8.9, 11.5, 8.14, 8.3; X.691 30.5; X.696 27; X.690 8.23
+FruitObjectParameters	Note-Single	usual-code	der	3006A1041A024869	{"contents":"Hi"}	X.683 9.7; X.681 15; X.680 31.2.7 b; X.691 19.2, 19.3, 13.2.5, 11.5.7.1; X.696 16.2, 16.3, 10.3 a; X.690 8.9, 11.5, 8.14, 8.3; X.691 30.5; X.696 27; X.690 8.23
+FruitObjectParameters	Note-Single	usual-code	cxer	<Note-Single><code>3</code><contents>Hi</contents></Note-Single>	{"contents":"Hi"}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitObjectParameters	Note-Single	other-code	uper	93A1B3AED0	{"code":2,"contents":"Plum"}	X.683 9.7; X.681 15; X.680 31.2.7 b; X.691 19.2, 19.3, 13.2.5, 11.5.7.1; X.696 16.2, 16.3, 10.3 a; X.690 8.9, 11.5, 8.14, 8.3; X.691 30.5; X.696 27; X.690 8.23
+FruitObjectParameters	Note-Single	other-code	aper	93506C756D	{"code":2,"contents":"Plum"}	X.683 9.7; X.681 15; X.680 31.2.7 b; X.691 19.2, 19.3, 13.2.5, 11.5.7.1; X.696 16.2, 16.3, 10.3 a; X.690 8.9, 11.5, 8.14, 8.3; X.691 30.5; X.696 27; X.690 8.23
+FruitObjectParameters	Note-Single	other-code	oer	800204506C756D	{"code":2,"contents":"Plum"}	X.683 9.7; X.681 15; X.680 31.2.7 b; X.691 19.2, 19.3, 13.2.5, 11.5.7.1; X.696 16.2, 16.3, 10.3 a; X.690 8.9, 11.5, 8.14, 8.3; X.691 30.5; X.696 27; X.690 8.23
+FruitObjectParameters	Note-Single	other-code	der	300DA003020102A1061A04506C756D	{"code":2,"contents":"Plum"}	X.683 9.7; X.681 15; X.680 31.2.7 b; X.691 19.2, 19.3, 13.2.5, 11.5.7.1; X.696 16.2, 16.3, 10.3 a; X.690 8.9, 11.5, 8.14, 8.3; X.691 30.5; X.696 27; X.690 8.23
+FruitObjectParameters	Note-Single	other-code	cxer	<Note-Single><code>2</code><contents>Plum</contents></Note-Single>	{"code":2,"contents":"Plum"}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitObjectParameters	Apple-Count	sample-minimal	uper	00	0	confirmed by independent implementations
+FruitObjectParameters	Apple-Count	sample-minimal	aper	00	0	confirmed by independent implementations
+FruitObjectParameters	Apple-Count	sample-minimal	oer	00	0	confirmed by independent implementations
+FruitObjectParameters	Apple-Count	sample-minimal	der	020100	0	confirmed by independent implementations
+FruitObjectParameters	Apple-Count	sample-minimal	cxer	<Apple-Count>0</Apple-Count>	0	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitObjectParameters	Apple-Count	sample-full	uper	FC	63	confirmed by independent implementations
+FruitObjectParameters	Apple-Count	sample-full	aper	FC	63	confirmed by independent implementations
+FruitObjectParameters	Apple-Count	sample-full	oer	3F	63	confirmed by independent implementations
+FruitObjectParameters	Apple-Count	sample-full	der	02013F	63	confirmed by independent implementations
+FruitObjectParameters	Apple-Count	sample-full	cxer	<Apple-Count>63</Apple-Count>	63	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitObjectParameters	Apple-Count	sample-random-0	uper	8C	35	confirmed by independent implementations
+FruitObjectParameters	Apple-Count	sample-random-0	aper	8C	35	confirmed by independent implementations
+FruitObjectParameters	Apple-Count	sample-random-0	oer	23	35	confirmed by independent implementations
+FruitObjectParameters	Apple-Count	sample-random-0	der	020123	35	confirmed by independent implementations
+FruitObjectParameters	Apple-Count	sample-random-0	cxer	<Apple-Count>35</Apple-Count>	35	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitObjectParameters	Apple-Count	sample-random-1	uper	20	8	confirmed by independent implementations
+FruitObjectParameters	Apple-Count	sample-random-1	aper	20	8	confirmed by independent implementations
+FruitObjectParameters	Apple-Count	sample-random-1	oer	08	8	confirmed by independent implementations
+FruitObjectParameters	Apple-Count	sample-random-1	der	020108	8	confirmed by independent implementations
+FruitObjectParameters	Apple-Count	sample-random-1	cxer	<Apple-Count>8</Apple-Count>	8	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitObjectParameters	Apple-Count	sample-random-2	uper	D8	54	confirmed by independent implementations
+FruitObjectParameters	Apple-Count	sample-random-2	aper	D8	54	confirmed by independent implementations
+FruitObjectParameters	Apple-Count	sample-random-2	oer	36	54	confirmed by independent implementations
+FruitObjectParameters	Apple-Count	sample-random-2	der	020136	54	confirmed by independent implementations
+FruitObjectParameters	Apple-Count	sample-random-2	cxer	<Apple-Count>54</Apple-Count>	54	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitObjectParameters	Apple-Count	sample-random-3	uper	80	32	confirmed by independent implementations
+FruitObjectParameters	Apple-Count	sample-random-3	aper	80	32	confirmed by independent implementations
+FruitObjectParameters	Apple-Count	sample-random-3	oer	20	32	confirmed by independent implementations
+FruitObjectParameters	Apple-Count	sample-random-3	der	020120	32	confirmed by independent implementations
+FruitObjectParameters	Apple-Count	sample-random-3	cxer	<Apple-Count>32</Apple-Count>	32	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitObjectParameters	Apple-Count	sample-random-4	uper	08	2	confirmed by independent implementations
+FruitObjectParameters	Apple-Count	sample-random-4	aper	08	2	confirmed by independent implementations
+FruitObjectParameters	Apple-Count	sample-random-4	oer	02	2	confirmed by independent implementations
+FruitObjectParameters	Apple-Count	sample-random-4	der	020102	2	confirmed by independent implementations
+FruitObjectParameters	Apple-Count	sample-random-4	cxer	<Apple-Count>2</Apple-Count>	2	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitObjectParameters	Crate-Note	sample-minimal	uper	0C00	"0"	confirmed by independent implementations
+FruitObjectParameters	Crate-Note	sample-minimal	aper	0030	"0"	confirmed by independent implementations
+FruitObjectParameters	Crate-Note	sample-minimal	oer	0130	"0"	confirmed by independent implementations
+FruitObjectParameters	Crate-Note	sample-minimal	der	1A0130	"0"	confirmed by independent implementations
+FruitObjectParameters	Crate-Note	sample-minimal	cxer	<Crate-Note>0</Crate-Note>	"0"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitObjectParameters	Crate-Note	sample-full	uper	EC18B266D1AB66E0	"01234567"	confirmed by independent implementations
+FruitObjectParameters	Crate-Note	sample-full	aper	E03031323334353637	"01234567"	confirmed by independent implementations
+FruitObjectParameters	Crate-Note	sample-full	oer	083031323334353637	"01234567"	confirmed by independent implementations
+FruitObjectParameters	Crate-Note	sample-full	der	1A083031323334353637	"01234567"	confirmed by independent implementations
+FruitObjectParameters	Crate-Note	sample-full	cxer	<Crate-Note>01234567</Crate-Note>	"01234567"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitObjectParameters	Crate-Note	sample-random-0	uper	99E94464E4	"gRD29"	confirmed by independent implementations
+FruitObjectParameters	Crate-Note	sample-random-0	aper	806752443239	"gRD29"	confirmed by independent implementations
+FruitObjectParameters	Crate-Note	sample-random-0	oer	056752443239	"gRD29"	confirmed by independent implementations
+FruitObjectParameters	Crate-Note	sample-random-0	der	1A056752443239	"gRD29"	confirmed by independent implementations
+FruitObjectParameters	Crate-Note	sample-random-0	cxer	<Crate-Note>gRD29</Crate-Note>	"gRD29"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitObjectParameters	Crate-Note	sample-random-1	uper	31E180	"GC"	confirmed by independent implementations
+FruitObjectParameters	Crate-Note	sample-random-1	aper	204743	"GC"	confirmed by independent implementations
+FruitObjectParameters	Crate-Note	sample-random-1	oer	024743	"GC"	confirmed by independent implementations
+FruitObjectParameters	Crate-Note	sample-random-1	der	1A024743	"GC"	confirmed by independent implementations
+FruitObjectParameters	Crate-Note	sample-random-1	cxer	<Crate-Note>GC</Crate-Note>	"GC"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitObjectParameters	Crate-Note	sample-random-2	uper	D1B5E8C4C764A0	"Fkhb1lJ"	confirmed by independent implementations
+FruitObjectParameters	Crate-Note	sample-random-2	aper	C0466B6862316C4A	"Fkhb1lJ"	confirmed by independent implementations
+FruitObjectParameters	Crate-Note	sample-random-2	oer	07466B6862316C4A	"Fkhb1lJ"	confirmed by independent implementations
+FruitObjectParameters	Crate-Note	sample-random-2	der	1A07466B6862316C4A	"Fkhb1lJ"	confirmed by independent implementations
+FruitObjectParameters	Crate-Note	sample-random-2	cxer	<Crate-Note>Fkhb1lJ</Crate-Note>	"Fkhb1lJ"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitObjectParameters	Crate-Note	sample-random-3	uper	932379DB68	"LFymZ"	confirmed by independent implementations
+FruitObjectParameters	Crate-Note	sample-random-3	aper	804C46796D5A	"LFymZ"	confirmed by independent implementations
+FruitObjectParameters	Crate-Note	sample-random-3	oer	054C46796D5A	"LFymZ"	confirmed by independent implementations
+FruitObjectParameters	Crate-Note	sample-random-3	der	1A054C46796D5A	"LFymZ"	confirmed by independent implementations
+FruitObjectParameters	Crate-Note	sample-random-3	cxer	<Crate-Note>LFymZ</Crate-Note>	"LFymZ"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitObjectParameters	Crate-Note	sample-random-4	uper	0C80	"2"	confirmed by independent implementations
+FruitObjectParameters	Crate-Note	sample-random-4	aper	0032	"2"	confirmed by independent implementations
+FruitObjectParameters	Crate-Note	sample-random-4	oer	0132	"2"	confirmed by independent implementations
+FruitObjectParameters	Crate-Note	sample-random-4	der	1A0132	"2"	confirmed by independent implementations
+FruitObjectParameters	Crate-Note	sample-random-4	cxer	<Crate-Note>2</Crate-Note>	"2"	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type

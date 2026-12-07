@@ -1,0 +1,30 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A chain of field names through an object field of a class: the field of the class of that
+-- object field, as a type assignment and as a component.
+-- Tests X.681 clauses 7.4, 7.5, 7.7, 9.11, 9.14, 14.1.
+
+FruitFieldChains { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) field-chains(914) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+CRATE-KIND ::= CLASS {
+   &code INTEGER (0..15) UNIQUE,
+   &Contents
+}
+
+-- An object field (9.11)
+SHELF ::= CLASS {
+   &slot INTEGER (0..7) UNIQUE,
+   &kind CRATE-KIND
+}
+
+-- The &code field of the class of &kind (9.14): INTEGER (0..15)
+Shelf-Code ::= SHELF.&kind.&code
+
+Shelf-Label ::= SEQUENCE {
+   slot SHELF.&slot,
+   code SHELF.&kind.&code
+}
+
+END

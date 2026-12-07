@@ -1,0 +1,5 @@
+module	type	label	jer
+FruitJerObject	Price-List	two-fruits	{"apple":120,"pear":95}
+FruitJerObject	Price-List	empty	{}
+FruitJerObject	Stock	two-kinds	{"plum":{"crates":0,"cold":false},"apple":{"crates":4,"cold":true}}
+FruitJerObject	Stock	none	{}

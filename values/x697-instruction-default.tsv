@@ -1,0 +1,3 @@
+module	type	label	jer
+FruitJerDefault	Tray-Size	four-by-six	[4,6]
+FruitJerDefault	Tray	with-handle	{"slots":12,"handle":true}

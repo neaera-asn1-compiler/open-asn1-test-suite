@@ -1,0 +1,38 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- XER instructions that need no MODIFIED-ENCODINGS: ATTRIBUTE, LIST, NAME, BASE64 and TEXT, as prefixes
+-- in a module whose default encoding reference is XER, and in its XER control section.
+-- Tests X.693 10, 13, 14, 17, 20, 21, 27, 28, 31.
+
+FruitExerAttributes { joint-iso-itu-t example(999) asn1-test-suite(1) x693(693) exer-attributes(92) }
+DEFINITIONS XER INSTRUCTIONS AUTOMATIC TAGS ::= BEGIN
+
+-- The components with ATTRIBUTE are attributes of the element of the sequence, in any order and in
+-- either kind of quotation mark (20.3.3, 20.3.10).  A list of integers can be an attribute too (27.3).
+-- NAME on the type renames its element (17.2.3, 28.3.5.4), and on a component the component's element.
+Crate-Tag ::= [NAME AS LOWERCASED] SEQUENCE {
+   lot [ATTRIBUTE] INTEGER (0..9999),
+   grower [ATTRIBUTE] VisibleString (SIZE (1..12)),
+   weights [ATTRIBUTE] [LIST] SEQUENCE (SIZE (0..4)) OF INTEGER (0..999),
+   sealed [ATTRIBUTE] BOOLEAN,
+   bins [LIST] SEQUENCE (SIZE (1..4)) OF INTEGER (1..99),
+   label [NAME AS "Label"] UTF8String (SIZE (1..20)),
+   photo [BASE64] OCTET STRING (SIZE (1..8)) OPTIONAL
+}
+
+-- A component of type Crate-Tag keeps the attributes of Crate-Tag but not its NAME (13.6), so its
+-- element is named for the component.
+Shipment ::= SEQUENCE {
+   tag Crate-Tag,
+   grade Grade
+}
+
+Grade ::= ENUMERATED { extra-fancy, fancy }
+
+ENCODING-CONTROL XER
+   -- The values of sealed are text (31.3.2), so it can be an attribute (20.2.1).
+   [TEXT] Crate-Tag.sealed:ALL
+   -- The items of Grade are text, upper-cased (31.3.4.5).
+   [TEXT AS UPPERCASED] Grade:ALL
+END

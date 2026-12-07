@@ -1,0 +1,18 @@
+module	type	label	encoding	octets	jer	clause
+FruitExerModified	Delivery	truck	exer	<Delivery><crate-id>7</crate-id><cold>true</cold><grade>fancy</grade><checks><BOOLEAN>true</BOOLEAN><BOOLEAN>false</BOOLEAN></checks><truck>TX12</truck></Delivery>	{"crate-id":7,"cold":true,"grade":"fancy","checks":[true,false],"by":{"truck":"TX12"}}	X.693 10.2.7 a, c, g, 17.5.5, 17.6.6, 17.7.4.2, 26.3, 32.3.3; X.680 18.3, 20.8
+FruitExerModified	Delivery	signed-number	exer	<Delivery><crate-id>+007</crate-id><cold>1</cold><grade>fancy</grade><checks><BOOLEAN>true</BOOLEAN><BOOLEAN>false</BOOLEAN></checks><truck>TX12</truck></Delivery>	{"crate-id":7,"cold":true,"grade":"fancy","checks":[true,false],"by":{"truck":"TX12"}}	X.693 10.2.7 a, c, g, 17.5.5, 17.6.6, 17.7.4.2, 26.3, 32.3.3, 17.8.3, 17.8.4; X.680 18.3, 20.8, 12.31
+FruitExerModified	Delivery	bike	exer	<Delivery><crate-id>12</crate-id><cold>false</cold><grade>choice</grade><checks><BOOLEAN>false</BOOLEAN></checks><bike/></Delivery>	{"crate-id":12,"cold":false,"grade":"choice","checks":[false],"by":{"bike":null}}	X.693 10.2.7 a, c, g, 17.5.5, 17.6.6, 17.7.4.2, 26.3, 32.3.3; X.680 18.3, 20.8
+FruitExerModified	Delivery	bike-start-and-end	exer	<Delivery><crate-id>12</crate-id><cold>0</cold><grade>choice</grade><checks><BOOLEAN>0</BOOLEAN></checks><bike></bike></Delivery>	{"crate-id":12,"cold":false,"grade":"choice","checks":[false],"by":{"bike":null}}	X.693 10.2.7 a, c, g, 17.5.5, 17.6.6, 17.7.4.2, 26.3, 32.3.3, 10.3.5; X.680 18.3, 20.8, 12.33
+FruitExerModified	Price-Tag	fraction	exer	<Price-Tag currency="EUR">2.5</Price-Tag>	{"currency":"EUR","amount":2.5}	X.693 17.6.6, 17.9, 20.3, 22.3.1, 32.3.3
+FruitExerModified	Price-Tag	fraction-signed	exer	<Price-Tag currency="EUR">+02.50</Price-Tag>	{"currency":"EUR","amount":2.5}	X.693 17.6.6, 17.9, 20.3, 22.3.1, 32.3.3, 17.9.3, 17.9.4
+FruitExerModified	Price-Tag	upper-bound	exer	<Price-Tag currency="USD">1000</Price-Tag>	{"currency":"USD","amount":1000}	X.693 17.6.6, 17.9, 20.3, 22.3.1, 32.3.3, 17.9.3
+FruitExerModified	Orchard	two-trees	exer	<Orchard><name>Hill</name><tree>12</tree><tree>40</tree></Orchard>	{"name":"Hill","trees":[12,40]}	X.693 17.7.5, 32.3.3
+FruitExerModified	Box	medium	exer	<Box><size>medium</size></Box>	{"size":"medium"}	X.693 23.1.5.1, 23.3.2
+FruitExerModified	Box	medium-empty-element	exer	<Box><size/></Box>	{"size":"medium"}	X.693 23.1.5.1, 23.3.2
+FruitExerModified	Box	medium-start-and-end	exer	<Box><size></size></Box>	{"size":"medium"}	X.693 23.1.5.1, 23.3.2
+FruitExerModified	Box	large	exer	<Box><size>large</size></Box>	{"size":"large"}	X.693 23.1.5.1, 23.3.2
+FruitExerModified	Basket	no-fruit	exer	<Basket xmlns:asn1="urn:oid:2.1.5.2.0.1" owner="Ann" asn1:nil="true"/>	{"owner":"Ann"}	X.693 16.9, 33.3
+FruitExerModified	Basket	no-fruit-nil-1	exer	<Basket xmlns:asn1="urn:oid:2.1.5.2.0.1" owner="Ann" asn1:nil="1"/>	{"owner":"Ann"}	X.693 16.9, 33.3
+FruitExerModified	Basket	fig	exer	<Basket owner="Ann">Fig</Basket>	{"owner":"Ann","fruit":"Fig"}	X.693 16.9, 33.3
+FruitExerModified	Basket	fig-nil-false	exer	<Basket xmlns:asn1="urn:oid:2.1.5.2.0.1" owner="Ann" asn1:nil="false">Fig</Basket>	{"owner":"Ann","fruit":"Fig"}	X.693 16.9, 33.3
+FruitExerModified	Ripeness	ripe	exer	<Ripeness>5</Ripeness>	"ripe"	X.693 34.3.3, 34.3.4

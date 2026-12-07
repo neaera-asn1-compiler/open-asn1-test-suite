@@ -1,0 +1,5 @@
+module	type	label	jer
+FruitEncodingDefault	Stall-Sign	fresh	{"stall":12,"motto":"Fresh"}
+FruitEncodingDefault	Stall-Sign	blank	{"stall":64,"motto":""}
+FruitEncodingDefault	Stall-Number	lowest	1
+FruitEncodingDefault	Stall-Pair	highest	{"first":64,"second":7}

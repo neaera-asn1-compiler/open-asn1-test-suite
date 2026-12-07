@@ -1,0 +1,38 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- Parameterized types with type parameters: one parameter used as a component, two parameters,
+-- a list of the parameter, and instances used as components.  The module has no tag default, so
+-- no component is tagged.
+-- Tests X.683 clauses 7, 8.1 to 8.3, 9.2, 9.5 to 9.7.
+
+FruitTypeParameters { joint-iso-itu-t example(999) asn1-test-suite(1) x683(683) type-parameters(8) }
+DEFINITIONS ::= BEGIN
+
+Tray{Item} ::= SEQUENCE {
+   slot INTEGER (0..15),
+   item Item
+}
+
+Pair{First, Second} ::= SEQUENCE {
+   first First,
+   second Second
+}
+
+Row{Item} ::= SEQUENCE (SIZE (1..3)) OF member Item
+
+Apple-Weight ::= INTEGER (0..255)
+Grower ::= VisibleString (SIZE (1..8))
+
+-- Instances with defined and built-in actual parameters (9.2, 9.5)
+Weight-Tray ::= Tray{Apple-Weight}
+Flag-Tray ::= Tray{BOOLEAN}
+Grower-Weight ::= Pair{Grower, Apple-Weight}
+
+-- Instances as components
+Shipment ::= SEQUENCE {
+   trays Row{Weight-Tray},
+   pair Pair{BOOLEAN, Grower}
+}
+
+END

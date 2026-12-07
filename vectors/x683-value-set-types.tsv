@@ -1,0 +1,21 @@
+module	type	label	encoding	octets	jer	clause
+FruitValueSetTypes	Top-Graded	two	uper	7C	{"grade":2,"count":15}	X.683 8.3 b, 9.7; X.680 25.3, 31.2.7 c; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.14, 8.3
+FruitValueSetTypes	Top-Graded	two	aper	7C	{"grade":2,"count":15}	X.683 8.3 b, 9.7; X.680 25.3, 31.2.7 c; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.14, 8.3
+FruitValueSetTypes	Top-Graded	two	oer	020F	{"grade":2,"count":15}	X.683 8.3 b, 9.7; X.680 25.3, 31.2.7 c; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.14, 8.3
+FruitValueSetTypes	Top-Graded	two	der	3008A00302010281010F	{"grade":2,"count":15}	X.683 8.3 b, 9.7; X.680 25.3, 31.2.7 c; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.14, 8.3
+FruitValueSetTypes	Top-Graded	two	cxer	<Top-Graded><grade>2</grade><count>15</count></Top-Graded>	{"grade":2,"count":15}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitValueSetTypes	Top-Graded	one	uper	00	{"grade":1,"count":0}	X.683 8.3 b, 9.7; X.680 25.3, 31.2.7 c; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.14, 8.3
+FruitValueSetTypes	Top-Graded	one	aper	00	{"grade":1,"count":0}	X.683 8.3 b, 9.7; X.680 25.3, 31.2.7 c; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.14, 8.3
+FruitValueSetTypes	Top-Graded	one	oer	0100	{"grade":1,"count":0}	X.683 8.3 b, 9.7; X.680 25.3, 31.2.7 c; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.14, 8.3
+FruitValueSetTypes	Top-Graded	one	der	3008A003020101810100	{"grade":1,"count":0}	X.683 8.3 b, 9.7; X.680 25.3, 31.2.7 c; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.14, 8.3
+FruitValueSetTypes	Top-Graded	one	cxer	<Top-Graded><grade>1</grade><count>0</count></Top-Graded>	{"grade":1,"count":0}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitValueSetTypes	Low-Graded	eight	uper	44	{"grade":8,"count":1}	X.683 8.3 b, 9.7; X.680 25.3, 31.2.7 c; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.14, 8.3; X.680 16.7
+FruitValueSetTypes	Low-Graded	eight	aper	44	{"grade":8,"count":1}	X.683 8.3 b, 9.7; X.680 25.3, 31.2.7 c; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.14, 8.3; X.680 16.7
+FruitValueSetTypes	Low-Graded	eight	oer	0801	{"grade":8,"count":1}	X.683 8.3 b, 9.7; X.680 25.3, 31.2.7 c; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.14, 8.3; X.680 16.7
+FruitValueSetTypes	Low-Graded	eight	der	3008A003020108810101	{"grade":8,"count":1}	X.683 8.3 b, 9.7; X.680 25.3, 31.2.7 c; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.14, 8.3; X.680 16.7
+FruitValueSetTypes	Low-Graded	eight	cxer	<Low-Graded><grade>8</grade><count>1</count></Low-Graded>	{"grade":8,"count":1}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type
+FruitValueSetTypes	Low-Graded	nine	uper	A4	{"grade":9,"count":9}	X.683 8.3 b, 9.7; X.680 25.3, 31.2.7 c; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.14, 8.3; X.680 16.7
+FruitValueSetTypes	Low-Graded	nine	aper	A4	{"grade":9,"count":9}	X.683 8.3 b, 9.7; X.680 25.3, 31.2.7 c; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.14, 8.3; X.680 16.7
+FruitValueSetTypes	Low-Graded	nine	oer	0909	{"grade":9,"count":9}	X.683 8.3 b, 9.7; X.680 25.3, 31.2.7 c; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.14, 8.3; X.680 16.7
+FruitValueSetTypes	Low-Graded	nine	der	3008A003020109810109	{"grade":9,"count":9}	X.683 8.3 b, 9.7; X.680 25.3, 31.2.7 c; X.691 19, 13.2.5, 11.5.7.1; X.696 16, 10.3 a; X.690 8.9, 8.14, 8.3; X.680 16.7
+FruitValueSetTypes	Low-Graded	nine	cxer	<Low-Graded><grade>9</grade><count>9</count></Low-Graded>	{"grade":9,"count":9}	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type

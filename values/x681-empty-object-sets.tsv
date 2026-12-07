@@ -1,0 +1,5 @@
+module	type	label	jer
+FruitEmptyObjectSets	Bin-Note	pick-day	{"id":2,"value":14}
+FruitEmptyObjectSets	Bin-Note	bruised	{"id":5,"value":true}
+FruitEmptyObjectSets	Tray-Note	unbruised	{"id":5,"value":false}
+FruitEmptyObjectSets	Bin	no-spare	{"count":12}

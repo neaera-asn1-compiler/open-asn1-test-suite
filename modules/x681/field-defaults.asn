@@ -1,0 +1,33 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- Defaults of the fields of a class: an object that leaves out a type field and a value field takes
+-- their defaults, and a component relation selects both.
+-- Tests X.681 clauses 9.5, 9.6, 11.6; X.682 10.
+
+FruitFieldDefaults { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) field-defaults(95) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+Apple-Count ::= INTEGER (0..63)
+Crate-Note ::= VisibleString (SIZE (1..8))
+
+CRATE-KIND ::= CLASS {
+   &code INTEGER (0..15) UNIQUE,
+   &Contents DEFAULT Apple-Count,
+   &limit INTEGER (0..255) DEFAULT 60
+}
+
+-- &Contents is Apple-Count and &limit 60 (9.5, 9.6).
+apples CRATE-KIND ::= { &code 1 }
+notes CRATE-KIND ::= { &code 3, &Contents Crate-Note, &limit 8 }
+
+Crate-Kinds CRATE-KIND ::= { apples | notes }
+
+-- limit is the &limit of the object whose &code is code (X.682 10.7).
+Crate ::= SEQUENCE {
+   code CRATE-KIND.&code ({Crate-Kinds}),
+   limit CRATE-KIND.&limit ({Crate-Kinds}{@code}),
+   contents CRATE-KIND.&Contents ({Crate-Kinds}{@code})
+}
+
+END

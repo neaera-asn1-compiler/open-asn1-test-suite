@@ -1,0 +1,5 @@
+module	type	label	encoding	octets	jer	clause
+FruitBooleanNull	Ripe	true-as-01	oer	01	true	X.696 9 note, 31.3
+FruitBooleanNull	Ripe	true-as-7f	oer	7F	true	X.696 9 note, 31.3
+FruitBooleanNull	Ripe	true-as-01	ber	010101	true	X.690 8.2.2
+FruitBooleanNull	Ripe	true-as-7f	ber	01017F	true	X.690 8.2.2

@@ -1,0 +1,16 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- Values listed as extension additions that the root already holds.
+-- Tests X.691 10.4.3, 13.1, 13.2.5, 30.4, 30.5.7.
+
+FruitRootAdditions { joint-iso-itu-t example(999) asn1-test-suite(1) x691(691) root-additions(1043) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+-- 5 and 8 are in the root (0..10) and listed again after the ellipsis: they encode as root values.
+Crate-Count ::= INTEGER (0..10, ..., 5 | 8 | 12)
+
+-- A size of 2 is in the root and in the addition.
+Grade-Mark ::= IA5String (SIZE (1..2, ..., 2..4))
+
+END

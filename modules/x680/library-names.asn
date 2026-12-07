@@ -1,0 +1,42 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- Type names that the standard libraries of programming languages, and the headers of their
+-- platforms, define.  BOOLEAN is one of them, but a reserved word of ASN.1 and no typereference.
+-- Tests X.680 clause 12.2: any name that is not a reserved word of 12.38 is a typereference.
+
+FruitLibraryNames { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) lexical(12) library-names(3) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+System ::= SEQUENCE { name UTF8String, active BOOLEAN }
+Math ::= INTEGER (0..1000)
+Long ::= INTEGER
+Double ::= SEQUENCE SIZE (2) OF INTEGER (0..9)
+Character ::= UTF8String (SIZE (1))
+Exception ::= ENUMERATED { bruised, rotten, missing }
+Override ::= BOOLEAN
+Enum ::= ENUMERATED { apple, pear }
+Record ::= SEQUENCE { fruit UTF8String, count INTEGER (0..99) }
+Iterable ::= SEQUENCE OF Record
+Int ::= INTEGER (-128..127)
+Array ::= SEQUENCE OF Int
+Set ::= SET OF Int
+Sequence ::= SEQUENCE { first Int, rest Array }
+Function ::= CHOICE { peel NULL, slice INTEGER (1..8) }
+Date ::= SEQUENCE { month INTEGER (1..12), day INTEGER (1..31) }
+Promise ::= SEQUENCE { fruit UTF8String, due Date OPTIONAL }
+Symbol ::= PrintableString (SIZE (1..4))
+BigInt ::= INTEGER
+Uint8Array ::= OCTET STRING (SIZE (0..8))
+Future ::= CHOICE { ready Record, pending NULL }
+Duration ::= INTEGER (0..3600)
+DateTime ::= SEQUENCE { date Date, hour INTEGER (0..23) }
+ERROR ::= ENUMERATED { none, spoiled }
+BYTE ::= OCTET STRING (SIZE (1))
+CHAR ::= VisibleString (SIZE (1))
+VOID ::= NULL
+DELETE ::= BOOLEAN
+IN ::= INTEGER (0..10)
+OUT ::= INTEGER (0..10)
+
+END

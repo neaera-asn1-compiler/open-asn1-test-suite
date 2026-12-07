@@ -1,0 +1,30 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A parameterized type with an object parameter, whose fields give the type of one component and
+-- the default of another.  The tags are written, so they are explicit.
+-- Tests X.683 clauses 8.3 c, 9.5 to 9.7; X.681 15.
+
+FruitObjectParameters { joint-iso-itu-t example(999) asn1-test-suite(1) x683(683) object-parameters(834) }
+DEFINITIONS ::= BEGIN
+
+CRATE-KIND ::= CLASS {
+   &code INTEGER (0..15) UNIQUE,
+   &Contents
+}
+
+Apple-Count ::= INTEGER (0..63)
+Crate-Note ::= VisibleString (SIZE (1..8))
+
+apples CRATE-KIND ::= { &code 1, &Contents Apple-Count }
+notes CRATE-KIND ::= { &code 3, &Contents Crate-Note }
+
+Single{CRATE-KIND:kind} ::= SEQUENCE {
+   code [0] INTEGER (0..15) DEFAULT kind.&code,
+   contents [1] kind.&Contents
+}
+
+Apple-Single ::= Single{apples}
+Note-Single ::= Single{notes}
+
+END

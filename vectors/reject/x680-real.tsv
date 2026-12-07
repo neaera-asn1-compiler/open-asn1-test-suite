@@ -1,0 +1,11 @@
+module	type	label	encoding	octets	jer	clause
+FruitReal	Sugar-Content	half	cxer	-	0.5	a base 2 value of a REAL not constrained to base 2, which a realnumber cannot denote (X.680 21.8)
+FruitReal	Sugar-Content	negative	cxer	-	-2.5	a base 2 value of a REAL not constrained to base 2, which a realnumber cannot denote (X.680 21.8)
+FruitReal	Sugar-Content	large	cxer	-	6000000000	a base 2 value of a REAL not constrained to base 2, which a realnumber cannot denote (X.680 21.8)
+FruitReal	Sugar-Content	two-octet-exponent	cxer	-	1.0715086071862673e+301	a base 2 value of a REAL not constrained to base 2, which a realnumber cannot denote (X.680 21.8)
+FruitReal	Ripeness-Index	half	cxer	-	0.5	a base 2 value of a REAL not constrained to base 2, which a realnumber cannot denote (X.680 21.8)
+FruitReal	Acidity	base-2	cxer	-	3.5	a base 2 value of a REAL not constrained to base 2, which a realnumber cannot denote (X.680 21.8)
+FruitReal	Juice-Profile	sugar-only	cxer	-	{"sugar":0.5}	a base 2 value of a REAL not constrained to base 2, which a realnumber cannot denote (X.680 21.8)
+FruitReal	Juice-Profile	base-2-defaults-given	cxer	-	{"sugar":0.5,"ratio":6,"limit":"INF"}	a base 2 value of a REAL not constrained to base 2, which a realnumber cannot denote (X.680 21.8)
+FruitReal	Juice-Profile	base-2-not-the-default	cxer	-	{"sugar":0.5,"acid":3.5}	a base 2 value of a REAL not constrained to base 2, which a realnumber cannot denote (X.680 21.8)
+FruitReal	Juice-Profile	binary32-component	cxer	-	{"sugar":0.5,"weight":1.5}	a base 2 value of a REAL not constrained to base 2, which a realnumber cannot denote (X.680 21.8)
