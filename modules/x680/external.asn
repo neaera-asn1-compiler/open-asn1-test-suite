@@ -10,7 +10,8 @@ DEFINITIONS AUTOMATIC TAGS ::= BEGIN
 
 -- A made-up syntax of packing records and its octets, which are not the encoding of an ASN.1 type,
 -- so every encoding writes the data as octet-aligned, or as arbitrary where it is not whole octets
--- (X.691 29.7, 29.8).  A syntax of three flag bits.
+-- (X.691 29.7, 29.8).  In BER and DER the sender may write whole octets as arbitrary too
+-- (X.690 8.18.7).  A syntax of three flag bits.
 record-abstract OBJECT IDENTIFIER ::= { joint-iso-itu-t example(999) asn1-test-suite(1) syntaxes(7) record(5) }
 record-transfer OBJECT IDENTIFIER ::= { joint-iso-itu-t example(999) asn1-test-suite(1) syntaxes(7) record-octets(6) }
 flags-abstract OBJECT IDENTIFIER ::= { joint-iso-itu-t example(999) asn1-test-suite(1) syntaxes(7) flags(8) }

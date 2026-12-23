@@ -10,3 +10,5 @@ FruitLexical	Crate-Weight	lower-bound	0
 FruitLexical	Seed-Pattern	spaces-in-binary	"AF00"
 FruitLexical	Peel-Code	spaces-in-hex	"DEADBEEF"
 FruitLexical	Label	quotation-marks	"Say \"cheese\" to the peach"
+FruitLexical	Melon	after-a-comment	-200
+FruitLexical	Pit	same-line	null

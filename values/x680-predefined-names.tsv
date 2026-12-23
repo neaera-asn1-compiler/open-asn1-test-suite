@@ -6,3 +6,8 @@ FruitPredefinedNames	Result	enumerated-alternative	{"error":"rotten"}
 FruitPredefinedNames	Byte	upper-bound	255
 FruitPredefinedNames	Type	upper-bound	3
 FruitPredefinedNames	Char	fixed-one	"x"
+FruitPredefinedNames	Pair	both	{"key":"fig","value":"0A0B"}
+FruitPredefinedNames	Optional	true	{"present":true}
+FruitPredefinedNames	Unit	null	null
+FruitPredefinedNames	Nothing	null	null
+FruitPredefinedNames	Void	null	null

@@ -43,67 +43,67 @@ FruitWideAlphabets	Fruit-Stand	open	uper	808270	{"open": true, "sign": "果"}	X.
 FruitWideAlphabets	Fruit-Stand	open	aper	8001679C	{"open": true, "sign": "果"}	X.691 19, 12, 11.9.3.6, 30.5.4, 30.5.7; X.696 16, 9, 27.3; X.690 8.9, 8.2, 8.23.8
 FruitWideAlphabets	Fruit-Stand	open	oer	FF02679C	{"open": true, "sign": "果"}	X.691 19, 12, 11.9.3.6, 30.5.4, 30.5.7; X.696 16, 9, 27.3; X.690 8.9, 8.2, 8.23.8
 FruitWideAlphabets	Fruit-Stand	open	der	30078001FF8102679C	{"open": true, "sign": "果"}	X.691 19, 12, 11.9.3.6, 30.5.4, 30.5.7; X.696 16, 9, 27.3; X.690 8.9, 8.2, 8.23.8
-FruitWideAlphabets	Orchard-Sign	sample-minimal	oer	00	""	confirmed by independent implementations
-FruitWideAlphabets	Orchard-Sign	sample-minimal	der	1E00	""	confirmed by independent implementations
-FruitWideAlphabets	Orchard-Sign	sample-full	oer	1067007A8767007A8767007A8767007A87	"最窇最窇最窇最窇"	confirmed by independent implementations
-FruitWideAlphabets	Orchard-Sign	sample-full	der	1E1067007A8767007A8767007A8767007A87	"最窇最窇最窇最窇"	confirmed by independent implementations
-FruitWideAlphabets	Orchard-Sign	sample-random-0	oer	067A877A877A87	"窇窇窇"	confirmed by independent implementations
-FruitWideAlphabets	Orchard-Sign	sample-random-0	der	1E067A877A877A87	"窇窇窇"	confirmed by independent implementations
-FruitWideAlphabets	Orchard-Sign	sample-random-1	oer	087A877A877A876700	"窇窇窇最"	confirmed by independent implementations
-FruitWideAlphabets	Orchard-Sign	sample-random-1	der	1E087A877A877A876700	"窇窇窇最"	confirmed by independent implementations
-FruitWideAlphabets	Orchard-Sign	sample-random-3	oer	0C7A877A8767007A877A877A87	"窇窇最窇窇窇"	confirmed by independent implementations
-FruitWideAlphabets	Orchard-Sign	sample-random-3	der	1E0C7A877A8767007A877A877A87	"窇窇最窇窇窇"	confirmed by independent implementations
-FruitWideAlphabets	Orchard-Sign	sample-random-4	oer	047A876700	"窇最"	confirmed by independent implementations
-FruitWideAlphabets	Orchard-Sign	sample-random-4	der	1E047A876700	"窇最"	confirmed by independent implementations
-FruitWideAlphabets	Market-Sign	sample-minimal	oer	00	""	confirmed by independent implementations
-FruitWideAlphabets	Market-Sign	sample-minimal	der	1E00	""	confirmed by independent implementations
-FruitWideAlphabets	Market-Sign	sample-full	oer	1000300031003200330034003500360037	"01234567"	confirmed by independent implementations
-FruitWideAlphabets	Market-Sign	sample-full	der	1E1000300031003200330034003500360037	"01234567"	confirmed by independent implementations
-FruitWideAlphabets	Market-Sign	sample-random-0	oer	06003900330036	"936"	confirmed by independent implementations
-FruitWideAlphabets	Market-Sign	sample-random-0	der	1E06003900330036	"936"	confirmed by independent implementations
-FruitWideAlphabets	Market-Sign	sample-random-1	oer	080034003600397A87	"469窇"	confirmed by independent implementations
-FruitWideAlphabets	Market-Sign	sample-random-1	der	1E080034003600397A87	"469窇"	confirmed by independent implementations
-FruitWideAlphabets	Market-Sign	sample-random-3	oer	0C003700366700003700370033	"76最773"	confirmed by independent implementations
-FruitWideAlphabets	Market-Sign	sample-random-3	der	1E0C003700366700003700370033	"76最773"	confirmed by independent implementations
-FruitWideAlphabets	Market-Sign	sample-random-4	oer	0400390033	"93"	confirmed by independent implementations
-FruitWideAlphabets	Market-Sign	sample-random-4	der	1E0400390033	"93"	confirmed by independent implementations
-FruitWideAlphabets	Crate-Sign	sample-minimal	oer	00	""	confirmed by independent implementations
-FruitWideAlphabets	Crate-Sign	sample-minimal	der	1E00	""	confirmed by independent implementations
-FruitWideAlphabets	Crate-Sign	sample-full	oer	10670076FF670076FF670076FF670076FF	"最盿最盿最盿最盿"	confirmed by independent implementations
-FruitWideAlphabets	Crate-Sign	sample-full	der	1E10670076FF670076FF670076FF670076FF	"最盿最盿最盿最盿"	confirmed by independent implementations
-FruitWideAlphabets	Crate-Sign	sample-random-0	oer	0676FF76FF76FF	"盿盿盿"	confirmed by independent implementations
-FruitWideAlphabets	Crate-Sign	sample-random-0	der	1E0676FF76FF76FF	"盿盿盿"	confirmed by independent implementations
-FruitWideAlphabets	Crate-Sign	sample-random-1	oer	0876FF76FF76FF6700	"盿盿盿最"	confirmed by independent implementations
-FruitWideAlphabets	Crate-Sign	sample-random-1	der	1E0876FF76FF76FF6700	"盿盿盿最"	confirmed by independent implementations
-FruitWideAlphabets	Crate-Sign	sample-random-3	oer	0C76FF76FF670076FF76FF76FF	"盿盿最盿盿盿"	confirmed by independent implementations
-FruitWideAlphabets	Crate-Sign	sample-random-3	der	1E0C76FF76FF670076FF76FF76FF	"盿盿最盿盿盿"	confirmed by independent implementations
-FruitWideAlphabets	Crate-Sign	sample-random-4	oer	0476FF6700	"盿最"	confirmed by independent implementations
-FruitWideAlphabets	Crate-Sign	sample-random-4	der	1E0476FF6700	"盿最"	confirmed by independent implementations
-FruitWideAlphabets	Crate-Sign-Plus	sample-minimal	oer	00	""	confirmed by independent implementations
-FruitWideAlphabets	Crate-Sign-Plus	sample-minimal	der	1E00	""	confirmed by independent implementations
-FruitWideAlphabets	Crate-Sign-Plus	sample-full	oer	1067007700670077006700770067007700	"最眀最眀最眀最眀"	confirmed by independent implementations
-FruitWideAlphabets	Crate-Sign-Plus	sample-full	der	1E1067007700670077006700770067007700	"最眀最眀最眀最眀"	confirmed by independent implementations
-FruitWideAlphabets	Crate-Sign-Plus	sample-random-0	oer	06770077007700	"眀眀眀"	confirmed by independent implementations
-FruitWideAlphabets	Crate-Sign-Plus	sample-random-0	der	1E06770077007700	"眀眀眀"	confirmed by independent implementations
-FruitWideAlphabets	Crate-Sign-Plus	sample-random-1	oer	087700770077006700	"眀眀眀最"	confirmed by independent implementations
-FruitWideAlphabets	Crate-Sign-Plus	sample-random-1	der	1E087700770077006700	"眀眀眀最"	confirmed by independent implementations
-FruitWideAlphabets	Crate-Sign-Plus	sample-random-3	oer	0C770077006700770077007700	"眀眀最眀眀眀"	confirmed by independent implementations
-FruitWideAlphabets	Crate-Sign-Plus	sample-random-3	der	1E0C770077006700770077007700	"眀眀最眀眀眀"	confirmed by independent implementations
-FruitWideAlphabets	Crate-Sign-Plus	sample-random-4	oer	0477006700	"眀最"	confirmed by independent implementations
-FruitWideAlphabets	Crate-Sign-Plus	sample-random-4	der	1E0477006700	"眀最"	confirmed by independent implementations
-FruitWideAlphabets	Seed-Sign	sample-minimal	oer	00	""	confirmed by independent implementations
-FruitWideAlphabets	Seed-Sign	sample-minimal	der	1C00	""	confirmed by independent implementations
-FruitWideAlphabets	Fruit-Stand	sample-minimal	oer	0000	{"open":false,"sign":""}	confirmed by independent implementations
-FruitWideAlphabets	Fruit-Stand	sample-minimal	der	30058001008100	{"open":false,"sign":""}	confirmed by independent implementations
-FruitWideAlphabets	Fruit-Stand	sample-full	oer	FF1067007A8767007A8767007A8767007A87	{"open":true,"sign":"最窇最窇最窇最窇"}	confirmed by independent implementations
-FruitWideAlphabets	Fruit-Stand	sample-full	der	30158001FF811067007A8767007A8767007A8767007A87	{"open":true,"sign":"最窇最窇最窇最窇"}	confirmed by independent implementations
-FruitWideAlphabets	Fruit-Stand	sample-random-0	oer	FF027A87	{"open":true,"sign":"窇"}	confirmed by independent implementations
-FruitWideAlphabets	Fruit-Stand	sample-random-0	der	30078001FF81027A87	{"open":true,"sign":"窇"}	confirmed by independent implementations
-FruitWideAlphabets	Fruit-Stand	sample-random-1	oer	000A7A877A8767007A877A87	{"open":false,"sign":"窇窇最窇窇"}	confirmed by independent implementations
-FruitWideAlphabets	Fruit-Stand	sample-random-1	der	300F800100810A7A877A8767007A877A87	{"open":false,"sign":"窇窇最窇窇"}	confirmed by independent implementations
-FruitWideAlphabets	Fruit-Stand	sample-random-2	oer	FF00	{"open":true,"sign":""}	confirmed by independent implementations
-FruitWideAlphabets	Fruit-Stand	sample-random-2	der	30058001FF8100	{"open":true,"sign":""}	confirmed by independent implementations
-FruitWideAlphabets	Fruit-Stand	sample-random-3	oer	FF047A876700	{"open":true,"sign":"窇最"}	confirmed by independent implementations
-FruitWideAlphabets	Fruit-Stand	sample-random-3	der	30098001FF81047A876700	{"open":true,"sign":"窇最"}	confirmed by independent implementations
-FruitWideAlphabets	Fruit-Stand	sample-random-4	oer	000867007A8767006700	{"open":false,"sign":"最窇最最"}	confirmed by independent implementations
-FruitWideAlphabets	Fruit-Stand	sample-random-4	der	300D800100810867007A8767006700	{"open":false,"sign":"最窇最最"}	confirmed by independent implementations
+FruitWideAlphabets	Orchard-Sign	sample-minimal	oer	00	""	confirmed by independent implementations; X.696 27
+FruitWideAlphabets	Orchard-Sign	sample-minimal	der	1E00	""	confirmed by independent implementations; X.690 8.23
+FruitWideAlphabets	Orchard-Sign	sample-full	oer	1067007A8767007A8767007A8767007A87	"最窇最窇最窇最窇"	confirmed by independent implementations; X.696 27
+FruitWideAlphabets	Orchard-Sign	sample-full	der	1E1067007A8767007A8767007A8767007A87	"最窇最窇最窇最窇"	confirmed by independent implementations; X.690 8.23
+FruitWideAlphabets	Orchard-Sign	sample-random-0	oer	067A877A877A87	"窇窇窇"	confirmed by independent implementations; X.696 27
+FruitWideAlphabets	Orchard-Sign	sample-random-0	der	1E067A877A877A87	"窇窇窇"	confirmed by independent implementations; X.690 8.23
+FruitWideAlphabets	Orchard-Sign	sample-random-1	oer	087A877A877A876700	"窇窇窇最"	confirmed by independent implementations; X.696 27
+FruitWideAlphabets	Orchard-Sign	sample-random-1	der	1E087A877A877A876700	"窇窇窇最"	confirmed by independent implementations; X.690 8.23
+FruitWideAlphabets	Orchard-Sign	sample-random-3	oer	0C7A877A8767007A877A877A87	"窇窇最窇窇窇"	confirmed by independent implementations; X.696 27
+FruitWideAlphabets	Orchard-Sign	sample-random-3	der	1E0C7A877A8767007A877A877A87	"窇窇最窇窇窇"	confirmed by independent implementations; X.690 8.23
+FruitWideAlphabets	Orchard-Sign	sample-random-4	oer	047A876700	"窇最"	confirmed by independent implementations; X.696 27
+FruitWideAlphabets	Orchard-Sign	sample-random-4	der	1E047A876700	"窇最"	confirmed by independent implementations; X.690 8.23
+FruitWideAlphabets	Market-Sign	sample-minimal	oer	00	""	confirmed by independent implementations; X.696 27
+FruitWideAlphabets	Market-Sign	sample-minimal	der	1E00	""	confirmed by independent implementations; X.690 8.23
+FruitWideAlphabets	Market-Sign	sample-full	oer	1000300031003200330034003500360037	"01234567"	confirmed by independent implementations; X.696 27
+FruitWideAlphabets	Market-Sign	sample-full	der	1E1000300031003200330034003500360037	"01234567"	confirmed by independent implementations; X.690 8.23
+FruitWideAlphabets	Market-Sign	sample-random-0	oer	06003900330036	"936"	confirmed by independent implementations; X.696 27
+FruitWideAlphabets	Market-Sign	sample-random-0	der	1E06003900330036	"936"	confirmed by independent implementations; X.690 8.23
+FruitWideAlphabets	Market-Sign	sample-random-1	oer	080034003600397A87	"469窇"	confirmed by independent implementations; X.696 27
+FruitWideAlphabets	Market-Sign	sample-random-1	der	1E080034003600397A87	"469窇"	confirmed by independent implementations; X.690 8.23
+FruitWideAlphabets	Market-Sign	sample-random-3	oer	0C003700366700003700370033	"76最773"	confirmed by independent implementations; X.696 27
+FruitWideAlphabets	Market-Sign	sample-random-3	der	1E0C003700366700003700370033	"76最773"	confirmed by independent implementations; X.690 8.23
+FruitWideAlphabets	Market-Sign	sample-random-4	oer	0400390033	"93"	confirmed by independent implementations; X.696 27
+FruitWideAlphabets	Market-Sign	sample-random-4	der	1E0400390033	"93"	confirmed by independent implementations; X.690 8.23
+FruitWideAlphabets	Crate-Sign	sample-minimal	oer	00	""	confirmed by independent implementations; X.696 27
+FruitWideAlphabets	Crate-Sign	sample-minimal	der	1E00	""	confirmed by independent implementations; X.690 8.23
+FruitWideAlphabets	Crate-Sign	sample-full	oer	10670076FF670076FF670076FF670076FF	"最盿最盿最盿最盿"	confirmed by independent implementations; X.696 27
+FruitWideAlphabets	Crate-Sign	sample-full	der	1E10670076FF670076FF670076FF670076FF	"最盿最盿最盿最盿"	confirmed by independent implementations; X.690 8.23
+FruitWideAlphabets	Crate-Sign	sample-random-0	oer	0676FF76FF76FF	"盿盿盿"	confirmed by independent implementations; X.696 27
+FruitWideAlphabets	Crate-Sign	sample-random-0	der	1E0676FF76FF76FF	"盿盿盿"	confirmed by independent implementations; X.690 8.23
+FruitWideAlphabets	Crate-Sign	sample-random-1	oer	0876FF76FF76FF6700	"盿盿盿最"	confirmed by independent implementations; X.696 27
+FruitWideAlphabets	Crate-Sign	sample-random-1	der	1E0876FF76FF76FF6700	"盿盿盿最"	confirmed by independent implementations; X.690 8.23
+FruitWideAlphabets	Crate-Sign	sample-random-3	oer	0C76FF76FF670076FF76FF76FF	"盿盿最盿盿盿"	confirmed by independent implementations; X.696 27
+FruitWideAlphabets	Crate-Sign	sample-random-3	der	1E0C76FF76FF670076FF76FF76FF	"盿盿最盿盿盿"	confirmed by independent implementations; X.690 8.23
+FruitWideAlphabets	Crate-Sign	sample-random-4	oer	0476FF6700	"盿最"	confirmed by independent implementations; X.696 27
+FruitWideAlphabets	Crate-Sign	sample-random-4	der	1E0476FF6700	"盿最"	confirmed by independent implementations; X.690 8.23
+FruitWideAlphabets	Crate-Sign-Plus	sample-minimal	oer	00	""	confirmed by independent implementations; X.696 27
+FruitWideAlphabets	Crate-Sign-Plus	sample-minimal	der	1E00	""	confirmed by independent implementations; X.690 8.23
+FruitWideAlphabets	Crate-Sign-Plus	sample-full	oer	1067007700670077006700770067007700	"最眀最眀最眀最眀"	confirmed by independent implementations; X.696 27
+FruitWideAlphabets	Crate-Sign-Plus	sample-full	der	1E1067007700670077006700770067007700	"最眀最眀最眀最眀"	confirmed by independent implementations; X.690 8.23
+FruitWideAlphabets	Crate-Sign-Plus	sample-random-0	oer	06770077007700	"眀眀眀"	confirmed by independent implementations; X.696 27
+FruitWideAlphabets	Crate-Sign-Plus	sample-random-0	der	1E06770077007700	"眀眀眀"	confirmed by independent implementations; X.690 8.23
+FruitWideAlphabets	Crate-Sign-Plus	sample-random-1	oer	087700770077006700	"眀眀眀最"	confirmed by independent implementations; X.696 27
+FruitWideAlphabets	Crate-Sign-Plus	sample-random-1	der	1E087700770077006700	"眀眀眀最"	confirmed by independent implementations; X.690 8.23
+FruitWideAlphabets	Crate-Sign-Plus	sample-random-3	oer	0C770077006700770077007700	"眀眀最眀眀眀"	confirmed by independent implementations; X.696 27
+FruitWideAlphabets	Crate-Sign-Plus	sample-random-3	der	1E0C770077006700770077007700	"眀眀最眀眀眀"	confirmed by independent implementations; X.690 8.23
+FruitWideAlphabets	Crate-Sign-Plus	sample-random-4	oer	0477006700	"眀最"	confirmed by independent implementations; X.696 27
+FruitWideAlphabets	Crate-Sign-Plus	sample-random-4	der	1E0477006700	"眀最"	confirmed by independent implementations; X.690 8.23
+FruitWideAlphabets	Seed-Sign	sample-minimal	oer	00	""	confirmed by independent implementations; X.696 27
+FruitWideAlphabets	Seed-Sign	sample-minimal	der	1C00	""	confirmed by independent implementations; X.690 8.23
+FruitWideAlphabets	Fruit-Stand	sample-minimal	oer	0000	{"open":false,"sign":""}	confirmed by independent implementations; X.696 16, 9, 27
+FruitWideAlphabets	Fruit-Stand	sample-minimal	der	30058001008100	{"open":false,"sign":""}	confirmed by independent implementations; X.690 8.9, 8.2, 8.23
+FruitWideAlphabets	Fruit-Stand	sample-full	oer	FF1067007A8767007A8767007A8767007A87	{"open":true,"sign":"最窇最窇最窇最窇"}	confirmed by independent implementations; X.696 16, 9, 27
+FruitWideAlphabets	Fruit-Stand	sample-full	der	30158001FF811067007A8767007A8767007A8767007A87	{"open":true,"sign":"最窇最窇最窇最窇"}	confirmed by independent implementations; X.690 8.9, 8.2, 8.23
+FruitWideAlphabets	Fruit-Stand	sample-random-0	oer	FF027A87	{"open":true,"sign":"窇"}	confirmed by independent implementations; X.696 16, 9, 27
+FruitWideAlphabets	Fruit-Stand	sample-random-0	der	30078001FF81027A87	{"open":true,"sign":"窇"}	confirmed by independent implementations; X.690 8.9, 8.2, 8.23
+FruitWideAlphabets	Fruit-Stand	sample-random-1	oer	000A7A877A8767007A877A87	{"open":false,"sign":"窇窇最窇窇"}	confirmed by independent implementations; X.696 16, 9, 27
+FruitWideAlphabets	Fruit-Stand	sample-random-1	der	300F800100810A7A877A8767007A877A87	{"open":false,"sign":"窇窇最窇窇"}	confirmed by independent implementations; X.690 8.9, 8.2, 8.23
+FruitWideAlphabets	Fruit-Stand	sample-random-2	oer	FF00	{"open":true,"sign":""}	confirmed by independent implementations; X.696 16, 9, 27
+FruitWideAlphabets	Fruit-Stand	sample-random-2	der	30058001FF8100	{"open":true,"sign":""}	confirmed by independent implementations; X.690 8.9, 8.2, 8.23
+FruitWideAlphabets	Fruit-Stand	sample-random-3	oer	FF047A876700	{"open":true,"sign":"窇最"}	confirmed by independent implementations; X.696 16, 9, 27
+FruitWideAlphabets	Fruit-Stand	sample-random-3	der	30098001FF81047A876700	{"open":true,"sign":"窇最"}	confirmed by independent implementations; X.690 8.9, 8.2, 8.23
+FruitWideAlphabets	Fruit-Stand	sample-random-4	oer	000867007A8767006700	{"open":false,"sign":"最窇最最"}	confirmed by independent implementations; X.696 16, 9, 27
+FruitWideAlphabets	Fruit-Stand	sample-random-4	der	300D800100810867007A8767006700	{"open":false,"sign":"最窇最最"}	confirmed by independent implementations; X.690 8.9, 8.2, 8.23

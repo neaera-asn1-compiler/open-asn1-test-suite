@@ -55,13 +55,19 @@ JER of the values.  For example, `x693/cxer-escapes` has only `cxer` rows, so it
 codec without XER, and `x690/lengths`, which names X.690, X.691 and X.696, has `der`, `uper`,
 `aper` and `oer` rows.
 
+X.208 is older than PER, OER, XER and JER, which encode the types of X.680.  So what X.208 has and
+X.680 no longer does is tested only in the encodings that a Recommendation gives it: the any type has
+only `der` rows, and a type whose components have no identifier has no `cxer` rows.
+
 ## Using the suite
 
 1. Compile each unit of `modules/`.  Each must compile without error.
 2. Compile each unit of `invalid/`.  Each must fail.  `invalid/units.tsv` gives the rule each unit
    breaks.
 3. For each row of `vectors/<unit>.tsv`, encode the value and compare the octets, then decode the
-   octets and compare the value.  Skip a row whose `octets` is `-`: the clauses leave its octets open.
+   octets and compare the value.  Where `octets` lists several encodings with `|` between them, any one
+   of them is right to write, and each must be read ("Vector format" below).  Skip a row whose
+   `octets` is `-`: the clauses leave its octets open.
 4. Decode each row of `vectors/decode-only/`, and compare the value.
 5. Decode each row of `vectors/reject/`.  Each must fail.  A row whose `octets` is `-` gives in `jer`
    a value that breaks a constraint of its type: the encoder must refuse to write it.
@@ -88,22 +94,32 @@ module	type	label	encoding	octets	jer	clause
   - `exer` is EXTENDED-XER (X.693 clauses 10 to 39), with the XER encoding instructions of the
     module.  It has no canonical form, so its rows are only in `decode-only/`: an XML document that a
     decoder reads as the value.
+  - `jer` is only on a row whose `label` is `*` and whose `octets` is `-`: no Recommendation gives the
+    type a JER, so the `jer` of its values only says what the value is.  Reading it is no test.
 - `octets` is the encoding, in uppercase hexadecimal.  For `cxer` and `exer`, it is the XML text itself, whose
   UTF-8 is the octets.  Three characters a cell can't hold are escaped: TAB as `\t`, LINE FEED as
   `\n` and a backslash as `\\`.  Nothing else in the text is escaped, and its XML escapes, such as
   `&lt;`, are part of the encoding.
+
+  Where the clauses let the sender choose between encodings, the cell lists each of them, with `|`
+  between them, first the one that `jer` names.  An encoder must write one of them.  A decoder must
+  read every one, and since the choice is no part of the value, it may give another choice than `jer`
+  does: encode what was read, and the result must be one of them.  Only hexadecimal is listed so, never
+  the text of `cxer` or `exer`, where a `|` stands for itself.
 - `jer` is the value, in the JSON of X.697 on one line.  It names the value; it is not a JER encoding
   to match.
 - `clause` says where the octets come from:
   - the clauses they were worked out from by hand, such as `X.691 13.2.4, 11.8; X.696 10.4 e`;
   - `confirmed by independent implementations` for a value made up for its type, whose octets at
     least two independent implementations of the encoding rules write alike, and none writes
-    otherwise;
+    otherwise, and after it the clauses that encode the types the value holds;
   - `unsettled: ` and why, for such a value whose octets only two implementations write, where no
     row of its type worked out by hand shows the rule they follow.  The row is uncertain: a test
     harness counts it as neither a pass nor a failure until the clauses settle it;
   - why the clauses leave the octets open, on a row whose `octets` is `-`.  Its `label` is `*` when
     the case is every value of the type, and then its `jer` is empty.
+
+  In a unit that is tested in JER, every row also cites the clauses of X.697 for its `jer`.
 
 A row of `vectors/<unit>.tsv` means that the encoder writes exactly these octets and the decoder reads
 them back as the same value.

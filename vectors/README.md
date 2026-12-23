@@ -5,7 +5,7 @@ suite.
 
 | Path | Meaning |
 |---|---|
-| `<unit>.tsv` | The encoder writes exactly these octets, and the decoder reads them back as the value. |
+| `<unit>.tsv` | The encoder writes exactly these octets, or one of the encodings listed, and the decoder reads them back as the value. |
 | `decode-only/<unit>.tsv` | The decoder reads these octets as the value.  They are valid but not canonical, such as BER with indefinite lengths. |
 | `reject/<unit>.tsv` | The decoder must refuse these octets, or the encoder must refuse the value because it breaks a constraint. |
 
@@ -20,7 +20,8 @@ the clauses, and the row's `clause` cites them.  The other rows are values made 
 its bounds and at random.  Their `cxer` is worked out from X.693 clause 9 and cites it.  Their other
 encodings are kept only where at least two independent implementations of the encoding rules read
 the value and write the same octets, and no implementation writes others; their `clause` is
-`confirmed by independent implementations`.  Where implementations disagree, the row is left out
+`confirmed by independent implementations`, and then the clauses that encode the types the value
+holds.  Where implementations disagree, the row is left out
 until the clauses settle it.  A confirmed row is settled when a row of the same type and encoding
 worked out by hand shows the rule its octets follow, or when at least three implementations write
 those octets and every other one that writes the value is shown wrong by a clause.  Any other
@@ -47,30 +48,38 @@ ENUMERATED, a choice index past the last alternative, or a value out of its cons
 is empty, but where `octets` is `-`: then the `jer` is a value outside the constraints of the type,
 which the encoder must refuse.
 
-## Where the clauses leave a choice
+## Where the clauses can be read two ways
 
-Each case is also a row of its unit whose `octets` is `-`, with the reason as its `clause`.
+The vectors follow one reading of each of these, and the rows cite its clauses.
 
-- X.696 12.1 d makes the constraints of a union of REAL values the hull of those of its members.  It
-  does not say whether -0 or a special value widens them, so `Float-With-Specials` of
-  `x680/real.asn` has no `oer` rows.
+- X.696 12.1 d makes the constraints of a union of REAL values the hull of those of its members.  The
+  special values and minus zero are no values of the associated type (X.680 21.5 NOTE 2), so they don't
+  widen it, just as the zero in the example of X.696 12.4 doesn't: `Float-With-Specials` of `x680/real.asn` is
+  written in the 4 octets of 12.2.
 - X.680 29.5 puts the automatic tag of an alternative on the type of the alternative, and 30.4
-  makes a selection type "that of the selected alternative".  Whether `Count-Only ::= count < Produce`,
-  assigned by itself, keeps the tag `[1]` is not plain, so `x680/selection.asn` has no `der` rows for
-  the selection types assigned by themselves, nor for `Counts`, a list of one.
-- X.691 10.3.21 has PER ignore an EXCEPT and the set after it.  Whether that holds inside the
-  constraint of FROM, which says which characters there are, is not plain: the effective alphabet of
-  10.3.12 is the characters that some value can hold.  The values of `No-Q-Letters` in
-  `x680/constraints.asn` use only letters before "q", whose indexes are the same either way.
-- X.696 8.2.1 g has OER see a contained subtype whose type carries a constraint that OER sees.  It
-  does not say what holds when that constraint is extensible, which OER does not see (8.2.2 g), while
-  the subtype takes only its root (X.680 51.3.3).  `Fixed-Crate` has no `oer` rows.
+  makes a selection type "that of the selected alternative".  C.3.2.3 applies the automatic tags
+  before it replaces the selection types, so `Count-Only ::= count < Produce` of
+  `x680/selection.asn`, assigned by itself, keeps the tag `[1]`, and so do the items of `Counts`, a list
+  of one.
+- X.691 10.3.21 has PER ignore an EXCEPT and the set after it, and B.2.3.3 and B.2.3.7 work out the
+  effective alphabet after that.  So the EXCEPT inside the FROM of `No-Q-Letters` in
+  `x680/constraints.asn` leaves an alphabet of 26 letters in UPER: "q" is in no value, but it counts in the
+  index of the letters after it, though 10.3.12 speaks of the characters that some value can hold.
+- X.696 8.2.1 g has OER see a contained subtype whose type carries a constraint that OER sees, and
+  8.2.2 g hides an extensible constraint.  A contained subtype takes only the root of an extensible type,
+  with no extension marker (X.680 51.3.3, 52.4), so `Fixed-Crate` of `x680/constraints.asn` has the
+  constraint 2..12, which OER sees, though it doesn't see that of the type it is taken from.
 - X.690 8.18.7 lets the sender of an EXTERNAL write data of whole octets as `octet-aligned` or
-  `arbitrary`, and DER adds no rule, so `x680/external.asn` has `der` rows only for values with no data
-  of whole octets: data of bits, which 8.18.8 writes as `arbitrary`, and a crate with no record.
-- X.690 8.16 gives the BER of INSTANCE OF, but X.691 10.6.1 and X.696 8.4.1 do not name it among
-  the types they encode, and X.681 C.5 gives its associated sequence type for values and subtypes
-  only.  `x681/instance-of.asn` has `der` and `cxer` rows, and no `uper`, `aper` or `oer` rows.
+  `arbitrary`, and DER adds no rule.  The `der` rows of `x680/external.asn` list both encodings.  Data of
+  bits that are no whole octets has one, `arbitrary` (8.18.8).
+- X.690 8.16 gives the BER of INSTANCE OF as that of its associated sequence type.  X.691 10.6.1 and
+  X.696 8.4.1 do not name it among the types they encode, and X.681 C.5 gives the associated type for
+  values and subtypes only.  PER and OER encode it here as that sequence type (X.681 C.7) too, as they do
+  EXTERNAL, which has the same tag: `x681/instance-of.asn`.
+- X.691 11.2.2 speaks of an open type as a field of the value it is embedded in.  An open type in the
+  contents constraint of a string is the outermost type of what the string holds (X.691 11.1.1), and it
+  keeps the length of its own (X.691 11.2; X.696 30), inside that of the string:
+  `x682/contained-open-type.asn`.
 - X.691 10.3 does not say whether a constraint on the items of a list (`WITH COMPONENT`) is
   PER-visible.  The values of `x680/lists.asn` are chosen to have the same octets either way.
 - In X.691 32.3.7 and 32.3.8, the comments say that minutes and seconds take 5 bits, and the notes
@@ -81,5 +90,6 @@ Each case is also a row of its unit whose `octets` is `-`, with the reason as it
   value where the type is constrained to base 2.  A base 2 value of a REAL that is not, such as 0.5 of
   `Sugar-Content`, has no XML notation, so it has no `cxer` rows.  The base 10 values, the special
   values and zero have them.
-- X.693 9.2 gives the canonical form of zero and of the other numbers, but not of minus zero, so
-  minus zero has no `cxer` rows.
+- X.693 9.2 gives the canonical form of zero and of the other numbers, but does not name minus zero.
+  X.680 21.6 and 21.8 write it as a hyphen and a zero, and it has no digit that X.693 9.2.3 could
+  normalize, so its `cxer` is `-0`.

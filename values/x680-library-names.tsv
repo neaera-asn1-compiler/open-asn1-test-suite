@@ -9,3 +9,5 @@ FruitLibraryNames	Uint8Array	empty	""
 FruitLibraryNames	ERROR	second-item	"spoiled"
 FruitLibraryNames	CHAR	fixed-one	"x"
 FruitLibraryNames	Date	december-first	{"month":12,"day":1}
+FruitLibraryNames	VOID	null	null
+FruitLibraryNames	Set	sorted	[5,-128,3]

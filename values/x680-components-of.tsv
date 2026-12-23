@@ -8,4 +8,5 @@ FruitComponentsOf	Fixed-Record	no-marker	{"farm":"Ash","count":7}
 FruitComponentsOf	Free-Record	constraint-not-copied	{"farm":"Fir","lot":3,"count":1}
 FruitComponentsOf	Extended-Record	copied-addition	{"count":1,"signed":true}
 FruitComponentsOf	Set-Record	set-in-set	{"farm":"Yew","organic":true,"count":2}
+FruitComponentsOf	Set-Header	source-set	{"farm":"Plum","organic":true}
 FruitComponentsOf	Imported-Record	copied-tags	{"farm":"Pine","count":3}

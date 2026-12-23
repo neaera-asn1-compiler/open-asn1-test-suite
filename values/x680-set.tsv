@@ -9,5 +9,7 @@ FruitSetTags	Stall-Count	class-order	{"sold":1,"left":2,"spoiled":3,"open":true}
 FruitSetTags	Stall-Count	with-optional	{"sold":1,"left":2,"spoiled":3,"given":9,"open":true}
 FruitSetTags	Sale	choice-after-item-in-der	{"item":"Pear","payment":{"cash":3},"receipt":true}
 FruitSetTags	Sale	choice-before-item	{"item":"Fig","payment":{"card":"V1"},"receipt":false}
+FruitSetTags	Payment	cash-second	{"cash":-200}
+FruitSetTags	Payment	card-first	{"card":"Fig"}
 FruitSetTags	Stall-Stock	root	{"apples":1,"pears":2}
 FruitSetTags	Stall-Stock	second-addition	{"apples":1,"pears":2,"figs":5}

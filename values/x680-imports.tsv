@@ -5,5 +5,9 @@ FruitImportsTop	Big-Load	lower-bound	500
 FruitImportsTop	Big-Load	upper-bound	1000
 FruitPricesTwo	Price	upper-bound	1000
 FruitStoreWest	Crate	upper-bound	63
+FruitImportsBase	Count	upper-bound	7
+FruitImportsOther	Count	upper-bound	1000
+FruitPricesOne	Price	upper-bound	100
+FruitStoreEast	Crate	upper-bound	15
 FruitImportsMiddle	Basket	upper-bounds	{"apples":500,"pears":15}
 FruitImportsOutside	Pear-Order	external-reference	{"kind":"anjou","count":9}

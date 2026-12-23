@@ -1,3 +1,4 @@
 module	type	label	jer
 FruitCaseNames	Lime	case-differs	10
 FruitCaseNames	LIME	case-differs	true
+FruitCaseNames	LiMe	case-differs	null

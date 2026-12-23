@@ -53,6 +53,7 @@ FruitConstraints	Odd-Flags	three	[true,false,true]
 FruitConstraints	Odd-Flags	one	[false]
 FruitConstraints	No-Q-Letters	before-q	"lime"
 FruitConstraints	No-Q-Letters	last-before-q	"pop"
+FruitConstraints	No-Q-Letters	after-q	"pear"
 FruitConstraints	Crate-Label	empty	{}
 FruitConstraints	Crate-Label	every-component	{"grower":"Hill","weight":200,"organic":true}
 FruitConstraints	Weighed-Label	weight-only	{"weight":40}

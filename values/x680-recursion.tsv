@@ -5,5 +5,8 @@ FruitRecursion	Recipe	blend	{"blend":[{"fruit":"mango"},{"chilled":{"fruit":"lim
 FruitRecursion	Orchard	groves-sorted	{"name":"A","groves":[{"trees":900},{"trees":5}]}
 FruitRecursion	Orchard	nested	{"name":"B","groves":[{"trees":1,"sub-orchard":{"name":"C","groves":[]}}]}
 FruitRecursion	Stall	cycle	{"shelf":{"label":"Top","boxes":[{"empty":null},{"shelf":{"label":"","boxes":[]}}]}}
+FruitRecursion	Shelf	two-boxes	{"label":"Low","boxes":[{"empty":null},{"empty":null}]}
+FruitRecursion	Boxes	empty-and-shelf	[{"empty":null},{"shelf":{"label":"Fig","boxes":[]}}]
+FruitRecursion	Grove	groves-sorted	{"trees":700,"sub-orchard":{"name":"Oak","groves":[{"trees":900},{"trees":5}]}}
 FruitRecursion	Menu	root	{"dish":"Tart"}
 FruitRecursion	Menu	recursive-addition	{"dish":"Pie","pairing":{"dish":"Tea"}}
