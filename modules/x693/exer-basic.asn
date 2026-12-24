@@ -3,7 +3,7 @@
 --
 -- EXTENDED-XER of a module with no XER instructions: each BASIC-XER encoding, with the encoder's
 -- options that EXTENDED-XER adds, which a decoder has to accept.
--- Tests X.693 8.2, 10.1.3, 10.2.2, 10.2.5, 10.2.6, 10.2.9, 10.2.10, 10.3.5.
+-- Tests X.693 8.2, 8.3.5, 8.3.7, 10.1.3, 10.2.2, 10.2.5, 10.2.6, 10.2.9, 10.2.10, 10.3.5.
 
 FruitExerBasic { joint-iso-itu-t example(999) asn1-test-suite(1) x693(693) exer-basic(94) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN
@@ -22,5 +22,13 @@ Crate ::= SEQUENCE {
 -- A named bit given by a value reference (X.680 22.3) has an empty element as any other.
 hot-bit INTEGER ::= 3
 Spice-Tag ::= BIT STRING { mild(0), hot(hot-bit) }
+
+-- With no MODIFIED-ENCODINGS, a boolean and an enumeration are empty elements and never text (8.3.5, 8.3.7),
+-- and the items of a list of booleans have no element of their own.
+Stall-Check ::= SEQUENCE {
+   clean BOOLEAN,
+   grade ENUMERATED { fancy, choice },
+   checks SEQUENCE (SIZE (1..3)) OF BOOLEAN
+}
 
 END

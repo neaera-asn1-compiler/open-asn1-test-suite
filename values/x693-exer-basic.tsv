@@ -1,3 +1,4 @@
 module	type	label	jer
 FruitExerBasic	Crate	every-kind	{"lot":12,"size":2,"ripe":true,"flavors":{"value":"C0","length":2},"note":"","bins":[3,4]}
 FruitExerBasic	Spice-Tag	hot	{"value":"10","length":4}
+FruitExerBasic	Stall-Check	fancy	{"clean":true,"grade":"fancy","checks":[true,false]}
