@@ -35,6 +35,10 @@ notation of X.680, with the root element named for the type, no white space, an 
 wherever one is allowed, and each DEFAULT written.  The `octets` of a `cxer` row is that XML text, not its hex, as the format in the suite's
 README says.
 
+Each unit of `modules/x208/` has its vectors only in `der`, and its rows cite only X.208.  The octets were
+worked out from X.690, which gives BER now.  A `jer` row of each type says that the JER of its values is
+no check.
+
 `decode-only/` and `reject/` hold octets that no encoder writes, so every row is worked out by hand.
 A `decode-only` row is valid octets that a canonical encoder would not write: BER with long-form or
 indefinite lengths, a string in pieces, the components of a SET in another order, a DEFAULT written

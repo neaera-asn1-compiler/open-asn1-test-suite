@@ -3,10 +3,10 @@
 --
 -- SEQUENCE and SET with nothing after them, the notation of X.208 (1988) for SEQUENCE OF ANY and
 -- SET OF ANY.  A new specification should not have it.
--- Tests X.208 clauses 21.2, 23.2 and 27; X.690 clauses 8.10 and 8.12.
+-- Tests X.208 clauses 21.2, 23.2 and 27.
 --
--- The values of the suite give each ANY in JER as the hex of the DER of the value it holds, and the
--- vectors are of DER only, as in any.asn.
+-- The values of the suite give each ANY in JER as the hex of the DER of the value it holds, as those
+-- of any.asn do.
 
 FruitBareCollections1988 { joint-iso-itu-t example(999) asn1-test-suite(1) x208(208) bare-collections(21) }
 DEFINITIONS IMPLICIT TAGS ::= BEGIN

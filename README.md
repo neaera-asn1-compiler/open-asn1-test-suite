@@ -46,7 +46,7 @@ it tests.
 
 Units do not import from other units.  A compiler can run any one of them alone.
 
-The units of X.680 to X.683 and X.208 test the notation, so their values have vectors in every
+The units of X.680 to X.683 test the notation, so their values have vectors in every
 encoding.  A unit in the folder of an encoding Recommendation (`x690`, `x691`, `x693`, `x696`,
 `x697`) tests encoding rules, so its values have vectors only in the encodings of the
 Recommendations that its row of `modules/units.tsv` names: X.690 gives `der` and `cer` (and `ber` in
@@ -55,9 +55,10 @@ JER of the values.  For example, `x693/cxer-escapes` has only `cxer` rows, so it
 codec without XER, and `x690/lengths`, which names X.690, X.691 and X.696, has `der`, `uper`,
 `aper` and `oer` rows.
 
-X.208 is older than PER, OER, XER and JER, which encode the types of X.680.  So what X.208 has and
-X.680 no longer does is tested only in the encodings that a Recommendation gives it: the any type has
-only `der` rows, and a type whose components have no identifier has no `cxer` rows.
+The units of X.208 test a notation that is older than PER, OER, XER and JER, which encode the types of
+X.680.  Their values have vectors only in BER, the encoding of its time: only `der` rows.  The rows
+cite only X.208, so a compiler that doesn't read the old notation fails no clause of a later
+Recommendation.
 
 ## Using the suite
 
@@ -94,8 +95,8 @@ module	type	label	encoding	octets	jer	clause
   - `exer` is EXTENDED-XER (X.693 clauses 10 to 39), with the XER encoding instructions of the
     module.  It has no canonical form, so its rows are only in `decode-only/`: an XML document that a
     decoder reads as the value.
-  - `jer` is only on a row whose `label` is `*` and whose `octets` is `-`: no Recommendation gives the
-    type a JER, so the `jer` of its values only says what the value is.  Reading it is no test.
+  - `jer` is only on a row whose `label` is `*` and whose `octets` is `-`, for a type of a unit of X.208:
+    the `jer` of its values only says what the value is.  Reading it is no test.
 - `octets` is the encoding, in uppercase hexadecimal.  For `cxer` and `exer`, it is the XML text itself, whose
   UTF-8 is the octets.  Three characters a cell can't hold are escaped: TAB as `\t`, LINE FEED as
   `\n` and a backslash as `\\`.  Nothing else in the text is escaped, and its XML escapes, such as
@@ -112,7 +113,7 @@ module	type	label	encoding	octets	jer	clause
   - the clauses they were worked out from by hand, such as `X.691 13.2.4, 11.8; X.696 10.4 e`;
   - `confirmed by independent implementations` for a value made up for its type, whose octets at
     least two independent implementations of the encoding rules write alike, and none writes
-    otherwise, and after it the clauses that encode the types the value holds;
+    otherwise, and after it the clauses that encode the types the value holds, but in a unit of X.208;
   - `unsettled: ` and why, for such a value whose octets only two implementations write, where no
     row of its type worked out by hand shows the rule they follow.  The row is uncertain: a test
     harness counts it as neither a pass nor a failure until the clauses settle it;

@@ -6,8 +6,7 @@
 -- Tests X.208 clauses 18, 26.3 and 26.4.
 --
 -- UTF8String and BMPString are words of X.680 but not of X.208, so here they are type references,
--- and each type is an OCTET STRING whatever octets it holds: a value is given in hex, and PER counts
--- its length in octets.
+-- and each type is an OCTET STRING whatever octets it holds: a value is given in hex.
 
 FruitStrings1988 { joint-iso-itu-t example(999) asn1-test-suite(1) x208(208) redefined-strings(26) }
 DEFINITIONS IMPLICIT TAGS ::= BEGIN

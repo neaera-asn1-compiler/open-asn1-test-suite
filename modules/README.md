@@ -15,7 +15,7 @@ Each folder holds the units for one Recommendation:
 | `x693/` | X.693, cases chosen for XER |
 | `x696/` | X.696, cases chosen for OER |
 | `x697/` | X.697, cases chosen for JER |
-| `x208/` | The notation of X.208, superseded in 1994 but still found in specifications |
+| `x208/` | The notation of X.208, superseded in 1994 but still found in specifications, tested only in BER |
 
 A unit in an encoding folder is valid notation like any other.  It sits there because its types
 test that encoding most.

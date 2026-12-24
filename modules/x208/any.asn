@@ -3,11 +3,10 @@
 --
 -- ANY and ANY DEFINED BY, the notation of X.208 (1988) that open types replaced.  A new
 -- specification should not have it.
--- Tests X.208 clauses 26.7 c and 27; X.690 clause 8.
+-- Tests X.208 clauses 26.7 c and 27.
 --
--- An ANY holds a value of any type, encoded as that type is.  PER, OER, XER and JER don't encode
--- it, so its vectors are of DER only.  The values of the suite give an ANY in JER as the hex of the
--- DER of the value it holds.
+-- An ANY holds a value of any type, encoded as that type is.  The values of the suite give an
+-- ANY in JER as the hex of the DER of the value it holds.
 
 FruitAny1988 { joint-iso-itu-t example(999) asn1-test-suite(1) x208(208) any(27) }
 DEFINITIONS IMPLICIT TAGS ::= BEGIN
