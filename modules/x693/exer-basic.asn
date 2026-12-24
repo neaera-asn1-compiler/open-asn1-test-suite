@@ -19,4 +19,8 @@ Crate ::= SEQUENCE {
    bins SEQUENCE (SIZE (0..3)) OF INTEGER (0..99)
 }
 
+-- A named bit given by a value reference (X.680 22.3) has an empty element as any other.
+hot-bit INTEGER ::= 3
+Spice-Tag ::= BIT STRING { mild(0), hot(hot-bit) }
+
 END

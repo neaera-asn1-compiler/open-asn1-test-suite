@@ -8,6 +8,8 @@ FruitBitString	Flavor	sweet-sour	{"value":"C0","length":2}
 FruitBitString	Flavor	none	{"value":"","length":0}
 FruitBitString	Flavor	trailing-zeros	{"value":"40","length":4}
 FruitBitString	Heat	spicy	{"value":"0040","length":10}
+FruitBitString	Aroma	smoky	{"value":"0040","length":10}
+FruitBitString	Aroma	trailing-zeros	{"value":"08","length":7}
 FruitBitString	Fixed-Flavor	sweet	"80"
 FruitBitString	Fixed-Flavor	none	"00"
 FruitBitString	Ranged-Flavor	pads-to-lower-bound	{"value":"80","length":2}
@@ -26,3 +28,5 @@ FruitBitString	Two-Signals	longer	{"value":"30","length":4}
 FruitBitString	Flavor-Card	nothing-given	{}
 FruitBitString	Flavor-Card	defaults-given	{"flavor":{"value":"80","length":1},"heat":{"value":"","length":0},"fixed":"00","pattern":"FFFF"}
 FruitBitString	Flavor-Card	all-given	{"flavor":{"value":"04","length":6},"heat":{"value":"0040","length":10},"fixed":"C0","pattern":"0000","pits":{"value":"80","length":1}}
+FruitBitString	Aroma-Card	default-given	{"aroma":{"value":"08","length":5},"ripe":true}
+FruitBitString	Aroma-Card	smoky	{"aroma":{"value":"0040","length":10},"ripe":true}

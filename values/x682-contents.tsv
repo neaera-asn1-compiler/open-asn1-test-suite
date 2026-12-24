@@ -8,5 +8,15 @@ FruitContents	Packed-Full-Bits	six	{"containing":6}
 FruitContents	Packed-Tag	fuji	{"containing":{"fruit":"Fuji","count":3}}
 FruitContents	Sealed-Tag	fuji	"3009800446756A69810103"
 FruitContents	Sealed-Octets	true	"0101FF"
+FruitContents	Packed-Box	count-only	{"containing":{"count":3}}
+FruitContents	Packed-Box	with-fruit	{"containing":{"fruit":"Fig","count":3}}
+FruitContents	Packed-Box-Bits	ripe	{"containing":{"ripe":true,"count":5}}
+FruitContents	Packed-Choice	count	{"containing":{"count":5}}
+FruitContents	Packed-Choice	ripe	{"containing":{"ripe":true}}
+FruitContents	Packed-Note	accents	{"containing":"Açaí"}
+FruitContents	Packed-Grade	best	{"containing":"best"}
+FruitContents	Packed-Grades	both	[{"containing":"best"},{"containing":"good"}]
+FruitContents	Stock-Card	stock-only	{"stock":{"containing":{"ripe":true,"count":5}}}
+FruitContents	Stock-Card	with-grower	{"stock":{"containing":{"ripe":true,"count":5}},"grower":{"containing":"2.999.1"}}
 FruitContents	Shipment	count-only	{"count":{"containing":5}}
 FruitContents	Shipment	with-tag	{"count":{"containing":0},"tag":{"containing":{"fruit":"Kiwi","count":7}}}

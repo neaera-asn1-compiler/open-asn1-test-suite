@@ -37,6 +37,9 @@ basket-flags-full Basket-Flags ::= { washed FALSE, waxed TRUE, sorted FALSE, lid
 -- A list of NULL values: only the count carries information.
 Empty-Crates ::= SEQUENCE (SIZE (0..10)) OF NULL
 
+-- The same as a set, whose values have no order to sort: their encodings are all alike.
+Loose-Pits ::= SET (SIZE (0..10)) OF NULL
+
 -- A list of BOOLEAN values.
 Ripe-Checks ::= SEQUENCE OF BOOLEAN
 

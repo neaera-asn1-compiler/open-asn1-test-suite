@@ -29,6 +29,13 @@ flavor-binary Flavor ::= '0100'B
 spicy-bit INTEGER ::= 9
 Heat ::= BIT STRING { mild(0), spicy(spicy-bit) }
 
+-- Every named bit given by a value reference, one of them to a value that is a reference (22.3).  The
+-- type has named bits all the same, so encodings leave out trailing zero bits (22.7).
+minty-bit INTEGER ::= 4
+smoky-bit INTEGER ::= spicy-bit
+Aroma ::= BIT STRING { minty(minty-bit), smoky(smoky-bit) }
+aroma-smoky Aroma ::= { smoky }
+
 -- Named bits with a fixed size.  Trailing zero bits stay, to keep the size (22.7; X.691 16.3).
 Fixed-Flavor ::= BIT STRING { sweet(0), sour(1), bitter(2) } (SIZE (8))
 
@@ -57,6 +64,12 @@ Flavor-Card ::= SEQUENCE {
    fixed Fixed-Flavor DEFAULT '00000000'B,
    pattern Short-Bits DEFAULT 'FFFF'H,
    pits Pit-Bits OPTIONAL
+}
+
+-- A DEFAULT of a bit named by a reference.
+Aroma-Card ::= SEQUENCE {
+   aroma Aroma DEFAULT { minty },
+   ripe BOOLEAN
 }
 
 END

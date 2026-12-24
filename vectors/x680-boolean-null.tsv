@@ -49,6 +49,16 @@ FruitBooleanNull	Empty-Crates	upper-bound	aper	A0	[null,null,null,null,null,null
 FruitBooleanNull	Empty-Crates	upper-bound	oer	010A	[null,null,null,null,null,null,null,null,null,null]	X.691 20.5, 11.9.3.3; X.696 17; X.690 8.10; X.697 26, 28
 FruitBooleanNull	Empty-Crates	upper-bound	der	30140500050005000500050005000500050005000500	[null,null,null,null,null,null,null,null,null,null]	X.691 20.5, 11.9.3.3; X.696 17; X.690 8.10; X.697 26, 28
 FruitBooleanNull	Empty-Crates	upper-bound	cxer	<Empty-Crates><NULL/><NULL/><NULL/><NULL/><NULL/><NULL/><NULL/><NULL/><NULL/><NULL/></Empty-Crates>	[null,null,null,null,null,null,null,null,null,null]	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type; X.697 26, 28
+FruitBooleanNull	Loose-Pits	empty	uper	00	[]	X.691 22.1, 20.5, 11.9.3.3; X.696 19, 31.8; X.690 8.12, 11.6; X.697 30
+FruitBooleanNull	Loose-Pits	empty	aper	00	[]	X.691 22.1, 20.5, 11.9.3.3; X.696 19, 31.8; X.690 8.12, 11.6; X.697 30
+FruitBooleanNull	Loose-Pits	empty	oer	0100	[]	X.691 22.1, 20.5, 11.9.3.3; X.696 19, 31.8; X.690 8.12, 11.6; X.697 30
+FruitBooleanNull	Loose-Pits	empty	der	3100	[]	X.691 22.1, 20.5, 11.9.3.3; X.696 19, 31.8; X.690 8.12, 11.6; X.697 30
+FruitBooleanNull	Loose-Pits	empty	cxer	<Loose-Pits/>	[]	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type; X.697 30
+FruitBooleanNull	Loose-Pits	three	uper	30	[null,null,null]	X.691 22.1, 20.5, 11.9.3.3; X.696 19, 31.8; X.690 8.12, 11.6; X.697 26, 30
+FruitBooleanNull	Loose-Pits	three	aper	30	[null,null,null]	X.691 22.1, 20.5, 11.9.3.3; X.696 19, 31.8; X.690 8.12, 11.6; X.697 26, 30
+FruitBooleanNull	Loose-Pits	three	oer	0103	[null,null,null]	X.691 22.1, 20.5, 11.9.3.3; X.696 19, 31.8; X.690 8.12, 11.6; X.697 26, 30
+FruitBooleanNull	Loose-Pits	three	der	3106050005000500	[null,null,null]	X.691 22.1, 20.5, 11.9.3.3; X.696 19, 31.8; X.690 8.12, 11.6; X.697 26, 30
+FruitBooleanNull	Loose-Pits	three	cxer	<Loose-Pits><NULL/><NULL/><NULL/></Loose-Pits>	[null,null,null]	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type; X.697 26, 30
 FruitBooleanNull	Ripe-Checks	two	uper	0280	[true,false]	X.691 20.6, 11.9; X.696 17; X.690 8.10; X.697 20, 28
 FruitBooleanNull	Ripe-Checks	two	aper	0280	[true,false]	X.691 20.6, 11.9; X.696 17; X.690 8.10; X.697 20, 28
 FruitBooleanNull	Ripe-Checks	two	oer	0102FF00	[true,false]	X.691 20.6, 11.9; X.696 17; X.690 8.10; X.697 20, 28
@@ -120,6 +130,21 @@ FruitBooleanNull	Empty-Crates	sample-random-0	aper	20	[null,null]	confirmed by i
 FruitBooleanNull	Empty-Crates	sample-random-0	oer	0102	[null,null]	confirmed by independent implementations; X.696 17, 15; X.697 28, 26
 FruitBooleanNull	Empty-Crates	sample-random-0	der	300405000500	[null,null]	confirmed by independent implementations; X.690 8.10, 8.8; X.697 28, 26
 FruitBooleanNull	Empty-Crates	sample-random-0	cxer	<Empty-Crates><NULL/><NULL/></Empty-Crates>	[null,null]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type; X.697 28, 26
+FruitBooleanNull	Loose-Pits	sample-minimal	uper	00	[]	confirmed by independent implementations; X.691 22; X.697 30
+FruitBooleanNull	Loose-Pits	sample-minimal	aper	00	[]	confirmed by independent implementations; X.691 22; X.697 30
+FruitBooleanNull	Loose-Pits	sample-minimal	oer	0100	[]	confirmed by independent implementations; X.696 19; X.697 30
+FruitBooleanNull	Loose-Pits	sample-minimal	der	3100	[]	confirmed by independent implementations; X.690 8.12; X.697 30
+FruitBooleanNull	Loose-Pits	sample-minimal	cxer	<Loose-Pits/>	[]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type; X.697 30
+FruitBooleanNull	Loose-Pits	sample-full	uper	30	[null,null,null]	confirmed by independent implementations; X.691 22, 18; X.697 30, 26
+FruitBooleanNull	Loose-Pits	sample-full	aper	30	[null,null,null]	confirmed by independent implementations; X.691 22, 18; X.697 30, 26
+FruitBooleanNull	Loose-Pits	sample-full	oer	0103	[null,null,null]	confirmed by independent implementations; X.696 19, 15; X.697 30, 26
+FruitBooleanNull	Loose-Pits	sample-full	der	3106050005000500	[null,null,null]	confirmed by independent implementations; X.690 8.12, 8.8; X.697 30, 26
+FruitBooleanNull	Loose-Pits	sample-full	cxer	<Loose-Pits><NULL/><NULL/><NULL/></Loose-Pits>	[null,null,null]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type; X.697 30, 26
+FruitBooleanNull	Loose-Pits	sample-random-0	uper	20	[null,null]	confirmed by independent implementations; X.691 22, 18; X.697 30, 26
+FruitBooleanNull	Loose-Pits	sample-random-0	aper	20	[null,null]	confirmed by independent implementations; X.691 22, 18; X.697 30, 26
+FruitBooleanNull	Loose-Pits	sample-random-0	oer	0102	[null,null]	confirmed by independent implementations; X.696 19, 15; X.697 30, 26
+FruitBooleanNull	Loose-Pits	sample-random-0	der	310405000500	[null,null]	confirmed by independent implementations; X.690 8.12, 8.8; X.697 30, 26
+FruitBooleanNull	Loose-Pits	sample-random-0	cxer	<Loose-Pits><NULL/><NULL/></Loose-Pits>	[null,null]	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type; X.697 30, 26
 FruitBooleanNull	Ripe-Checks	sample-minimal	uper	00	[]	confirmed by independent implementations; X.691 20; X.697 28
 FruitBooleanNull	Ripe-Checks	sample-minimal	aper	00	[]	confirmed by independent implementations; X.691 20; X.697 28
 FruitBooleanNull	Ripe-Checks	sample-minimal	oer	0100	[]	confirmed by independent implementations; X.696 17; X.697 28

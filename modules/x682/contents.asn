@@ -29,6 +29,20 @@ Packed-Full ::= OCTET STRING (CONTAINING Full-Pallet)
 Packed-Full-Bits ::= BIT STRING (CONTAINING Full-Pallet)
 Packed-Tag ::= OCTET STRING (CONTAINING Pallet-Tag)
 
+-- Types written in place rather than by reference (11.1, 11.4): a sequence, a choice, a string and an
+-- enumeration.
+Packed-Box ::= OCTET STRING (CONTAINING SEQUENCE {
+   fruit VisibleString (SIZE (1..8)) OPTIONAL,
+   count Pallet-Count
+})
+Packed-Box-Bits ::= BIT STRING (CONTAINING SEQUENCE { ripe BOOLEAN, count Pallet-Count })
+Packed-Choice ::= OCTET STRING (CONTAINING CHOICE { count Pallet-Count, ripe BOOLEAN })
+Packed-Note ::= OCTET STRING (CONTAINING UTF8String)
+Packed-Grade ::= OCTET STRING (CONTAINING ENUMERATED { good, best })
+
+-- Each string of the list has a length of its own.
+Packed-Grades ::= SEQUENCE OF Packed-Grade
+
 -- The object identifiers of the basic and distinguished encoding rules (X.690 12.2, 12.4)
 basic-rules OBJECT IDENTIFIER ::= { joint-iso-itu-t asn1(1) basic-encoding(1) }
 distinguished-rules OBJECT IDENTIFIER ::= { joint-iso-itu-t asn1(1) ber-derived(2) distinguished-encoding(1) }
@@ -44,6 +58,12 @@ Sealed-Octets ::= OCTET STRING (ENCODED BY basic-rules)
 Shipment ::= SEQUENCE {
    count Packed-Count,
    tag Packed-Tag OPTIONAL
+}
+
+-- Components whose strings hold types written in place.
+Stock-Card ::= SEQUENCE {
+   stock OCTET STRING (CONTAINING SEQUENCE { ripe BOOLEAN, count Pallet-Count }),
+   grower OCTET STRING (CONTAINING OBJECT IDENTIFIER) OPTIONAL
 }
 
 END

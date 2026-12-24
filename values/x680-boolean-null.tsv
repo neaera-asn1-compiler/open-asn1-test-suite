@@ -9,4 +9,6 @@ FruitBooleanNull	Basket-Flags	all-given	{"washed":false,"waxed":true,"sorted":fa
 FruitBooleanNull	Empty-Crates	empty	[]
 FruitBooleanNull	Empty-Crates	three	[null,null,null]
 FruitBooleanNull	Empty-Crates	upper-bound	[null,null,null,null,null,null,null,null,null,null]
+FruitBooleanNull	Loose-Pits	empty	[]
+FruitBooleanNull	Loose-Pits	three	[null,null,null]
 FruitBooleanNull	Ripe-Checks	two	[true,false]
