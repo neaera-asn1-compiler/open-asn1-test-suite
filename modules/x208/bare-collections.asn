@@ -3,7 +3,7 @@
 --
 -- SEQUENCE and SET with nothing after them, the notation of X.208 (1988) for SEQUENCE OF ANY and
 -- SET OF ANY.  A new specification should not have it.
--- Tests X.208 clauses 21.2, 23.2 and 27.
+-- Tests X.208 21.2, 23.2.
 --
 -- The values of the suite give each ANY in JER as the hex of the DER of the value it holds, as those
 -- of any.asn do.

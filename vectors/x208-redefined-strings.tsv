@@ -1,4 +1,4 @@
 module	type	label	encoding	octets	jer	clause
-FruitStrings1988	Sticker	brand	der	30090C04706C756D020103	{"brand":"706C756D","size":3}	X.208 18, 26.3
-FruitStrings1988	Sticker	wide-brand	der	30110C04706C756D1E06006600690067020103	{"brand":"706C756D","wide-brand":"006600690067","size":3}	X.208 18, 26.3
+FruitStrings1988	Sticker	brand	der	30090C04706C756D020103	{"brand":"706C756D","size":3}	the clauses of the type in modules/types.tsv, in BER
+FruitStrings1988	Sticker	wide-brand	der	30110C04706C756D1E06006600690067020103	{"brand":"706C756D","wide-brand":"006600690067","size":3}	the clauses of the type in modules/types.tsv, in BER
 FruitStrings1988	Sticker	*	jer	-		the unit is tested in BER alone, so the JER only gives the value

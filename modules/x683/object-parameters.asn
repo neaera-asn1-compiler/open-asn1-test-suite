@@ -3,7 +3,7 @@
 --
 -- A parameterized type with an object parameter, whose fields give the type of one component and
 -- the default of another.  The tags are written, so they are explicit.
--- Tests X.683 clauses 8.3 c, 9.5 to 9.7; X.681 15.
+-- Tests X.680 31.2.7; X.681 15.1, 15.5; X.683 8.3, 9.7.
 
 FruitObjectParameters { joint-iso-itu-t example(999) asn1-test-suite(1) x683(683) object-parameters(834) }
 DEFINITIONS ::= BEGIN

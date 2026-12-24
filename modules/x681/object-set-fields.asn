@@ -3,7 +3,7 @@
 --
 -- An object with two object set fields of one class, and the object sets taken from them, each
 -- selecting the type of the open type of its own sequence.
--- Tests X.681 clauses 7.8, 9.12, 11, 12.10, 15; X.682 10.
+-- Tests X.681 7.8, 9.12, 11.7, 12.10, 15.1, 15.5; X.682 10.19.
 
 FruitObjectSetFields { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) object-set-fields(21) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

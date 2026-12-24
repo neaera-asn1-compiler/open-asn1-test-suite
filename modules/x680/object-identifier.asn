@@ -3,9 +3,8 @@
 --
 -- OBJECT IDENTIFIER and RELATIVE-OID.  A number form given by a value reference is in
 -- oid-defined-arc.asn, and OID-IRI and RELATIVE-OID-IRI are in oid-iri.asn.
--- Tests X.680 clauses 32 and 33; X.690 8.19 and 8.20; X.691 clauses 24 and 25; X.696 clauses 21 and 22;
--- X.697 clauses 32 and 33.  The arcs are under joint-iso-itu-t example(999) (X.660), which is kept
--- for examples.
+-- Tests X.680 25.12, 32.1, 32.3, 32.5, 32.6, 32.7, 32.13, 33.1, 33.3, 51.2.1, 51.2.2; X.690 8.19, 8.20;
+-- X.697 32, 33.
 
 FruitObjectIdentifier { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) object-identifier(32) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

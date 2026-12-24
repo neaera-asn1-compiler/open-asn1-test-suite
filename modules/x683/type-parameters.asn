@@ -4,7 +4,7 @@
 -- Parameterized types with type parameters: one parameter used as a component, two parameters,
 -- a list of the parameter, and instances used as components.  The module has no tag default, so
 -- no component is tagged.
--- Tests X.683 clauses 7, 8.1 to 8.3, 9.2, 9.5 to 9.7.
+-- Tests X.683 8.2, 8.3, 9.2, 9.5, 9.6, 9.7.
 
 FruitTypeParameters { joint-iso-itu-t example(999) asn1-test-suite(1) x683(683) type-parameters(8) }
 DEFINITIONS ::= BEGIN

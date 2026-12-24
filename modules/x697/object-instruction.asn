@@ -2,7 +2,7 @@
 -- SPDX-License-Identifier: Apache-2.0
 --
 -- The OBJECT instruction: a set-of of pairs as a JSON object.
--- Tests X.697 10, 17, 30.3; X.680 31.3; X.691 10.6.4, 20; X.696 8.4.3, 17; X.690 8.12, 11.6.
+-- Tests X.680 31.3.1; X.690 8.12; X.691 10.6.4; X.696 8.4.3; X.697 10, 17, 30.3.
 
 FruitJerObject { joint-iso-itu-t example(999) asn1-test-suite(1) x697(697) object-instruction(17) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

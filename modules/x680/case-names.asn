@@ -2,7 +2,7 @@
 -- SPDX-License-Identifier: Apache-2.0
 --
 -- Type names that differ only in case.
--- Tests X.680 clause 12.2: case counts in a typereference, so these are three names.
+-- Tests X.680 12.2.1.
 
 FruitCaseNames { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) lexical(12) case-names(1) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

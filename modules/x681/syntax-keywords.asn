@@ -3,7 +3,8 @@
 --
 -- A defined syntax whose literals are reserved words, settings that are built-in types named by a
 -- reserved word, objects and object sets as settings, and optional value set and value fields.
--- Tests X.681 7.9, 7.10, 9.8, 9.9, 9.11, 9.12, 10.6 to 10.12, 11.7; X.682 10.
+-- Tests X.680 31.2.7; X.681 7.8, 7.9, 7.10, 9.8, 9.9, 9.11, 9.12, 10.6, 10.7, 10.8, 10.9, 10.10, 10.11,
+-- 10.12, 11.7, 11.8; X.682 10.7, 10.19.
 
 FruitSyntaxKeywords { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) syntax-keywords(136) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN
@@ -69,6 +70,103 @@ Labels LABEL-RULE ::= { variety | grower | packed | lot | grade | count | picked
 Label ::= SEQUENCE {
    id   LABEL-RULE.&id ({Labels}),
    text LABEL-RULE.&Type ({Labels}{@id})
+}
+
+-- The same, one part to a class, each with its object set and a sequence of its fields.
+
+-- Reserved words as literals, and mandatory fields alone (10.6, 10.9, 10.11).
+STALL-RULE ::= CLASS {
+   &id INTEGER (0..3) UNIQUE,
+   &Type
+}
+WITH SYNTAX { WITH SYNTAX &Type IDENTIFIED BY &id }
+
+open-rule STALL-RULE ::= { WITH SYNTAX BOOLEAN IDENTIFIED BY 1 }
+stalls-rule STALL-RULE ::= { WITH SYNTAX INTEGER (0..63) IDENTIFIED BY 2 }
+
+Stall-Rules STALL-RULE ::= { open-rule | stalls-rule }
+
+Stall-Setting ::= SEQUENCE {
+   id    STALL-RULE.&id ({Stall-Rules}),
+   value STALL-RULE.&Type ({Stall-Rules}{@id})
+}
+
+PICKER ::= CLASS {
+   &code INTEGER (0..7) UNIQUE
+}
+left-picker PICKER ::= { &code 1 }
+right-picker PICKER ::= { &code 2 }
+
+-- An object field (9.11), set by a reference and in place.
+ROW-CHECK ::= CLASS {
+   &id     INTEGER (0..3) UNIQUE,
+   &Type,
+   &picker PICKER
+}
+WITH SYNTAX { ROW &Type NUMBERED &id PICKED &picker }
+
+ripe-check ROW-CHECK ::= { ROW BOOLEAN NUMBERED 1 PICKED left-picker }
+trees-check ROW-CHECK ::= { ROW INTEGER (0..63) NUMBERED 2 PICKED { &code 3 } }
+
+Row-Checks ROW-CHECK ::= { ripe-check | trees-check }
+
+Row-Check ::= SEQUENCE {
+   id    ROW-CHECK.&id ({Row-Checks}),
+   value ROW-CHECK.&Type ({Row-Checks}{@id})
+}
+
+-- An object set field (7.8, 9.12), set to objects given by reference.
+CRATE-CHECK ::= CLASS {
+   &id INTEGER (0..3) UNIQUE,
+   &Type,
+   &Pickers PICKER
+}
+WITH SYNTAX { CRATE &Type NUMBERED &id PICKED &Pickers }
+
+sealed-check CRATE-CHECK ::= { CRATE BOOLEAN NUMBERED 1 PICKED { left-picker } }
+fruits-check CRATE-CHECK ::= { CRATE INTEGER (0..63) NUMBERED 2 PICKED { left-picker | right-picker } }
+
+Crate-Checks CRATE-CHECK ::= { sealed-check | fruits-check }
+
+Crate-Check ::= SEQUENCE {
+   id    CRATE-CHECK.&id ({Crate-Checks}),
+   value CRATE-CHECK.&Type ({Crate-Checks}{@id})
+}
+
+-- A value set field of a fixed type with a default (9.9), given and left out.
+SEED-RULE ::= CLASS {
+   &id    INTEGER (0..3) UNIQUE,
+   &Type,
+   &Ranks INTEGER DEFAULT { 1 | 2 | 3 }
+}
+WITH SYNTAX { SEED &Type NUMBERED &id [RANKED &Ranks] }
+
+dry-seed SEED-RULE ::= { SEED BOOLEAN NUMBERED 1 }
+seed-weight SEED-RULE ::= { SEED INTEGER (0..63) NUMBERED 2 RANKED { 1 | 2 } }
+
+Seed-Rules SEED-RULE ::= { dry-seed | seed-weight }
+
+Seed-Setting ::= SEQUENCE {
+   id    SEED-RULE.&id ({Seed-Rules}),
+   value SEED-RULE.&Type ({Seed-Rules}{@id})
+}
+
+-- An optional value field of a variable type (9.8), set to a value of the type of &Type (11.8).
+PEEL-RULE ::= CLASS {
+   &id    INTEGER (0..3) UNIQUE,
+   &Type,
+   &usual &Type OPTIONAL
+}
+WITH SYNTAX { PEEL &Type NUMBERED &id [USUALLY &usual] }
+
+waxed-peel PEEL-RULE ::= { PEEL BOOLEAN NUMBERED 1 }
+peel-width PEEL-RULE ::= { PEEL INTEGER (0..63) NUMBERED 2 USUALLY 5 }
+
+Peel-Rules PEEL-RULE ::= { waxed-peel | peel-width }
+
+Peel-Setting ::= SEQUENCE {
+   id    PEEL-RULE.&id ({Peel-Rules}),
+   value PEEL-RULE.&Type ({Peel-Rules}{@id})
 }
 
 END

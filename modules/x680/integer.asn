@@ -2,8 +2,8 @@
 -- SPDX-License-Identifier: Apache-2.0
 --
 -- INTEGER types and their value constraints.
--- Tests X.680 clause 19, and 51.2 and 51.4 for single values and ranges; X.690 8.3; X.691 clause 13
--- and 11.3 to 11.8; X.696 clause 10 and 31.4; X.697 clause 21.
+-- Tests X.680 17.11, 19.1, 19.3, 19.4, 19.9, 19.11, 25.12, 50.1, 50.2, 50.4, 50.5, 51.2.1, 51.2.2,
+-- 51.4.1, 51.4.3, 51.4.4, 52.1; X.691 13; X.696 10; X.697 21.
 --
 -- The ranges sit at the edges where the encodings change size: PER at a range of 1, 255, 256, 257,
 -- 64K and above; OER at bounds of 2^8, 2^16, 2^32 and 2^64, signed and unsigned.

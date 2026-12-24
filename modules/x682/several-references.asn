@@ -3,7 +3,7 @@
 --
 -- A component relation constraint with two referenced components, neither of them UNIQUE, that
 -- together select one object.
--- Tests X.682 clauses 10.7, 10.19 and 10.21.
+-- Tests X.682 10.7, 10.19, 10.21.
 
 FruitSeveralReferences { joint-iso-itu-t example(999) asn1-test-suite(1) x682(682) component-relations(10) several-references(2) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

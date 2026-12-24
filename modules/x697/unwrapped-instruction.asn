@@ -2,7 +2,7 @@
 -- SPDX-License-Identifier: Apache-2.0
 --
 -- The UNWRAPPED instruction: a choice as the encoding of its alternative alone.
--- Tests X.697 10, 19, 31.2; X.680 31.3; X.691 10.6.4, 23; X.696 8.4.3, 20; X.690 8.13.
+-- Tests X.680 31.2.7, 31.3.1; X.690 8.9; X.691 10.6.4; X.696 8.4.3; X.697 10, 19, 31.2.
 
 FruitJerUnwrapped { joint-iso-itu-t example(999) asn1-test-suite(1) x697(697) unwrapped-instruction(19) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

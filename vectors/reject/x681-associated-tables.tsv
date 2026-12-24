@@ -1,5 +1,5 @@
 module	type	label	encoding	octets	jer	clause
-FruitAssociatedTables	Sighting	code-of-other-row	uper	-	{"crop":4,"code":1,"report":"web"}	X.681 13.4 b; X.682 10.7, 10.12; X.691 19, 13, 11.2
-FruitAssociatedTables	Sighting	code-of-other-row	aper	-	{"crop":4,"code":1,"report":"web"}	X.681 13.4 b; X.682 10.7, 10.12; X.691 19, 13, 11.2
-FruitAssociatedTables	Sighting	code-of-other-row	oer	-	{"crop":4,"code":1,"report":"web"}	X.681 13.4 b; X.682 10.7, 10.12; X.696 16, 10, 30
-FruitAssociatedTables	Sighting	code-of-other-row	der	-	{"crop":4,"code":1,"report":"web"}	X.681 13.4 b; X.682 10.7, 10.12; X.690 8.9, 8.3, 8.15
+FruitAssociatedTables	Sighting	code-of-other-row	uper	-	{"crop":4,"code":1,"report":"web"}	X.681 13.4 b; X.682 10.7, 10.12; X.691 19.4, 13, 11.2
+FruitAssociatedTables	Sighting	code-of-other-row	aper	-	{"crop":4,"code":1,"report":"web"}	X.681 13.4 b; X.682 10.7, 10.12; X.691 19.4, 13, 11.2
+FruitAssociatedTables	Sighting	code-of-other-row	oer	-	{"crop":4,"code":1,"report":"web"}	X.681 13.4 b; X.682 10.7, 10.12; X.696 16.3, 10, 30
+FruitAssociatedTables	Sighting	code-of-other-row	der	-	{"crop":4,"code":1,"report":"web"}	X.681 13.4 b; X.682 10.7, 10.12; X.690 8.9.2, 8.3.3, 8.15

@@ -3,7 +3,7 @@
 --
 -- A parameterized class whose type parameter is the type of its identifier field, with objects, an
 -- object set and the fields of an instance of it.
--- Tests X.683 clauses 8.2, 9.2, 9.7; X.681 9, 14; X.682 10.
+-- Tests X.681 9.2, 14.3; X.682 10.19; X.683 8.2, 9.2, 9.7.
 
 FruitParameterizedClasses { joint-iso-itu-t example(999) asn1-test-suite(1) x683(683) parameterized-classes(84) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

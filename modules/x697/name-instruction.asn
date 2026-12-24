@@ -2,8 +2,7 @@
 -- SPDX-License-Identifier: Apache-2.0
 --
 -- The NAME instruction: new names for the members of components and alternatives.
--- Tests X.697 9.9, 10, 16, 27.3.2, 31.3.2; X.680 31.3; X.691 10.6.4, 19, 23; X.696 8.4.3, 16, 20;
--- X.690 8.9, 8.13.
+-- Tests X.680 31.3.1; X.690 8.3.3; X.691 10.6.4; X.696 8.4.3; X.697 9.9, 10, 16, 27.3.2, 27.3.4, 31.3.2.
 
 FruitJerName { joint-iso-itu-t example(999) asn1-test-suite(1) x697(697) name-instruction(16) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

@@ -2,7 +2,7 @@
 -- SPDX-License-Identifier: Apache-2.0
 --
 -- Selection types: the type of one alternative of a CHOICE, named with "<".
--- Tests X.680 clause 30; X.691 10.6.2; X.696 8.4.1; X.697 7.4.2.
+-- Tests X.680 30.1, 30.2, 30.3, 30.4, 31.2.7, 49.3.
 
 FruitSelection { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) selection(30) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

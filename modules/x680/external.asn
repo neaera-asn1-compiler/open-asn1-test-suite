@@ -3,7 +3,7 @@
 --
 -- EXTERNAL: each identification it allows, a data-value-descriptor, data of whole octets and of
 -- bits, and as a component.
--- Tests X.680 clause 37; X.690 8.18; X.691 clause 29; X.696 clause 26; X.693 8.4; X.697 clause 37.
+-- Tests X.680 37.1, 37.3, 37.5; X.690 8.18; X.691 29; X.693 8.4; X.696 26; X.697 37.
 
 FruitExternal { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) external(37) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

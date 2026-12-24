@@ -3,7 +3,7 @@
 --
 -- Subtypes of TIME by property settings, one for each row of the time table of PER, and TIME values
 -- of each kind in the CHOICE of mixed settings.
--- Tests X.691 clause 32; X.696 clause 29; X.680 38 and 51.10; X.690 8.26.1.
+-- Tests X.680 38.1.1, 51.10.1, 51.10.2, 51.10.5; X.690 8.26.1; X.691 32; X.693 9.13; X.696 29; X.697 40.
 
 FruitTimeRows { joint-iso-itu-t example(999) asn1-test-suite(1) x691(691) time-rows(32) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

@@ -2,8 +2,8 @@
 -- SPDX-License-Identifier: Apache-2.0
 --
 -- Tags: the tag defaults of a module, the tag classes, and when a tag is implicit or explicit.
--- Tests X.680 clauses 8, 13.2 to 13.4, 25.2 to 25.10, 29.2 to 29.5, 31.1.5, 31.1.6 and 31.2;
--- X.690 8.1.2 and 8.14; X.691 10.6.3; X.696 8.4.2.
+-- Tests X.680 8.1, 8.2, 13.2, 13.3, 13.4, 25.2, 25.3, 25.4, 25.6.1, 25.8, 25.10, 29.2, 29.5, 31.2.1,
+-- 31.2.4, 31.2.6, 31.2.7, 49.4.
 -- The tag of a type comes from the module that defines it, wherever the type is used.
 
 FruitTagsExplicit { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) tags(31) explicit(1) }
@@ -42,6 +42,9 @@ Double-Tagged ::= [1] [2] INTEGER
 
 -- A tag on a reference to a tagged type adds another tag.
 Wrapped-Crate ::= [3] Crate-Id
+
+-- A constraint after a tagged type limits the type and not the tag (49.4).
+Shelf-Number ::= [APPLICATION 5] INTEGER (0..15)
 
 END
 

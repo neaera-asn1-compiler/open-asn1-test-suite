@@ -2,7 +2,7 @@
 -- SPDX-License-Identifier: Apache-2.0
 --
 -- An OBJECT IDENTIFIER value whose number form is given by a value reference.
--- Tests X.680 32.3 and 32.4.
+-- Tests X.680 32.4, 32.5, 51.2.1, 51.2.2.
 
 FruitOidDefinedArc { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) object-identifier(32) defined-arc(1) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

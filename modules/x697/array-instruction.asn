@@ -2,7 +2,7 @@
 -- SPDX-License-Identifier: Apache-2.0
 --
 -- The ARRAY instruction: a sequence as a JSON array.
--- Tests X.697 10, 14, 27.2; X.680 31.3; X.691 10.6.4, 19; X.696 8.4.3, 16; X.690 8.9.
+-- Tests X.680 31.3.1; X.690 8.9; X.691 10.6.4; X.696 8.4.3; X.697 10, 14, 27.2.
 
 FruitJerArray { joint-iso-itu-t example(999) asn1-test-suite(1) x697(697) array-instruction(14) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

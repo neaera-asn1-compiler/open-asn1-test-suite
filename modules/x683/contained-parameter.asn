@@ -3,7 +3,7 @@
 --
 -- A contents constraint whose contained type is a type parameter, with instances of a defined type
 -- and of a SEQUENCE.
--- Tests X.683 clauses 9.7; X.682 11; X.691 11.1; X.696 8.5.
+-- Tests X.682 11.4; X.683 9.7.
 
 FruitContainedParameter { joint-iso-itu-t example(999) asn1-test-suite(1) x683(683) contained-parameter(11) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

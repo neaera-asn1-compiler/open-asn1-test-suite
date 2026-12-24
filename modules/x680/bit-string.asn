@@ -2,8 +2,8 @@
 -- SPDX-License-Identifier: Apache-2.0
 --
 -- BIT STRING types: named bits, sizes and values.
--- Tests X.680 clause 22 and 51.5; X.690 8.6, 10.2 and 11.2; X.691 clause 16; X.696 clause 13 and
--- 31.6; X.697 clause 24.
+-- Tests X.680 22.1, 22.3, 22.7, 22.9, 22.14, 22.15, 22.16, 22.17, 22.18, 25.12, 50.2, 50.4, 51.2.1,
+-- 51.2.2, 51.4.4, 51.5.1, 51.5.4; X.691 16; X.696 13; X.697 24.
 
 FruitBitString { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) bit-string(22) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

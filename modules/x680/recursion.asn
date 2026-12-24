@@ -2,8 +2,7 @@
 -- SPDX-License-Identifier: Apache-2.0
 --
 -- Recursive types.
--- Tests X.680 clause 16 and 5.7: a type may refer to itself, directly or through other types, as
--- long as every value is finite.
+-- Tests X.680 16.1, 25.11, 29.12, 31.2.7.
 
 FruitRecursion { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) recursion(16) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

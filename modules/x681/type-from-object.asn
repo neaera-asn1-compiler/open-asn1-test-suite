@@ -2,7 +2,7 @@
 -- SPDX-License-Identifier: Apache-2.0
 --
 -- Types from objects: the type field of an object as a type assignment and as components.
--- Tests X.681 clause 15 (Table 1).
+-- Tests X.681 15.1, 15.3, 15.5.
 
 FruitTypeFromObject { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) information-from-objects(15) types(1) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

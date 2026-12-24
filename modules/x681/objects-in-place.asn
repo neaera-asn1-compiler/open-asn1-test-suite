@@ -2,7 +2,7 @@
 -- SPDX-License-Identifier: Apache-2.0
 --
 -- An object written in place in an object set that table constraints use.
--- Tests X.681 clauses 11, 12.10; X.682 10.
+-- Tests X.681 11.3, 11.5, 12.10; X.682 10.19.
 
 FruitObjectsInPlace { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) objects-in-place(12) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

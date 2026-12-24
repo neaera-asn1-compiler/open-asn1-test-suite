@@ -2,7 +2,7 @@
 -- SPDX-License-Identifier: Apache-2.0
 --
 -- Dummy references named like a type, a value and a named number outside their assignments.
--- Tests X.683 8.4, 9.7; X.680 19.12, 31.2.7 c.
+-- Tests X.680 19.12, 25.12, 31.2.7; X.683 8.4, 9.7.
 
 FruitDummyScope { joint-iso-itu-t example(999) asn1-test-suite(1) x683(683) dummy-scope(804) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

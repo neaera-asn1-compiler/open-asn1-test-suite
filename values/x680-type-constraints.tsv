@@ -1,0 +1,4 @@
+module	type	label	jer
+FruitTypeConstraints	Counted-Crate	count	{"sealed":true,"contents":42}
+FruitTypeConstraints	Counted-Crate	zero	{"sealed":false,"contents":0}
+FruitTypeConstraints	Named-Crate	name	{"sealed":true,"contents":"Fig"}

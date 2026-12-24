@@ -2,7 +2,7 @@
 -- SPDX-License-Identifier: Apache-2.0
 --
 -- CHARACTER STRING: the general case, the two predefined cases, and in a list.
--- Tests X.680 clause 44; X.690 8.24; X.691 clause 31; X.696 clause 28; X.693 8.3; X.697 clause 39.
+-- Tests X.680 44.1, 44.3, 44.5, 51.8.2, 51.8.5; X.690 8.24; X.691 31; X.696 28; X.697 39.
 
 FruitUnrestrictedString { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) unrestricted-string(44) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

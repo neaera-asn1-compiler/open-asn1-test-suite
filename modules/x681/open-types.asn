@@ -3,7 +3,8 @@
 --
 -- A class with an identifier field and a type field, objects in the default syntax, an object
 -- set, and an open type whose type the identifier selects.
--- Tests X.681 clauses 9, 11, 12 and 14; X.682 10; X.691 11.2; X.696 30; X.690 8.15; X.697 41.
+-- Tests X.680 31.2.7; X.681 9.1, 9.3, 9.5, 9.6, 9.7, 11.5, 12.1, 12.3, 12.8, 14.1, 14.2, 14.3; X.682
+-- 10.3, 10.7, 10.12, 10.19; X.697 41.
 
 FruitOpenTypes { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) open-types(14) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

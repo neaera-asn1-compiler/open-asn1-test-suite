@@ -4,7 +4,7 @@
 -- An object parameter as the only object of the set of a table constraint, given by reference and
 -- written in place.  A component relation names an object set, never an object (X.682 10.7), so the
 -- open type has a simple table constraint, whose set has one object and so one type (X.682 10.6 a).
--- Tests X.683 8.3, 9.5, 9.7; X.681 12.8, 12.10 a; X.682 10.
+-- Tests X.680 31.2.7; X.681 11.5, 12.8, 12.10, 14.1; X.682 10.3, 10.5, 10.6; X.683 8.3, 9.5, 9.7.
 
 FruitObjectArguments { joint-iso-itu-t example(999) asn1-test-suite(1) x683(683) object-arguments(838) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

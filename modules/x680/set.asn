@@ -2,9 +2,7 @@
 -- SPDX-License-Identifier: Apache-2.0
 --
 -- SET types, and the order of their components on the wire.
--- Tests X.680 clauses 27 and 8.6; X.690 8.11, 9.3 and 10.3; X.691 clause 21; X.696 clause 18;
--- X.697 clause 29.  DER, CER, PER and OER write the components of a SET in the canonical order of
--- their tags (X.680 8.6), not in the order of the definition.
+-- Tests X.680 8.6, 27.1, 27.3, 27.6, 27.9, 52.1; X.690 10.3; X.691 21; X.696 18; X.697 29.
 
 FruitSet { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) set(27) automatic(1) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

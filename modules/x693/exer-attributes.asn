@@ -3,7 +3,7 @@
 --
 -- XER instructions that need no MODIFIED-ENCODINGS: ATTRIBUTE, LIST, NAME, BASE64 and TEXT, as prefixes
 -- in a module whose default encoding reference is XER, and in its XER control section.
--- Tests X.693 10, 13, 14, 17, 20, 21, 27, 28, 31.
+-- Tests X.680 9.7, 12.31, 12.33, 13.5, 31.3.1, 31.3.3, 54.1; X.693 13, 14, 17, 20, 21, 27, 28, 31.
 
 FruitExerAttributes { joint-iso-itu-t example(999) asn1-test-suite(1) x693(693) exer-attributes(92) }
 DEFINITIONS XER INSTRUCTIONS AUTOMATIC TAGS ::= BEGIN
@@ -30,9 +30,26 @@ Shipment ::= SEQUENCE {
 
 Grade ::= ENUMERATED { extra-fancy, fancy }
 
+-- One instruction to a type.
+Lot-Tag ::= SEQUENCE {
+   lot [ATTRIBUTE] INTEGER (0..9999),
+   sealed BOOLEAN
+}
+
+Tray-Weights ::= [LIST] SEQUENCE (SIZE (1..4)) OF INTEGER (0..999)
+
+Fruit-Label ::= SEQUENCE {
+   label [NAME AS "Label"] UTF8String (SIZE (1..20))
+}
+
+Fruit-Photo ::= [BASE64] OCTET STRING (SIZE (1..8))
+
+Ripeness ::= ENUMERATED { green, ripe }
+
 ENCODING-CONTROL XER
    -- The values of sealed are text (31.3.2), so it can be an attribute (20.2.1).
    [TEXT] Crate-Tag.sealed:ALL
    -- The items of Grade are text, upper-cased (31.3.4.5).
    [TEXT AS UPPERCASED] Grade:ALL
+   [TEXT] Ripeness:ALL
 END

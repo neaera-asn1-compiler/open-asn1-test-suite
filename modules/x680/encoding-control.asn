@@ -2,8 +2,7 @@
 -- SPDX-License-Identifier: Apache-2.0
 --
 -- Encoding control sections of XER and JER at the end of a module.
--- Tests X.680 9.3, 54.1, 54.2 and 54.4; X.690 8.1.1.5; X.691 10.6.4; X.693 6.1, 14.1, 14.2;
--- X.696 8.4.3; X.697 11, 12, 13.2.
+-- Tests X.680 9.3, 54.1, 54.2, 54.4; X.690 8.1.1.5; X.691 10.6.4; X.696 8.4.3; X.697 11, 13.2.
 -- The XER section changes only EXTENDED-XER, and the JER section removes an instruction that no
 -- type has, so every encoding is that of the types as written.
 

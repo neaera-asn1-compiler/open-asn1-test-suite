@@ -2,9 +2,7 @@
 -- SPDX-License-Identifier: Apache-2.0
 --
 -- COMPONENTS OF.
--- Tests X.680 25.5, 25.8 and 27.2: COMPONENTS OF copies the root components of a SEQUENCE or SET,
--- without its extension marker, its additions or its constraints.  Automatic tags are given after
--- the copy.
+-- Tests X.680 25.3, 25.5, 25.8, 27.2.
 
 FruitComponentsOf { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) components-of(25) automatic(1) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

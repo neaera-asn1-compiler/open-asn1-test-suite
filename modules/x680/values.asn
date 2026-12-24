@@ -2,7 +2,8 @@
 -- SPDX-License-Identifier: Apache-2.0
 --
 -- Value notation for constructed types, value references, and value sets.
--- Tests X.680 clauses 16 and 17, 25.18 to 25.20, 26.3, 27.7, 28.3 and 29.11.
+-- Tests X.680 16.6, 16.7, 16.8, 17.11, 25.12, 25.18, 25.20, 26.3, 27.7, 27.9, 28.3, 29.11, 29.12,
+-- 31.2.7, 50.4, 51.3.2.
 
 FruitValues { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) values(17) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

@@ -1,5 +1,5 @@
 module	type	label	encoding	octets	jer	clause
-FruitBareCollections1988	Mixed-Crate	two	der	30060201040101FF	["020104","0101FF"]	X.208 21.2, 27
-FruitBareCollections1988	Mixed-Bag	two	der	31060101FF020104	["020104","0101FF"]	X.208 23.2, 27
+FruitBareCollections1988	Mixed-Crate	two	der	30060201040101FF	["020104","0101FF"]	the clauses of the type in modules/types.tsv, in BER
+FruitBareCollections1988	Mixed-Bag	two	der	31060101FF020104	["020104","0101FF"]	the clauses of the type in modules/types.tsv, in BER
 FruitBareCollections1988	Mixed-Bag	*	jer	-		the unit is tested in BER alone, so the JER only gives the value
 FruitBareCollections1988	Mixed-Crate	*	jer	-		the unit is tested in BER alone, so the JER only gives the value

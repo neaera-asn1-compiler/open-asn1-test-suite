@@ -2,7 +2,7 @@
 -- SPDX-License-Identifier: Apache-2.0
 --
 -- A list of open types as a component, each item of the type that one component relation selects.
--- Tests X.681 clauses 14.1, 14.11; X.682 10.10, 10.13; X.680 26.
+-- Tests X.680 26.1; X.681 14.1, 14.2; X.682 10.10, 10.13, 10.19; X.697 41.
 
 FruitOpenTypeLists { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) open-type-lists(17) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

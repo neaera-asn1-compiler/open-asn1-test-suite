@@ -2,7 +2,7 @@
 -- SPDX-License-Identifier: Apache-2.0
 --
 -- INSTANCE OF a class of TYPE-IDENTIFIER, constrained by an object set, alone and as a component.
--- Tests X.681 Annex C; X.682 Annex A; X.690 8.16.
+-- Tests X.680 31.2.6; X.681 C.2, C.4, C.7; X.682 A.2.
 
 FruitInstanceOf { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) instance-of(3) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

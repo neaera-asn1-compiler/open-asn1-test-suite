@@ -3,7 +3,7 @@
 --
 -- Contents constraints: strings that hold the encoding of a value, by the rules that encode the
 -- string or by the rules an object identifier names.
--- Tests X.682 clause 11; X.691 11.1; X.696 8.5; X.693 9.3, 9.4; X.697 7.2.1, 24.4, 25.4.
+-- Tests X.682 11.1, 11.2, 11.3, 11.4, 11.5, 11.6; X.691 11.1; X.696 8.5.
 
 FruitContents { joint-iso-itu-t example(999) asn1-test-suite(1) x682(682) contents(11) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

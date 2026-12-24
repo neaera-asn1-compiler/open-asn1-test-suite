@@ -3,7 +3,7 @@
 --
 -- User-defined constraints, with and without a parameter, alone and after a constraint that the
 -- encodings see.  No encoding sees a user-defined constraint.
--- Tests X.682 clauses 7.1, 9; X.691 10.3.3, 10.3.20; X.696 8.2.2.
+-- Tests X.682 7.1, 9.1, 9.2, 9.3; X.691 10.3.3; X.696 8.2.2.
 
 FruitUserConstraints { joint-iso-itu-t example(999) asn1-test-suite(1) x682(682) user-constraints(9) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

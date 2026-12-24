@@ -3,7 +3,7 @@
 --
 -- An object that gives no type for an optional type field, and an optional open type that is
 -- absent where the object selected gives none.
--- Tests X.681 clauses 9.5, 11.6; X.682 10.17, 10.19.
+-- Tests X.681 9.5, 11.5; X.682 10.17, 10.19.
 
 FruitObjectsWithoutTypes { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) objects-without-types(16) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

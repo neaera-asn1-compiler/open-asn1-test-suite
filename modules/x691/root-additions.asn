@@ -2,7 +2,7 @@
 -- SPDX-License-Identifier: Apache-2.0
 --
 -- Values listed as extension additions that the root already holds.
--- Tests X.691 10.4.3, 13.1, 13.2.5, 30.4, 30.5.7.
+-- Tests X.680 50.4, 50.5, 51.5.1; X.691 10.4.3, 13.1, 30.4, 30.5.7.
 
 FruitRootAdditions { joint-iso-itu-t example(999) asn1-test-suite(1) x691(691) root-additions(1043) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

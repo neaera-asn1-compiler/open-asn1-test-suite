@@ -3,7 +3,7 @@
 --
 -- Value set fields of a fixed and of a variable type, and a value field whose type is a type field
 -- of the same object, taken from an object as a type and as a default.
--- Tests X.681 clauses 7.6, 9.8 to 9.10, 11.7, 15 (Table 1); X.691 10.3; X.696 8.2.2.
+-- Tests X.680 25.12, 51.2.2, 51.4.2; X.681 7.6, 9.8, 9.9, 9.10, 11.7, 11.8, 11.9, 15.5, 15.7.
 
 FruitValueSetFields { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) value-set-fields(910) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN
@@ -33,6 +33,28 @@ Apple-Word ::= apple-grading.&Allowed
 Apple-Rating ::= SEQUENCE {
    size Apple-Size,
    word Apple-Word DEFAULT apple-grading.&usual
+}
+
+-- A class with a value set field of a fixed type alone (9.9): a range of 2..10 in PER.
+SIZING ::= CLASS {
+   &id    INTEGER (0..7) UNIQUE,
+   &Sizes INTEGER (0..15)
+}
+pear-sizing SIZING ::= { &id 2, &Sizes {2..6 | 10} }
+
+Pear-Size ::= pear-sizing.&Sizes
+
+-- A class with a value field of a variable type alone (9.8), set to a value of the type of &Kind (11.8).
+NAMING ::= CLASS {
+   &id    INTEGER (0..7) UNIQUE,
+   &Kind,
+   &usual &Kind
+}
+pear-naming NAMING ::= { &id 3, &Kind INTEGER (0..31), &usual 12 }
+
+Pear-Tray ::= SEQUENCE {
+   count INTEGER (0..31) DEFAULT pear-naming.&usual,
+   ripe BOOLEAN
 }
 
 END

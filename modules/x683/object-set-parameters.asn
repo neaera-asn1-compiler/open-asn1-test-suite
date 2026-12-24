@@ -4,7 +4,7 @@
 -- A parameterized type with an object set parameter, whose table constraints select the type of
 -- an open type: instances with a set reference, a union of a set and an object, and one object,
 -- and two instances with different sets in one type.
--- Tests X.683 clauses 8.3 c, 9.5 to 9.7; X.681 12, 14; X.682 10.
+-- Tests X.681 14.2; X.682 10.19; X.683 8.3, 9.5, 9.7.
 
 FruitObjectSetParameters { joint-iso-itu-t example(999) asn1-test-suite(1) x683(683) object-set-parameters(833) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

@@ -2,8 +2,7 @@
 -- SPDX-License-Identifier: Apache-2.0
 --
 -- BOOLEAN and NULL.
--- Tests X.680 clauses 18 and 24; X.690 8.2, 8.8 and 11.1; X.691 clauses 12 and 18; X.696 clauses 9
--- and 15, and 31.3; X.697 clauses 20 and 26.
+-- Tests X.680 17.11, 18.1, 18.3, 24.1, 24.3, 25.11, 25.12, 26.1, 28.1, 51.2.1, 51.2.2; X.697 20, 26.
 
 FruitBooleanNull { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) boolean-null(18) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

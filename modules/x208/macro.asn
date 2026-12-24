@@ -3,7 +3,7 @@
 --
 -- The macro notation of X.208 (1988), which information object classes replaced.  A new
 -- specification should not have it.
--- Tests X.208 annex A.3 and A.4.
+-- Tests X.208 A.
 --
 -- A use of FRUIT-GRADE is the type of its VALUE, an INTEGER (X.208 A.3.9, A.4).  The unit has no
 -- values: it checks that the module compiles.

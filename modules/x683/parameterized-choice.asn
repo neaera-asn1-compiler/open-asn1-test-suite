@@ -4,7 +4,7 @@
 -- A parameterized CHOICE of an empty alternative and one of the type parameter, with instances
 -- of a defined type, of a constrained built-in type, and of a SEQUENCE, and an instance as a
 -- component.  The tags are written, so they are explicit whatever the actual parameter.
--- Tests X.683 clauses 8.2, 9.2, 9.5 to 9.7; X.680 29, 31.2.7.
+-- Tests X.680 29.1, 31.2.7; X.683 8.2, 9.2, 9.7.
 
 FruitParameterizedChoice { joint-iso-itu-t example(999) asn1-test-suite(1) x683(683) parameterized-choice(29) }
 DEFINITIONS ::= BEGIN

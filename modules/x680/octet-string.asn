@@ -2,8 +2,8 @@
 -- SPDX-License-Identifier: Apache-2.0
 --
 -- OCTET STRING types: sizes and values.
--- Tests X.680 clause 23 and 51.5; X.690 8.7 and 10.2; X.691 clause 17; X.696 clause 14; X.697
--- clause 25.
+-- Tests X.680 23.1, 23.3, 23.6, 23.7, 23.8, 25.12, 50.2, 50.4, 51.2.1, 51.2.2, 51.4.4, 51.5.1, 51.5.3,
+-- 51.5.4; X.691 17; X.696 14; X.697 25.
 
 FruitOctetString { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) octet-string(23) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

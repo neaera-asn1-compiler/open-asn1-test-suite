@@ -7,3 +7,13 @@ FruitSyntaxKeywords	Label	grade	{"id":5,"text":"Extra"}
 FruitSyntaxKeywords	Label	count	{"id":6,"text":42}
 FruitSyntaxKeywords	Label	picked	{"id":7,"text":"261201083000Z"}
 FruitSyntaxKeywords	Label	registry	{"id":8,"text":"2.999.1"}
+FruitSyntaxKeywords	Stall-Setting	boolean	{"id":1,"value":true}
+FruitSyntaxKeywords	Stall-Setting	integer	{"id":2,"value":42}
+FruitSyntaxKeywords	Row-Check	boolean	{"id":1,"value":true}
+FruitSyntaxKeywords	Row-Check	integer	{"id":2,"value":42}
+FruitSyntaxKeywords	Crate-Check	boolean	{"id":1,"value":true}
+FruitSyntaxKeywords	Crate-Check	integer	{"id":2,"value":42}
+FruitSyntaxKeywords	Seed-Setting	boolean	{"id":1,"value":true}
+FruitSyntaxKeywords	Seed-Setting	integer	{"id":2,"value":42}
+FruitSyntaxKeywords	Peel-Setting	boolean	{"id":1,"value":true}
+FruitSyntaxKeywords	Peel-Setting	integer	{"id":2,"value":42}

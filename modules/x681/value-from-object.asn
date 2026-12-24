@@ -3,7 +3,7 @@
 --
 -- Values from objects: a fixed-type value field of an object as the bound of a range and as the
 -- default of a component.
--- Tests X.681 clause 15 (Table 1); X.680 25.12, 51.4.
+-- Tests X.680 17.11, 25.12, 51.4.1; X.681 15.1, 15.5.
 
 FruitValueFromObject { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) information-from-objects(15) values(2) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

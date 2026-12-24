@@ -42,7 +42,7 @@ and lists the cases that compiler is excused from (see "Exclusions" below).
 A unit is what a compiler reads as one source.  Most units are a single `.asn` file.  A unit that
 needs several files (imports across files, or two modules with the same name) is a folder, and its
 files are read together.  `modules/units.tsv` and `invalid/units.tsv` list every unit with the clauses
-it tests.
+it tests, and `modules/types.tsv` the clauses of X.680 to X.683 (or X.208) that each type tests.
 
 Units do not import from other units.  A compiler can run any one of them alone.
 
@@ -121,6 +121,11 @@ module	type	label	encoding	octets	jer	clause
     the case is every value of the type, and then its `jer` is empty.
 
   In a unit that is tested in JER, every row also cites the clauses of X.697 for its `jer`.
+
+  A row cites the clauses of encodings.  Those of the notation of its type are in `modules/types.tsv`
+  (`modules/README.md`), so that wrong octets don't count against the notation.  Three kinds of row
+  cite clauses of X.680 to X.683 as well, since they test those rules themselves: a `cxer` row, whose
+  text is XML value notation, a row of `decode-only/` and a row of `reject/`.
 
 A row of `vectors/<unit>.tsv` means that the encoder writes exactly these octets and the decoder reads
 them back as the same value.

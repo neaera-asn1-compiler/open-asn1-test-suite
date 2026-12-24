@@ -1,5 +1,5 @@
 module	type	label	encoding	octets	jer	clause
-FruitImportedLabels1988	Shelf-Label	kiwi	der	30090C046B69776902012A	{"name":"6B697769","grower":42}	X.208 9, 18, 26.3
+FruitImportedLabels1988	Shelf-Label	kiwi	der	30090C046B69776902012A	{"name":"6B697769","grower":42}	the clauses of the type in modules/types.tsv, in BER
 FruitImportedStrings1988	Grower	sample-minimal	der	020100	0	confirmed by independent implementations
 FruitImportedStrings1988	Grower	sample-full	der	020163	99	confirmed by independent implementations
 FruitImportedStrings1988	Grower	sample-random-0	der	02015C	92	confirmed by independent implementations

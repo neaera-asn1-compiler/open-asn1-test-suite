@@ -3,7 +3,7 @@
 --
 -- A contents constraint whose contained type is an open type, selected by a component relation
 -- on a component outside the string.
--- Tests X.682 clauses 10, 11; X.681 14.
+-- Tests X.681 14.2; X.682 10.19, 11.4.
 
 FruitContainedOpenType { joint-iso-itu-t example(999) asn1-test-suite(1) x682(682) contained-open-type(111) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

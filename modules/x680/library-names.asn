@@ -3,7 +3,7 @@
 --
 -- Type names that the standard libraries of programming languages, and the headers of their
 -- platforms, define.  BOOLEAN is one of them, but a reserved word of ASN.1 and no typereference.
--- Tests X.680 clause 12.2: any name that is not a reserved word of 12.38 is a typereference.
+-- Tests X.680 12.2.2.
 
 FruitLibraryNames { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) lexical(12) library-names(3) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

@@ -22,5 +22,11 @@ test that encoding most.
 
 `units.tsv` lists every unit, the clauses it tests, and a summary.
 
+`types.tsv` (`unit module type clause`) gives the clauses of X.680 to X.683, or of X.208, that each type
+tests: those whose rule its notation uses, not each one that it merely contains.  A type of `*` has the
+clauses that no type shows, such as those of the header of a module, which only the compiling of the
+unit tests.  A clause of `-` says that the type is there for another one.  A type that uses a notation
+that compilers may lack has few other clauses, so that a failure says what failed.
+
 Some units hold several modules, to test imports, tag defaults, or rules that apply to a whole
 module.  A unit never imports from another unit.

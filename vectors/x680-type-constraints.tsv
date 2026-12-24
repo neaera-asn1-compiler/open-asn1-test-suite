@@ -1,0 +1,51 @@
+module	type	label	encoding	octets	jer	clause
+FruitTypeConstraints	Counted-Crate	count	uper	80D400	{"sealed":true,"contents":42}	X.691 19.4, 11.2, 11.1, 12; X.696 16.3, 30, 9; X.690 8.9.2, 8.15, 8.14, 8.2.1, 8.2.2; X.697 27.3.2, 20, 41
+FruitTypeConstraints	Counted-Crate	count	aper	8001A8	{"sealed":true,"contents":42}	X.691 19.4, 11.2, 11.1, 12; X.696 16.3, 30, 9; X.690 8.9.2, 8.15, 8.14, 8.2.1, 8.2.2; X.697 27.3.2, 20, 41
+FruitTypeConstraints	Counted-Crate	count	oer	FF012A	{"sealed":true,"contents":42}	X.691 19.4, 11.2, 11.1, 12; X.696 16.3, 30, 9; X.690 8.9.2, 8.15, 8.14, 8.2.1, 8.2.2; X.697 27.3.2, 20, 41
+FruitTypeConstraints	Counted-Crate	count	der	30088001FFA10302012A	{"sealed":true,"contents":42}	X.691 19.4, 11.2, 11.1, 12; X.696 16.3, 30, 9; X.690 8.9.2, 8.15, 8.14, 8.2.1, 8.2.2; X.697 27.3.2, 20, 41
+FruitTypeConstraints	Counted-Crate	count	cxer	<Counted-Crate><sealed><true/></sealed><contents><Apple-Count>42</Apple-Count></contents></Counted-Crate>	{"sealed":true,"contents":42}	X.693 8.3.1, 9.1.1, 9.1.2, 8.3.5, 9.12, 9.1.4; X.680 16.2, 25.18, 18.3, 17.13; X.681 14.12; X.697 27.3.2, 20, 41
+FruitTypeConstraints	Counted-Crate	zero	uper	008000	{"sealed":false,"contents":0}	X.691 19.4, 11.2, 11.1, 12; X.696 16.3, 30, 9; X.690 8.9.2, 8.15, 8.14, 8.2.1, 8.2.2; X.697 27.3.2, 20, 41
+FruitTypeConstraints	Counted-Crate	zero	aper	000100	{"sealed":false,"contents":0}	X.691 19.4, 11.2, 11.1, 12; X.696 16.3, 30, 9; X.690 8.9.2, 8.15, 8.14, 8.2.1, 8.2.2; X.697 27.3.2, 20, 41
+FruitTypeConstraints	Counted-Crate	zero	oer	000100	{"sealed":false,"contents":0}	X.691 19.4, 11.2, 11.1, 12; X.696 16.3, 30, 9; X.690 8.9.2, 8.15, 8.14, 8.2.1, 8.2.2; X.697 27.3.2, 20, 41
+FruitTypeConstraints	Counted-Crate	zero	der	3008800100A103020100	{"sealed":false,"contents":0}	X.691 19.4, 11.2, 11.1, 12; X.696 16.3, 30, 9; X.690 8.9.2, 8.15, 8.14, 8.2.1, 8.2.2; X.697 27.3.2, 20, 41
+FruitTypeConstraints	Counted-Crate	zero	cxer	<Counted-Crate><sealed><false/></sealed><contents><Apple-Count>0</Apple-Count></contents></Counted-Crate>	{"sealed":false,"contents":0}	X.693 8.3.1, 9.1.1, 9.1.2, 8.3.5, 9.12, 9.1.4; X.680 16.2, 25.18, 18.3, 17.13; X.681 14.12; X.697 27.3.2, 20, 41
+FruitTypeConstraints	Named-Crate	name	uper	8201A334B380	{"sealed":true,"contents":"Fig"}	X.691 19.4, 11.2, 11.1, 12; X.696 16.3, 30, 9; X.690 8.9.2, 8.15, 8.14, 8.2.1, 8.2.2; X.697 27.3.2, 20, 41
+FruitTypeConstraints	Named-Crate	name	aper	800403466967	{"sealed":true,"contents":"Fig"}	X.691 19.4, 11.2, 11.1, 12; X.696 16.3, 30, 9; X.690 8.9.2, 8.15, 8.14, 8.2.1, 8.2.2; X.697 27.3.2, 20, 41
+FruitTypeConstraints	Named-Crate	name	oer	FF0403466967	{"sealed":true,"contents":"Fig"}	X.691 19.4, 11.2, 11.1, 12; X.696 16.3, 30, 9; X.690 8.9.2, 8.15, 8.14, 8.2.1, 8.2.2; X.697 27.3.2, 20, 41
+FruitTypeConstraints	Named-Crate	name	der	300A8001FFA1050C03466967	{"sealed":true,"contents":"Fig"}	X.691 19.4, 11.2, 11.1, 12; X.696 16.3, 30, 9; X.690 8.9.2, 8.15, 8.14, 8.2.1, 8.2.2; X.697 27.3.2, 20, 41
+FruitTypeConstraints	Named-Crate	name	cxer	<Named-Crate><sealed><true/></sealed><contents><UTF8String>Fig</UTF8String></contents></Named-Crate>	{"sealed":true,"contents":"Fig"}	X.693 8.3.1, 9.1.1, 9.1.2, 8.3.5, 9.12, 9.1.4; X.680 16.2, 25.18, 18.3, 17.13; X.681 14.12; X.697 27.3.2, 20, 41
+FruitTypeConstraints	Apple-Count	sample-minimal	uper	00	0	confirmed by independent implementations; X.691 13; X.697 21
+FruitTypeConstraints	Apple-Count	sample-minimal	aper	00	0	confirmed by independent implementations; X.691 13; X.697 21
+FruitTypeConstraints	Apple-Count	sample-minimal	oer	00	0	confirmed by independent implementations; X.696 10; X.697 21
+FruitTypeConstraints	Apple-Count	sample-minimal	der	020100	0	confirmed by independent implementations; X.690 8.3.3, 8.3.1; X.697 21
+FruitTypeConstraints	Apple-Count	sample-minimal	cxer	<Apple-Count>0</Apple-Count>	0	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2, 8.3.6; X.680 16.2, 19.9; X.697 21
+FruitTypeConstraints	Apple-Count	sample-full	uper	FC	63	confirmed by independent implementations; X.691 13; X.697 21
+FruitTypeConstraints	Apple-Count	sample-full	aper	FC	63	confirmed by independent implementations; X.691 13; X.697 21
+FruitTypeConstraints	Apple-Count	sample-full	oer	3F	63	confirmed by independent implementations; X.696 10; X.697 21
+FruitTypeConstraints	Apple-Count	sample-full	der	02013F	63	confirmed by independent implementations; X.690 8.3.3; X.697 21
+FruitTypeConstraints	Apple-Count	sample-full	cxer	<Apple-Count>63</Apple-Count>	63	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2, 8.3.6; X.680 16.2, 19.9; X.697 21
+FruitTypeConstraints	Apple-Count	sample-random-0	uper	8C	35	confirmed by independent implementations; X.691 13; X.697 21
+FruitTypeConstraints	Apple-Count	sample-random-0	aper	8C	35	confirmed by independent implementations; X.691 13; X.697 21
+FruitTypeConstraints	Apple-Count	sample-random-0	oer	23	35	confirmed by independent implementations; X.696 10; X.697 21
+FruitTypeConstraints	Apple-Count	sample-random-0	der	020123	35	confirmed by independent implementations; X.690 8.3.3; X.697 21
+FruitTypeConstraints	Apple-Count	sample-random-0	cxer	<Apple-Count>35</Apple-Count>	35	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2, 8.3.6; X.680 16.2, 19.9; X.697 21
+FruitTypeConstraints	Apple-Count	sample-random-1	uper	20	8	confirmed by independent implementations; X.691 13; X.697 21
+FruitTypeConstraints	Apple-Count	sample-random-1	aper	20	8	confirmed by independent implementations; X.691 13; X.697 21
+FruitTypeConstraints	Apple-Count	sample-random-1	oer	08	8	confirmed by independent implementations; X.696 10; X.697 21
+FruitTypeConstraints	Apple-Count	sample-random-1	der	020108	8	confirmed by independent implementations; X.690 8.3.3; X.697 21
+FruitTypeConstraints	Apple-Count	sample-random-1	cxer	<Apple-Count>8</Apple-Count>	8	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2, 8.3.6; X.680 16.2, 19.9; X.697 21
+FruitTypeConstraints	Apple-Count	sample-random-2	uper	D8	54	confirmed by independent implementations; X.691 13; X.697 21
+FruitTypeConstraints	Apple-Count	sample-random-2	aper	D8	54	confirmed by independent implementations; X.691 13; X.697 21
+FruitTypeConstraints	Apple-Count	sample-random-2	oer	36	54	confirmed by independent implementations; X.696 10; X.697 21
+FruitTypeConstraints	Apple-Count	sample-random-2	der	020136	54	confirmed by independent implementations; X.690 8.3.3; X.697 21
+FruitTypeConstraints	Apple-Count	sample-random-2	cxer	<Apple-Count>54</Apple-Count>	54	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2, 8.3.6; X.680 16.2, 19.9; X.697 21
+FruitTypeConstraints	Apple-Count	sample-random-3	uper	80	32	confirmed by independent implementations; X.691 13; X.697 21
+FruitTypeConstraints	Apple-Count	sample-random-3	aper	80	32	confirmed by independent implementations; X.691 13; X.697 21
+FruitTypeConstraints	Apple-Count	sample-random-3	oer	20	32	confirmed by independent implementations; X.696 10; X.697 21
+FruitTypeConstraints	Apple-Count	sample-random-3	der	020120	32	confirmed by independent implementations; X.690 8.3.3; X.697 21
+FruitTypeConstraints	Apple-Count	sample-random-3	cxer	<Apple-Count>32</Apple-Count>	32	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2, 8.3.6; X.680 16.2, 19.9; X.697 21
+FruitTypeConstraints	Apple-Count	sample-random-4	uper	08	2	confirmed by independent implementations; X.691 13; X.697 21
+FruitTypeConstraints	Apple-Count	sample-random-4	aper	08	2	confirmed by independent implementations; X.691 13; X.697 21
+FruitTypeConstraints	Apple-Count	sample-random-4	oer	02	2	confirmed by independent implementations; X.696 10; X.697 21
+FruitTypeConstraints	Apple-Count	sample-random-4	der	020102	2	confirmed by independent implementations; X.690 8.3.3; X.697 21
+FruitTypeConstraints	Apple-Count	sample-random-4	cxer	<Apple-Count>2</Apple-Count>	2	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2, 8.3.6; X.680 16.2, 19.9; X.697 21

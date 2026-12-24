@@ -4,7 +4,7 @@
 -- A parameterized object set whose parameter is an object added to the set, named by an object
 -- set that the table constraints of an open type use (a component relation names its set, X.682
 -- 10.7).
--- Tests X.683 clauses 8.2, 8.3 c, 9.2, 9.7; X.681 12; X.682 10.
+-- Tests X.681 12.10; X.682 10.19; X.683 8.2, 8.3, 9.2, 9.7.
 
 FruitParameterizedObjectSets { joint-iso-itu-t example(999) asn1-test-suite(1) x683(683) parameterized-object-sets(835) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

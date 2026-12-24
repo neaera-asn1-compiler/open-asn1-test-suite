@@ -5,5 +5,7 @@ FruitEncodingPrefixes	Crate-Label	no-photo	{"lot":12,"grower":"Ann","weights":[3
 FruitEncodingPrefixes	Crate-Label	with-photo	{"lot":999,"grower":"Orchard Lane","weights":[],"photo":"BEEF"}
 FruitEncodingPrefixes	Bin-Tag	full	{"bin":42,"row":true}
 FruitEncodingPrefixes	Bin-Tag	empty-row	{"bin":0,"row":false}
+FruitEncodingPrefixes	Bin-Row	full	{"shelf":9,"full":true}
+FruitEncodingPrefixes	Bin-Row	empty	{"shelf":0,"full":false}
 FruitEncodingPrefixes	Seed-Line	three	[7,0,9]
 FruitEncodingPrefixes	Seed-Line	one	[5]

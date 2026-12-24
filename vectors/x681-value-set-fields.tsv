@@ -1,29 +1,47 @@
 module	type	label	encoding	octets	jer	clause
-FruitValueSetFields	Apple-Size	lowest	uper	00	1	X.681 9.8, 9.9, 9.10, 11.7, 15; X.691 10.3.9, 10.3.17, 13.2.5, 11.5.7.1, 30.5.7, 19.5; X.696 10.3 a, 27, 31.9; X.690 8.3, 8.23, 11.5; X.697 21
-FruitValueSetFields	Apple-Size	lowest	aper	00	1	X.681 9.8, 9.9, 9.10, 11.7, 15; X.691 10.3.9, 10.3.17, 13.2.5, 11.5.7.1, 30.5.7, 19.5; X.696 10.3 a, 27, 31.9; X.690 8.3, 8.23, 11.5; X.697 21
-FruitValueSetFields	Apple-Size	lowest	oer	01	1	X.681 9.8, 9.9, 9.10, 11.7, 15; X.691 10.3.9, 10.3.17, 13.2.5, 11.5.7.1, 30.5.7, 19.5; X.696 10.3 a, 27, 31.9; X.690 8.3, 8.23, 11.5; X.697 21
-FruitValueSetFields	Apple-Size	lowest	der	020101	1	X.681 9.8, 9.9, 9.10, 11.7, 15; X.691 10.3.9, 10.3.17, 13.2.5, 11.5.7.1, 30.5.7, 19.5; X.696 10.3 a, 27, 31.9; X.690 8.3, 8.23, 11.5; X.697 21
-FruitValueSetFields	Apple-Size	single-value	uper	80	9	X.681 9.8, 9.9, 9.10, 11.7, 15; X.691 10.3.9, 10.3.17, 13.2.5, 11.5.7.1, 30.5.7, 19.5; X.696 10.3 a, 27, 31.9; X.690 8.3, 8.23, 11.5; X.697 21
-FruitValueSetFields	Apple-Size	single-value	aper	80	9	X.681 9.8, 9.9, 9.10, 11.7, 15; X.691 10.3.9, 10.3.17, 13.2.5, 11.5.7.1, 30.5.7, 19.5; X.696 10.3 a, 27, 31.9; X.690 8.3, 8.23, 11.5; X.697 21
-FruitValueSetFields	Apple-Size	single-value	oer	09	9	X.681 9.8, 9.9, 9.10, 11.7, 15; X.691 10.3.9, 10.3.17, 13.2.5, 11.5.7.1, 30.5.7, 19.5; X.696 10.3 a, 27, 31.9; X.690 8.3, 8.23, 11.5; X.697 21
-FruitValueSetFields	Apple-Size	single-value	der	020109	9	X.681 9.8, 9.9, 9.10, 11.7, 15; X.691 10.3.9, 10.3.17, 13.2.5, 11.5.7.1, 30.5.7, 19.5; X.696 10.3 a, 27, 31.9; X.690 8.3, 8.23, 11.5; X.697 21
-FruitValueSetFields	Apple-Word	fine	uper	79B4EECA	"fine"	X.681 9.8, 9.9, 9.10, 11.7, 15; X.691 10.3.9, 10.3.17, 13.2.5, 11.5.7.1, 30.5.7, 19.5; X.696 10.3 a, 27, 31.9; X.690 8.3, 8.23, 11.5; X.697 38
-FruitValueSetFields	Apple-Word	fine	aper	6066696E65	"fine"	X.681 9.8, 9.9, 9.10, 11.7, 15; X.691 10.3.9, 10.3.17, 13.2.5, 11.5.7.1, 30.5.7, 19.5; X.696 10.3 a, 27, 31.9; X.690 8.3, 8.23, 11.5; X.697 38
-FruitValueSetFields	Apple-Word	fine	oer	0466696E65	"fine"	X.681 9.8, 9.9, 9.10, 11.7, 15; X.691 10.3.9, 10.3.17, 13.2.5, 11.5.7.1, 30.5.7, 19.5; X.696 10.3 a, 27, 31.9; X.690 8.3, 8.23, 11.5; X.697 38
-FruitValueSetFields	Apple-Word	fine	der	160466696E65	"fine"	X.681 9.8, 9.9, 9.10, 11.7, 15; X.691 10.3.9, 10.3.17, 13.2.5, 11.5.7.1, 30.5.7, 19.5; X.696 10.3 a, 27, 31.9; X.690 8.3, 8.23, 11.5; X.697 38
-FruitValueSetFields	Apple-Word	longest	uper	9C3969DB94	"prime"	X.681 9.8, 9.9, 9.10, 11.7, 15; X.691 10.3.9, 10.3.17, 13.2.5, 11.5.7.1, 30.5.7, 19.5; X.696 10.3 a, 27, 31.9; X.690 8.3, 8.23, 11.5; X.697 38
-FruitValueSetFields	Apple-Word	longest	aper	807072696D65	"prime"	X.681 9.8, 9.9, 9.10, 11.7, 15; X.691 10.3.9, 10.3.17, 13.2.5, 11.5.7.1, 30.5.7, 19.5; X.696 10.3 a, 27, 31.9; X.690 8.3, 8.23, 11.5; X.697 38
-FruitValueSetFields	Apple-Word	longest	oer	057072696D65	"prime"	X.681 9.8, 9.9, 9.10, 11.7, 15; X.691 10.3.9, 10.3.17, 13.2.5, 11.5.7.1, 30.5.7, 19.5; X.696 10.3 a, 27, 31.9; X.690 8.3, 8.23, 11.5; X.697 38
-FruitValueSetFields	Apple-Word	longest	der	16057072696D65	"prime"	X.681 9.8, 9.9, 9.10, 11.7, 15; X.691 10.3.9, 10.3.17, 13.2.5, 11.5.7.1, 30.5.7, 19.5; X.696 10.3 a, 27, 31.9; X.690 8.3, 8.23, 11.5; X.697 38
-FruitValueSetFields	Apple-Rating	default-word	uper	40	{"size":9}	X.681 9.8, 9.9, 9.10, 11.7, 15; X.691 10.3.9, 10.3.17, 13.2.5, 11.5.7.1, 30.5.7, 19.5; X.696 10.3 a, 27, 31.9; X.690 8.3, 8.23, 11.5; X.697 27, 21
-FruitValueSetFields	Apple-Rating	default-word	aper	40	{"size":9}	X.681 9.8, 9.9, 9.10, 11.7, 15; X.691 10.3.9, 10.3.17, 13.2.5, 11.5.7.1, 30.5.7, 19.5; X.696 10.3 a, 27, 31.9; X.690 8.3, 8.23, 11.5; X.697 27, 21
-FruitValueSetFields	Apple-Rating	default-word	oer	0009	{"size":9}	X.681 9.8, 9.9, 9.10, 11.7, 15; X.691 10.3.9, 10.3.17, 13.2.5, 11.5.7.1, 30.5.7, 19.5; X.696 10.3 a, 27, 31.9; X.690 8.3, 8.23, 11.5; X.697 27, 21
-FruitValueSetFields	Apple-Rating	default-word	der	3003800109	{"size":9}	X.681 9.8, 9.9, 9.10, 11.7, 15; X.691 10.3.9, 10.3.17, 13.2.5, 11.5.7.1, 30.5.7, 19.5; X.696 10.3 a, 27, 31.9; X.690 8.3, 8.23, 11.5; X.697 27, 21
-FruitValueSetFields	Apple-Rating	other-word	uper	94E1CB4EDCA0	{"size":3,"word":"prime"}	X.681 9.8, 9.9, 9.10, 11.7, 15; X.691 10.3.9, 10.3.17, 13.2.5, 11.5.7.1, 30.5.7, 19.5; X.696 10.3 a, 27, 31.9; X.690 8.3, 8.23, 11.5; X.697 27, 21, 38
-FruitValueSetFields	Apple-Rating	other-word	aper	947072696D65	{"size":3,"word":"prime"}	X.681 9.8, 9.9, 9.10, 11.7, 15; X.691 10.3.9, 10.3.17, 13.2.5, 11.5.7.1, 30.5.7, 19.5; X.696 10.3 a, 27, 31.9; X.690 8.3, 8.23, 11.5; X.697 27, 21, 38
-FruitValueSetFields	Apple-Rating	other-word	oer	8003057072696D65	{"size":3,"word":"prime"}	X.681 9.8, 9.9, 9.10, 11.7, 15; X.691 10.3.9, 10.3.17, 13.2.5, 11.5.7.1, 30.5.7, 19.5; X.696 10.3 a, 27, 31.9; X.690 8.3, 8.23, 11.5; X.697 27, 21, 38
-FruitValueSetFields	Apple-Rating	other-word	der	300A80010381057072696D65	{"size":3,"word":"prime"}	X.681 9.8, 9.9, 9.10, 11.7, 15; X.691 10.3.9, 10.3.17, 13.2.5, 11.5.7.1, 30.5.7, 19.5; X.696 10.3 a, 27, 31.9; X.690 8.3, 8.23, 11.5; X.697 27, 21, 38
-FruitValueSetFields	Apple-Rating	default-given	uper	00	{"size":1,"word":"fair"}	X.681 9.8, 9.9, 9.10, 11.7, 15; X.691 10.3.9, 10.3.17, 13.2.5, 11.5.7.1, 30.5.7, 19.5; X.696 10.3 a, 27, 31.9; X.690 8.3, 8.23, 11.5; X.697 27, 21, 38
-FruitValueSetFields	Apple-Rating	default-given	aper	00	{"size":1,"word":"fair"}	X.681 9.8, 9.9, 9.10, 11.7, 15; X.691 10.3.9, 10.3.17, 13.2.5, 11.5.7.1, 30.5.7, 19.5; X.696 10.3 a, 27, 31.9; X.690 8.3, 8.23, 11.5; X.697 27, 21, 38
-FruitValueSetFields	Apple-Rating	default-given	oer	0001	{"size":1,"word":"fair"}	X.681 9.8, 9.9, 9.10, 11.7, 15; X.691 10.3.9, 10.3.17, 13.2.5, 11.5.7.1, 30.5.7, 19.5; X.696 10.3 a, 27, 31.9; X.690 8.3, 8.23, 11.5; X.697 27, 21, 38
-FruitValueSetFields	Apple-Rating	default-given	der	3003800101	{"size":1,"word":"fair"}	X.681 9.8, 9.9, 9.10, 11.7, 15; X.691 10.3.9, 10.3.17, 13.2.5, 11.5.7.1, 30.5.7, 19.5; X.696 10.3 a, 27, 31.9; X.690 8.3, 8.23, 11.5; X.697 27, 21, 38
+FruitValueSetFields	Apple-Size	lowest	uper	00	1	X.691 10.3.21, 13.2.2, 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3.3; X.697 21
+FruitValueSetFields	Apple-Size	lowest	aper	00	1	X.691 10.3.21, 13.2.2, 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3.3; X.697 21
+FruitValueSetFields	Apple-Size	lowest	oer	01	1	X.691 10.3.21, 13.2.2, 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3.3; X.697 21
+FruitValueSetFields	Apple-Size	lowest	der	020101	1	X.691 10.3.21, 13.2.2, 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3.3; X.697 21
+FruitValueSetFields	Apple-Size	single-value	uper	80	9	X.691 10.3.21, 13.2.2, 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3.3; X.697 21
+FruitValueSetFields	Apple-Size	single-value	aper	80	9	X.691 10.3.21, 13.2.2, 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3.3; X.697 21
+FruitValueSetFields	Apple-Size	single-value	oer	09	9	X.691 10.3.21, 13.2.2, 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3.3; X.697 21
+FruitValueSetFields	Apple-Size	single-value	der	020109	9	X.691 10.3.21, 13.2.2, 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3.3; X.697 21
+FruitValueSetFields	Apple-Word	fine	uper	79B4EECA	"fine"	X.691 10.3.9, 10.3.17, 30.5.7; X.696 27; X.690 8.23; X.697 38
+FruitValueSetFields	Apple-Word	fine	aper	6066696E65	"fine"	X.691 10.3.9, 10.3.17, 30.5.7; X.696 27; X.690 8.23; X.697 38
+FruitValueSetFields	Apple-Word	fine	oer	0466696E65	"fine"	X.691 10.3.9, 10.3.17, 30.5.7; X.696 27; X.690 8.23; X.697 38
+FruitValueSetFields	Apple-Word	fine	der	160466696E65	"fine"	X.691 10.3.9, 10.3.17, 30.5.7; X.696 27; X.690 8.23; X.697 38
+FruitValueSetFields	Apple-Word	longest	uper	9C3969DB94	"prime"	X.691 10.3.9, 10.3.17, 30.5.7; X.696 27; X.690 8.23; X.697 38
+FruitValueSetFields	Apple-Word	longest	aper	807072696D65	"prime"	X.691 10.3.9, 10.3.17, 30.5.7; X.696 27; X.690 8.23; X.697 38
+FruitValueSetFields	Apple-Word	longest	oer	057072696D65	"prime"	X.691 10.3.9, 10.3.17, 30.5.7; X.696 27; X.690 8.23; X.697 38
+FruitValueSetFields	Apple-Word	longest	der	16057072696D65	"prime"	X.691 10.3.9, 10.3.17, 30.5.7; X.696 27; X.690 8.23; X.697 38
+FruitValueSetFields	Pear-Size	lowest	uper	00	2	X.691 10.3.21, 13.2.2, 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3.3; X.697 21
+FruitValueSetFields	Pear-Size	lowest	aper	00	2	X.691 10.3.21, 13.2.2, 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3.3; X.697 21
+FruitValueSetFields	Pear-Size	lowest	oer	02	2	X.691 10.3.21, 13.2.2, 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3.3; X.697 21
+FruitValueSetFields	Pear-Size	lowest	der	020102	2	X.691 10.3.21, 13.2.2, 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3.3; X.697 21
+FruitValueSetFields	Pear-Size	single-value	uper	80	10	X.691 10.3.21, 13.2.2, 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3.3; X.697 21
+FruitValueSetFields	Pear-Size	single-value	aper	80	10	X.691 10.3.21, 13.2.2, 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3.3; X.697 21
+FruitValueSetFields	Pear-Size	single-value	oer	0A	10	X.691 10.3.21, 13.2.2, 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3.3; X.697 21
+FruitValueSetFields	Pear-Size	single-value	der	02010A	10	X.691 10.3.21, 13.2.2, 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3.3; X.697 21
+FruitValueSetFields	Pear-Tray	default-count	uper	40	{"ripe":true}	X.691 19.2, 19.5, 12; X.696 16.2.3, 31.9, 9; X.690 11.5, 8.2.1, 8.2.2; X.697 27.3.2, 20
+FruitValueSetFields	Pear-Tray	default-count	aper	40	{"ripe":true}	X.691 19.2, 19.5, 12; X.696 16.2.3, 31.9, 9; X.690 11.5, 8.2.1, 8.2.2; X.697 27.3.2, 20
+FruitValueSetFields	Pear-Tray	default-count	oer	00FF	{"ripe":true}	X.691 19.2, 19.5, 12; X.696 16.2.3, 31.9, 9; X.690 11.5, 8.2.1, 8.2.2; X.697 27.3.2, 20
+FruitValueSetFields	Pear-Tray	default-count	der	30038101FF	{"ripe":true}	X.691 19.2, 19.5, 12; X.696 16.2.3, 31.9, 9; X.690 11.5, 8.2.1, 8.2.2; X.697 27.3.2, 20
+FruitValueSetFields	Pear-Tray	default-count	cxer	<Pear-Tray><count>12</count><ripe><true/></ripe></Pear-Tray>	{"ripe":true}	X.693 8.3.1, 9.1.1, 9.1.2, 8.3.5, 9.1.4; X.680 16.2, 25.18, 18.3, 17.13; X.697 27.3.2, 20
+FruitValueSetFields	Pear-Tray	other-count	uper	F8	{"count":30,"ripe":false}	X.691 19.2, 13.2.5, 12; X.696 16.2.3, 10.3 a, 9; X.690 8.9.2, 8.3.3, 8.2.1, 8.2.2; X.697 27.3.2, 21, 20
+FruitValueSetFields	Pear-Tray	other-count	aper	F8	{"count":30,"ripe":false}	X.691 19.2, 13.2.5, 12; X.696 16.2.3, 10.3 a, 9; X.690 8.9.2, 8.3.3, 8.2.1, 8.2.2; X.697 27.3.2, 21, 20
+FruitValueSetFields	Pear-Tray	other-count	oer	801E00	{"count":30,"ripe":false}	X.691 19.2, 13.2.5, 12; X.696 16.2.3, 10.3 a, 9; X.690 8.9.2, 8.3.3, 8.2.1, 8.2.2; X.697 27.3.2, 21, 20
+FruitValueSetFields	Pear-Tray	other-count	der	300680011E810100	{"count":30,"ripe":false}	X.691 19.2, 13.2.5, 12; X.696 16.2.3, 10.3 a, 9; X.690 8.9.2, 8.3.3, 8.2.1, 8.2.2; X.697 27.3.2, 21, 20
+FruitValueSetFields	Pear-Tray	other-count	cxer	<Pear-Tray><count>30</count><ripe><false/></ripe></Pear-Tray>	{"count":30,"ripe":false}	X.693 8.3.1, 9.1.1, 9.1.2, 8.3.6, 8.3.5, 9.1.4; X.680 16.2, 25.18, 19.9, 18.3, 17.13; X.697 27.3.2, 21, 20
+FruitValueSetFields	Apple-Rating	default-word	uper	40	{"size":9}	X.691 19.5, 13.2.5; X.696 16.2, 31.9; X.690 11.5; X.697 27.3.2, 21
+FruitValueSetFields	Apple-Rating	default-word	aper	40	{"size":9}	X.691 19.5, 13.2.5; X.696 16.2, 31.9; X.690 11.5; X.697 27.3.2, 21
+FruitValueSetFields	Apple-Rating	default-word	oer	0009	{"size":9}	X.691 19.5, 13.2.5; X.696 16.2, 31.9; X.690 11.5; X.697 27.3.2, 21
+FruitValueSetFields	Apple-Rating	default-word	der	3003800109	{"size":9}	X.691 19.5, 13.2.5; X.696 16.2, 31.9; X.690 11.5; X.697 27.3.2, 21
+FruitValueSetFields	Apple-Rating	other-word	uper	94E1CB4EDCA0	{"size":3,"word":"prime"}	X.691 19.2, 10.3.17, 13.2.5, 30.5.7; X.696 16.2, 10.3 a, 27; X.690 8.9.3; X.697 27.3.2, 21, 38
+FruitValueSetFields	Apple-Rating	other-word	aper	947072696D65	{"size":3,"word":"prime"}	X.691 19.2, 10.3.17, 13.2.5, 30.5.7; X.696 16.2, 10.3 a, 27; X.690 8.9.3; X.697 27.3.2, 21, 38
+FruitValueSetFields	Apple-Rating	other-word	oer	8003057072696D65	{"size":3,"word":"prime"}	X.691 19.2, 10.3.17, 13.2.5, 30.5.7; X.696 16.2, 10.3 a, 27; X.690 8.9.3; X.697 27.3.2, 21, 38
+FruitValueSetFields	Apple-Rating	other-word	der	300A80010381057072696D65	{"size":3,"word":"prime"}	X.691 19.2, 10.3.17, 13.2.5, 30.5.7; X.696 16.2, 10.3 a, 27; X.690 8.9.3; X.697 27.3.2, 21, 38
+FruitValueSetFields	Apple-Rating	default-given	uper	00	{"size":1,"word":"fair"}	X.691 19.5, 13.2.5; X.696 16.2, 31.9; X.690 11.5; X.697 27.3.2, 21, 38
+FruitValueSetFields	Apple-Rating	default-given	aper	00	{"size":1,"word":"fair"}	X.691 19.5, 13.2.5; X.696 16.2, 31.9; X.690 11.5; X.697 27.3.2, 21, 38
+FruitValueSetFields	Apple-Rating	default-given	oer	0001	{"size":1,"word":"fair"}	X.691 19.5, 13.2.5; X.696 16.2, 31.9; X.690 11.5; X.697 27.3.2, 21, 38
+FruitValueSetFields	Apple-Rating	default-given	der	3003800101	{"size":1,"word":"fair"}	X.691 19.5, 13.2.5; X.696 16.2, 31.9; X.690 11.5; X.697 27.3.2, 21, 38

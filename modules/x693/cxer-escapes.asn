@@ -2,7 +2,7 @@
 -- SPDX-License-Identifier: Apache-2.0
 --
 -- Characters that CXER escapes, and characters it writes as they are.
--- Tests X.693 9.1.3; X.680 12.15.1, 12.15.4 to 12.15.8, 41.9.
+-- Tests X.693 9.1.3.
 
 FruitXmlEscapes { joint-iso-itu-t example(999) asn1-test-suite(1) x693(693) cxer-escapes(91) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

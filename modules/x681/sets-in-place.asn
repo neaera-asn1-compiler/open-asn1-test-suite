@@ -3,7 +3,7 @@
 --
 -- Object sets written in place as simple table constraints, one of them with an object written in
 -- place.  No encoding sees a table constraint, so each is INTEGER (0..15) on the wire.
--- Tests X.681 clauses 11, 12.10; X.682 10.3; X.691 10.3.4; X.696 8.2.2 d.
+-- Tests X.681 11.5, 12.10, 14.3; X.682 10.3, 10.6.
 
 FruitSetsInPlace { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) sets-in-place(122) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

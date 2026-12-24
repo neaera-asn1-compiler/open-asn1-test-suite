@@ -2,8 +2,8 @@
 -- SPDX-License-Identifier: Apache-2.0
 --
 -- Restricted character string types, with size and alphabet constraints.
--- Tests X.680 clauses 39, 40 and 41, and 51.5 and 51.7; X.690 8.23 and 10.2; X.691 clause 30 and
--- 10.3; X.696 clause 27; X.697 clause 38 and 7.6.3.
+-- Tests X.680 25.12, 41.1, 41.6, 41.8, 41.13, 41.14, 41.15, 41.16, 50.2, 50.4, 50.11, 51.2.1, 51.2.2,
+-- 51.4.2, 51.5.1, 51.5.4, 51.7.1, 51.7.2, 51.7.3, 51.7.4, C.5.1, C.5.2; X.691 30; X.697 38.
 
 FruitCharacterStrings { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) character-strings(41) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN
@@ -88,6 +88,12 @@ Label-Set ::= SEQUENCE {
    wide Wide-Name DEFAULT "Fig",
    dna Dna-Base OPTIONAL,
    word Fruit-Word OPTIONAL
+}
+
+-- A value of one type of group A given for another (C.5.1, C.5.2).
+Note-Card ::= SEQUENCE {
+   note UTF8String DEFAULT note-plain,
+   copies INTEGER (1..8)
 }
 
 END

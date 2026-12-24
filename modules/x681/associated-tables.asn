@@ -2,7 +2,7 @@
 -- SPDX-License-Identifier: Apache-2.0
 --
 -- Table constraints on the columns that a link field adds to the associated table of an object set.
--- Tests X.681 clauses 13.1 to 13.4, 14.1; X.682 10.
+-- Tests X.680 31.2.7; X.681 9.14, 13.1, 13.2, 13.4, 14.1; X.682 10.5, 10.6, 10.7, 10.12.
 
 FruitAssociatedTables { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) associated-tables(134) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

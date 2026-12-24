@@ -2,7 +2,7 @@
 -- SPDX-License-Identifier: Apache-2.0
 --
 -- A class, an object and an object set that FruitPestSightings names by this module's name.
--- Tests X.681 clauses 9, 11, 12.
+-- Tests X.681 clause 8.1; X.680 13.17.
 
 FruitPestBase { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) external-references(83) base(1) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

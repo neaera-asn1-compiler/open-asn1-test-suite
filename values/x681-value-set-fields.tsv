@@ -3,6 +3,10 @@ FruitValueSetFields	Apple-Size	lowest	1
 FruitValueSetFields	Apple-Size	single-value	9
 FruitValueSetFields	Apple-Word	fine	"fine"
 FruitValueSetFields	Apple-Word	longest	"prime"
+FruitValueSetFields	Pear-Size	lowest	2
+FruitValueSetFields	Pear-Size	single-value	10
+FruitValueSetFields	Pear-Tray	default-count	{"ripe":true}
+FruitValueSetFields	Pear-Tray	other-count	{"count":30,"ripe":false}
 FruitValueSetFields	Apple-Rating	default-word	{"size":9}
 FruitValueSetFields	Apple-Rating	other-word	{"size":3,"word":"prime"}
 FruitValueSetFields	Apple-Rating	default-given	{"size":1,"word":"fair"}

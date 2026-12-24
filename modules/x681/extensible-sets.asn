@@ -3,7 +3,7 @@
 --
 -- Extensible object sets: an extension marker after the root, and an object added after it.  The
 -- object set does not make the type extensible, as a table constraint is seen by no encoding.
--- Tests X.681 clause 12; X.682 10; X.691 10.3.4; X.696 8.2.2 d.
+-- Tests X.681 12.3, 12.7, 12.9; X.682 10.19.
 
 FruitExtensibleSets { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) extensible-sets(121) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

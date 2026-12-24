@@ -2,7 +2,7 @@
 -- SPDX-License-Identifier: Apache-2.0
 --
 -- The value notation of an open type, "Type : value", in a value assignment and in a default.
--- Tests X.681 clauses 14.6, 14.8; X.680 25.12.
+-- Tests X.680 17.11, 25.12; X.681 14.6, 14.8; X.682 10.19.
 
 FruitOpenTypeValues { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) open-type-values(148) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

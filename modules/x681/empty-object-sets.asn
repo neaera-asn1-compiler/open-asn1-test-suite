@@ -3,7 +3,7 @@
 --
 -- Object sets that begin with the extension marker, and object sets written in place as actual
 -- parameters.
--- Tests X.681 12.3, 12.7, 12.9; X.682 10; X.683 9.5, 9.7.
+-- Tests X.680 31.2.7; X.681 12.3, 12.7, 12.9; X.682 10.7; X.683 9.5, 9.7.
 
 FruitEmptyObjectSets { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) empty-object-sets(135) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

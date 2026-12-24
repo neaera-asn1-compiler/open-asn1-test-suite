@@ -3,7 +3,7 @@
 --
 -- GLOBAL-DEFAULTS MODIFIED-ENCODINGS and the XER instructions that need it: UNTAGGED, DECIMAL,
 -- DEFAULT-FOR-EMPTY and USE-NIL, with USE-NUMBER.
--- Tests X.693 10.2.7, 17, 22, 23, 26, 32, 33, 34.
+-- Tests X.680 12.31, 12.33, 13.5, 18.3, 20.8, 31.3.3, 54.1; X.693 10.2.7, 17, 22, 23, 32, 33, 34.
 
 FruitExerModified { joint-iso-itu-t example(999) asn1-test-suite(1) x693(693) exer-modified(93) }
 DEFINITIONS XER INSTRUCTIONS AUTOMATIC TAGS ::= BEGIN

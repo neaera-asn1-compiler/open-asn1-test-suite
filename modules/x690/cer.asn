@@ -2,7 +2,7 @@
 -- SPDX-License-Identifier: Apache-2.0
 --
 -- The canonical encoding rules, beside DER where the two differ.
--- Tests X.690 9.1, 9.2, 9.3, 11.1, 11.2, 11.5, 11.6; 10.1, 10.2, 10.3.
+-- Tests X.680 8.6, 27.3; X.690 9.1, 9.2, 9.3, 10.1, 10.2, 10.3, 11.1, 11.2, 11.5, 11.6.
 
 FruitCer { joint-iso-itu-t example(999) asn1-test-suite(1) x690(690) cer(9) }
 DEFINITIONS IMPLICIT TAGS ::= BEGIN

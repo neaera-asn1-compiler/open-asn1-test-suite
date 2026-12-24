@@ -2,7 +2,7 @@
 -- SPDX-License-Identifier: Apache-2.0
 --
 -- A parameterized value, given as the default of a component.
--- Tests X.683 clauses 8.2, 9.2, 9.5 to 9.7; X.680 25.12.
+-- Tests X.680 25.12; X.683 8.2, 9.2, 9.7.
 
 FruitParameterizedValues { joint-iso-itu-t example(999) asn1-test-suite(1) x683(683) parameterized-values(82) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

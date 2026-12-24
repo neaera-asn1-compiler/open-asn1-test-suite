@@ -31,6 +31,8 @@ FruitCharacterStrings	Brand	in-root	"Fuji"
 FruitCharacterStrings	Brand	outside-root	"aaaaaaaaaaaaaaaaaaaaa"
 FruitCharacterStrings	Sticker	extensible-alphabet	"kiwi"
 FruitCharacterStrings	Fruit-Word	single-value	"pear"
+FruitCharacterStrings	Note-Card	default-note	{"copies":3}
+FruitCharacterStrings	Note-Card	other-note	{"note":"Figs","copies":8}
 FruitCharacterStrings	Label-Set	empty	{}
 FruitCharacterStrings	Label-Set	defaults-given	{"grade":"AA","plot":"1","name":"","wide":"Fig"}
 FruitCharacterStrings	Label-Set	mixed	{"grade":"BB","dna":"AC","word":"plum"}

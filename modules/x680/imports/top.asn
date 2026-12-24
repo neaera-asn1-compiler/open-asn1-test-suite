@@ -2,7 +2,7 @@
 -- SPDX-License-Identifier: Apache-2.0
 --
 -- A module that imports from every other module of the unit.
--- Tests X.680 clauses 13.9 to 13.20 and 14.
+-- Tests X.680 clauses 13.10 to 13.20 and 14.
 
 FruitImportsTop { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) imports(13) top(7) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN
@@ -33,6 +33,24 @@ IMPORTS
 
 -- An imported value in a constraint (13.19).
 Big-Load ::= INTEGER (max-apples..1000)
+
+-- Two types of one name, each used by the name of its module (13.20, 14.7).
+Count-Report ::= SEQUENCE {
+   small-count FruitImportsBase.Count,
+   large-count FruitImportsOther.Count
+}
+
+-- An enumeration whose items come with its type (13.18).
+Kind-Report ::= SEQUENCE {
+   kind Pear-Cultivar DEFAULT anjou,
+   ripe BOOLEAN
+}
+
+-- A type that the module it is imported from imports itself (13.16 a).
+Apple-Report ::= SEQUENCE {
+   apples Apple-Count,
+   ripe BOOLEAN
+}
 
 Stock-Report ::= SEQUENCE {
    apples Apple-Count,

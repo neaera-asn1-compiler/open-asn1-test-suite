@@ -3,7 +3,7 @@
 --
 -- A class defined as another class: objects, an object set and fields of each name, and a class
 -- defined as TYPE-IDENTIFIER, whose objects keep its syntax.
--- Tests X.681 clauses 9.2, 11, 14; Annex A.
+-- Tests X.681 8.2, 9.2, 14.3, A.2; X.682 10.19.
 
 FruitClassAlias { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) class-alias(91) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

@@ -2,7 +2,7 @@
 -- SPDX-License-Identifier: Apache-2.0
 --
 -- Type names that programming languages reserve or predefine.
--- Tests X.680 clause 12.2: any name that is not a reserved word of 12.38 is a typereference.
+-- Tests X.680 12.2.2.
 
 FruitPredefinedNames { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) lexical(12) predefined-names(2) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

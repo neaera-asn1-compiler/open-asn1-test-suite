@@ -3,7 +3,7 @@
 --
 -- Lexical items: comments, names, numbers and string literals.  The type names that differ only in
 -- case are in case-names.asn, and those that programming languages predefine in predefined-names.asn.
--- Tests X.680 clause 12.  Comments may hold any character (12.6.3): café, piña, 苹果.
+-- Tests X.680 12.1.3, 12.1.4, 12.1.5, 12.2.1, 12.3, 12.6.3, 12.6.4, 12.8, 12.9, 12.10, 12.12.1, 12.14.1.
 
 FruitLexical { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) lexical(12) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

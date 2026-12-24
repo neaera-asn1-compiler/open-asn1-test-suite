@@ -3,7 +3,7 @@
 --
 -- An instance of a parameterized object set written in place as a simple table constraint.  No
 -- encoding sees a table constraint, so it is INTEGER (0..15) on the wire.
--- Tests X.683 clauses 9.2, 9.7; X.681 12.10; X.682 10.3; X.691 10.3.4; X.696 8.2.2 d.
+-- Tests X.681 12.10, 14.3; X.682 10.3; X.683 9.2, 9.7.
 
 FruitObjectSetInstances { joint-iso-itu-t example(999) asn1-test-suite(1) x683(683) parameterized-object-sets(835) in-place(2) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

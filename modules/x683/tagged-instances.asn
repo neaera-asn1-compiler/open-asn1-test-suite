@@ -3,7 +3,7 @@
 --
 -- Tags written before instances of a parameterized type: explicit and implicit, on components and
 -- on type assignments.
--- Tests X.683 clauses 9.2, 9.7; X.680 31.2.
+-- Tests X.680 31.2.1, 31.2.6, 31.2.7; X.683 9.2, 9.7.
 
 FruitTaggedInstances { joint-iso-itu-t example(999) asn1-test-suite(1) x683(683) tagged-instances(312) }
 DEFINITIONS EXPLICIT TAGS ::= BEGIN

@@ -3,7 +3,7 @@
 --
 -- A type field used as a type with no table constraint: a type assignment and a component that are
 -- open types of any type.  The suite gives them no values, as nothing in a value names its type.
--- Tests X.681 clauses 14.1, 14.2, 14.5.
+-- Tests X.681 14.1, 14.2.
 
 FruitUnconstrainedOpenTypes { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) unconstrained-open-types(20) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

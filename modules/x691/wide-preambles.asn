@@ -2,7 +2,7 @@
 -- SPDX-License-Identifier: Apache-2.0
 --
 -- Presence bitmaps wider than 64 bits.
--- Tests X.691 19.2, 19.3, 19.7, 19.8, 19.9, 11.9.3.4 and 11.2; X.696 16.2, 16.4, 16.5 and 30.
+-- Tests X.691 11.9.3.4, 19.2, 19.3; X.696 16.2, 16.4.
 
 FruitWidePreambles { joint-iso-itu-t example(999) asn1-test-suite(1) x691(691) wide-preambles(19) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

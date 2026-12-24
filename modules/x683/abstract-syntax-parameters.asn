@@ -2,7 +2,7 @@
 -- SPDX-License-Identifier: Apache-2.0
 --
 -- Parameterized abstract syntaxes whose parameters bound the types they hold.
--- Tests X.683 10.1 to 10.4; X.681 8.4; X.680 53.4.
+-- Tests X.680 53.4; X.681 8.4; X.683 10.2, 10.3, 10.4.
 
 FruitAbstractSyntaxParameters { joint-iso-itu-t example(999) asn1-test-suite(1) x683(683) abstract-syntax-parameters(10) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

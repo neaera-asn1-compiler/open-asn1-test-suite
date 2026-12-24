@@ -3,7 +3,7 @@
 --
 -- A value set parameter used where a type is written, as the type of a component: a set written
 -- in place, and a set that names a value set.
--- Tests X.683 clauses 8.3 b, 9.5 to 9.7; X.680 16.7.
+-- Tests X.680 16.7, 31.2.7; X.683 8.3, 9.5, 9.7.
 
 FruitValueSetTypes { joint-iso-itu-t example(999) asn1-test-suite(1) x683(683) value-set-parameters(832) as-type(2) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

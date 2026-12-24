@@ -2,7 +2,7 @@
 -- SPDX-License-Identifier: Apache-2.0
 --
 -- Ranges of characters in permitted alphabets, taken in the canonical order of each string type.
--- Tests X.680 43.1 to 43.8, 51.7; X.690 8.23; X.691 30.5.2 to 30.5.4, 30.5.7; X.696 27.
+-- Tests X.680 41.14, 43.4, 43.5, 43.6, 43.7, 43.8, 51.7.3; X.691 30.5.2, 30.5.4.
 
 FruitCanonicalOrder { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) canonical-order(43) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN
@@ -22,5 +22,8 @@ Bracket-Marks ::= VisibleString (FROM ("x".."~"))
 
 -- An endpoint given as a Tuple (43.4): the cell of DELETE, the last of IA5String (43.8).
 Tail-Codes ::= IA5String (FROM ("}"..{7, 15}))
+
+-- Endpoints given as characters (43.4), in the order of IA5String (43.8): sixteen characters.
+Leaf-Codes ::= IA5String (FROM ("a".."p"))
 
 END

@@ -3,7 +3,7 @@
 --
 -- A chain of field names through an object field of a class: the field of the class of that
 -- object field, as a type assignment and as a component.
--- Tests X.681 clauses 7.4, 7.5, 7.7, 9.11, 9.14, 14.1.
+-- Tests X.681 7.7, 9.11, 9.14, 14.1, 14.3.
 
 FruitFieldChains { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) field-chains(914) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

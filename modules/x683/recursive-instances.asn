@@ -2,7 +2,7 @@
 -- SPDX-License-Identifier: Apache-2.0
 --
 -- Parameterized types that refer to themselves.
--- Tests X.683 8.7, 8.8, 9.7; X.680 31.2.7 c.
+-- Tests X.680 31.2.7; X.683 8.7, 8.8, 9.7.
 
 FruitRecursiveInstances { joint-iso-itu-t example(999) asn1-test-suite(1) x683(683) recursive-instances(808) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

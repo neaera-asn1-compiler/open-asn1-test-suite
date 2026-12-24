@@ -3,7 +3,7 @@
 --
 -- ANY and ANY DEFINED BY, the notation of X.208 (1988) that open types replaced.  A new
 -- specification should not have it.
--- Tests X.208 clauses 26.7 c and 27.
+-- Tests X.208 26.7, 27.
 --
 -- An ANY holds a value of any type, encoded as that type is.  The values of the suite give an
 -- ANY in JER as the hex of the DER of the value it holds.

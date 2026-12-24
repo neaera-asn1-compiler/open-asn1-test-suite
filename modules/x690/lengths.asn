@@ -2,7 +2,7 @@
 -- SPDX-License-Identifier: Apache-2.0
 --
 -- Lengths on each side of the points where their form changes.
--- Tests X.690 8.1.3, 10.1; X.691 11.9.3.6, 11.9.3.7; X.696 8.6, 17.2.
+-- Tests X.690 8.1.3, 10.1; X.691 11.9.3.6, 11.9.3.7; X.696 8.6.
 
 FruitLengths { joint-iso-itu-t example(999) asn1-test-suite(1) x690(690) lengths(813) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

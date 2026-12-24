@@ -1,51 +1,51 @@
 module	type	label	encoding	octets	jer	clause
-FruitCaseNames	Lime	case-differs	uper	A0	10	X.680 12; X.691 13.2.2, 11.5; X.696 10.3; X.690 8.3; X.680 12.2; X.697 21
-FruitCaseNames	Lime	case-differs	aper	A0	10	X.680 12; X.691 13.2.2, 11.5; X.696 10.3; X.690 8.3; X.680 12.2; X.697 21
-FruitCaseNames	Lime	case-differs	oer	0A	10	X.680 12; X.691 13.2.2, 11.5; X.696 10.3; X.690 8.3; X.680 12.2; X.697 21
-FruitCaseNames	Lime	case-differs	der	02010A	10	X.680 12; X.691 13.2.2, 11.5; X.696 10.3; X.690 8.3; X.680 12.2; X.697 21
-FruitCaseNames	Lime	case-differs	cxer	<Lime>10</Lime>	10	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type; X.697 21
-FruitCaseNames	LIME	case-differs	uper	80	true	X.680 12.2; X.691 12; X.697 20
-FruitCaseNames	LIME	case-differs	aper	80	true	X.680 12.2; X.691 12; X.697 20
-FruitCaseNames	LIME	case-differs	oer	FF	true	X.680 12.2; X.696 9; X.697 20
-FruitCaseNames	LIME	case-differs	der	0101FF	true	X.680 12.2; X.690 8.2; X.697 20
-FruitCaseNames	LIME	case-differs	cxer	<LIME><true/></LIME>	true	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type; X.697 20
-FruitCaseNames	LiMe	case-differs	uper	00	null	X.680 12.2; X.691 18, 11.1.3.1; X.696 15; X.690 8.8; X.697 26
-FruitCaseNames	LiMe	case-differs	aper	00	null	X.680 12.2; X.691 18, 11.1.3.1; X.696 15; X.690 8.8; X.697 26
-FruitCaseNames	LiMe	case-differs	oer		null	X.680 12.2; X.691 18, 11.1.3.1; X.696 15; X.690 8.8; X.697 26
-FruitCaseNames	LiMe	case-differs	der	0500	null	X.680 12.2; X.691 18, 11.1.3.1; X.696 15; X.690 8.8; X.697 26
-FruitCaseNames	LiMe	case-differs	cxer	<LiMe/>	null	X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type; X.697 26
+FruitCaseNames	Lime	case-differs	uper	A0	10	X.691 13.2.2, 11.5; X.696 10.3; X.690 8.3.3; X.697 21
+FruitCaseNames	Lime	case-differs	aper	A0	10	X.691 13.2.2, 11.5; X.696 10.3; X.690 8.3.3; X.697 21
+FruitCaseNames	Lime	case-differs	oer	0A	10	X.691 13.2.2, 11.5; X.696 10.3; X.690 8.3.3; X.697 21
+FruitCaseNames	Lime	case-differs	der	02010A	10	X.691 13.2.2, 11.5; X.696 10.3; X.690 8.3.3; X.697 21
+FruitCaseNames	Lime	case-differs	cxer	<Lime>10</Lime>	10	X.693 8.3.1, 9.1.1, 9.1.2, 8.3.6; X.680 16.2, 19.9; X.697 21
+FruitCaseNames	LIME	case-differs	uper	80	true	X.691 12; X.697 20
+FruitCaseNames	LIME	case-differs	aper	80	true	X.691 12; X.697 20
+FruitCaseNames	LIME	case-differs	oer	FF	true	X.696 9; X.697 20
+FruitCaseNames	LIME	case-differs	der	0101FF	true	X.690 8.2.1, 8.2.2; X.697 20
+FruitCaseNames	LIME	case-differs	cxer	<LIME><true/></LIME>	true	X.693 8.3.1, 9.1.1, 9.1.2, 8.3.5, 9.1.4; X.680 16.2, 18.3; X.697 20
+FruitCaseNames	LiMe	case-differs	uper	00	null	X.691 18, 11.1.3.1; X.696 15; X.690 8.8.2; X.697 26
+FruitCaseNames	LiMe	case-differs	aper	00	null	X.691 18, 11.1.3.1; X.696 15; X.690 8.8.2; X.697 26
+FruitCaseNames	LiMe	case-differs	oer		null	X.691 18, 11.1.3.1; X.696 15; X.690 8.8.2; X.697 26
+FruitCaseNames	LiMe	case-differs	der	0500	null	X.691 18, 11.1.3.1; X.696 15; X.690 8.8.2; X.697 26
+FruitCaseNames	LiMe	case-differs	cxer	<LiMe/>	null	X.693 8.3.1, 9.1.1, 9.1.2, 9.1.4; X.680 16.2, 24.3; X.697 26
 FruitCaseNames	Lime	sample-minimal	uper	00	0	confirmed by independent implementations; X.691 13; X.697 21
 FruitCaseNames	Lime	sample-minimal	aper	00	0	confirmed by independent implementations; X.691 13; X.697 21
 FruitCaseNames	Lime	sample-minimal	oer	00	0	confirmed by independent implementations; X.696 10; X.697 21
-FruitCaseNames	Lime	sample-minimal	der	020100	0	confirmed by independent implementations; X.690 8.3; X.697 21
-FruitCaseNames	Lime	sample-minimal	cxer	<Lime>0</Lime>	0	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type; X.697 21
+FruitCaseNames	Lime	sample-minimal	der	020100	0	confirmed by independent implementations; X.690 8.3.3, 8.3.1; X.697 21
+FruitCaseNames	Lime	sample-minimal	cxer	<Lime>0</Lime>	0	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2, 8.3.6; X.680 16.2, 19.9; X.697 21
 FruitCaseNames	Lime	sample-full	uper	A0	10	confirmed by independent implementations; X.691 13; X.697 21
 FruitCaseNames	Lime	sample-full	aper	A0	10	confirmed by independent implementations; X.691 13; X.697 21
 FruitCaseNames	Lime	sample-full	oer	0A	10	confirmed by independent implementations; X.696 10; X.697 21
-FruitCaseNames	Lime	sample-full	der	02010A	10	confirmed by independent implementations; X.690 8.3; X.697 21
-FruitCaseNames	Lime	sample-full	cxer	<Lime>10</Lime>	10	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type; X.697 21
+FruitCaseNames	Lime	sample-full	der	02010A	10	confirmed by independent implementations; X.690 8.3.3; X.697 21
+FruitCaseNames	Lime	sample-full	cxer	<Lime>10</Lime>	10	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2, 8.3.6; X.680 16.2, 19.9; X.697 21
 FruitCaseNames	Lime	sample-random-0	uper	30	3	confirmed by independent implementations; X.691 13; X.697 21
 FruitCaseNames	Lime	sample-random-0	aper	30	3	confirmed by independent implementations; X.691 13; X.697 21
 FruitCaseNames	Lime	sample-random-0	oer	03	3	confirmed by independent implementations; X.696 10; X.697 21
-FruitCaseNames	Lime	sample-random-0	der	020103	3	confirmed by independent implementations; X.690 8.3; X.697 21
-FruitCaseNames	Lime	sample-random-0	cxer	<Lime>3</Lime>	3	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type; X.697 21
+FruitCaseNames	Lime	sample-random-0	der	020103	3	confirmed by independent implementations; X.690 8.3.3; X.697 21
+FruitCaseNames	Lime	sample-random-0	cxer	<Lime>3</Lime>	3	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2, 8.3.6; X.680 16.2, 19.9; X.697 21
 FruitCaseNames	Lime	sample-random-2	uper	90	9	confirmed by independent implementations; X.691 13; X.697 21
 FruitCaseNames	Lime	sample-random-2	aper	90	9	confirmed by independent implementations; X.691 13; X.697 21
 FruitCaseNames	Lime	sample-random-2	oer	09	9	confirmed by independent implementations; X.696 10; X.697 21
-FruitCaseNames	Lime	sample-random-2	der	020109	9	confirmed by independent implementations; X.690 8.3; X.697 21
-FruitCaseNames	Lime	sample-random-2	cxer	<Lime>9</Lime>	9	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type; X.697 21
+FruitCaseNames	Lime	sample-random-2	der	020109	9	confirmed by independent implementations; X.690 8.3.3; X.697 21
+FruitCaseNames	Lime	sample-random-2	cxer	<Lime>9</Lime>	9	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2, 8.3.6; X.680 16.2, 19.9; X.697 21
 FruitCaseNames	LIME	sample-minimal	uper	00	false	confirmed by independent implementations; X.691 12; X.697 20
 FruitCaseNames	LIME	sample-minimal	aper	00	false	confirmed by independent implementations; X.691 12; X.697 20
 FruitCaseNames	LIME	sample-minimal	oer	00	false	confirmed by independent implementations; X.696 9; X.697 20
-FruitCaseNames	LIME	sample-minimal	der	010100	false	confirmed by independent implementations; X.690 8.2; X.697 20
-FruitCaseNames	LIME	sample-minimal	cxer	<LIME><false/></LIME>	false	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type; X.697 20
+FruitCaseNames	LIME	sample-minimal	der	010100	false	confirmed by independent implementations; X.690 8.2.1, 8.2.2; X.697 20
+FruitCaseNames	LIME	sample-minimal	cxer	<LIME><false/></LIME>	false	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2, 8.3.5, 9.1.4; X.680 16.2, 18.3; X.697 20
 FruitCaseNames	LIME	sample-full	uper	80	true	confirmed by independent implementations; X.691 12; X.697 20
 FruitCaseNames	LIME	sample-full	aper	80	true	confirmed by independent implementations; X.691 12; X.697 20
 FruitCaseNames	LIME	sample-full	oer	FF	true	confirmed by independent implementations; X.696 9; X.697 20
-FruitCaseNames	LIME	sample-full	der	0101FF	true	confirmed by independent implementations; X.690 8.2; X.697 20
-FruitCaseNames	LIME	sample-full	cxer	<LIME><true/></LIME>	true	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type; X.697 20
+FruitCaseNames	LIME	sample-full	der	0101FF	true	confirmed by independent implementations; X.690 8.2.1, 8.2.2; X.697 20
+FruitCaseNames	LIME	sample-full	cxer	<LIME><true/></LIME>	true	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2, 8.3.5, 9.1.4; X.680 16.2, 18.3; X.697 20
 FruitCaseNames	LiMe	sample-minimal	uper	00	null	confirmed by independent implementations; X.691 18; X.697 26
 FruitCaseNames	LiMe	sample-minimal	aper	00	null	confirmed by independent implementations; X.691 18; X.697 26
 FruitCaseNames	LiMe	sample-minimal	oer		null	confirmed by independent implementations; X.696 15; X.697 26
-FruitCaseNames	LiMe	sample-minimal	der	0500	null	confirmed by independent implementations; X.690 8.8; X.697 26
-FruitCaseNames	LiMe	sample-minimal	cxer	<LiMe/>	null	confirmed by independent implementations; X.693 8.3, 9; X.680 16.2, 17.13 and the XML value notation of the type; X.697 26
+FruitCaseNames	LiMe	sample-minimal	der	0500	null	confirmed by independent implementations; X.690 8.8.2; X.697 26
+FruitCaseNames	LiMe	sample-minimal	cxer	<LiMe/>	null	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2, 9.1.4; X.680 16.2, 24.3; X.697 26

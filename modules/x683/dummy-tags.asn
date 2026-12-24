@@ -4,7 +4,7 @@
 -- Tags of a component whose type is a dummy reference.  With AUTOMATIC TAGS, the automatic tag of
 -- such a component is explicit whatever the actual parameter, and so is a tag written before a
 -- dummy reference.
--- Tests X.680 25.3, 31.2.7 c; X.683 8.3, 9.7.
+-- Tests X.680 25.3, 25.8, 31.2.7; X.683 9.7.
 
 FruitDummyTags { joint-iso-itu-t example(999) asn1-test-suite(1) x683(683) dummy-tags(31) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

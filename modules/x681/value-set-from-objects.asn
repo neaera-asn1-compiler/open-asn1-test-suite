@@ -3,7 +3,7 @@
 --
 -- A value set from an object set, which is the type of the field with the set as a simple table
 -- constraint (15.8).  No encoding sees a table constraint, so it is INTEGER (0..15) on the wire.
--- Tests X.681 clause 15 (Table 1, 15.8); X.691 10.3.4; X.696 8.2.2 d.
+-- Tests X.681 15.1, 15.5, 15.8; X.682 10.3.
 
 FruitValueSetFromObjects { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) information-from-objects(15) value-sets(3) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

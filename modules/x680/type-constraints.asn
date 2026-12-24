@@ -1,0 +1,29 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- Open types that a type constraint restricts to the values of one type, with no object set.
+-- Tests X.680 51.6.2.
+
+FruitTypeConstraints { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) type-constraints(516) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+CRATE-KIND ::= CLASS {
+   &code INTEGER (0..15) UNIQUE,
+   &Contents
+}
+
+Apple-Count ::= INTEGER (0..63)
+
+-- The values of contents are those of Apple-Count (51.6.2), in the encoding of an open type.
+Counted-Crate ::= SEQUENCE {
+   sealed BOOLEAN,
+   contents CRATE-KIND.&Contents (Apple-Count)
+}
+
+-- The same with a built-in type.
+Named-Crate ::= SEQUENCE {
+   sealed BOOLEAN,
+   contents CRATE-KIND.&Contents (UTF8String)
+}
+
+END

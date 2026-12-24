@@ -3,7 +3,7 @@
 --
 -- Defaults of the fields of a class: an object that leaves out a type field and a value field takes
 -- their defaults, and a component relation selects both.
--- Tests X.681 clauses 9.5, 9.6, 11.6; X.682 10.
+-- Tests X.681 9.5, 9.6, 11.5; X.682 10.7, 10.19.
 
 FruitFieldDefaults { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) field-defaults(95) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

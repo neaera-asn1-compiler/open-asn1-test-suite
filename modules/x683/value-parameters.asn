@@ -4,7 +4,7 @@
 -- Parameterized types with value parameters: a size bound, a bound of a range, a parameter passed
 -- on to another parameterized type, a value reference as the actual parameter, and a parameter
 -- as the default of a component.
--- Tests X.683 clauses 8.3 b, 8.13, 9.5 to 9.7.
+-- Tests X.680 17.11, 25.12; X.683 8.3, 8.13, 9.5, 9.7.
 
 FruitValueParameters { joint-iso-itu-t example(999) asn1-test-suite(1) x683(683) value-parameters(83) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

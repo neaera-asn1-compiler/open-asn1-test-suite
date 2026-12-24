@@ -3,7 +3,7 @@
 --
 -- Selection types of an instance of a parameterized CHOICE, as components.  The alternative has a
 -- written tag, so the selection type is the tagged type of the alternative.
--- Tests X.680 clause 30; X.683 9.2, 9.7.
+-- Tests X.680 30.3, 30.4, 31.2.7; X.683 9.2, 9.7.
 
 FruitParameterizedSelection { joint-iso-itu-t example(999) asn1-test-suite(1) x683(683) parameterized-selection(30) }
 DEFINITIONS ::= BEGIN

@@ -9,4 +9,7 @@ FruitWideAlphabets	Crate-Sign	last	"盿"
 FruitWideAlphabets	Crate-Sign-Plus	peach-pear	"桃梨"
 FruitWideAlphabets	Crate-Sign-Plus	last	"眀"
 FruitWideAlphabets	Seed-Sign	three	"𐀀𐂀𑎇"
+FruitWideAlphabets	Shelf-Sign	ends	"AZ"
+FruitWideAlphabets	Shelf-Sign	word	"FIG"
+FruitWideAlphabets	Crate-Mark	digits	"907"
 FruitWideAlphabets	Fruit-Stand	open	{"open": true, "sign": "果"}

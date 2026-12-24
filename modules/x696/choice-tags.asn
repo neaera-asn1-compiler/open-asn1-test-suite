@@ -2,7 +2,7 @@
 -- SPDX-License-Identifier: Apache-2.0
 --
 -- The tags that OER writes for the alternatives of a CHOICE.
--- Tests X.696 8.7, 20.1; X.680 8.6, 31.2; X.691 23.2, 23.6; X.690 8.1.2, 8.14.
+-- Tests X.680 8.1, 8.6, 29.3, 31.2.4, 31.2.7; X.690 8.1.2, 8.14; X.691 23.2, 23.6; X.696 8.7, 20.1.
 
 FruitChoiceTagsOer { joint-iso-itu-t example(999) asn1-test-suite(1) x696(696) choice-tags(20) }
 DEFINITIONS EXPLICIT TAGS ::= BEGIN

@@ -3,7 +3,7 @@
 --
 -- References that read the same as a value or an object and as a type or an object set: an object
 -- defined as another object, an object set made of another set, and a table constraint on them.
--- Tests X.681 clauses 7.1 to 7.3, 11.1, 12.1, 12.10; X.682 10.
+-- Tests X.681 7.2, 7.3, 11.1, 11.3, 12.1, 12.10; X.682 10.19.
 
 FruitObjectReferences { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) object-references(11) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

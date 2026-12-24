@@ -2,7 +2,7 @@
 -- SPDX-License-Identifier: Apache-2.0
 --
 -- Component relations that name the referenced component by a path through nested sequences.
--- Tests X.682 10.7 to 10.10, 10.13.
+-- Tests X.680 31.2.7; X.682 10.7, 10.8, 10.9, 10.10, 10.13, 10.20.
 
 FruitComponentPaths { joint-iso-itu-t example(999) asn1-test-suite(1) x682(682) component-paths(112) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

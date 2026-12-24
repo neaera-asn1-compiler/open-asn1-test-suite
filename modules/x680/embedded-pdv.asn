@@ -2,7 +2,7 @@
 -- SPDX-License-Identifier: Apache-2.0
 --
 -- EMBEDDED PDV: the general case, the two predefined cases, and as a component.
--- Tests X.680 clause 36; X.690 8.17; X.691 clause 28; X.696 clause 25; X.693 8.3; X.697 clause 36.
+-- Tests X.680 36.1, 36.3, 36.5, 51.8.2, 51.8.5; X.690 8.17; X.691 28; X.696 25; X.697 36.
 
 FruitEmbeddedPdv { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) embedded-pdv(36) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

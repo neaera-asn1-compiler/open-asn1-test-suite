@@ -1,4 +1,6 @@
 module	type	label	jer
+FruitTagsExplicit	Shelf-Number	lower-bound	0
+FruitTagsExplicit	Shelf-Number	upper-bound	15
 FruitTagsExplicit	Crate-Id	explicit	7
 FruitTagsExplicit	Lot-Id	implicit	7
 FruitTagsExplicit	Tag-Classes	each-class	{"context":1,"application":2,"private":3,"implicit-context":true,"explicit-context":false}

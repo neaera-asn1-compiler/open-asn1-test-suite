@@ -3,7 +3,7 @@
 --
 -- A parameterized type with a value set parameter used as a constraint: a union of ranges, a
 -- set that names a value set, and one value.
--- Tests X.683 clauses 8.3 b, 9.5 to 9.7; X.680 16.7, 51.3.
+-- Tests X.680 16.7, 51.3.2; X.683 8.3, 9.5, 9.7.
 
 FruitValueSetParameters { joint-iso-itu-t example(999) asn1-test-suite(1) x683(683) value-set-parameters(832) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

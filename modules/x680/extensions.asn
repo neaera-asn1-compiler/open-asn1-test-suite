@@ -2,8 +2,7 @@
 -- SPDX-License-Identifier: Apache-2.0
 --
 -- Extension markers, extension additions and addition groups in SEQUENCE, SET and CHOICE.
--- Tests X.680 clauses 25, 27, 29, 52 and 53; X.690 8.9 and 8.13; X.691 19.6 to 19.9 and 23.8;
--- X.696 16.3 to 16.5 and 20.2; X.697 27.3.
+-- Tests X.680 6, 25.1, 25.13, 25.15, 25.16, 27.1, 29.1, 29.6, 50.4, 52.1, 52.2, 53.4.
 -- Version numbers on groups need a module whose additions are all numbered groups (25.16), so they
 -- are in the second module.
 

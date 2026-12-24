@@ -3,7 +3,7 @@
 --
 -- A class parameter that governs a later object set parameter, whose table constraints select the
 -- type of an open type.
--- Tests X.683 clauses 8.3 c, 9.5 to 9.7; X.682 10.
+-- Tests X.682 10.19; X.683 8.3, 9.7.
 
 FruitDummyGovernors { joint-iso-itu-t example(999) asn1-test-suite(1) x683(683) dummy-governors(837) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

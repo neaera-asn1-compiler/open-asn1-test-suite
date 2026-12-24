@@ -3,7 +3,7 @@
 --
 -- An identifier field whose type is a CHOICE of a local number and an object identifier, and a
 -- component relation that selects an object by it.
--- Tests X.681 clauses 9.6, 11; X.682 10; X.680 29.
+-- Tests X.680 31.2.7; X.681 9.6, 11.5, 14.3; X.682 10.19.
 
 FruitChoiceIdentifiers { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) choice-identifiers(96) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

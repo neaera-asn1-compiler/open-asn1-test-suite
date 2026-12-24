@@ -3,7 +3,7 @@
 --
 -- A module of X.208 (1988) that defines a string type that X.680 has since built in, and lists it
 -- among its exports.
--- Tests X.208 clauses 9, 18 and 26.3.
+-- Tests X.208 9, 26.3.
 --
 -- The UTF8String here is an OCTET STRING, so a value is given in hex.
 

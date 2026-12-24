@@ -3,7 +3,7 @@
 --
 -- Objects with two type fields, set to built-in types and restricted character string types, and
 -- a sequence with an open type for each.
--- Tests X.681 clauses 9.5, 11.7 and 14.12; X.682 10.19.
+-- Tests X.681 9.5, 11.7, 14.2; X.682 10.19.
 
 FruitTypeFields { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) type-fields(9) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

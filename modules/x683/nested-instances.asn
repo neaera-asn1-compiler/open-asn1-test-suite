@@ -3,7 +3,7 @@
 --
 -- Actual parameters that are themselves instances of parameterized types, in an assignment and
 -- in a component.  The module has no tag default, so no component is tagged.
--- Tests X.683 clauses 9.5 to 9.7.
+-- Tests X.683 9.5, 9.7.
 
 FruitNestedInstances { joint-iso-itu-t example(999) asn1-test-suite(1) x683(683) type-parameters(8) nested(3) }
 DEFINITIONS ::= BEGIN

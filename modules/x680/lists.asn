@@ -2,8 +2,8 @@
 -- SPDX-License-Identifier: Apache-2.0
 --
 -- SEQUENCE OF and SET OF types, their sizes and their values.
--- Tests X.680 clauses 26 and 28, and 51.5 and 51.8; X.690 8.10, 8.12 and 11.6; X.691 clauses 20
--- and 22; X.696 clauses 17, 19, 31.7 and 31.8; X.697 clauses 28 and 30.
+-- Tests X.680 25.12, 26.1, 26.3, 26.11, 26.12, 28.1, 28.3, 28.4, 28.5, 49.2, 49.5, 50.4, 51.4.4, 51.5.4,
+-- 51.8.2, 51.8.4; X.690 11.6; X.697 28, 30.
 
 FruitLists { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) lists(26) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

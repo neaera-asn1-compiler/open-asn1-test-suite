@@ -1,3 +1,3 @@
 module	type	label	encoding	octets	jer	clause
-FruitExportedStrings1988	Crop-Note	lime	der	0C046C696D65	"6C696D65"	X.208 9, 18, 26.3
+FruitExportedStrings1988	Crop-Note	lime	der	0C046C696D65	"6C696D65"	the clauses of the type in modules/types.tsv, in BER
 FruitExportedStrings1988	Crop-Note	*	jer	-		the unit is tested in BER alone, so the JER only gives the value

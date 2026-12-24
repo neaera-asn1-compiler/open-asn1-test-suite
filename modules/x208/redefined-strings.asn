@@ -3,7 +3,7 @@
 --
 -- A module of X.208 (1988) that defines string types that X.680 has since built in, with their
 -- universal tags, as a specification of the time could.  A new specification should not.
--- Tests X.208 clauses 18, 26.3 and 26.4.
+-- Tests X.208 18, 26.3.
 --
 -- UTF8String and BMPString are words of X.680 but not of X.208, so here they are type references,
 -- and each type is an OCTET STRING whatever octets it holds: a value is given in hex.
