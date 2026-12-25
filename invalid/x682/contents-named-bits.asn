@@ -1,0 +1,15 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A contents constraint on a bit string type that has a list of named bits.
+-- A compiler must reject it.
+-- Breaks X.682 clause 11.3.
+
+FruitInvalidContentsNamedBits { joint-iso-itu-t example(999) asn1-test-suite(1) invalid(2) x682(682) contents-named-bits(5) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+Apple-Count ::= INTEGER (0..63)
+
+Flavor-Count ::= BIT STRING { sweet(0), sour(1) } (CONTAINING Apple-Count)
+
+END

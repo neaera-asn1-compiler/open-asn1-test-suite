@@ -1,4 +1,14 @@
 module	type	label	encoding	octets	jer	clause
+FruitContainedParameter	Apple-Count	five	uper	14	5	X.691 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3.3; X.697 21
+FruitContainedParameter	Apple-Count	five	aper	14	5	X.691 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3.3; X.697 21
+FruitContainedParameter	Apple-Count	five	oer	05	5	X.691 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3.3; X.697 21
+FruitContainedParameter	Apple-Count	five	der	020105	5	X.691 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.3.3; X.697 21
+FruitContainedParameter	Apple-Count	five	cxer	<Apple-Count>5</Apple-Count>	5	X.693 8.3.1, 9.1.1, 9.1.2, 8.3.6; X.680 16.2, 19.9; X.697 21
+FruitContainedParameter	Pallet	sealed	uper	70	{"rows":3,"sealed":true}	X.691 19.4, 13.2.5, 12; X.696 16.3, 10.3 a, 9; X.690 8.9.2, 8.3.3, 8.2.1, 8.2.2; X.697 27.3.2, 21, 20
+FruitContainedParameter	Pallet	sealed	aper	70	{"rows":3,"sealed":true}	X.691 19.4, 13.2.5, 12; X.696 16.3, 10.3 a, 9; X.690 8.9.2, 8.3.3, 8.2.1, 8.2.2; X.697 27.3.2, 21, 20
+FruitContainedParameter	Pallet	sealed	oer	03FF	{"rows":3,"sealed":true}	X.691 19.4, 13.2.5, 12; X.696 16.3, 10.3 a, 9; X.690 8.9.2, 8.3.3, 8.2.1, 8.2.2; X.697 27.3.2, 21, 20
+FruitContainedParameter	Pallet	sealed	der	30068001038101FF	{"rows":3,"sealed":true}	X.691 19.4, 13.2.5, 12; X.696 16.3, 10.3 a, 9; X.690 8.9.2, 8.3.3, 8.2.1, 8.2.2; X.697 27.3.2, 21, 20
+FruitContainedParameter	Pallet	sealed	cxer	<Pallet><rows>3</rows><sealed><true/></sealed></Pallet>	{"rows":3,"sealed":true}	X.693 8.3.1, 9.1.1, 9.1.2, 8.3.6, 8.3.5, 9.1.4; X.680 16.2, 25.18, 19.9, 18.3, 17.13; X.697 27.3.2, 21, 20
 FruitContainedParameter	Wrapped-Count	five	uper	0114	{"containing":5}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9, 13.2.5, 11.5.7.1; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3; X.697 25.4, 21
 FruitContainedParameter	Wrapped-Count	five	aper	0114	{"containing":5}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9, 13.2.5, 11.5.7.1; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3; X.697 25.4, 21
 FruitContainedParameter	Wrapped-Count	five	oer	0105	{"containing":5}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9, 13.2.5, 11.5.7.1; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3; X.697 25.4, 21
@@ -19,3 +29,99 @@ FruitContainedParameter	Boxed-Count	five	aper	600114	{"rows":3,"item":{"containi
 FruitContainedParameter	Boxed-Count	five	oer	030105	{"rows":3,"item":{"containing":5}}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9, 13.2.5, 11.5.7.1; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3; X.691 19.4; X.696 16.3; X.690 8.9.2; X.697 27.3.2, 21, 25.4
 FruitContainedParameter	Boxed-Count	five	der	30088001038103020105	{"rows":3,"item":{"containing":5}}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9, 13.2.5, 11.5.7.1; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3; X.691 19.4; X.696 16.3; X.690 8.9.2; X.697 27.3.2, 21, 25.4
 FruitContainedParameter	Boxed-Count	five	cxer	<Boxed-Count><rows>3</rows><item><Apple-Count>5</Apple-Count></item></Boxed-Count>	{"rows":3,"item":{"containing":5}}	X.693 8.3.1, 9.1.1, 9.1.2, 8.3.6, 9.4; X.680 16.2, 25.18, 19.9, 23.3, 17.13; X.697 27.3.2, 21, 25.4
+FruitContainedParameter	Chosen-Count	five	uper	008A00	{"sealed":{"containing":5}}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9, 13.2.5, 11.5.7.1; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3; X.691 23.6; X.696 20.1; X.690 8.13; X.697 31.3.2, 25.4, 21
+FruitContainedParameter	Chosen-Count	five	aper	000114	{"sealed":{"containing":5}}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9, 13.2.5, 11.5.7.1; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3; X.691 23.6; X.696 20.1; X.690 8.13; X.697 31.3.2, 25.4, 21
+FruitContainedParameter	Chosen-Count	five	oer	800105	{"sealed":{"containing":5}}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9, 13.2.5, 11.5.7.1; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3; X.691 23.6; X.696 20.1; X.690 8.13; X.697 31.3.2, 25.4, 21
+FruitContainedParameter	Chosen-Count	five	der	8003020105	{"sealed":{"containing":5}}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9, 13.2.5, 11.5.7.1; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3; X.691 23.6; X.696 20.1; X.690 8.13; X.697 31.3.2, 25.4, 21
+FruitContainedParameter	Chosen-Count	five	cxer	<Chosen-Count><sealed><Apple-Count>5</Apple-Count></sealed></Chosen-Count>	{"sealed":{"containing":5}}	X.693 8.3.1, 9.1.1, 9.1.2, 9.4, 8.3.6; X.680 16.2, 29.11, 23.3, 19.9, 17.13; X.697 31.3.2, 25.4, 21
+FruitContainedParameter	Stacked-Pallet	two	uper	805C007800	[{"containing":{"rows":3,"sealed":true}},{"containing":{"rows":7,"sealed":false}}]	X.691 11.1.3.1, 11.1.4, 17.8, 11.9, 13.2.5, 11.5.7.1; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3; X.691 19.4, 12; X.696 16.3, 9; X.690 8.9.2, 8.2.1, 8.2.2; X.691 20; X.696 17.1, 17.2; X.690 8.10.2; X.697 28, 25.4, 27.3.2, 21, 20
+FruitContainedParameter	Stacked-Pallet	two	aper	80017001E0	[{"containing":{"rows":3,"sealed":true}},{"containing":{"rows":7,"sealed":false}}]	X.691 11.1.3.1, 11.1.4, 17.8, 11.9, 13.2.5, 11.5.7.1; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3; X.691 19.4, 12; X.696 16.3, 9; X.690 8.9.2, 8.2.1, 8.2.2; X.691 20; X.696 17.1, 17.2; X.690 8.10.2; X.697 28, 25.4, 27.3.2, 21, 20
+FruitContainedParameter	Stacked-Pallet	two	oer	01020203FF020700	[{"containing":{"rows":3,"sealed":true}},{"containing":{"rows":7,"sealed":false}}]	X.691 11.1.3.1, 11.1.4, 17.8, 11.9, 13.2.5, 11.5.7.1; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3; X.691 19.4, 12; X.696 16.3, 9; X.690 8.9.2, 8.2.1, 8.2.2; X.691 20; X.696 17.1, 17.2; X.690 8.10.2; X.697 28, 25.4, 27.3.2, 21, 20
+FruitContainedParameter	Stacked-Pallet	two	der	3014040830068001038101FF04083006800107810100	[{"containing":{"rows":3,"sealed":true}},{"containing":{"rows":7,"sealed":false}}]	X.691 11.1.3.1, 11.1.4, 17.8, 11.9, 13.2.5, 11.5.7.1; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3; X.691 19.4, 12; X.696 16.3, 9; X.690 8.9.2, 8.2.1, 8.2.2; X.691 20; X.696 17.1, 17.2; X.690 8.10.2; X.697 28, 25.4, 27.3.2, 21, 20
+FruitContainedParameter	Stacked-Pallet	two	cxer	<Stacked-Pallet><OCTET_STRING><Pallet><rows>3</rows><sealed><true/></sealed></Pallet></OCTET_STRING><OCTET_STRING><Pallet><rows>7</rows><sealed><false/></sealed></Pallet></OCTET_STRING></Stacked-Pallet>	[{"containing":{"rows":3,"sealed":true}},{"containing":{"rows":7,"sealed":false}}]	X.693 8.3.1, 9.1.1, 9.1.2, 9.4, 8.3.6, 8.3.5, 9.1.4; X.680 16.2, 26.3, 23.3, 25.18, 19.9, 18.3, 17.13; X.697 28, 25.4, 27.3.2, 21, 20
+FruitContainedParameter	Stacked-Pallet	none	uper	00	[]	X.691 11.1.3.1, 11.1.4, 11.9, 11.5.7.1; X.696 8.5; X.691 20; X.696 17.1, 17.2; X.690 8.10.2; X.697 28
+FruitContainedParameter	Stacked-Pallet	none	aper	00	[]	X.691 11.1.3.1, 11.1.4, 11.9, 11.5.7.1; X.696 8.5; X.691 20; X.696 17.1, 17.2; X.690 8.10.2; X.697 28
+FruitContainedParameter	Stacked-Pallet	none	oer	0100	[]	X.691 11.1.3.1, 11.1.4, 11.9, 11.5.7.1; X.696 8.5; X.691 20; X.696 17.1, 17.2; X.690 8.10.2; X.697 28
+FruitContainedParameter	Stacked-Pallet	none	der	3000	[]	X.691 11.1.3.1, 11.1.4, 11.9, 11.5.7.1; X.696 8.5; X.691 20; X.696 17.1, 17.2; X.690 8.10.2; X.697 28
+FruitContainedParameter	Stacked-Pallet	none	cxer	<Stacked-Pallet/>	[]	X.693 8.3.1, 9.1.1, 9.1.2, 9.1.4; X.680 16.2, 26.3; X.697 28
+FruitContainedParameter	Double-Count	five	uper	026280	{"lined":{"containing":{"rows":3,"item":5}}}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9, 13.2.5, 11.5.7.1; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3; X.691 19.4; X.696 16.3; X.690 8.9.2, 8.14; X.697 27.3.2, 25.4, 21
+FruitContainedParameter	Double-Count	five	aper	026280	{"lined":{"containing":{"rows":3,"item":5}}}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9, 13.2.5, 11.5.7.1; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3; X.691 19.4; X.696 16.3; X.690 8.9.2, 8.14; X.697 27.3.2, 25.4, 21
+FruitContainedParameter	Double-Count	five	oer	020305	{"lined":{"containing":{"rows":3,"item":5}}}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9, 13.2.5, 11.5.7.1; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3; X.691 19.4; X.696 16.3; X.690 8.9.2, 8.14; X.697 27.3.2, 25.4, 21
+FruitContainedParameter	Double-Count	five	der	300C800A3008800103A103020105	{"lined":{"containing":{"rows":3,"item":5}}}	X.691 11.1.3.1, 11.1.4, 17.8, 11.9, 13.2.5, 11.5.7.1; X.696 8.5, 14.2, 10.3 a; X.690 8.7.2, 8.3.3; X.691 19.4; X.696 16.3; X.690 8.9.2, 8.14; X.697 27.3.2, 25.4, 21
+FruitContainedParameter	Double-Count	five	cxer	<Double-Count><lined><SEQUENCE><rows>3</rows><item>5</item></SEQUENCE></lined></Double-Count>	{"lined":{"containing":{"rows":3,"item":5}}}	X.693 8.3.1, 9.1.1, 9.1.2, 9.4, 8.3.6; X.680 16.2, 25.18, 23.3, 19.9, 17.13; X.697 27.3.2, 25.4, 21
+FruitContainedParameter	Apple-Count	sample-minimal	uper	00	0	confirmed by independent implementations; X.691 13; X.697 21
+FruitContainedParameter	Apple-Count	sample-minimal	aper	00	0	confirmed by independent implementations; X.691 13; X.697 21
+FruitContainedParameter	Apple-Count	sample-minimal	oer	00	0	confirmed by independent implementations; X.696 10; X.697 21
+FruitContainedParameter	Apple-Count	sample-minimal	der	020100	0	confirmed by independent implementations; X.690 8.3.3, 8.3.1; X.697 21
+FruitContainedParameter	Apple-Count	sample-minimal	cxer	<Apple-Count>0</Apple-Count>	0	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2, 8.3.6; X.680 16.2, 19.9; X.697 21
+FruitContainedParameter	Apple-Count	sample-full	uper	FC	63	confirmed by independent implementations; X.691 13; X.697 21
+FruitContainedParameter	Apple-Count	sample-full	aper	FC	63	confirmed by independent implementations; X.691 13; X.697 21
+FruitContainedParameter	Apple-Count	sample-full	oer	3F	63	confirmed by independent implementations; X.696 10; X.697 21
+FruitContainedParameter	Apple-Count	sample-full	der	02013F	63	confirmed by independent implementations; X.690 8.3.3; X.697 21
+FruitContainedParameter	Apple-Count	sample-full	cxer	<Apple-Count>63</Apple-Count>	63	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2, 8.3.6; X.680 16.2, 19.9; X.697 21
+FruitContainedParameter	Apple-Count	sample-random-0	uper	8C	35	confirmed by independent implementations; X.691 13; X.697 21
+FruitContainedParameter	Apple-Count	sample-random-0	aper	8C	35	confirmed by independent implementations; X.691 13; X.697 21
+FruitContainedParameter	Apple-Count	sample-random-0	oer	23	35	confirmed by independent implementations; X.696 10; X.697 21
+FruitContainedParameter	Apple-Count	sample-random-0	der	020123	35	confirmed by independent implementations; X.690 8.3.3; X.697 21
+FruitContainedParameter	Apple-Count	sample-random-0	cxer	<Apple-Count>35</Apple-Count>	35	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2, 8.3.6; X.680 16.2, 19.9; X.697 21
+FruitContainedParameter	Apple-Count	sample-random-1	uper	20	8	confirmed by independent implementations; X.691 13; X.697 21
+FruitContainedParameter	Apple-Count	sample-random-1	aper	20	8	confirmed by independent implementations; X.691 13; X.697 21
+FruitContainedParameter	Apple-Count	sample-random-1	oer	08	8	confirmed by independent implementations; X.696 10; X.697 21
+FruitContainedParameter	Apple-Count	sample-random-1	der	020108	8	confirmed by independent implementations; X.690 8.3.3; X.697 21
+FruitContainedParameter	Apple-Count	sample-random-1	cxer	<Apple-Count>8</Apple-Count>	8	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2, 8.3.6; X.680 16.2, 19.9; X.697 21
+FruitContainedParameter	Apple-Count	sample-random-2	uper	D8	54	confirmed by independent implementations; X.691 13; X.697 21
+FruitContainedParameter	Apple-Count	sample-random-2	aper	D8	54	confirmed by independent implementations; X.691 13; X.697 21
+FruitContainedParameter	Apple-Count	sample-random-2	oer	36	54	confirmed by independent implementations; X.696 10; X.697 21
+FruitContainedParameter	Apple-Count	sample-random-2	der	020136	54	confirmed by independent implementations; X.690 8.3.3; X.697 21
+FruitContainedParameter	Apple-Count	sample-random-2	cxer	<Apple-Count>54</Apple-Count>	54	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2, 8.3.6; X.680 16.2, 19.9; X.697 21
+FruitContainedParameter	Apple-Count	sample-random-3	uper	80	32	confirmed by independent implementations; X.691 13; X.697 21
+FruitContainedParameter	Apple-Count	sample-random-3	aper	80	32	confirmed by independent implementations; X.691 13; X.697 21
+FruitContainedParameter	Apple-Count	sample-random-3	oer	20	32	confirmed by independent implementations; X.696 10; X.697 21
+FruitContainedParameter	Apple-Count	sample-random-3	der	020120	32	confirmed by independent implementations; X.690 8.3.3; X.697 21
+FruitContainedParameter	Apple-Count	sample-random-3	cxer	<Apple-Count>32</Apple-Count>	32	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2, 8.3.6; X.680 16.2, 19.9; X.697 21
+FruitContainedParameter	Apple-Count	sample-random-4	uper	08	2	confirmed by independent implementations; X.691 13; X.697 21
+FruitContainedParameter	Apple-Count	sample-random-4	aper	08	2	confirmed by independent implementations; X.691 13; X.697 21
+FruitContainedParameter	Apple-Count	sample-random-4	oer	02	2	confirmed by independent implementations; X.696 10; X.697 21
+FruitContainedParameter	Apple-Count	sample-random-4	der	020102	2	confirmed by independent implementations; X.690 8.3.3; X.697 21
+FruitContainedParameter	Apple-Count	sample-random-4	cxer	<Apple-Count>2</Apple-Count>	2	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2, 8.3.6; X.680 16.2, 19.9; X.697 21
+FruitContainedParameter	Pallet	sample-minimal	uper	00	{"rows":0,"sealed":false}	confirmed by independent implementations; X.691 19.4, 13, 12; X.697 27.3.2, 21, 20
+FruitContainedParameter	Pallet	sample-minimal	aper	00	{"rows":0,"sealed":false}	confirmed by independent implementations; X.691 19.4, 13, 12; X.697 27.3.2, 21, 20
+FruitContainedParameter	Pallet	sample-minimal	oer	0000	{"rows":0,"sealed":false}	confirmed by independent implementations; X.696 16.3, 10, 9; X.697 27.3.2, 21, 20
+FruitContainedParameter	Pallet	sample-minimal	der	3006800100810100	{"rows":0,"sealed":false}	confirmed by independent implementations; X.690 8.9.2, 8.3.3, 8.3.1, 8.2.1, 8.2.2; X.697 27.3.2, 21, 20
+FruitContainedParameter	Pallet	sample-minimal	cxer	<Pallet><rows>0</rows><sealed><false/></sealed></Pallet>	{"rows":0,"sealed":false}	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2, 8.3.6, 8.3.5, 9.1.4; X.680 16.2, 25.18, 19.9, 18.3, 17.13; X.697 27.3.2, 21, 20
+FruitContainedParameter	Pallet	sample-full	uper	F0	{"rows":7,"sealed":true}	confirmed by independent implementations; X.691 19.4, 13, 12; X.697 27.3.2, 21, 20
+FruitContainedParameter	Pallet	sample-full	aper	F0	{"rows":7,"sealed":true}	confirmed by independent implementations; X.691 19.4, 13, 12; X.697 27.3.2, 21, 20
+FruitContainedParameter	Pallet	sample-full	oer	07FF	{"rows":7,"sealed":true}	confirmed by independent implementations; X.696 16.3, 10, 9; X.697 27.3.2, 21, 20
+FruitContainedParameter	Pallet	sample-full	der	30068001078101FF	{"rows":7,"sealed":true}	confirmed by independent implementations; X.690 8.9.2, 8.3.3, 8.2.1, 8.2.2; X.697 27.3.2, 21, 20
+FruitContainedParameter	Pallet	sample-full	cxer	<Pallet><rows>7</rows><sealed><true/></sealed></Pallet>	{"rows":7,"sealed":true}	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2, 8.3.6, 8.3.5, 9.1.4; X.680 16.2, 25.18, 19.9, 18.3, 17.13; X.697 27.3.2, 21, 20
+FruitContainedParameter	Pallet	sample-random-0	uper	80	{"rows":4,"sealed":false}	confirmed by independent implementations; X.691 19.4, 13, 12; X.697 27.3.2, 21, 20
+FruitContainedParameter	Pallet	sample-random-0	aper	80	{"rows":4,"sealed":false}	confirmed by independent implementations; X.691 19.4, 13, 12; X.697 27.3.2, 21, 20
+FruitContainedParameter	Pallet	sample-random-0	oer	0400	{"rows":4,"sealed":false}	confirmed by independent implementations; X.696 16.3, 10, 9; X.697 27.3.2, 21, 20
+FruitContainedParameter	Pallet	sample-random-0	der	3006800104810100	{"rows":4,"sealed":false}	confirmed by independent implementations; X.690 8.9.2, 8.3.3, 8.2.1, 8.2.2; X.697 27.3.2, 21, 20
+FruitContainedParameter	Pallet	sample-random-0	cxer	<Pallet><rows>4</rows><sealed><false/></sealed></Pallet>	{"rows":4,"sealed":false}	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2, 8.3.6, 8.3.5, 9.1.4; X.680 16.2, 25.18, 19.9, 18.3, 17.13; X.697 27.3.2, 21, 20
+FruitContainedParameter	Pallet	sample-random-1	uper	30	{"rows":1,"sealed":true}	confirmed by independent implementations; X.691 19.4, 13, 12; X.697 27.3.2, 21, 20
+FruitContainedParameter	Pallet	sample-random-1	aper	30	{"rows":1,"sealed":true}	confirmed by independent implementations; X.691 19.4, 13, 12; X.697 27.3.2, 21, 20
+FruitContainedParameter	Pallet	sample-random-1	oer	01FF	{"rows":1,"sealed":true}	confirmed by independent implementations; X.696 16.3, 10, 9; X.697 27.3.2, 21, 20
+FruitContainedParameter	Pallet	sample-random-1	der	30068001018101FF	{"rows":1,"sealed":true}	confirmed by independent implementations; X.690 8.9.2, 8.3.3, 8.2.1, 8.2.2; X.697 27.3.2, 21, 20
+FruitContainedParameter	Pallet	sample-random-1	cxer	<Pallet><rows>1</rows><sealed><true/></sealed></Pallet>	{"rows":1,"sealed":true}	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2, 8.3.6, 8.3.5, 9.1.4; X.680 16.2, 25.18, 19.9, 18.3, 17.13; X.697 27.3.2, 21, 20
+FruitContainedParameter	Pallet	sample-random-2	uper	C0	{"rows":6,"sealed":false}	confirmed by independent implementations; X.691 19.4, 13, 12; X.697 27.3.2, 21, 20
+FruitContainedParameter	Pallet	sample-random-2	aper	C0	{"rows":6,"sealed":false}	confirmed by independent implementations; X.691 19.4, 13, 12; X.697 27.3.2, 21, 20
+FruitContainedParameter	Pallet	sample-random-2	oer	0600	{"rows":6,"sealed":false}	confirmed by independent implementations; X.696 16.3, 10, 9; X.697 27.3.2, 21, 20
+FruitContainedParameter	Pallet	sample-random-2	der	3006800106810100	{"rows":6,"sealed":false}	confirmed by independent implementations; X.690 8.9.2, 8.3.3, 8.2.1, 8.2.2; X.697 27.3.2, 21, 20
+FruitContainedParameter	Pallet	sample-random-2	cxer	<Pallet><rows>6</rows><sealed><false/></sealed></Pallet>	{"rows":6,"sealed":false}	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2, 8.3.6, 8.3.5, 9.1.4; X.680 16.2, 25.18, 19.9, 18.3, 17.13; X.697 27.3.2, 21, 20
+FruitContainedParameter	Pallet	sample-random-3	uper	90	{"rows":4,"sealed":true}	confirmed by independent implementations; X.691 19.4, 13, 12; X.697 27.3.2, 21, 20
+FruitContainedParameter	Pallet	sample-random-3	aper	90	{"rows":4,"sealed":true}	confirmed by independent implementations; X.691 19.4, 13, 12; X.697 27.3.2, 21, 20
+FruitContainedParameter	Pallet	sample-random-3	oer	04FF	{"rows":4,"sealed":true}	confirmed by independent implementations; X.696 16.3, 10, 9; X.697 27.3.2, 21, 20
+FruitContainedParameter	Pallet	sample-random-3	der	30068001048101FF	{"rows":4,"sealed":true}	confirmed by independent implementations; X.690 8.9.2, 8.3.3, 8.2.1, 8.2.2; X.697 27.3.2, 21, 20
+FruitContainedParameter	Pallet	sample-random-3	cxer	<Pallet><rows>4</rows><sealed><true/></sealed></Pallet>	{"rows":4,"sealed":true}	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2, 8.3.6, 8.3.5, 9.1.4; X.680 16.2, 25.18, 19.9, 18.3, 17.13; X.697 27.3.2, 21, 20
+FruitContainedParameter	Chosen-Count	sample-random-1	oer	81FF	{"empty":true}	confirmed by independent implementations; X.696 20.1, 9; X.697 31.3.2, 20
+FruitContainedParameter	Chosen-Count	sample-random-1	der	8101FF	{"empty":true}	confirmed by independent implementations; X.690 8.13, 8.2.1, 8.2.2; X.697 31.3.2, 20
+FruitContainedParameter	Chosen-Count	sample-random-1	cxer	<Chosen-Count><empty><true/></empty></Chosen-Count>	{"empty":true}	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2, 8.3.5, 9.1.4; X.680 16.2, 29.11, 18.3, 17.13; X.697 31.3.2, 20
+FruitContainedParameter	Chosen-Count	sample-random-4	oer	8100	{"empty":false}	confirmed by independent implementations; X.696 20.1, 9; X.697 31.3.2, 20
+FruitContainedParameter	Chosen-Count	sample-random-4	der	810100	{"empty":false}	confirmed by independent implementations; X.690 8.13, 8.2.1, 8.2.2; X.697 31.3.2, 20
+FruitContainedParameter	Chosen-Count	sample-random-4	cxer	<Chosen-Count><empty><false/></empty></Chosen-Count>	{"empty":false}	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2, 8.3.5, 9.1.4; X.680 16.2, 29.11, 18.3, 17.13; X.697 31.3.2, 20
+FruitContainedParameter	Stacked-Pallet	sample-minimal	uper	00	[]	confirmed by independent implementations; X.691 20; X.697 28
+FruitContainedParameter	Stacked-Pallet	sample-minimal	aper	00	[]	confirmed by independent implementations; X.691 20; X.697 28
+FruitContainedParameter	Stacked-Pallet	sample-minimal	oer	0100	[]	confirmed by independent implementations; X.696 17.1, 17.2; X.697 28
+FruitContainedParameter	Stacked-Pallet	sample-minimal	der	3000	[]	confirmed by independent implementations; X.690 8.10.2; X.697 28
+FruitContainedParameter	Stacked-Pallet	sample-minimal	cxer	<Stacked-Pallet/>	[]	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2, 9.1.4; X.680 16.2, 26.3; X.697 28

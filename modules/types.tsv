@@ -506,7 +506,6 @@ x682/contents.asn	FruitContents	Sealed-Tag	X.682 11.2, 11.6
 x682/contents.asn	FruitContents	Shipment	X.682 11.4
 x682/contents.asn	FruitContents	Stock-Card	X.682 11.4
 x682/contents.asn	FruitContents	Twice-Packed	X.682 11.1, 11.4
-x682/sized-contents.asn	FruitSizedContents	Sized-Count	X.682 11.1, 11.4
 x683/type-parameters.asn	FruitTypeParameters	Apple-Weight	-
 x683/type-parameters.asn	FruitTypeParameters	Flag-Tray	X.683 8.2, 8.3, 9.2, 9.7
 x683/type-parameters.asn	FruitTypeParameters	Grower	-
@@ -625,7 +624,12 @@ x683/two-object-sets.asn	FruitTwoObjectSets	Apple-Count	-
 x683/two-object-sets.asn	FruitTwoObjectSets	Crate-Note	-
 x683/two-object-sets.asn	FruitTwoObjectSets	Fruit-Pair	X.683 8.3 c, 9.6, 9.7; X.682 10.19
 x683/two-object-sets.asn	FruitTwoObjectSets	Pear-Count	-
+x683/contained-parameter.asn	FruitContainedParameter	Apple-Count	-
 x683/contained-parameter.asn	FruitContainedParameter	Boxed-Count	X.683 9.7; X.682 11.4
+x683/contained-parameter.asn	FruitContainedParameter	Chosen-Count	X.683 9.7; X.682 11.4
+x683/contained-parameter.asn	FruitContainedParameter	Double-Count	X.683 9.7; X.682 11.4
+x683/contained-parameter.asn	FruitContainedParameter	Pallet	-
+x683/contained-parameter.asn	FruitContainedParameter	Stacked-Pallet	X.683 9.7; X.682 11.4
 x683/contained-parameter.asn	FruitContainedParameter	Wrapped-Count	X.683 9.7; X.682 11.4
 x683/contained-parameter.asn	FruitContainedParameter	Wrapped-Pallet	X.683 9.7; X.682 11.4
 x683/dummy-scope.asn	FruitDummyScope	Grade	X.683 8.4
@@ -639,6 +643,11 @@ x682/contained-open-type.asn	FruitContainedOpenType	Apple-Count	-
 x682/contained-open-type.asn	FruitContainedOpenType	Choice-Crate	X.682 10.19, 11.4; X.681 14.2
 x682/contained-open-type.asn	FruitContainedOpenType	Crate-Note	-
 x682/contained-open-type.asn	FruitContainedOpenType	Sealed-Crate	X.682 10.19, 11.4; X.681 14.2
+x682/contained-open-type-list.asn	FruitContainedOpenTypeList	Apple-Count	-
+x682/contained-open-type-list.asn	FruitContainedOpenTypeList	Bit-Crates	X.682 10.19, 11.4; X.681 14.2
+x682/contained-open-type-list.asn	FruitContainedOpenTypeList	Crate-Note	-
+x682/contained-open-type-list.asn	FruitContainedOpenTypeList	Late-Crates	X.682 10.19, 11.4; X.681 14.2
+x682/contained-open-type-list.asn	FruitContainedOpenTypeList	Octet-Crates	X.682 10.19, 11.4; X.681 14.2
 x681/objects-without-types.asn	FruitObjectsWithoutTypes	Apple-Count	-
 x681/objects-without-types.asn	FruitObjectsWithoutTypes	Crate	X.681 9.5, 11.5; X.682 10.17, 10.19
 x681/open-type-lists.asn	FruitOpenTypeLists	Apple-Count	-

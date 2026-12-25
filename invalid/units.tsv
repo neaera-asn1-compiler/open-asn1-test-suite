@@ -36,6 +36,9 @@ x681/class-copy.asn	X.681 8.2	meaning	An object of a class written out again as 
 x681/external-object-missing	X.681 8.3	meaning	An external reference to an object that its module doesn't assign
 x682/relation-unknown-component.asn	X.682 10.9	meaning	A component relation that names no component
 x682/relation-object-parameter.asn	X.682 10.7	syntax	A component relation that names an object parameter, not an object set
+x682/contents-after-size.asn	X.682 11.3	meaning	A contents constraint after a size constraint
+x682/contents-constrained.asn	X.682 11.3	meaning	A size constraint on a reference to a string with a contents constraint
+x682/contents-named-bits.asn	X.682 11.3	meaning	A contents constraint on a BIT STRING with named bits
 x683/wrong-parameter-count.asn	X.683 9.6	meaning	A parameterized type given too few actual parameters
 x683/inconsistent-dummy.asn	X.683 8.5	meaning	A value parameter governed by INTEGER used as a BOOLEAN default
 x683/unused-dummy.asn	X.683 8.6	meaning	A dummy reference never used on the right side

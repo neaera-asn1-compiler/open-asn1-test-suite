@@ -1,0 +1,42 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- Lists whose items are strings with a contents constraint, where the contained type is an open type
+-- that a component beside the list selects.
+-- Tests X.681 14.2; X.682 10.19, 11.4.
+
+FruitContainedOpenTypeList { joint-iso-itu-t example(999) asn1-test-suite(1) x682(682) contained-open-type-list(114) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+CRATE-KIND ::= CLASS {
+   &code INTEGER (0..15) UNIQUE,
+   &Contents
+}
+
+Apple-Count ::= INTEGER (0..63)
+Crate-Note ::= VisibleString (SIZE (1..8))
+
+apples CRATE-KIND ::= { &code 1, &Contents Apple-Count }
+notes CRATE-KIND ::= { &code 3, &Contents Crate-Note }
+
+Crate-Kinds CRATE-KIND ::= { apples | notes }
+
+-- Each crate holds an encoding of the type of the object whose &code is code.
+Octet-Crates ::= SEQUENCE {
+   code CRATE-KIND.&code ({Crate-Kinds}),
+   crates SEQUENCE OF OCTET STRING (CONTAINING CRATE-KIND.&Contents ({Crate-Kinds}{@code}))
+}
+
+Bit-Crates ::= SEQUENCE {
+   code CRATE-KIND.&code ({Crate-Kinds}),
+   crates SEQUENCE (SIZE (0..3)) OF BIT STRING (CONTAINING CRATE-KIND.&Contents ({Crate-Kinds}{@code}))
+}
+
+-- The list as an extension addition.
+Late-Crates ::= SEQUENCE {
+   code CRATE-KIND.&code ({Crate-Kinds}),
+   ...,
+   crates SEQUENCE OF OCTET STRING (CONTAINING CRATE-KIND.&Contents ({Crate-Kinds}{@code}))
+}
+
+END

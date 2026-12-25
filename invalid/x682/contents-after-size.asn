@@ -1,0 +1,15 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A contents constraint after a size constraint on the same string.
+-- A compiler must reject it.
+-- Breaks X.682 clause 11.3.
+
+FruitInvalidContentsAfterSize { joint-iso-itu-t example(999) asn1-test-suite(1) invalid(2) x682(682) contents-after-size(3) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+Apple-Count ::= INTEGER (0..63)
+
+Sized-Count ::= OCTET STRING (SIZE (1..16)) (CONTAINING Apple-Count)
+
+END
