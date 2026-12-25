@@ -450,8 +450,13 @@ x680/encoding-default.asn	FruitEncodingDefault	Stall-Sign	X.680 13.5, 25.2, 25.3
 x680/encoding-control.asn	FruitEncodingControl	Pear-Grade	X.680 9.3, 54.1, 54.2, 54.4
 x680/encoding-control.asn	FruitEncodingControl	Pear-Tally	X.680 9.3, 54.1, 54.2, 54.4
 x680/type-constraints.asn	FruitTypeConstraints	Apple-Count	-
+x680/type-constraints.asn	FruitTypeConstraints	Boxed-Crate	X.680 51.6.2
 x680/type-constraints.asn	FruitTypeConstraints	Counted-Crate	X.680 51.6.2
+x680/type-constraints.asn	FruitTypeConstraints	Crate-Counts	X.680 51.6.2
+x680/type-constraints.asn	FruitTypeConstraints	Marked-Crate	X.680 51.6.2, 31.2.7 c
 x680/type-constraints.asn	FruitTypeConstraints	Named-Crate	X.680 51.6.2
+x680/type-constraints.asn	FruitTypeConstraints	Picked-Crate	X.680 51.6.2
+x680/type-constraints.asn	FruitTypeConstraints	Sealed-Count	X.680 51.6.2
 x681/defined-syntax.asn	FruitDefinedSyntax	Jar-Count	-
 x681/defined-syntax.asn	FruitDefinedSyntax	Jar-Note	-
 x681/defined-syntax.asn	FruitDefinedSyntax	Shelf-Item	X.681 7.4, 7.5, 7.9, 9.3, 9.5, 9.6, 10.5, 10.7, 10.8, 10.9, 10.10, 10.11, 10.12, 11.6, 14.3; X.682 10.17, 10.19
@@ -492,12 +497,16 @@ x682/contents.asn	FruitContents	Packed-Grade	X.682 11.1, 11.4
 x682/contents.asn	FruitContents	Packed-Grades	X.682 11.4
 x682/contents.asn	FruitContents	Packed-Note	X.682 11.1, 11.4
 x682/contents.asn	FruitContents	Packed-Tag	X.682 11.1, 11.3, 11.4
+x682/contents.asn	FruitContents	Packed-Tags	X.682 11.1, 11.4
 x682/contents.asn	FruitContents	Pallet-Count	-
 x682/contents.asn	FruitContents	Pallet-Tag	-
+x682/contents.asn	FruitContents	Relabeled-Box	X.680 16.1; X.682 11.4
 x682/contents.asn	FruitContents	Sealed-Octets	X.682 11.2, 11.5
 x682/contents.asn	FruitContents	Sealed-Tag	X.682 11.2, 11.6
 x682/contents.asn	FruitContents	Shipment	X.682 11.4
 x682/contents.asn	FruitContents	Stock-Card	X.682 11.4
+x682/contents.asn	FruitContents	Twice-Packed	X.682 11.1, 11.4
+x682/sized-contents.asn	FruitSizedContents	Sized-Count	X.682 11.1, 11.4
 x683/type-parameters.asn	FruitTypeParameters	Apple-Weight	-
 x683/type-parameters.asn	FruitTypeParameters	Flag-Tray	X.683 8.2, 8.3, 9.2, 9.7
 x683/type-parameters.asn	FruitTypeParameters	Grower	-
@@ -616,6 +625,7 @@ x683/two-object-sets.asn	FruitTwoObjectSets	Apple-Count	-
 x683/two-object-sets.asn	FruitTwoObjectSets	Crate-Note	-
 x683/two-object-sets.asn	FruitTwoObjectSets	Fruit-Pair	X.683 8.3 c, 9.6, 9.7; X.682 10.19
 x683/two-object-sets.asn	FruitTwoObjectSets	Pear-Count	-
+x683/contained-parameter.asn	FruitContainedParameter	Boxed-Count	X.683 9.7; X.682 11.4
 x683/contained-parameter.asn	FruitContainedParameter	Wrapped-Count	X.683 9.7; X.682 11.4
 x683/contained-parameter.asn	FruitContainedParameter	Wrapped-Pallet	X.683 9.7; X.682 11.4
 x683/dummy-scope.asn	FruitDummyScope	Grade	X.683 8.4
@@ -626,6 +636,7 @@ x683/recursive-instances.asn	FruitRecursiveInstances	Fig-Branching	X.683 8.8, 9.
 x683/recursive-instances.asn	FruitRecursiveInstances	Pear-Chain	X.683 8.7, 8.8, 9.7; X.680 31.2.7 c
 x683/abstract-syntax-parameters.asn	*	*	X.683 10.2, 10.3, 10.4; X.681 8.4; X.680 53.4
 x682/contained-open-type.asn	FruitContainedOpenType	Apple-Count	-
+x682/contained-open-type.asn	FruitContainedOpenType	Choice-Crate	X.682 10.19, 11.4; X.681 14.2
 x682/contained-open-type.asn	FruitContainedOpenType	Crate-Note	-
 x682/contained-open-type.asn	FruitContainedOpenType	Sealed-Crate	X.682 10.19, 11.4; X.681 14.2
 x681/objects-without-types.asn	FruitObjectsWithoutTypes	Apple-Count	-

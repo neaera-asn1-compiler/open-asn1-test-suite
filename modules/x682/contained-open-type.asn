@@ -27,4 +27,13 @@ Sealed-Crate ::= SEQUENCE {
    sealed OCTET STRING (CONTAINING CRATE-KIND.&Contents ({Crate-Kinds}{@code}))
 }
 
+-- The string as an alternative, whose open type is selected by a component outside the CHOICE.
+Choice-Crate ::= SEQUENCE {
+   code CRATE-KIND.&code ({Crate-Kinds}),
+   body CHOICE {
+      sealed OCTET STRING (CONTAINING CRATE-KIND.&Contents ({Crate-Kinds}{@code})),
+      empty BOOLEAN
+   }
+}
+
 END

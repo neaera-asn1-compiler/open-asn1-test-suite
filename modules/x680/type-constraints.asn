@@ -2,7 +2,7 @@
 -- SPDX-License-Identifier: Apache-2.0
 --
 -- Open types that a type constraint restricts to the values of one type, with no object set.
--- Tests X.680 51.6.2.
+-- Tests X.680 31.2.7, 51.6.2.
 
 FruitTypeConstraints { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) type-constraints(516) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN
@@ -24,6 +24,26 @@ Counted-Crate ::= SEQUENCE {
 Named-Crate ::= SEQUENCE {
    sealed BOOLEAN,
    contents CRATE-KIND.&Contents (UTF8String)
+}
+
+-- A type written in place, whose element in XML is SEQUENCE (X.681 14.12).
+Boxed-Crate ::= SEQUENCE {
+   sealed BOOLEAN,
+   contents CRATE-KIND.&Contents (SEQUENCE { ripe BOOLEAN, count Apple-Count })
+}
+
+-- An open type of one type as a type of its own, as an item and as an alternative.
+Sealed-Count ::= CRATE-KIND.&Contents (Apple-Count)
+Crate-Counts ::= SEQUENCE OF CRATE-KIND.&Contents (Apple-Count)
+Picked-Crate ::= CHOICE {
+   count CRATE-KIND.&Contents (Apple-Count),
+   empty BOOLEAN
+}
+
+-- Sealed-Count is an untagged open type, so the automatic tag before it is explicit (31.2.7 c).
+Marked-Crate ::= SEQUENCE {
+   contents Sealed-Count,
+   marked BOOLEAN
 }
 
 END

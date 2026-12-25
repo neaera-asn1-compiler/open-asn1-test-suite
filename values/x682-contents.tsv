@@ -16,6 +16,9 @@ FruitContents	Packed-Choice	ripe	{"containing":{"ripe":true}}
 FruitContents	Packed-Note	accents	{"containing":"Açaí"}
 FruitContents	Packed-Grade	best	{"containing":"best"}
 FruitContents	Packed-Grades	both	[{"containing":"best"},{"containing":"good"}]
+FruitContents	Relabeled-Box	count-only	{"containing":{"count":3}}
+FruitContents	Packed-Tags	two	[{"containing":{"fruit":"Fuji","count":3}},{"containing":{"fruit":"Fig","count":1}}]
+FruitContents	Twice-Packed	five	{"containing":{"containing":5}}
 FruitContents	Stock-Card	stock-only	{"stock":{"containing":{"ripe":true,"count":5}}}
 FruitContents	Stock-Card	with-grower	{"stock":{"containing":{"ripe":true,"count":5}},"grower":{"containing":"2.999.1"}}
 FruitContents	Shipment	count-only	{"count":{"containing":5}}

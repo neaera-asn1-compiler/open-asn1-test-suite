@@ -2,13 +2,18 @@
 -- SPDX-License-Identifier: Apache-2.0
 --
 -- A contents constraint whose contained type is a type parameter, with instances of a defined type
--- and of a SEQUENCE.
+-- and of a SEQUENCE, and as a component of a parameterized SEQUENCE.
 -- Tests X.682 11.4; X.683 9.7.
 
 FruitContainedParameter { joint-iso-itu-t example(999) asn1-test-suite(1) x683(683) contained-parameter(11) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN
 
 Wrapped{Item} ::= OCTET STRING (CONTAINING Item)
+
+Boxed{Item} ::= SEQUENCE {
+   rows INTEGER (0..7),
+   item OCTET STRING (CONTAINING Item)
+}
 
 Apple-Count ::= INTEGER (0..63)
 
@@ -19,5 +24,6 @@ Pallet ::= SEQUENCE {
 
 Wrapped-Count ::= Wrapped{Apple-Count}
 Wrapped-Pallet ::= Wrapped{Pallet}
+Boxed-Count ::= Boxed{Apple-Count}
 
 END

@@ -3,7 +3,7 @@
 --
 -- Contents constraints: strings that hold the encoding of a value, by the rules that encode the
 -- string or by the rules an object identifier names.
--- Tests X.682 11.1, 11.2, 11.3, 11.4, 11.5, 11.6; X.691 11.1; X.696 8.5.
+-- Tests X.680 16.1; X.682 11.1, 11.2, 11.3, 11.4, 11.5, 11.6; X.691 11.1; X.696 8.5.
 
 FruitContents { joint-iso-itu-t example(999) asn1-test-suite(1) x682(682) contents(11) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN
@@ -42,6 +42,15 @@ Packed-Grade ::= OCTET STRING (CONTAINING ENUMERATED { good, best })
 
 -- Each string of the list has a length of its own.
 Packed-Grades ::= SEQUENCE OF Packed-Grade
+
+-- A type assigned another type is that type, contents constraint and all.
+Relabeled-Box ::= Packed-Box
+
+-- Items whose strings are written in place.
+Packed-Tags ::= SEQUENCE OF OCTET STRING (CONTAINING Pallet-Tag)
+
+-- A string in a string: the outer one holds the complete encoding of the inner one (11.4).
+Twice-Packed ::= OCTET STRING (CONTAINING Packed-Count)
 
 -- The object identifiers of the basic and distinguished encoding rules (X.690 12.2, 12.4)
 basic-rules OBJECT IDENTIFIER ::= { joint-iso-itu-t asn1(1) basic-encoding(1) }

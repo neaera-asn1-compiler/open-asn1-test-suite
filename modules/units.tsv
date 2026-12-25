@@ -37,7 +37,7 @@ x680/values.asn	X.680 16.6, 16.7, 16.8, 17.11, 25.12, 25.18, 25.20, 26.3, 27.7, 
 x680/encoding-prefixes.asn	X.680 9.5, 9.7, 12.25, 25.2, 25.3, 31.1.4, 31.1.6, 31.2.2, 31.3.1; X.690 8.1.1.5; X.691 10.6.4; X.696 8.4.3	XER encoding prefixes, which change no encoding but EXTENDED-XER, and tags that name TAG
 x680/encoding-default.asn	X.680 13.5, 25.2, 25.3, 31.2.2, 31.2.4, 31.3.3; X.690 8.1.1.5; X.691 10.6.4; X.696 8.4.3	A module whose default encoding reference is XER, so that its tags name TAG
 x680/encoding-control.asn	X.680 9.3, 54.1, 54.2, 54.4; X.690 8.1.1.5; X.691 10.6.4; X.696 8.4.3; X.697 11, 13.2	Encoding control sections of XER and JER
-x680/type-constraints.asn	X.680 51.6.2	Open types that a type constraint restricts to one type, with no object set
+x680/type-constraints.asn	X.680 31.2.7, 51.6.2	Open types that a type constraint restricts to one type, with no object set: as components, items, alternatives and types of their own
 x681/defined-syntax.asn	X.681 7.4, 7.5, 7.9, 9.3, 9.5, 9.6, 10.5, 10.7, 10.8, 10.9, 10.10, 10.11, 10.12, 11.6, 14.3; X.682 10.17, 10.19	Objects in the syntax of their class: literals, a comma, optional groups one inside the other
 x681/instance-of.asn	X.680 31.2.6; X.681 C.2, C.4, C.7; X.682 A.2	INSTANCE OF constrained by an object set, alone and as a component
 x681/open-types.asn	X.680 31.2.7; X.681 9.1, 9.3, 9.5, 9.6, 9.7, 11.5, 12.1, 12.3, 12.8, 14.1, 14.2, 14.3; X.682 10.3, 10.7, 10.12, 10.19; X.697 41	A class, objects in the default syntax, an object set, and an open type selected by a component relation
@@ -45,7 +45,8 @@ x681/type-fields.asn	X.681 9.5, 11.7, 14.2; X.682 10.19	Objects with two type fi
 x681/type-identifier.asn	X.681 8.4, 14.2, A.2, A.3, B.2, B.3; X.682 10.13, 10.19	TYPE-IDENTIFIER and ABSTRACT-SYNTAX, and an open type that holds another
 x682/component-relations.asn	X.680 31.2.7; X.682 10.7, 10.10, 10.11, 10.13, 10.14, 10.15, 10.17, 10.19	References from the outermost and the innermost sequence, out of a CHOICE, an absent referencing component
 x682/several-references.asn	X.682 10.7, 10.19, 10.21	Two referenced components that together select one object
-x682/contents.asn	X.682 11.1, 11.2, 11.3, 11.4, 11.5, 11.6; X.691 11.1; X.696 8.5	CONTAINING and ENCODED BY on OCTET STRING and BIT STRING; contained encodings that are empty or not whole octets
+x682/contents.asn	X.680 16.1; X.682 11.1, 11.2, 11.3, 11.4, 11.5, 11.6; X.691 11.1; X.696 8.5	CONTAINING and ENCODED BY on OCTET STRING and BIT STRING; contained encodings that are empty or not whole octets
+x682/sized-contents.asn	X.682 11.1, 11.4	A string with a size before its contents constraint
 x683/type-parameters.asn	X.683 8.2, 8.3, 9.2, 9.5, 9.6, 9.7	Type parameters: one as a component, two, a list of one, and instances as components
 x683/nested-instances.asn	X.683 9.5, 9.7	Actual parameters that are themselves instances of parameterized types
 x683/constrained-parameter.asn	X.680 49.1; X.683 8.3, 9.7	A constraint after a type parameter, on a string type and an integer type
@@ -79,7 +80,7 @@ x681/open-type-values.asn	X.680 17.11, 25.12; X.681 14.6, 14.8; X.682 10.19	The 
 x681/field-chains.asn	X.681 7.7, 9.11, 9.14, 14.1, 14.3	A chain of field names through an object field
 x683/dummy-governors.asn	X.682 10.19; X.683 8.3, 9.7	A class parameter that governs a later object set parameter
 x683/two-object-sets.asn	X.682 10.19; X.683 8.3, 9.6, 9.7	Two object set parameters, each selecting the type of its own open type
-x683/contained-parameter.asn	X.682 11.4; X.683 9.7	A contents constraint whose contained type is a type parameter
+x683/contained-parameter.asn	X.682 11.4; X.683 9.7	A contents constraint whose contained type is a type parameter, in a type of its own and as a component
 x683/dummy-scope.asn	X.680 19.12, 25.12, 31.2.7; X.683 8.4, 9.7	Dummy references named like a type, a value and a named number outside their assignments
 x683/recursive-instances.asn	X.680 31.2.7; X.683 8.7, 8.8, 9.7	Parameterized types that refer to themselves, through an OPTIONAL component and through a CHOICE
 x683/abstract-syntax-parameters.asn	X.680 53.4; X.681 8.4; X.683 10.2, 10.3, 10.4	Parameterized abstract syntaxes whose parameters are variable constraints
