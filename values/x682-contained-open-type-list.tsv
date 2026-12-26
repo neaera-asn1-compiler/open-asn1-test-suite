@@ -5,3 +5,6 @@ FruitContainedOpenTypeList	Octet-Crates	none	{"code":1,"crates":[]}
 FruitContainedOpenTypeList	Bit-Crates	apples	{"code":1,"crates":[{"containing":42},{"containing":7}]}
 FruitContainedOpenTypeList	Bit-Crates	notes	{"code":3,"crates":[{"containing":"Hill"}]}
 FruitContainedOpenTypeList	Late-Crates	apples	{"code":1,"crates":[{"containing":42},{"containing":7}]}
+FruitContainedOpenTypeList	Named-Octet-Crates	apples	{"code":1,"crates":[{"containing":42},{"containing":7}]}
+FruitContainedOpenTypeList	Named-Octet-Crates	notes	{"code":3,"crates":[{"containing":"Hill"}]}
+FruitContainedOpenTypeList	Named-Bit-Crates	apples	{"code":1,"crates":[{"containing":42},{"containing":7}]}

@@ -84,7 +84,8 @@ x683/dummy-scope.asn	X.680 19.12, 25.12, 31.2.7; X.683 8.4, 9.7	Dummy references
 x683/recursive-instances.asn	X.680 31.2.7; X.683 8.7, 8.8, 9.7	Parameterized types that refer to themselves, through an OPTIONAL component and through a CHOICE
 x683/abstract-syntax-parameters.asn	X.680 53.4; X.681 8.4; X.683 10.2, 10.3, 10.4	Parameterized abstract syntaxes whose parameters are variable constraints
 x682/contained-open-type.asn	X.681 14.2; X.682 10.19, 11.4	A contents constraint whose contained type is an open type
-x682/contained-open-type-list.asn	X.681 14.2; X.682 10.19, 11.4	Lists of strings whose contained type is an open type
+x682/contained-open-type-list.asn	X.680 26.1; X.681 14.2; X.682 10.19, 11.4	Lists of strings whose contained type is an open type
+x682/contained-open-type-path.asn	X.681 14.2; X.682 10.8, 10.10, 10.13, 10.19, 11.4	A contents constraint whose contained type a path of several names selects
 x681/objects-without-types.asn	X.681 9.5, 11.5; X.682 10.17, 10.19	An object that gives no type, and an optional open type absent where it is selected
 x681/open-type-lists.asn	X.680 26.1; X.681 14.1, 14.2; X.682 10.10, 10.13, 10.19; X.697 41	A list of open types as a component
 x681/open-type-alternatives.asn	X.680 29.1, 31.2.7; X.681 14.1, 14.2; X.682 10.10, 10.14, 10.19; X.697 41	An open type as an alternative of a CHOICE

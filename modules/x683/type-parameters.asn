@@ -2,7 +2,7 @@
 -- SPDX-License-Identifier: Apache-2.0
 --
 -- Parameterized types with type parameters: one parameter used as a component, two parameters,
--- a list of the parameter, and instances used as components.  The module has no tag default, so
+-- lists of the parameter, and instances used as components.  The module has no tag default, so
 -- no component is tagged.
 -- Tests X.683 8.2, 8.3, 9.2, 9.5, 9.6, 9.7.
 
@@ -34,5 +34,22 @@ Shipment ::= SEQUENCE {
    trays Row{Weight-Tray},
    pair Pair{BOOLEAN, Grower}
 }
+
+-- A list of the parameter as a component.  An item that an XML value names has the name of the actual
+-- parameter (9.7).
+Shelf{Item} ::= SEQUENCE {
+   slot  INTEGER (0..15),
+   items SEQUENCE (SIZE (0..3)) OF Item
+}
+
+Ripeness ::= ENUMERATED { green(0), ripe(1), soft(2) }
+Punnet ::= SEQUENCE { apples INTEGER (0..15), ripe BOOLEAN }
+Snack ::= CHOICE { apples [0] INTEGER (0..15), ripe [1] BOOLEAN }
+
+Weight-Shelf ::= Shelf{Apple-Weight}
+Flag-Shelf ::= Shelf{BOOLEAN}
+Ripeness-Shelf ::= Shelf{Ripeness}
+Punnet-Shelf ::= Shelf{Punnet}
+Snack-Shelf ::= Shelf{Snack}
 
 END

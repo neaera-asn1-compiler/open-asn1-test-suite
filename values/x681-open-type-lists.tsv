@@ -1,3 +1,7 @@
 module	type	label	jer
 FruitOpenTypeLists	Crate-Row	two-counts	{"code":1,"contents":[42,5]}
 FruitOpenTypeLists	Crate-Row	one-note	{"code":3,"contents":["Hill"]}
+FruitOpenTypeLists	Named-Crate-Row	two-counts	{"code":1,"contents":[42,5]}
+FruitOpenTypeLists	Named-Crate-Row	one-note	{"code":3,"contents":["Hill"]}
+FruitOpenTypeLists	Weighed-Crate	two-weights	{"code":1,"weights":[9,33],"contents":42}
+FruitOpenTypeLists	Weighed-Crate	no-weights	{"code":3,"weights":[],"contents":"Hill"}

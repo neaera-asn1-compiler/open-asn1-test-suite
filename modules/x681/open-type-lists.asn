@@ -1,7 +1,8 @@
 -- Copyright 2026 Neaera Consulting LLC
 -- SPDX-License-Identifier: Apache-2.0
 --
--- A list of open types as a component, each item of the type that one component relation selects.
+-- A list of open types as a component, each item of the type that one component relation selects, and a list
+-- of a fixed type beside an open type.
 -- Tests X.680 26.1; X.681 14.1, 14.2; X.682 10.10, 10.13, 10.19; X.697 41.
 
 FruitOpenTypeLists { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) open-type-lists(17) }
@@ -24,6 +25,19 @@ Crate-Kinds CRATE-KIND ::= { apples | notes }
 Crate-Row ::= SEQUENCE {
    code CRATE-KIND.&code ({Crate-Kinds}),
    contents SEQUENCE (SIZE (1..3)) OF CRATE-KIND.&Contents ({Crate-Kinds}{@code})
+}
+
+-- The items have an identifier, which an XML value names them for (X.680 26.9).
+Named-Crate-Row ::= SEQUENCE {
+   code CRATE-KIND.&code ({Crate-Kinds}),
+   contents SEQUENCE (SIZE (1..3)) OF item CRATE-KIND.&Contents ({Crate-Kinds}{@code})
+}
+
+-- weights is a list of one type, whatever code selects.
+Weighed-Crate ::= SEQUENCE {
+   code CRATE-KIND.&code ({Crate-Kinds}),
+   weights SEQUENCE (SIZE (0..3)) OF Apple-Count,
+   contents CRATE-KIND.&Contents ({Crate-Kinds}{@code})
 }
 
 END

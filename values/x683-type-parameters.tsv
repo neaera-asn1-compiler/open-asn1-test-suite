@@ -4,3 +4,9 @@ FruitTypeParameters	Weight-Tray	empty	{"slot":0,"item":0}
 FruitTypeParameters	Flag-Tray	last-slot	{"slot":15,"item":true}
 FruitTypeParameters	Grower-Weight	hill	{"first":"Hill","second":7}
 FruitTypeParameters	Shipment	two-trays	{"trays":[{"slot":1,"item":5},{"slot":2,"item":6}],"pair":{"first":false,"second":"Fig"}}
+FruitTypeParameters	Weight-Shelf	two	{"slot":2,"items":[5,200]}
+FruitTypeParameters	Weight-Shelf	none	{"slot":2,"items":[]}
+FruitTypeParameters	Flag-Shelf	two	{"slot":3,"items":[true,false]}
+FruitTypeParameters	Ripeness-Shelf	all	{"slot":4,"items":["soft","green","ripe"]}
+FruitTypeParameters	Punnet-Shelf	one	{"slot":5,"items":[{"apples":7,"ripe":true}]}
+FruitTypeParameters	Snack-Shelf	both	{"slot":6,"items":[{"apples":9},{"ripe":true}]}

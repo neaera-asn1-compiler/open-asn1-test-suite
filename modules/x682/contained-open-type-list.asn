@@ -3,7 +3,7 @@
 --
 -- Lists whose items are strings with a contents constraint, where the contained type is an open type
 -- that a component beside the list selects.
--- Tests X.681 14.2; X.682 10.19, 11.4.
+-- Tests X.680 26.1; X.681 14.2; X.682 10.19, 11.4.
 
 FruitContainedOpenTypeList { joint-iso-itu-t example(999) asn1-test-suite(1) x682(682) contained-open-type-list(114) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN
@@ -37,6 +37,17 @@ Late-Crates ::= SEQUENCE {
    code CRATE-KIND.&code ({Crate-Kinds}),
    ...,
    crates SEQUENCE OF OCTET STRING (CONTAINING CRATE-KIND.&Contents ({Crate-Kinds}{@code}))
+}
+
+-- The items have an identifier, which an XML value names them for (X.680 26.9).
+Named-Octet-Crates ::= SEQUENCE {
+   code CRATE-KIND.&code ({Crate-Kinds}),
+   crates SEQUENCE OF crate OCTET STRING (CONTAINING CRATE-KIND.&Contents ({Crate-Kinds}{@code}))
+}
+
+Named-Bit-Crates ::= SEQUENCE {
+   code CRATE-KIND.&code ({Crate-Kinds}),
+   crates SEQUENCE (SIZE (0..3)) OF crate BIT STRING (CONTAINING CRATE-KIND.&Contents ({Crate-Kinds}{@code}))
 }
 
 END

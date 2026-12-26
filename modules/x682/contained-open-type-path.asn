@@ -1,0 +1,71 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- Strings with a contents constraint whose contained type is an open type, where a path of several names
+-- leads to the component that selects it.
+-- Tests X.681 14.2; X.682 10.8, 10.10, 10.13, 10.19, 11.4.
+
+FruitContainedOpenTypePath { joint-iso-itu-t example(999) asn1-test-suite(1) x682(682) contained-open-type-path(115) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+CRATE-KIND ::= CLASS {
+   &code INTEGER (0..15) UNIQUE,
+   &Contents
+}
+
+Apple-Count ::= INTEGER (0..63)
+Crate-Note ::= VisibleString (SIZE (1..8))
+
+apples CRATE-KIND ::= { &code 1, &Contents Apple-Count }
+notes CRATE-KIND ::= { &code 3, &Contents Crate-Note }
+
+Crate-Kinds CRATE-KIND ::= { apples | notes }
+
+-- A path from the outermost sequence (10.10 a) down into label
+Octet-Crate ::= SEQUENCE {
+   label SEQUENCE {
+      code CRATE-KIND.&code ({Crate-Kinds}),
+      lot  INTEGER (0..255)
+   },
+   contents OCTET STRING (CONTAINING CRATE-KIND.&Contents ({Crate-Kinds}{@label.code}))
+}
+
+Bit-Crate ::= SEQUENCE {
+   label SEQUENCE {
+      code CRATE-KIND.&code ({Crate-Kinds}),
+      lot  INTEGER (0..255)
+   },
+   contents BIT STRING (CONTAINING CRATE-KIND.&Contents ({Crate-Kinds}{@label.code}))
+}
+
+-- The string is nested too, in another branch
+Branch-Crate ::= SEQUENCE {
+   label SEQUENCE {
+      code CRATE-KIND.&code ({Crate-Kinds})
+   },
+   body SEQUENCE {
+      ripe     BOOLEAN,
+      contents OCTET STRING (CONTAINING CRATE-KIND.&Contents ({Crate-Kinds}{@label.code}))
+   }
+}
+
+-- A path from the innermost sequence around the string (10.10 b), and not from the outermost
+Level-Crate ::= SEQUENCE {
+   lot   INTEGER (0..255),
+   crate SEQUENCE {
+      label SEQUENCE {
+         code CRATE-KIND.&code ({Crate-Kinds})
+      },
+      contents OCTET STRING (CONTAINING CRATE-KIND.&Contents ({Crate-Kinds}{@.label.code}))
+   }
+}
+
+-- One path for every string of a list
+Crate-Stack ::= SEQUENCE {
+   label SEQUENCE {
+      code CRATE-KIND.&code ({Crate-Kinds})
+   },
+   crates SEQUENCE OF OCTET STRING (CONTAINING CRATE-KIND.&Contents ({Crate-Kinds}{@label.code}))
+}
+
+END
