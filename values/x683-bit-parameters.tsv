@@ -1,0 +1,7 @@
+module	type	label	jer
+FruitBitParameters	Pear-Marks	ripe	{"value":"20","length":3}
+FruitBitParameters	Pear-Marks	trailing-zeros	{"value":"20","length":5}
+FruitBitParameters	Pear-Marks	all-zeros	{"value":"00","length":4}
+FruitBitParameters	Late-Tray	default-absent	{"count":5}
+FruitBitParameters	Late-Tray	default-given	{"count":5,"marks":{"value":"10","length":4}}
+FruitBitParameters	Late-Tray	sweet	{"count":5,"marks":{"value":"80","length":1}}

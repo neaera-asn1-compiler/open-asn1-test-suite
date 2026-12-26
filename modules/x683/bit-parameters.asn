@@ -1,0 +1,24 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A named bit whose number is a dummy.
+-- Tests X.680 22.1, 22.3, 22.7, 22.13, 22.15, 25.12; X.683 8.3, 9.5, 9.7.
+
+FruitBitParameters { joint-iso-itu-t example(999) asn1-test-suite(1) x683(683) bit-parameters(306) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+-- The number of a named bit is a DefinedValue (X.680 22.1), which a dummy may be (8.3).
+Marks{INTEGER:last-mark} ::= BIT STRING { ripe(last-mark) }
+
+-- ripe is bit 2, and a trailing 0 bit is no part of a value (X.680 22.7).
+Pear-Marks ::= Marks{2}
+
+-- The value of the DEFAULT is '0001'B.
+Pear-Tray{INTEGER:mark} ::= SEQUENCE {
+   count INTEGER (0..7),
+   marks BIT STRING { sweet(0), ripe(mark) } DEFAULT { ripe }
+}
+
+Late-Tray ::= Pear-Tray{3}
+
+END

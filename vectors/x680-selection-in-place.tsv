@@ -1,0 +1,11 @@
+module	type	label	encoding	octets	jer	clause
+FruitSelectionInPlace	Seed-Count	five	uper	A0	5	X.691 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.14, 8.3.3; X.697 21
+FruitSelectionInPlace	Seed-Count	five	aper	A0	5	X.691 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.14, 8.3.3; X.697 21
+FruitSelectionInPlace	Seed-Count	five	oer	05	5	X.691 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.14, 8.3.3; X.697 21
+FruitSelectionInPlace	Seed-Count	five	der	A003020105	5	X.691 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.14, 8.3.3; X.697 21
+FruitSelectionInPlace	Seed-Count	five	cxer	<Seed-Count>5</Seed-Count>	5	X.693 8.3.1, 9.1.1, 9.1.2, 8.3.6; X.680 16.2, 19.9; X.697 21
+FruitSelectionInPlace	Tray	ripe	uper	B0	{"seeds":5,"ripe":true}	X.691 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.14, 8.3.3; X.691 19.4, 12; X.696 16.3, 9; X.690 8.9.2, 8.2.1, 8.2.2; X.697 27.3.2, 21, 20
+FruitSelectionInPlace	Tray	ripe	aper	B0	{"seeds":5,"ripe":true}	X.691 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.14, 8.3.3; X.691 19.4, 12; X.696 16.3, 9; X.690 8.9.2, 8.2.1, 8.2.2; X.697 27.3.2, 21, 20
+FruitSelectionInPlace	Tray	ripe	oer	05FF	{"seeds":5,"ripe":true}	X.691 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.14, 8.3.3; X.691 19.4, 12; X.696 16.3, 9; X.690 8.9.2, 8.2.1, 8.2.2; X.697 27.3.2, 21, 20
+FruitSelectionInPlace	Tray	ripe	der	300AA003020105A1030101FF	{"seeds":5,"ripe":true}	X.691 13.2.5, 11.5.7.1; X.696 10.3 a; X.690 8.14, 8.3.3; X.691 19.4, 12; X.696 16.3, 9; X.690 8.9.2, 8.2.1, 8.2.2; X.697 27.3.2, 21, 20
+FruitSelectionInPlace	Tray	ripe	cxer	<Tray><seeds>5</seeds><ripe><true/></ripe></Tray>	{"seeds":5,"ripe":true}	X.693 8.3.1, 9.1.1, 9.1.2, 8.3.6, 8.3.5, 9.1.4; X.680 16.2, 25.18, 19.9, 18.3, 17.13; X.697 27.3.2, 21, 20

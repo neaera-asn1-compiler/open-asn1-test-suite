@@ -1,0 +1,28 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- Types with a body written in the objects of a set.
+-- Tests X.680 20.1, 25.1, 26.1; X.681 9.5, 11.5, 11.7, 12.10, 14.2; X.682 10.19.
+
+FruitTypesInPlace { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) types-in-place(24) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+CRATE-KIND ::= CLASS {
+   &code INTEGER (0..15) UNIQUE,
+   &Contents
+}
+
+-- The objects are written in the set (12.10), and the setting of &Contents is a type written in the
+-- object (11.7).
+Crate-Kinds CRATE-KIND ::= {
+   { &code 1, &Contents SEQUENCE { ripe BOOLEAN, count INTEGER (0..63) } } |
+   { &code 2, &Contents ENUMERATED { green, red, gold } } |
+   { &code 3, &Contents SEQUENCE (SIZE (1..3)) OF BOOLEAN }
+}
+
+Crate ::= SEQUENCE {
+   code CRATE-KIND.&code ({Crate-Kinds}),
+   contents CRATE-KIND.&Contents ({Crate-Kinds}{@code})
+}
+
+END

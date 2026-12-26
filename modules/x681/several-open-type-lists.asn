@@ -1,0 +1,60 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- Several lists of open types in one sequence, with other referenced components and object sets.
+-- Tests X.680 26.1; X.681 14.1, 14.2; X.682 10.7, 10.10, 10.15, 10.19.
+
+FruitSeveralOpenTypeLists { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) several-open-type-lists(22) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+CRATE-KIND ::= CLASS {
+   &code INTEGER (0..15) UNIQUE,
+   &Contents
+}
+
+Apple-Count ::= INTEGER (0..63)
+Crate-Note ::= VisibleString (SIZE (1..8))
+
+apples CRATE-KIND ::= { &code 1, &Contents Apple-Count }
+notes CRATE-KIND ::= { &code 3, &Contents Crate-Note }
+
+Crate-Kinds CRATE-KIND ::= { apples | notes }
+
+-- The code 1 selects another type here than in Crate-Kinds.
+marked-lids CRATE-KIND ::= { &code 1, &Contents Crate-Note }
+counted-lids CRATE-KIND ::= { &code 2, &Contents Apple-Count }
+
+Lid-Kinds CRATE-KIND ::= { marked-lids | counted-lids }
+
+-- One code for two lists.
+Double-Row ::= SEQUENCE {
+   code CRATE-KIND.&code ({Crate-Kinds}),
+   front SEQUENCE (SIZE (1..3)) OF CRATE-KIND.&Contents ({Crate-Kinds}{@code}),
+   back SEQUENCE (SIZE (1..3)) OF CRATE-KIND.&Contents ({Crate-Kinds}{@code})
+}
+
+-- One object set, and a code for each list.
+Two-Rows ::= SEQUENCE {
+   front-code CRATE-KIND.&code ({Crate-Kinds}),
+   back-code CRATE-KIND.&code ({Crate-Kinds}),
+   front SEQUENCE (SIZE (1..3)) OF CRATE-KIND.&Contents ({Crate-Kinds}{@front-code}),
+   back SEQUENCE (SIZE (1..3)) OF CRATE-KIND.&Contents ({Crate-Kinds}{@back-code})
+}
+
+-- An object set for each list, which is also the one of its code (X.682 10.15).
+Lidded-Row ::= SEQUENCE {
+   code CRATE-KIND.&code ({Crate-Kinds}),
+   lid-code CRATE-KIND.&code ({Lid-Kinds}),
+   contents SEQUENCE (SIZE (1..3)) OF CRATE-KIND.&Contents ({Crate-Kinds}{@code}),
+   lids SEQUENCE (SIZE (1..3)) OF CRATE-KIND.&Contents ({Lid-Kinds}{@lid-code})
+}
+
+-- An open type of one object set beside a list of the other.
+Lidded-Crate ::= SEQUENCE {
+   code CRATE-KIND.&code ({Crate-Kinds}),
+   lid-code CRATE-KIND.&code ({Lid-Kinds}),
+   contents CRATE-KIND.&Contents ({Crate-Kinds}{@code}),
+   lids SEQUENCE (SIZE (1..3)) OF CRATE-KIND.&Contents ({Lid-Kinds}{@lid-code})
+}
+
+END

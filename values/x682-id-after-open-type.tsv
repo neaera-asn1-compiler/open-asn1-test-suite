@@ -1,0 +1,7 @@
+module	type	label	jer
+FruitIdAfterOpenType	Late-Code	apples	{"contents":42,"code":1}
+FruitIdAfterOpenType	Late-Code	notes	{"contents":"Hill","code":3}
+FruitIdAfterOpenType	Late-Label	apples	{"contents":42,"label":{"code":1}}
+FruitIdAfterOpenType	Late-Label	notes	{"contents":"Hill","label":{"code":3}}
+FruitIdAfterOpenType	Late-Seal	apples	{"contents":{"containing":42},"code":1}
+FruitIdAfterOpenType	Late-Seal	notes	{"contents":{"containing":"Hill"},"code":3}

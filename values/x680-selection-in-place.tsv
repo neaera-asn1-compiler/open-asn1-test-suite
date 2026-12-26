@@ -1,0 +1,3 @@
+module	type	label	jer
+FruitSelectionInPlace	Seed-Count	five	5
+FruitSelectionInPlace	Tray	ripe	{"seeds":5,"ripe":true}

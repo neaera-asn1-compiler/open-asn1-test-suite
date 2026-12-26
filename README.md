@@ -108,7 +108,9 @@ module	type	label	encoding	octets	jer	clause
   does: encode what was read, and the result must be one of them.  Only hexadecimal is listed so, never
   the text of `cxer` or `exer`, where a `|` stands for itself.
 - `jer` is the value, in the JSON of X.697 on one line.  It names the value; it is not a JER encoding
-  to match.
+  to match.  In `decode-only/` it is empty for a value that its type gives no name, such as an item that a
+  later version added to an extensible ENUMERATED: the decoder must read the octets without an error, and
+  what it gives is not compared.
 - `clause` says where the octets come from:
   - the clauses they were worked out from by hand, such as `X.691 13.2.4, 11.8; X.696 10.4 e`;
   - `confirmed by independent implementations` for a value made up for its type, whose octets at

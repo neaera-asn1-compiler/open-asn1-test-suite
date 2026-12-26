@@ -1,3 +1,15 @@
 module	type	label	encoding	octets	jer	clause
 FruitEnumerated	Color	long-form	oer	8102	"red"	X.696 11.4 note 2, 31.5
 FruitEnumerated	Color	long-form-two-octets	oer	820002	"red"	X.696 11.4 note 2, 31.5
+FruitEnumerated	Peel	unknown-item	uper	80		X.680 6, 7.2, 52.1; X.691 14.3, 11.6.1
+FruitEnumerated	Peel	unknown-item	aper	80		X.680 6, 7.2, 52.1; X.691 14.3, 11.6.1
+FruitEnumerated	Peel	unknown-item	oer	02		X.680 6, 7.2, 52.1; X.696 11.3
+FruitEnumerated	Peel	unknown-item	ber	0A0102		X.680 6, 7.2, 52.1; X.690 8.4
+FruitEnumerated	Season	unknown-item	uper	82		X.680 6, 7.2, 52.1; X.691 14.3, 11.6.1
+FruitEnumerated	Season	unknown-item	aper	82		X.680 6, 7.2, 52.1; X.691 14.3, 11.6.1
+FruitEnumerated	Season	unknown-item	oer	08		X.680 6, 7.2, 52.1; X.696 11.3
+FruitEnumerated	Season	unknown-item	ber	0A0108		X.680 6, 7.2, 52.1; X.690 8.4
+FruitEnumerated	Stall-Sign	unknown-item	uper	1040		X.680 6, 7.2, 52.1; X.691 14.3, 11.6.1, 19
+FruitEnumerated	Stall-Sign	unknown-item	aper	1040		X.680 6, 7.2, 52.1; X.691 14.3, 11.6.1, 19
+FruitEnumerated	Stall-Sign	unknown-item	oer	0008		X.680 6, 7.2, 52.1; X.696 11.3, 16
+FruitEnumerated	Stall-Sign	unknown-item	ber	3003820108		X.680 6, 7.2, 52.1; X.690 8.4, 8.9

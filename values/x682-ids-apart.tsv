@@ -1,0 +1,7 @@
+module	type	label	jer
+FruitIdsApart	Labeled-Lot	home-bruised	{"label":{"market":0},"grade":1,"detail":12}
+FruitIdsApart	Inner-Lot	home-bruised	{"market":0,"body":{"grade":1,"detail":12}}
+FruitIdsApart	Labeled-Lot	home-noted	{"label":{"market":0},"grade":2,"detail":"Soft"}
+FruitIdsApart	Inner-Lot	home-noted	{"market":0,"body":{"grade":2,"detail":"Soft"}}
+FruitIdsApart	Labeled-Lot	export-noted	{"label":{"market":1},"grade":1,"detail":"Gala"}
+FruitIdsApart	Inner-Lot	export-noted	{"market":1,"body":{"grade":1,"detail":"Gala"}}

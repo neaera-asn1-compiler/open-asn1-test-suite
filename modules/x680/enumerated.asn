@@ -2,8 +2,8 @@
 -- SPDX-License-Identifier: Apache-2.0
 --
 -- ENUMERATED types.
--- Tests X.680 20.1, 20.3, 20.4, 20.5, 20.6, 20.8, 25.12, 51.2.1, 51.2.2, 52.1; X.691 14; X.696 11; X.697
--- 22.
+-- Tests X.680 6, 7.2, 20.1, 20.3, 20.4, 20.5, 20.6, 20.8, 25.12, 51.2.1, 51.2.2, 52.1; X.691 14; X.696
+-- 11; X.697 22.
 
 FruitEnumerated { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) enumerated(20) }
 DEFINITIONS AUTOMATIC TAGS ::= BEGIN

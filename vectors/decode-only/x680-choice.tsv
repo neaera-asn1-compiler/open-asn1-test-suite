@@ -1,0 +1,5 @@
+module	type	label	encoding	octets	jer	clause
+FruitChoice	Topping	unknown-alternative	uper	800180		X.680 6, 7.2, 52.1; X.691 23.5, 23.8, 11.2
+FruitChoice	Topping	unknown-alternative	aper	800180		X.680 6, 7.2, 52.1; X.691 23.5, 23.8, 11.2
+FruitChoice	Topping	unknown-alternative	oer	8201FF		X.680 6, 7.2, 52.1; X.696 20.1, 20.2, 30
+FruitChoice	Topping	unknown-alternative	ber	8201FF		X.680 6, 7.2, 52.1; X.690 8.13

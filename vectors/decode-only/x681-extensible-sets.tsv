@@ -1,0 +1,5 @@
+module	type	label	encoding	octets	jer	clause
+FruitExtensibleSets	Open-Crate	unknown-object	uper	3047234ECD80		X.681 12.9; X.691 8.4, 10.3.4, 11.2, 19
+FruitExtensibleSets	Open-Crate	unknown-object	aper	30056048696C6C		X.681 12.9; X.691 8.4, 10.3.4, 11.2, 19
+FruitExtensibleSets	Open-Crate	unknown-object	oer	03050448696C6C		X.681 12.9; X.696 7.5, 8.2.2 d, 30, 16
+FruitExtensibleSets	Open-Crate	unknown-object	ber	300B800103A1061A0448696C6C		X.681 12.9; X.690 8.15, 8.9

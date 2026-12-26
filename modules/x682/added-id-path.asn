@@ -1,0 +1,32 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- An open type whose referenced component is inside an extension addition.
+-- Tests X.680 25.1; X.681 14.2; X.682 10.7, 10.8, 10.10, 10.19.
+
+FruitAddedIdPath { joint-iso-itu-t example(999) asn1-test-suite(1) x682(682) added-id-path(29) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+CRATE-KIND ::= CLASS {
+   &code INTEGER (0..15) UNIQUE,
+   &Contents
+}
+
+Apple-Count ::= INTEGER (0..63)
+Crate-Note ::= VisibleString (SIZE (1..8))
+
+apples CRATE-KIND ::= { &code 1, &Contents Apple-Count }
+notes CRATE-KIND ::= { &code 3, &Contents Crate-Note }
+
+Crate-Kinds CRATE-KIND ::= { apples | notes }
+
+Added-Label ::= SEQUENCE {
+   ripe BOOLEAN,
+   ...,
+   label SEQUENCE {
+      code CRATE-KIND.&code ({Crate-Kinds})
+   },
+   contents CRATE-KIND.&Contents ({Crate-Kinds}{@label.code})
+}
+
+END

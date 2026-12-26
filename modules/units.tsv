@@ -8,7 +8,7 @@ x680/imports-by-reference	X.680 13.8, 13.9, 13.10, 13.11	An import whose module 
 x680/module-iri.asn	X.680 13.1, 13.8	A module identifier with an IRI
 x680/boolean-null.asn	X.680 17.11, 18.1, 18.3, 24.1, 24.3, 25.11, 25.12, 26.1, 28.1, 51.2.1, 51.2.2; X.697 20, 26	BOOLEAN and NULL
 x680/integer.asn	X.680 17.11, 19.1, 19.3, 19.4, 19.9, 19.11, 25.12, 50.1, 50.2, 50.4, 50.5, 51.2.1, 51.2.2, 51.4.1, 51.4.3, 51.4.4, 52.1; X.691 13; X.696 10; X.697 21	INTEGER ranges at every size edge of PER and OER, unbounded and semi-constrained, extensible
-x680/enumerated.asn	X.680 20.1, 20.3, 20.4, 20.5, 20.6, 20.8, 25.12, 51.2.1, 51.2.2, 52.1; X.691 14; X.696 11; X.697 22	ENUMERATED numbering, additions, more than 64 additions
+x680/enumerated.asn	X.680 6, 7.2, 20.1, 20.3, 20.4, 20.5, 20.6, 20.8, 25.12, 51.2.1, 51.2.2, 52.1; X.691 14; X.696 11; X.697 22	ENUMERATED numbering, additions, more than 64 additions
 x680/real.asn	X.680 21.1, 21.3, 21.5, 21.6, 21.8, 25.12, 50.1, 51.2.1, 51.2.2, 51.4.2, 51.4.3, 51.8.2, 51.8.5; X.691 15; X.696 12; X.697 23	REAL values, special values, base constraints, the binary32 and binary64 forms of OER
 x680/bit-string.asn	X.680 22.1, 22.3, 22.7, 22.9, 22.14, 22.15, 22.16, 22.17, 22.18, 25.12, 50.2, 50.4, 51.2.1, 51.2.2, 51.4.4, 51.5.1, 51.5.4; X.691 16; X.696 13; X.697 24	BIT STRING named bits, sizes and values
 x680/octet-string.asn	X.680 23.1, 23.3, 23.6, 23.7, 23.8, 25.12, 50.2, 50.4, 51.2.1, 51.2.2, 51.4.4, 51.5.1, 51.5.3, 51.5.4; X.691 17; X.696 14; X.697 25	OCTET STRING sizes and values
@@ -24,7 +24,7 @@ x680/time-types.asn	X.680 25.12, 38.1.1, 38.1.3, 38.4.1, 38.4.2, 38.4.3, 38.4.4,
 x680/sequence.asn	X.680 17.5, 17.6, 25.1, 25.11, 25.12, 25.18, 25.19, 25.20; X.691 19; X.696 16; X.697 27	SEQUENCE with OPTIONAL, DEFAULT and types written in place
 x680/set.asn	X.680 8.6, 27.1, 27.3, 27.6, 27.9, 52.1; X.690 10.3; X.691 21; X.696 18; X.697 29	SET and the canonical order of its components
 x680/lists.asn	X.680 25.12, 26.1, 26.3, 26.11, 26.12, 28.1, 28.3, 28.4, 28.5, 49.2, 49.5, 50.4, 51.4.4, 51.5.4, 51.8.2, 51.8.4; X.690 11.6; X.697 28, 30	SEQUENCE OF and SET OF: sizes, named elements, nesting, DER order
-x680/choice.asn	X.680 8.6, 25.12, 29.1, 29.3, 29.5, 29.7, 29.11, 31.2.7, 52.1; X.691 23; X.696 20; X.697 31	CHOICE: nesting, additions, more than 64 alternatives, index by tag order
+x680/choice.asn	X.680 6, 7.2, 8.6, 25.12, 29.1, 29.3, 29.5, 29.7, 29.11, 31.2.7, 52.1; X.691 23; X.696 20; X.697 31	CHOICE: nesting, additions, more than 64 alternatives, index by tag order
 x680/recursion.asn	X.680 16.1, 25.11, 29.12, 31.2.7	Recursive types, direct and through cycles
 x680/tags.asn	X.680 8.1, 8.2, 13.2, 13.3, 13.4, 25.2, 25.3, 25.4, 25.6.1, 25.8, 25.10, 29.2, 29.5, 31.2.1, 31.2.4, 31.2.6, 31.2.7, 49.4	Tag defaults, tag classes, implicit and explicit tags, large tag numbers
 x680/extensions.asn	X.680 6, 25.1, 25.13, 25.15, 25.16, 27.1, 29.1, 29.6, 50.4, 52.1, 52.2, 53.4	Extension additions, groups, version numbers, a second marker, exception identifiers
@@ -130,3 +130,21 @@ x681/syntax-keywords.asn	X.680 31.2.7; X.681 7.8, 7.9, 7.10, 9.8, 9.9, 9.11, 9.1
 x681/empty-object-sets.asn	X.680 31.2.7; X.681 12.3, 12.7, 12.9; X.682 10.7; X.683 9.5, 9.7	Object sets that begin with the extension marker, and object sets in place as actual parameters
 x683/object-arguments.asn	X.680 31.2.7; X.681 11.5, 12.8, 12.10, 14.1; X.682 10.3, 10.5, 10.6; X.683 8.3, 9.5, 9.7	An object parameter as the object set of a table constraint, and an object in place as an actual parameter
 x682/component-paths.asn	X.680 31.2.7; X.682 10.7, 10.8, 10.9, 10.10, 10.13, 10.20	Component relations whose referenced component is named by a path through nested sequences
+x682/contained-open-type-references.asn	X.681 14.2; X.682 10.7, 10.19, 10.21, 11.4	A contents constraint whose contained type two components together select
+x681/several-open-type-lists.asn	X.680 26.1; X.681 14.1, 14.2; X.682 10.7, 10.10, 10.15, 10.19	Several lists of open types in one sequence, with other referenced components and object sets
+x682/several-contained-lists.asn	X.680 26.1; X.681 14.2; X.682 10.7, 10.10, 10.15, 10.19, 11.4	Several lists of strings in one sequence, whose contained types other components select
+x681/open-type-list-alternatives.asn	X.680 26.1, 29.1; X.681 14.1, 14.2; X.682 10.10, 10.14, 10.19	A list of open types as an alternative of a choice, below the component that selects its type
+x682/id-after-open-type.asn	X.680 25.1; X.681 14.2; X.682 10.7, 10.10, 10.11, 10.19, 11.4	A referenced component that comes after the open type
+x682/optional-id.asn	X.680 25.1; X.681 14.2; X.682 10.7, 10.8, 10.10, 10.17, 10.18, 10.19, 11.4	A referenced component that may be absent, by itself or with the sequence around it
+x682/added-id.asn	X.680 25.1; X.681 14.2; X.682 10.7, 10.10, 10.19	An open type and its referenced component, both extension additions
+x682/added-id-path.asn	X.680 25.1; X.681 14.2; X.682 10.7, 10.8, 10.10, 10.19	An open type whose referenced component is inside an extension addition
+x682/ids-apart.asn	X.680 25.1; X.681 14.2; X.682 10.7, 10.8, 10.10, 10.19, 10.21	Two referenced components at different places that together select one object
+x681/types-in-place.asn	X.680 20.1, 25.1, 26.1; X.681 9.5, 11.5, 11.7, 12.10, 14.2; X.682 10.19	Types with a body written in the objects of a set
+x681/unconstrained-open-type-lists.asn	X.680 26.1; X.681 14.1, 14.2	Lists of open types with no table constraint
+x680/selection-in-place.asn	X.680 30.1, 30.3, 30.4, 31.2.7	Selection types from a choice written in place
+x683/selection-alone.asn	X.680 30.1, 30.4, 31.2.7; X.683 9.2, 9.7	Selection types of instances of a parameterized CHOICE, assigned by themselves
+x683/selection-of-dummy.asn	X.680 30.3, 30.4, 31.2.7; X.683 8.4, 9.2, 9.5, 9.7	A selection type in a parameterized type, from a CHOICE whose actual parameter is a dummy
+x680/integer-wide-bounds.asn	X.680 19.1, 51.4.1, 51.4.4; X.691 11.7, 13.2.3; X.696 10; X.697 21	INTEGER ranges with no upper bound, whose lower bound no 64 bits hold
+x680/old-strings.asn	X.680 41.1; X.690 8.23.5, 11.4; X.691 30.6; X.696 27.4; X.697 38.2	Characters of the registered sets above octet 127, in the string types that take their characters from the register
+x691/fragmented-lists.asn	X.691 11.2, 11.9.3.3, 11.9.3.8, 11.9.4.1, 11.9.4.2, 17.3, 17.8, 20.4, 20.6, 30.5; X.696 8.6, 17.2	Lists and strings of 16K units and more: an extensible size whose root ends below 64K, items and characters of no bits, and open types
+x683/bit-parameters.asn	X.680 22.1, 22.3, 22.7, 22.13, 22.15, 25.12; X.683 8.3, 9.5, 9.7	A named bit whose number is a dummy

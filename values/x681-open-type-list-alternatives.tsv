@@ -1,0 +1,4 @@
+module	type	label	jer
+FruitOpenTypeListAlternatives	Crate-Or-Empty	empty	{"code":1,"crate":{"empty":null}}
+FruitOpenTypeListAlternatives	Crate-Or-Empty	two-counts	{"code":1,"crate":{"contents":[42,5]}}
+FruitOpenTypeListAlternatives	Crate-Or-Empty	one-note	{"code":3,"crate":{"contents":["Hill"]}}

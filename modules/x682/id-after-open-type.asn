@@ -1,0 +1,42 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A referenced component that comes after the open type.
+-- Tests X.680 25.1; X.681 14.2; X.682 10.7, 10.10, 10.11, 10.19, 11.4.
+
+FruitIdAfterOpenType { joint-iso-itu-t example(999) asn1-test-suite(1) x682(682) id-after-open-type(26) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+CRATE-KIND ::= CLASS {
+   &code INTEGER (0..15) UNIQUE,
+   &Contents
+}
+
+Apple-Count ::= INTEGER (0..63)
+Crate-Note ::= VisibleString (SIZE (1..8))
+
+apples CRATE-KIND ::= { &code 1, &Contents Apple-Count }
+notes CRATE-KIND ::= { &code 3, &Contents Crate-Note }
+
+Crate-Kinds CRATE-KIND ::= { apples | notes }
+
+-- A referenced component is any component of the sequence (10.10, 10.11), here a later one.
+Late-Code ::= SEQUENCE {
+   contents CRATE-KIND.&Contents ({Crate-Kinds}{@code}),
+   code CRATE-KIND.&code ({Crate-Kinds})
+}
+
+Late-Label ::= SEQUENCE {
+   contents CRATE-KIND.&Contents ({Crate-Kinds}{@label.code}),
+   label SEQUENCE {
+      code CRATE-KIND.&code ({Crate-Kinds})
+   }
+}
+
+-- The open type is in a string (11.4).
+Late-Seal ::= SEQUENCE {
+   contents OCTET STRING (CONTAINING CRATE-KIND.&Contents ({Crate-Kinds}{@code})),
+   code CRATE-KIND.&code ({Crate-Kinds})
+}
+
+END

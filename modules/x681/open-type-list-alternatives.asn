@@ -1,0 +1,33 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A list of open types as an alternative of a choice, below the component that selects its type.
+-- Tests X.680 26.1, 29.1; X.681 14.1, 14.2; X.682 10.10, 10.14, 10.19.
+
+FruitOpenTypeListAlternatives { joint-iso-itu-t example(999) asn1-test-suite(1) x681(681) open-type-list-alternatives(23) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+CRATE-KIND ::= CLASS {
+   &code INTEGER (0..15) UNIQUE,
+   &Contents
+}
+
+Apple-Count ::= INTEGER (0..63)
+Crate-Note ::= VisibleString (SIZE (1..8))
+
+apples CRATE-KIND ::= { &code 1, &Contents Apple-Count }
+notes CRATE-KIND ::= { &code 3, &Contents Crate-Note }
+
+Crate-Kinds CRATE-KIND ::= { apples | notes }
+
+-- code is a component of the outermost sequence (10.10 a), and in no alternative of the choice
+-- (X.682 10.14).
+Crate-Or-Empty ::= SEQUENCE {
+   code CRATE-KIND.&code ({Crate-Kinds}),
+   crate CHOICE {
+      empty NULL,
+      contents SEQUENCE (SIZE (1..3)) OF CRATE-KIND.&Contents ({Crate-Kinds}{@code})
+   }
+}
+
+END

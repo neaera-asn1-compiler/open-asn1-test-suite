@@ -1,0 +1,44 @@
+module	type	label	encoding	octets	jer	clause
+FruitOldStrings	Teletex-Label	control-character	uper	04468C6967	"468C6967"	X.691 30.6, 11.9.3.6; X.696 27.3, 27.4 f; X.690 8.23.5, 11.4; X.697 38.2
+FruitOldStrings	Teletex-Label	control-character	aper	04468C6967	"468C6967"	X.691 30.6, 11.9.3.6; X.696 27.3, 27.4 f; X.690 8.23.5, 11.4; X.697 38.2
+FruitOldStrings	Teletex-Label	control-character	oer	04468C6967	"468C6967"	X.691 30.6, 11.9.3.6; X.696 27.3, 27.4 f; X.690 8.23.5, 11.4; X.697 38.2
+FruitOldStrings	Teletex-Label	control-character	der	1404468C6967	"468C6967"	X.691 30.6, 11.9.3.6; X.696 27.3, 27.4 f; X.690 8.23.5, 11.4; X.697 38.2
+FruitOldStrings	Videotex-Label	control-character	uper	0482466967	"82466967"	X.691 30.6, 11.9.3.6; X.696 27.3, 27.4 f; X.690 8.23.5, 11.4; X.697 38.2
+FruitOldStrings	Videotex-Label	control-character	aper	0482466967	"82466967"	X.691 30.6, 11.9.3.6; X.696 27.3, 27.4 f; X.690 8.23.5, 11.4; X.697 38.2
+FruitOldStrings	Videotex-Label	control-character	oer	0482466967	"82466967"	X.691 30.6, 11.9.3.6; X.696 27.3, 27.4 f; X.690 8.23.5, 11.4; X.697 38.2
+FruitOldStrings	Videotex-Label	control-character	der	150482466967	"82466967"	X.691 30.6, 11.9.3.6; X.696 27.3, 27.4 f; X.690 8.23.5, 11.4; X.697 38.2
+FruitOldStrings	Label-Pair	control-character	uper	018C80	{"teletex":"8C","ripe":true}	X.691 30.6, 11.9.3.6; X.696 27.3, 27.4 f; X.690 8.23.5, 11.4; X.697 38.2; X.691 19.4, 12; X.696 16.3, 9; X.690 8.9.2, 8.2.1, 8.2.2
+FruitOldStrings	Label-Pair	control-character	aper	018C80	{"teletex":"8C","ripe":true}	X.691 30.6, 11.9.3.6; X.696 27.3, 27.4 f; X.690 8.23.5, 11.4; X.697 38.2; X.691 19.4, 12; X.696 16.3, 9; X.690 8.9.2, 8.2.1, 8.2.2
+FruitOldStrings	Label-Pair	control-character	oer	018CFF	{"teletex":"8C","ripe":true}	X.691 30.6, 11.9.3.6; X.696 27.3, 27.4 f; X.690 8.23.5, 11.4; X.697 38.2; X.691 19.4, 12; X.696 16.3, 9; X.690 8.9.2, 8.2.1, 8.2.2
+FruitOldStrings	Label-Pair	control-character	der	300680018C8101FF	{"teletex":"8C","ripe":true}	X.691 30.6, 11.9.3.6; X.696 27.3, 27.4 f; X.690 8.23.5, 11.4; X.697 38.2; X.691 19.4, 12; X.696 16.3, 9; X.690 8.9.2, 8.2.1, 8.2.2
+FruitOldStrings	Teletex-Label	sample-minimal	cxer	<Teletex-Label/>	""	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2, 9.1.4; X.680 16.2, 41.9; X.697 38.2
+FruitOldStrings	Teletex-Label	sample-full	cxer	<Teletex-Label>abcdefgh</Teletex-Label>	"6162636465666768"	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2; X.680 16.2, 41.9; X.697 38.2
+FruitOldStrings	Teletex-Label	sample-random-0	cxer	<Teletex-Label>tja</Teletex-Label>	"746A61"	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2; X.680 16.2, 41.9; X.697 38.2
+FruitOldStrings	Teletex-Label	sample-random-1	cxer	<Teletex-Label>wgvn</Teletex-Label>	"7767766E"	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2; X.680 16.2, 41.9; X.697 38.2
+FruitOldStrings	Teletex-Label	sample-random-3	cxer	<Teletex-Label>jgsbdl</Teletex-Label>	"6A677362646C"	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2; X.680 16.2, 41.9; X.697 38.2
+FruitOldStrings	Teletex-Label	sample-random-4	cxer	<Teletex-Label>vp</Teletex-Label>	"7670"	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2; X.680 16.2, 41.9; X.697 38.2
+FruitOldStrings	Videotex-Label	sample-minimal	cxer	<Videotex-Label/>	""	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2, 9.1.4; X.680 16.2, 41.9; X.697 38.2
+FruitOldStrings	Videotex-Label	sample-full	cxer	<Videotex-Label>abcdefgh</Videotex-Label>	"6162636465666768"	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2; X.680 16.2, 41.9; X.697 38.2
+FruitOldStrings	Videotex-Label	sample-random-0	cxer	<Videotex-Label>tja</Videotex-Label>	"746A61"	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2; X.680 16.2, 41.9; X.697 38.2
+FruitOldStrings	Videotex-Label	sample-random-1	cxer	<Videotex-Label>wgvn</Videotex-Label>	"7767766E"	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2; X.680 16.2, 41.9; X.697 38.2
+FruitOldStrings	Videotex-Label	sample-random-3	cxer	<Videotex-Label>jgsbdl</Videotex-Label>	"6A677362646C"	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2; X.680 16.2, 41.9; X.697 38.2
+FruitOldStrings	Videotex-Label	sample-random-4	cxer	<Videotex-Label>vp</Videotex-Label>	"7670"	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2; X.680 16.2, 41.9; X.697 38.2
+FruitOldStrings	General-Label	sample-minimal	cxer	<General-Label/>	""	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2, 9.1.4; X.680 16.2, 41.9; X.697 38.2
+FruitOldStrings	General-Label	sample-full	cxer	<General-Label>abcdefgh</General-Label>	"6162636465666768"	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2; X.680 16.2, 41.9; X.697 38.2
+FruitOldStrings	General-Label	sample-random-0	cxer	<General-Label>tja</General-Label>	"746A61"	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2; X.680 16.2, 41.9; X.697 38.2
+FruitOldStrings	General-Label	sample-random-1	cxer	<General-Label>wgvn</General-Label>	"7767766E"	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2; X.680 16.2, 41.9; X.697 38.2
+FruitOldStrings	General-Label	sample-random-3	cxer	<General-Label>jgsbdl</General-Label>	"6A677362646C"	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2; X.680 16.2, 41.9; X.697 38.2
+FruitOldStrings	General-Label	sample-random-4	cxer	<General-Label>vp</General-Label>	"7670"	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2; X.680 16.2, 41.9; X.697 38.2
+FruitOldStrings	Graphic-Label	sample-minimal	cxer	<Graphic-Label/>	""	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2, 9.1.4; X.680 16.2, 41.9; X.697 38.2
+FruitOldStrings	Graphic-Label	sample-full	cxer	<Graphic-Label>abcdefgh</Graphic-Label>	"6162636465666768"	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2; X.680 16.2, 41.9; X.697 38.2
+FruitOldStrings	Graphic-Label	sample-random-0	cxer	<Graphic-Label>tja</Graphic-Label>	"746A61"	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2; X.680 16.2, 41.9; X.697 38.2
+FruitOldStrings	Graphic-Label	sample-random-1	cxer	<Graphic-Label>wgvn</Graphic-Label>	"7767766E"	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2; X.680 16.2, 41.9; X.697 38.2
+FruitOldStrings	Graphic-Label	sample-random-3	cxer	<Graphic-Label>jgsbdl</Graphic-Label>	"6A677362646C"	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2; X.680 16.2, 41.9; X.697 38.2
+FruitOldStrings	Graphic-Label	sample-random-4	cxer	<Graphic-Label>vp</Graphic-Label>	"7670"	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2; X.680 16.2, 41.9; X.697 38.2
+FruitOldStrings	Label-Pair	sample-minimal	cxer	<Label-Pair><teletex/><ripe><false/></ripe></Label-Pair>	{"teletex":"","ripe":false}	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2, 8.3.5, 9.1.4; X.680 16.2, 25.18, 41.9, 18.3, 17.13; X.697 27.3.2, 38.2, 20
+FruitOldStrings	Label-Pair	sample-full	cxer	<Label-Pair><teletex>abcdefgh</teletex><ripe><true/></ripe></Label-Pair>	{"teletex":"6162636465666768","ripe":true}	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2, 8.3.5, 9.1.4; X.680 16.2, 25.18, 41.9, 18.3, 17.13; X.697 27.3.2, 38.2, 20
+FruitOldStrings	Label-Pair	sample-random-0	cxer	<Label-Pair><teletex>tja</teletex><ripe><false/></ripe></Label-Pair>	{"teletex":"746A61","ripe":false}	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2, 8.3.5, 9.1.4; X.680 16.2, 25.18, 41.9, 18.3, 17.13; X.697 27.3.2, 38.2, 20
+FruitOldStrings	Label-Pair	sample-random-1	cxer	<Label-Pair><teletex>wgvn</teletex><ripe><true/></ripe></Label-Pair>	{"teletex":"7767766E","ripe":true}	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2, 8.3.5, 9.1.4; X.680 16.2, 25.18, 41.9, 18.3, 17.13; X.697 27.3.2, 38.2, 20
+FruitOldStrings	Label-Pair	sample-random-2	cxer	<Label-Pair><teletex/><ripe><true/></ripe></Label-Pair>	{"teletex":"","ripe":true}	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2, 8.3.5, 9.1.4; X.680 16.2, 25.18, 41.9, 18.3, 17.13; X.697 27.3.2, 38.2, 20
+FruitOldStrings	Label-Pair	sample-random-3	cxer	<Label-Pair><teletex>jgsbdl</teletex><ripe><true/></ripe></Label-Pair>	{"teletex":"6A677362646C","ripe":true}	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2, 8.3.5, 9.1.4; X.680 16.2, 25.18, 41.9, 18.3, 17.13; X.697 27.3.2, 38.2, 20
+FruitOldStrings	Label-Pair	sample-random-4	cxer	<Label-Pair><teletex>vp</teletex><ripe><true/></ripe></Label-Pair>	{"teletex":"7670","ripe":true}	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2, 8.3.5, 9.1.4; X.680 16.2, 25.18, 41.9, 18.3, 17.13; X.697 27.3.2, 38.2, 20

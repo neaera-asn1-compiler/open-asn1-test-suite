@@ -1,0 +1,5 @@
+module	type	label	jer
+FruitSeveralContainedLists	Sealed-Row	same-code	{"code":1,"lid-code":1,"crates":[{"containing":42},{"containing":7}],"lids":[{"containing":"Hill"}]}
+FruitSeveralContainedLists	Sealed-Row	other-codes	{"code":3,"lid-code":2,"crates":[{"containing":"Rose"}],"lids":[{"containing":9},{"containing":33}]}
+FruitSeveralContainedLists	Labeled-Row	same-code	{"label":{"code":1},"lid-label":{"code":1},"crates":[{"containing":42},{"containing":7}],"lids":[{"containing":"Hill"}]}
+FruitSeveralContainedLists	Labeled-Row	other-codes	{"label":{"code":3},"lid-label":{"code":2},"crates":[{"containing":"Rose"}],"lids":[{"containing":9},{"containing":33}]}

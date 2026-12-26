@@ -45,7 +45,9 @@ indefinite lengths, a string in pieces, the components of a SET in another order
 out in basic PER, a value of a later version of an extensible type, or an EXTENDED-XER document
 (`exer`, which has no canonical form) with the attributes, lists and other forms that the XER
 encoding instructions of the module call for, and the encoder's options of X.693.  Its `jer` is the
-value read.
+value read.  Where it is empty, the type has no name for the value: an item, an alternative or an object of
+a later version, or an open type that nothing constrains.  The decoder must read the octets without an error,
+and what it gives is not compared.
 A `reject` row is octets that are no encoding of a value of the type: a length past the end, a
 reserved length octet, an INTEGER in more octets than it needs, a number that is no item of an
 ENUMERATED, a choice index past the last alternative, or a value out of its constraints.  Its `jer`
@@ -73,6 +75,15 @@ The vectors follow one reading of each of these, and the rows cite its clauses.
   8.2.2 g hides an extensible constraint.  A contained subtype takes only the root of an extensible type,
   with no extension marker (X.680 51.3.3, 52.4), so `Fixed-Crate` of `x680/constraints.asn` has the
   constraint 2..12, which OER sees, though it doesn't see that of the type it is taken from.
+- X.690 11.7 and 11.8, which X.691 10.6.5 and X.696 31.11 take over, and X.693 9.10 and 9.11 give a
+  GeneralizedTime and a UTCTime one canonical form: in UTC, with seconds, a point, and no trailing zeros.  A
+  value given in another form is the same time, and a canonical encoder writes it in that form, as the
+  example of X.690 11.7.3 does with a fraction and 11.7.5 with midnight.  So in `x680/useful-types.asn` the
+  `jer` of some rows is a time with an offset or with no seconds, and the octets are those of the time in
+  UTC.  A local time without its offset has no such form, and is in no row.
+- X.681 12.9 lets a sender use an object that an extensible object set doesn't have.  X.691 8.4 and X.696
+  7.5 have a decoder read what a conforming sender may write, and the length of an open type says where it
+  ends, so the rows of `x681/extensible-sets.asn` in `decode-only/` with such an object must be read.
 - X.690 8.18.7 lets the sender of an EXTERNAL write data of whole octets as `octet-aligned` or
   `arbitrary`, and DER adds no rule.  The `der` rows of `x680/external.asn` list both encodings.  Data of
   bits that are no whole octets has one, `arbitrary` (8.18.8).

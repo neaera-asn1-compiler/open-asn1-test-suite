@@ -1,0 +1,25 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A selection type in a parameterized type, from a CHOICE whose actual parameter is a dummy.
+-- Tests X.680 30.3, 30.4, 31.2.7; X.683 8.4, 9.2, 9.5, 9.7.
+
+FruitSelectionOfDummy { joint-iso-itu-t example(999) asn1-test-suite(1) x683(683) selection-of-dummy(305) }
+DEFINITIONS ::= BEGIN
+
+Keep-Or-Drop{Item} ::= CHOICE {
+   drop [0] NULL,
+   keep [1] Item
+}
+
+Apple-Count ::= INTEGER (0..63)
+
+-- The dummy of Order takes the place of the dummy of Keep-Or-Drop (8.4, 9.7).
+Order{Fruit} ::= SEQUENCE {
+   amount keep < Keep-Or-Drop{Fruit},
+   urgent BOOLEAN
+}
+
+Apple-Order ::= Order{Apple-Count}
+
+END

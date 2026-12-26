@@ -1,0 +1,45 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A referenced component that may be absent, by itself or with the sequence around it.
+-- Tests X.680 25.1; X.681 14.2; X.682 10.7, 10.8, 10.10, 10.17, 10.18, 10.19, 11.4.
+
+FruitOptionalId { joint-iso-itu-t example(999) asn1-test-suite(1) x682(682) optional-id(27) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+CRATE-KIND ::= CLASS {
+   &code INTEGER (0..15) UNIQUE,
+   &Contents
+}
+
+Apple-Count ::= INTEGER (0..63)
+Crate-Note ::= VisibleString (SIZE (1..8))
+
+apples CRATE-KIND ::= { &code 1, &Contents Apple-Count }
+notes CRATE-KIND ::= { &code 3, &Contents Crate-Note }
+
+Crate-Kinds CRATE-KIND ::= { apples | notes }
+
+-- Without code, contents is absent too (10.17, 10.18).
+Loose-Crate ::= SEQUENCE {
+   code CRATE-KIND.&code ({Crate-Kinds}) OPTIONAL,
+   contents CRATE-KIND.&Contents ({Crate-Kinds}{@code}) OPTIONAL
+}
+
+-- The code is absent with the label around it.
+Loose-Label ::= SEQUENCE {
+   label SEQUENCE {
+      code CRATE-KIND.&code ({Crate-Kinds})
+   } OPTIONAL,
+   contents CRATE-KIND.&Contents ({Crate-Kinds}{@label.code}) OPTIONAL
+}
+
+-- The open type is in a string (11.4).
+Loose-Seal ::= SEQUENCE {
+   label SEQUENCE {
+      code CRATE-KIND.&code ({Crate-Kinds})
+   } OPTIONAL,
+   contents OCTET STRING (CONTAINING CRATE-KIND.&Contents ({Crate-Kinds}{@label.code})) OPTIONAL
+}
+
+END

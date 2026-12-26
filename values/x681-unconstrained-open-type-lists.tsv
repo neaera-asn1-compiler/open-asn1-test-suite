@@ -1,0 +1,3 @@
+module	type	label	jer
+FruitUnconstrainedOpenTypeLists	Any-Row	empty	[]
+FruitUnconstrainedOpenTypeLists	Loose-Stack	empty	{"count":5,"row":[]}

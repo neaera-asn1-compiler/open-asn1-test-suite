@@ -1,0 +1,3 @@
+module	type	label	jer
+FruitAddedIdPath	Added-Label	apples	{"ripe":true,"label":{"code":1},"contents":42}
+FruitAddedIdPath	Added-Label	notes	{"ripe":true,"label":{"code":3},"contents":"Hill"}

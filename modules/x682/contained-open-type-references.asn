@@ -1,0 +1,39 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- A contents constraint whose contained type two components together select.
+-- Tests X.681 14.2; X.682 10.7, 10.19, 10.21, 11.4.
+
+FruitContainedOpenTypeReferences { joint-iso-itu-t example(999) asn1-test-suite(1) x682(682) contained-open-type-references(24) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+MARKET-GRADE ::= CLASS {
+   &market INTEGER (0..3),
+   &grade INTEGER (0..7),
+   &Detail
+}
+
+Bruise-Count ::= INTEGER (0..15)
+Export-Note ::= VisibleString (SIZE (1..8))
+
+home-bruised MARKET-GRADE ::= { &market 0, &grade 1, &Detail Bruise-Count }
+home-noted MARKET-GRADE ::= { &market 0, &grade 2, &Detail Export-Note }
+export-noted MARKET-GRADE ::= { &market 1, &grade 1, &Detail Export-Note }
+
+Market-Grades MARKET-GRADE ::= { home-bruised | home-noted | export-noted }
+
+-- The row is the one whose &market and &grade are market and grade (10.19 a, 10.21), and it gives the
+-- type of the value in the string (11.4).  Grade 1 selects two objects alone.
+Octet-Lot ::= SEQUENCE {
+   market MARKET-GRADE.&market ({Market-Grades}),
+   grade MARKET-GRADE.&grade ({Market-Grades}),
+   detail OCTET STRING (CONTAINING MARKET-GRADE.&Detail ({Market-Grades}{@market, @grade}))
+}
+
+Bit-Lot ::= SEQUENCE {
+   market MARKET-GRADE.&market ({Market-Grades}),
+   grade MARKET-GRADE.&grade ({Market-Grades}),
+   detail BIT STRING (CONTAINING MARKET-GRADE.&Detail ({Market-Grades}{@market, @grade}))
+}
+
+END

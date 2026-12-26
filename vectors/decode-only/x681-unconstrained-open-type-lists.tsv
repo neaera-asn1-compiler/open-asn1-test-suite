@@ -1,0 +1,9 @@
+module	type	label	encoding	octets	jer	clause
+FruitUnconstrainedOpenTypeLists	Any-Row	two-items	uper	0201A8047234ECD8		X.681 14.2; X.691 20.6, 11.9.3.6, 11.2
+FruitUnconstrainedOpenTypeLists	Any-Row	two-items	aper	0201A8056048696C6C		X.681 14.2; X.691 20.6, 11.9.3.6, 11.2
+FruitUnconstrainedOpenTypeLists	Any-Row	two-items	oer	0102012A050448696C6C		X.681 14.2; X.696 17, 30
+FruitUnconstrainedOpenTypeLists	Any-Row	two-items	ber	300902012A1A0448696C6C		X.681 14.2; X.690 8.10, 8.15
+FruitUnconstrainedOpenTypeLists	Loose-Stack	two-items	uper	90201A8047234ECD80		X.681 14.2; X.691 20.6, 11.9.3.6, 11.2, 19, 13.2.5
+FruitUnconstrainedOpenTypeLists	Loose-Stack	two-items	aper	900201A8056048696C6C		X.681 14.2; X.691 20.6, 11.9.3.6, 11.2, 19, 13.2.5
+FruitUnconstrainedOpenTypeLists	Loose-Stack	two-items	oer	090102012A050448696C6C		X.681 14.2; X.696 17, 30, 16, 10.3 a
+FruitUnconstrainedOpenTypeLists	Loose-Stack	two-items	ber	300E800109A10902012A1A0448696C6C		X.681 14.2; X.690 8.10, 8.15, 8.9, 8.3

@@ -1,0 +1,81 @@
+module	type	label	encoding	octets	jer	clause
+FruitIntegerWideBounds	From-Signed-Top	lower-bound	uper	0100	9223372036854775808	X.691 13.2.3, 13.2.6 b, 11.7.4, 11.3.6; X.690 8.3.3, 8.3.2; X.696 10.3 e, 31.4; X.697 21
+FruitIntegerWideBounds	From-Signed-Top	lower-bound	aper	0100	9223372036854775808	X.691 13.2.3, 13.2.6 b, 11.7.4, 11.3.6; X.690 8.3.3, 8.3.2; X.696 10.3 e, 31.4; X.697 21
+FruitIntegerWideBounds	From-Signed-Top	lower-bound	oer	088000000000000000	9223372036854775808	X.691 13.2.3, 13.2.6 b, 11.7.4, 11.3.6; X.690 8.3.3, 8.3.2; X.696 10.3 e, 31.4; X.697 21
+FruitIntegerWideBounds	From-Signed-Top	lower-bound	der	0209008000000000000000	9223372036854775808	X.691 13.2.3, 13.2.6 b, 11.7.4, 11.3.6; X.690 8.3.3, 8.3.2; X.696 10.3 e, 31.4; X.697 21
+FruitIntegerWideBounds	From-Signed-Top	lower-bound	cxer	<From-Signed-Top>9223372036854775808</From-Signed-Top>	9223372036854775808	X.693 8.3.1, 9.1.1, 9.1.2, 8.3.6; X.680 16.2, 19.9; X.697 21
+FruitIntegerWideBounds	From-Signed-Top	two-octets	uper	020102	9223372036854776066	X.691 13.2.3, 13.2.6 b, 11.7.4, 11.3.6; X.690 8.3.3, 8.3.2; X.696 10.3 e, 31.4; X.697 21
+FruitIntegerWideBounds	From-Signed-Top	two-octets	aper	020102	9223372036854776066	X.691 13.2.3, 13.2.6 b, 11.7.4, 11.3.6; X.690 8.3.3, 8.3.2; X.696 10.3 e, 31.4; X.697 21
+FruitIntegerWideBounds	From-Signed-Top	two-octets	oer	088000000000000102	9223372036854776066	X.691 13.2.3, 13.2.6 b, 11.7.4, 11.3.6; X.690 8.3.3, 8.3.2; X.696 10.3 e, 31.4; X.697 21
+FruitIntegerWideBounds	From-Signed-Top	two-octets	der	0209008000000000000102	9223372036854776066	X.691 13.2.3, 13.2.6 b, 11.7.4, 11.3.6; X.690 8.3.3, 8.3.2; X.696 10.3 e, 31.4; X.697 21
+FruitIntegerWideBounds	From-Signed-Top	two-octets	cxer	<From-Signed-Top>9223372036854776066</From-Signed-Top>	9223372036854776066	X.693 8.3.1, 9.1.1, 9.1.2, 8.3.6; X.680 16.2, 19.9; X.697 21
+FruitIntegerWideBounds	From-Unsigned-Top	lower-bound	uper	0100	18446744073709551616	X.691 13.2.3, 13.2.6 b, 11.7.4, 11.3.6; X.690 8.3.3; X.696 10.3 e, 31.4; X.697 21
+FruitIntegerWideBounds	From-Unsigned-Top	lower-bound	aper	0100	18446744073709551616	X.691 13.2.3, 13.2.6 b, 11.7.4, 11.3.6; X.690 8.3.3; X.696 10.3 e, 31.4; X.697 21
+FruitIntegerWideBounds	From-Unsigned-Top	lower-bound	oer	09010000000000000000	18446744073709551616	X.691 13.2.3, 13.2.6 b, 11.7.4, 11.3.6; X.690 8.3.3; X.696 10.3 e, 31.4; X.697 21
+FruitIntegerWideBounds	From-Unsigned-Top	lower-bound	der	0209010000000000000000	18446744073709551616	X.691 13.2.3, 13.2.6 b, 11.7.4, 11.3.6; X.690 8.3.3; X.696 10.3 e, 31.4; X.697 21
+FruitIntegerWideBounds	From-Unsigned-Top	lower-bound	cxer	<From-Unsigned-Top>18446744073709551616</From-Unsigned-Top>	18446744073709551616	X.693 8.3.1, 9.1.1, 9.1.2, 8.3.6; X.680 16.2, 19.9; X.697 21
+FruitIntegerWideBounds	From-Unsigned-Top	two-octets	uper	020102	18446744073709551874	X.691 13.2.3, 13.2.6 b, 11.7.4, 11.3.6; X.690 8.3.3; X.696 10.3 e, 31.4; X.697 21
+FruitIntegerWideBounds	From-Unsigned-Top	two-octets	aper	020102	18446744073709551874	X.691 13.2.3, 13.2.6 b, 11.7.4, 11.3.6; X.690 8.3.3; X.696 10.3 e, 31.4; X.697 21
+FruitIntegerWideBounds	From-Unsigned-Top	two-octets	oer	09010000000000000102	18446744073709551874	X.691 13.2.3, 13.2.6 b, 11.7.4, 11.3.6; X.690 8.3.3; X.696 10.3 e, 31.4; X.697 21
+FruitIntegerWideBounds	From-Unsigned-Top	two-octets	der	0209010000000000000102	18446744073709551874	X.691 13.2.3, 13.2.6 b, 11.7.4, 11.3.6; X.690 8.3.3; X.696 10.3 e, 31.4; X.697 21
+FruitIntegerWideBounds	From-Unsigned-Top	two-octets	cxer	<From-Unsigned-Top>18446744073709551874</From-Unsigned-Top>	18446744073709551874	X.693 8.3.1, 9.1.1, 9.1.2, 8.3.6; X.680 16.2, 19.9; X.697 21
+FruitIntegerWideBounds	From-Signed-Low	lower-bound	uper	0100	-9223372036854775809	X.691 13.2.3, 13.2.6 b, 11.7.4, 11.3.6; X.690 8.3.3, 8.3.2; X.696 10.4 e, 31.4; X.697 21
+FruitIntegerWideBounds	From-Signed-Low	lower-bound	aper	0100	-9223372036854775809	X.691 13.2.3, 13.2.6 b, 11.7.4, 11.3.6; X.690 8.3.3, 8.3.2; X.696 10.4 e, 31.4; X.697 21
+FruitIntegerWideBounds	From-Signed-Low	lower-bound	oer	09FF7FFFFFFFFFFFFFFF	-9223372036854775809	X.691 13.2.3, 13.2.6 b, 11.7.4, 11.3.6; X.690 8.3.3, 8.3.2; X.696 10.4 e, 31.4; X.697 21
+FruitIntegerWideBounds	From-Signed-Low	lower-bound	der	0209FF7FFFFFFFFFFFFFFF	-9223372036854775809	X.691 13.2.3, 13.2.6 b, 11.7.4, 11.3.6; X.690 8.3.3, 8.3.2; X.696 10.4 e, 31.4; X.697 21
+FruitIntegerWideBounds	From-Signed-Low	lower-bound	cxer	<From-Signed-Low>-9223372036854775809</From-Signed-Low>	-9223372036854775809	X.693 8.3.1, 9.1.1, 9.1.2, 8.3.6; X.680 16.2, 19.9; X.697 21
+FruitIntegerWideBounds	From-Signed-Low	two-octets	uper	020102	-9223372036854775551	X.691 13.2.3, 13.2.6 b, 11.7.4, 11.3.6; X.690 8.3.3; X.696 10.4 e, 31.4; X.697 21
+FruitIntegerWideBounds	From-Signed-Low	two-octets	aper	020102	-9223372036854775551	X.691 13.2.3, 13.2.6 b, 11.7.4, 11.3.6; X.690 8.3.3; X.696 10.4 e, 31.4; X.697 21
+FruitIntegerWideBounds	From-Signed-Low	two-octets	oer	088000000000000101	-9223372036854775551	X.691 13.2.3, 13.2.6 b, 11.7.4, 11.3.6; X.690 8.3.3; X.696 10.4 e, 31.4; X.697 21
+FruitIntegerWideBounds	From-Signed-Low	two-octets	der	02088000000000000101	-9223372036854775551	X.691 13.2.3, 13.2.6 b, 11.7.4, 11.3.6; X.690 8.3.3; X.696 10.4 e, 31.4; X.697 21
+FruitIntegerWideBounds	From-Signed-Low	two-octets	cxer	<From-Signed-Low>-9223372036854775551</From-Signed-Low>	-9223372036854775551	X.693 8.3.1, 9.1.1, 9.1.2, 8.3.6; X.680 16.2, 19.9; X.697 21
+FruitIntegerWideBounds	From-Signed-Low	five	uper	088000000000000006	5	X.691 13.2.3, 13.2.6 b, 11.7.4, 11.3.6; X.690 8.3.3; X.696 10.4 e, 31.4; X.697 21
+FruitIntegerWideBounds	From-Signed-Low	five	aper	088000000000000006	5	X.691 13.2.3, 13.2.6 b, 11.7.4, 11.3.6; X.690 8.3.3; X.696 10.4 e, 31.4; X.697 21
+FruitIntegerWideBounds	From-Signed-Low	five	oer	0105	5	X.691 13.2.3, 13.2.6 b, 11.7.4, 11.3.6; X.690 8.3.3; X.696 10.4 e, 31.4; X.697 21
+FruitIntegerWideBounds	From-Signed-Low	five	der	020105	5	X.691 13.2.3, 13.2.6 b, 11.7.4, 11.3.6; X.690 8.3.3; X.696 10.4 e, 31.4; X.697 21
+FruitIntegerWideBounds	From-Signed-Low	five	cxer	<From-Signed-Low>5</From-Signed-Low>	5	X.693 8.3.1, 9.1.1, 9.1.2, 8.3.6; X.680 16.2, 19.9; X.697 21
+FruitIntegerWideBounds	From-Signed-Top	sample-minimal	uper	0100	9223372036854775808	confirmed by independent implementations; X.691 13; X.697 21
+FruitIntegerWideBounds	From-Signed-Top	sample-minimal	aper	0100	9223372036854775808	confirmed by independent implementations; X.691 13; X.697 21
+FruitIntegerWideBounds	From-Signed-Top	sample-minimal	oer	088000000000000000	9223372036854775808	confirmed by independent implementations; X.696 10; X.697 21
+FruitIntegerWideBounds	From-Signed-Top	sample-minimal	der	0209008000000000000000	9223372036854775808	confirmed by independent implementations; X.690 8.3.3, 8.3.2; X.697 21
+FruitIntegerWideBounds	From-Signed-Top	sample-minimal	cxer	<From-Signed-Top>9223372036854775808</From-Signed-Top>	9223372036854775808	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2, 8.3.6; X.680 16.2, 19.9; X.697 21
+FruitIntegerWideBounds	From-Unsigned-Top	sample-minimal	uper	0100	18446744073709551616	confirmed by independent implementations; X.691 13; X.697 21
+FruitIntegerWideBounds	From-Unsigned-Top	sample-minimal	aper	0100	18446744073709551616	confirmed by independent implementations; X.691 13; X.697 21
+FruitIntegerWideBounds	From-Unsigned-Top	sample-minimal	oer	09010000000000000000	18446744073709551616	confirmed by independent implementations; X.696 10; X.697 21
+FruitIntegerWideBounds	From-Unsigned-Top	sample-minimal	der	0209010000000000000000	18446744073709551616	confirmed by independent implementations; X.690 8.3.3; X.697 21
+FruitIntegerWideBounds	From-Unsigned-Top	sample-minimal	cxer	<From-Unsigned-Top>18446744073709551616</From-Unsigned-Top>	18446744073709551616	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2, 8.3.6; X.680 16.2, 19.9; X.697 21
+FruitIntegerWideBounds	From-Signed-Low	sample-minimal	uper	088000000000000001	0	confirmed by independent implementations; X.691 13; X.697 21
+FruitIntegerWideBounds	From-Signed-Low	sample-minimal	aper	088000000000000001	0	confirmed by independent implementations; X.691 13; X.697 21
+FruitIntegerWideBounds	From-Signed-Low	sample-minimal	oer	0100	0	confirmed by independent implementations; X.696 10; X.697 21
+FruitIntegerWideBounds	From-Signed-Low	sample-minimal	der	020100	0	confirmed by independent implementations; X.690 8.3.3, 8.3.1; X.697 21
+FruitIntegerWideBounds	From-Signed-Low	sample-minimal	cxer	<From-Signed-Low>0</From-Signed-Low>	0	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2, 8.3.6; X.680 16.2, 19.9; X.697 21
+FruitIntegerWideBounds	From-Signed-Low	sample-full	uper	08800000000000002B	42	confirmed by independent implementations; X.691 13; X.697 21
+FruitIntegerWideBounds	From-Signed-Low	sample-full	aper	08800000000000002B	42	confirmed by independent implementations; X.691 13; X.697 21
+FruitIntegerWideBounds	From-Signed-Low	sample-full	oer	012A	42	confirmed by independent implementations; X.696 10; X.697 21
+FruitIntegerWideBounds	From-Signed-Low	sample-full	der	02012A	42	confirmed by independent implementations; X.690 8.3.3; X.697 21
+FruitIntegerWideBounds	From-Signed-Low	sample-full	cxer	<From-Signed-Low>42</From-Signed-Low>	42	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2, 8.3.6; X.680 16.2, 19.9; X.697 21
+FruitIntegerWideBounds	From-Signed-Low	sample-random-0	uper	0880000000000000F3	242	confirmed by independent implementations; X.691 13; X.697 21
+FruitIntegerWideBounds	From-Signed-Low	sample-random-0	aper	0880000000000000F3	242	confirmed by independent implementations; X.691 13; X.697 21
+FruitIntegerWideBounds	From-Signed-Low	sample-random-0	oer	0200F2	242	confirmed by independent implementations; X.696 10; X.697 21
+FruitIntegerWideBounds	From-Signed-Low	sample-random-0	der	020200F2	242	confirmed by independent implementations; X.690 8.3.3, 8.3.2; X.697 21
+FruitIntegerWideBounds	From-Signed-Low	sample-random-0	cxer	<From-Signed-Low>242</From-Signed-Low>	242	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2, 8.3.6; X.680 16.2, 19.9; X.697 21
+FruitIntegerWideBounds	From-Signed-Low	sample-random-1	uper	0880000000000001E4	483	confirmed by independent implementations; X.691 13; X.697 21
+FruitIntegerWideBounds	From-Signed-Low	sample-random-1	aper	0880000000000001E4	483	confirmed by independent implementations; X.691 13; X.697 21
+FruitIntegerWideBounds	From-Signed-Low	sample-random-1	oer	0201E3	483	confirmed by independent implementations; X.696 10; X.697 21
+FruitIntegerWideBounds	From-Signed-Low	sample-random-1	der	020201E3	483	confirmed by independent implementations; X.690 8.3.3; X.697 21
+FruitIntegerWideBounds	From-Signed-Low	sample-random-1	cxer	<From-Signed-Low>483</From-Signed-Low>	483	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2, 8.3.6; X.680 16.2, 19.9; X.697 21
+FruitIntegerWideBounds	From-Signed-Low	sample-random-2	uper	087FFFFFFFFFFFFF28	-217	confirmed by independent implementations; X.691 13; X.697 21
+FruitIntegerWideBounds	From-Signed-Low	sample-random-2	aper	087FFFFFFFFFFFFF28	-217	confirmed by independent implementations; X.691 13; X.697 21
+FruitIntegerWideBounds	From-Signed-Low	sample-random-2	oer	02FF27	-217	confirmed by independent implementations; X.696 10; X.697 21
+FruitIntegerWideBounds	From-Signed-Low	sample-random-2	der	0202FF27	-217	confirmed by independent implementations; X.690 8.3.3, 8.3.2; X.697 21
+FruitIntegerWideBounds	From-Signed-Low	sample-random-2	cxer	<From-Signed-Low>-217</From-Signed-Low>	-217	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2, 8.3.6; X.680 16.2, 19.9; X.697 21
+FruitIntegerWideBounds	From-Signed-Low	sample-random-3	uper	087FFFFFFFFFFFFDD5	-556	confirmed by independent implementations; X.691 13; X.697 21
+FruitIntegerWideBounds	From-Signed-Low	sample-random-3	aper	087FFFFFFFFFFFFDD5	-556	confirmed by independent implementations; X.691 13; X.697 21
+FruitIntegerWideBounds	From-Signed-Low	sample-random-3	oer	02FDD4	-556	confirmed by independent implementations; X.696 10; X.697 21
+FruitIntegerWideBounds	From-Signed-Low	sample-random-3	der	0202FDD4	-556	confirmed by independent implementations; X.690 8.3.3; X.697 21
+FruitIntegerWideBounds	From-Signed-Low	sample-random-3	cxer	<From-Signed-Low>-556</From-Signed-Low>	-556	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2, 8.3.6; X.680 16.2, 19.9; X.697 21
+FruitIntegerWideBounds	From-Signed-Low	sample-random-4	uper	088000000000000062	97	confirmed by independent implementations; X.691 13; X.697 21
+FruitIntegerWideBounds	From-Signed-Low	sample-random-4	aper	088000000000000062	97	confirmed by independent implementations; X.691 13; X.697 21
+FruitIntegerWideBounds	From-Signed-Low	sample-random-4	oer	0161	97	confirmed by independent implementations; X.696 10; X.697 21
+FruitIntegerWideBounds	From-Signed-Low	sample-random-4	der	020161	97	confirmed by independent implementations; X.690 8.3.3; X.697 21
+FruitIntegerWideBounds	From-Signed-Low	sample-random-4	cxer	<From-Signed-Low>97</From-Signed-Low>	97	confirmed by independent implementations; X.693 8.3.1, 9.1.1, 9.1.2, 8.3.6; X.680 16.2, 19.9; X.697 21

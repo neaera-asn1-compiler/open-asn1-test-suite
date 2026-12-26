@@ -1,0 +1,38 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- Lists and strings of 16K units and more: an extensible size whose root ends below 64K, items and
+-- characters of no bits, and open types.
+-- Tests X.691 11.2, 11.9.3.3, 11.9.3.8, 11.9.4.1, 11.9.4.2, 17.3, 17.8, 20.4, 20.6, 30.5; X.696 8.6,
+-- 17.2.
+
+FruitFragmentedLists { joint-iso-itu-t example(999) asn1-test-suite(1) x691(691) fragmented-lists(120) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+-- The root of the size ends from 16K to below 64K.  In the root the length is a constrained whole number,
+-- never in fragments (20.4, 11.9.3.3, 11.9.4.1), and outside it a semi-constrained one (20.4).
+Ripe-Checks ::= SEQUENCE (SIZE (0..20000, ...)) OF BOOLEAN
+Juice-Log ::= OCTET STRING (SIZE (0..20000, ...))
+
+-- The items take no bits, nor do the characters in unaligned PER, but their count is in fragments
+-- (11.9.3.8).  In aligned PER a character has one bit (30.5.2).
+Empty-Trays ::= SEQUENCE OF NULL
+One-Letter ::= IA5String (FROM ("a"))
+
+CRATE-KIND ::= CLASS {
+   &code INTEGER (0..15) UNIQUE,
+   &Contents
+}
+
+ripe-marks CRATE-KIND ::= { &code 1, &Contents BOOLEAN }
+seed-counts CRATE-KIND ::= { &code 2, &Contents INTEGER (0..63) }
+
+Crate-Kinds CRATE-KIND ::= { ripe-marks | seed-counts }
+
+-- Each item is an open type, a field with a length of its own (11.2).
+Crate-Row ::= SEQUENCE {
+   code CRATE-KIND.&code ({Crate-Kinds}),
+   contents SEQUENCE OF CRATE-KIND.&Contents ({Crate-Kinds}{@code})
+}
+
+END

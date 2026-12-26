@@ -1,0 +1,4 @@
+module	type	label	jer
+FruitOldStrings	Teletex-Label	control-character	"468C6967"
+FruitOldStrings	Videotex-Label	control-character	"82466967"
+FruitOldStrings	Label-Pair	control-character	{"teletex":"8C","ripe":true}

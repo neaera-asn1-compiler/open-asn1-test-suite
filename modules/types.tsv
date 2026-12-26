@@ -141,8 +141,8 @@ x680/enumerated.asn	FruitEnumerated	Box-Size	X.680 20.4, 20.5
 x680/enumerated.asn	FruitEnumerated	Color	X.680 20.1, 20.3
 x680/enumerated.asn	FruitEnumerated	Grade	X.680 20.1
 x680/enumerated.asn	FruitEnumerated	Only-Kiwi	X.680 20.1
-x680/enumerated.asn	FruitEnumerated	Peel	X.680 20.1, 52.1
-x680/enumerated.asn	FruitEnumerated	Season	X.680 20.5, 20.6
+x680/enumerated.asn	FruitEnumerated	Peel	X.680 6, 7.2, 20.1, 52.1
+x680/enumerated.asn	FruitEnumerated	Season	X.680 6, 7.2, 20.5, 20.6, 52.1
 x680/enumerated.asn	FruitEnumerated	Stall-Fruit	X.680 20.3
 x680/enumerated.asn	FruitEnumerated	Stall-Sign	X.680 20.8, 25.12
 x680/enumerated.asn	FruitEnumerated	Varietal	X.680 20.4, 20.6
@@ -338,7 +338,7 @@ x680/choice.asn	FruitChoice	Lunch-Box	X.680 25.12, 29.11, 31.2.7 c
 x680/choice.asn	FruitChoice	Only-Plum	X.680 29.1
 x680/choice.asn	FruitChoice	Snack	X.680 29.1, 29.5
 x680/choice.asn	FruitChoice	Spread	X.680 29.1, 52.1
-x680/choice.asn	FruitChoice	Topping	X.680 29.1, 52.1
+x680/choice.asn	FruitChoice	Topping	X.680 6, 7.2, 29.1, 52.1
 x680/choice.asn	FruitChoiceTags	Nested-Snack	X.680 8.6, 29.3
 x680/choice.asn	FruitChoiceTags	Tagged-Snack	X.680 8.6, 29.3
 x680/choice.asn	FruitChoiceTags	Tagged-Spread	X.680 8.6, 29.7
@@ -866,3 +866,65 @@ x683/object-arguments.asn	FruitObjectArguments	Pick-Seal	X.683 8.3 c, 9.5, 9.7; 
 x683/object-arguments.asn	FruitObjectArguments	Stem-Seal	X.683 8.3 c, 9.5, 9.7; X.681 11.5, 12.10 a, 14.1; X.682 10.3, 10.6 a; X.680 31.2.7 c
 x682/component-paths.asn	FruitComponentPaths	Box	X.682 10.8, 10.9, 10.10 a, 10.13, 10.20; X.680 31.2.7 c
 x682/component-paths.asn	FruitComponentPaths	Pallet	X.682 10.8, 10.9, 10.10 a, 10.13, 10.20; X.680 31.2.7 c
+x682/contained-open-type-references.asn	FruitContainedOpenTypeReferences	Bit-Lot	X.682 10.7, 10.19, 10.21, 11.4; X.681 14.2
+x682/contained-open-type-references.asn	FruitContainedOpenTypeReferences	Bruise-Count	-
+x682/contained-open-type-references.asn	FruitContainedOpenTypeReferences	Export-Note	-
+x682/contained-open-type-references.asn	FruitContainedOpenTypeReferences	Octet-Lot	X.682 10.7, 10.19, 10.21, 11.4; X.681 14.2
+x681/several-open-type-lists.asn	FruitSeveralOpenTypeLists	Apple-Count	-
+x681/several-open-type-lists.asn	FruitSeveralOpenTypeLists	Crate-Note	-
+x681/several-open-type-lists.asn	FruitSeveralOpenTypeLists	Double-Row	X.681 14.1, 14.2; X.682 10.7, 10.10 a, 10.15, 10.19; X.680 26.1
+x681/several-open-type-lists.asn	FruitSeveralOpenTypeLists	Lidded-Crate	X.681 14.1, 14.2; X.682 10.7, 10.10 a, 10.15, 10.19; X.680 26.1
+x681/several-open-type-lists.asn	FruitSeveralOpenTypeLists	Lidded-Row	X.681 14.1, 14.2; X.682 10.7, 10.10 a, 10.15, 10.19; X.680 26.1
+x681/several-open-type-lists.asn	FruitSeveralOpenTypeLists	Two-Rows	X.681 14.1, 14.2; X.682 10.7, 10.10 a, 10.15, 10.19; X.680 26.1
+x682/several-contained-lists.asn	FruitSeveralContainedLists	Apple-Count	-
+x682/several-contained-lists.asn	FruitSeveralContainedLists	Crate-Note	-
+x682/several-contained-lists.asn	FruitSeveralContainedLists	Labeled-Row	X.682 10.7, 10.10 a, 10.15, 10.19, 11.4; X.681 14.2; X.680 26.1
+x682/several-contained-lists.asn	FruitSeveralContainedLists	Sealed-Row	X.682 10.7, 10.10 a, 10.15, 10.19, 11.4; X.681 14.2; X.680 26.1
+x681/open-type-list-alternatives.asn	FruitOpenTypeListAlternatives	Apple-Count	-
+x681/open-type-list-alternatives.asn	FruitOpenTypeListAlternatives	Crate-Note	-
+x681/open-type-list-alternatives.asn	FruitOpenTypeListAlternatives	Crate-Or-Empty	X.681 14.1, 14.2; X.682 10.10 a, 10.14, 10.19; X.680 26.1, 29.1
+x682/id-after-open-type.asn	FruitIdAfterOpenType	Apple-Count	-
+x682/id-after-open-type.asn	FruitIdAfterOpenType	Crate-Note	-
+x682/id-after-open-type.asn	FruitIdAfterOpenType	Late-Code	X.682 10.7, 10.10 a, 10.11, 10.19; X.681 14.2; X.680 25.1
+x682/id-after-open-type.asn	FruitIdAfterOpenType	Late-Label	X.682 10.7, 10.10 a, 10.11, 10.19; X.681 14.2; X.680 25.1
+x682/id-after-open-type.asn	FruitIdAfterOpenType	Late-Seal	X.682 10.7, 10.10 a, 10.11, 10.19, 11.4; X.681 14.2; X.680 25.1
+x682/optional-id.asn	FruitOptionalId	Apple-Count	-
+x682/optional-id.asn	FruitOptionalId	Crate-Note	-
+x682/optional-id.asn	FruitOptionalId	Loose-Crate	X.682 10.7, 10.10 a, 10.17, 10.18, 10.19; X.681 14.2; X.680 25.1
+x682/optional-id.asn	FruitOptionalId	Loose-Label	X.682 10.7, 10.8, 10.10 a, 10.17, 10.18, 10.19; X.681 14.2; X.680 25.1
+x682/optional-id.asn	FruitOptionalId	Loose-Seal	X.682 10.7, 10.8, 10.10 a, 10.17, 10.18, 10.19, 11.4; X.681 14.2; X.680 25.1
+x682/added-id.asn	FruitAddedId	Added-Crate	X.682 10.7, 10.10 a, 10.19; X.681 14.2; X.680 25.1
+x682/added-id.asn	FruitAddedId	Apple-Count	-
+x682/added-id.asn	FruitAddedId	Crate-Note	-
+x682/added-id-path.asn	FruitAddedIdPath	Added-Label	X.682 10.7, 10.8, 10.10 a, 10.19; X.681 14.2; X.680 25.1
+x682/added-id-path.asn	FruitAddedIdPath	Apple-Count	-
+x682/added-id-path.asn	FruitAddedIdPath	Crate-Note	-
+x682/ids-apart.asn	FruitIdsApart	Bruise-Count	-
+x682/ids-apart.asn	FruitIdsApart	Export-Note	-
+x682/ids-apart.asn	FruitIdsApart	Inner-Lot	X.682 10.7, 10.10, 10.19, 10.21; X.681 14.2; X.680 25.1
+x682/ids-apart.asn	FruitIdsApart	Labeled-Lot	X.682 10.7, 10.8, 10.10 a, 10.19, 10.21; X.681 14.2; X.680 25.1
+x681/types-in-place.asn	FruitTypesInPlace	Crate	X.681 9.5, 11.5, 11.7, 12.10, 14.2; X.682 10.19; X.680 20.1, 25.1, 26.1
+x681/unconstrained-open-type-lists.asn	FruitUnconstrainedOpenTypeLists	Any-Row	X.681 14.1, 14.2; X.680 26.1
+x681/unconstrained-open-type-lists.asn	FruitUnconstrainedOpenTypeLists	Loose-Stack	X.681 14.1, 14.2; X.680 26.1
+x680/selection-in-place.asn	FruitSelectionInPlace	Seed-Count	X.680 30.1, 30.4, 31.2.7 b
+x680/selection-in-place.asn	FruitSelectionInPlace	Tray	X.680 30.1, 30.3, 30.4, 31.2.7 b
+x683/selection-alone.asn	FruitSelectionAlone	Apple-Count	-
+x683/selection-alone.asn	FruitSelectionAlone	Kept-Count	X.680 30.1, 30.4, 31.2.7 b; X.683 9.2, 9.7
+x683/selection-alone.asn	FruitSelectionAlone	Kept-Ripe	X.680 30.1, 30.4, 31.2.7 b; X.683 9.2, 9.7
+x683/selection-of-dummy.asn	FruitSelectionOfDummy	Apple-Count	-
+x683/selection-of-dummy.asn	FruitSelectionOfDummy	Apple-Order	X.680 30.3, 30.4, 31.2.7 b; X.683 8.4, 9.2, 9.5, 9.7
+x680/integer-wide-bounds.asn	FruitIntegerWideBounds	From-Signed-Low	X.680 19.1, 51.4.1, 51.4.4
+x680/integer-wide-bounds.asn	FruitIntegerWideBounds	From-Signed-Top	X.680 19.1, 51.4.1, 51.4.4
+x680/integer-wide-bounds.asn	FruitIntegerWideBounds	From-Unsigned-Top	X.680 19.1, 51.4.1, 51.4.4
+x680/old-strings.asn	FruitOldStrings	General-Label	X.680 41.1
+x680/old-strings.asn	FruitOldStrings	Graphic-Label	X.680 41.1
+x680/old-strings.asn	FruitOldStrings	Label-Pair	X.680 41.1
+x680/old-strings.asn	FruitOldStrings	Teletex-Label	X.680 41.1
+x680/old-strings.asn	FruitOldStrings	Videotex-Label	X.680 41.1
+x691/fragmented-lists.asn	FruitFragmentedLists	Crate-Row	-
+x691/fragmented-lists.asn	FruitFragmentedLists	Empty-Trays	-
+x691/fragmented-lists.asn	FruitFragmentedLists	Juice-Log	-
+x691/fragmented-lists.asn	FruitFragmentedLists	One-Letter	-
+x691/fragmented-lists.asn	FruitFragmentedLists	Ripe-Checks	-
+x683/bit-parameters.asn	FruitBitParameters	Late-Tray	X.680 22.1, 22.3, 22.7, 22.13, 22.15, 25.12; X.683 8.3, 9.5, 9.7
+x683/bit-parameters.asn	FruitBitParameters	Pear-Marks	X.680 22.1, 22.3, 22.7; X.683 8.3, 9.5, 9.7

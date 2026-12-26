@@ -1,0 +1,18 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- Selection types from a choice written in place.
+-- Tests X.680 30.1, 30.3, 30.4, 31.2.7.
+
+FruitSelectionInPlace { joint-iso-itu-t example(999) asn1-test-suite(1) x680(680) selection-in-place(30) in-place(1) }
+DEFINITIONS ::= BEGIN
+
+-- The Type of a selection type is any notation of a choice (30.1).
+Seed-Count ::= seeds < CHOICE { seeds [0] INTEGER (0..7), ripe [1] BOOLEAN }
+
+Tray ::= SEQUENCE {
+   seeds seeds < CHOICE { seeds [0] INTEGER (0..7), ripe [1] BOOLEAN },
+   ripe ripe < CHOICE { seeds [0] INTEGER (0..7), ripe [1] BOOLEAN }
+}
+
+END

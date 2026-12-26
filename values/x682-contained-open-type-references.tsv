@@ -1,0 +1,7 @@
+module	type	label	jer
+FruitContainedOpenTypeReferences	Octet-Lot	home-bruised	{"market":0,"grade":1,"detail":{"containing":12}}
+FruitContainedOpenTypeReferences	Octet-Lot	home-noted	{"market":0,"grade":2,"detail":{"containing":"Soft"}}
+FruitContainedOpenTypeReferences	Octet-Lot	export-noted	{"market":1,"grade":1,"detail":{"containing":"Gala"}}
+FruitContainedOpenTypeReferences	Bit-Lot	home-bruised	{"market":0,"grade":1,"detail":{"containing":12}}
+FruitContainedOpenTypeReferences	Bit-Lot	home-noted	{"market":0,"grade":2,"detail":{"containing":"Soft"}}
+FruitContainedOpenTypeReferences	Bit-Lot	export-noted	{"market":1,"grade":1,"detail":{"containing":"Gala"}}

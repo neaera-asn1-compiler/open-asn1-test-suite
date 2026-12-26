@@ -1,0 +1,49 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- Several lists of strings in one sequence, whose contained types other components select.
+-- Tests X.680 26.1; X.681 14.2; X.682 10.7, 10.10, 10.15, 10.19, 11.4.
+
+FruitSeveralContainedLists { joint-iso-itu-t example(999) asn1-test-suite(1) x682(682) several-contained-lists(25) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+CRATE-KIND ::= CLASS {
+   &code INTEGER (0..15) UNIQUE,
+   &Contents
+}
+
+Apple-Count ::= INTEGER (0..63)
+Crate-Note ::= VisibleString (SIZE (1..8))
+
+apples CRATE-KIND ::= { &code 1, &Contents Apple-Count }
+notes CRATE-KIND ::= { &code 3, &Contents Crate-Note }
+
+Crate-Kinds CRATE-KIND ::= { apples | notes }
+
+-- The code 1 selects another type here than in Crate-Kinds.
+marked-lids CRATE-KIND ::= { &code 1, &Contents Crate-Note }
+counted-lids CRATE-KIND ::= { &code 2, &Contents Apple-Count }
+
+Lid-Kinds CRATE-KIND ::= { marked-lids | counted-lids }
+
+-- The code of each list is beside it.
+Sealed-Row ::= SEQUENCE {
+   code CRATE-KIND.&code ({Crate-Kinds}),
+   lid-code CRATE-KIND.&code ({Lid-Kinds}),
+   crates SEQUENCE OF OCTET STRING (CONTAINING CRATE-KIND.&Contents ({Crate-Kinds}{@code})),
+   lids SEQUENCE OF BIT STRING (CONTAINING CRATE-KIND.&Contents ({Lid-Kinds}{@lid-code}))
+}
+
+-- The code of each list is in a label (10.10 a).
+Labeled-Row ::= SEQUENCE {
+   label SEQUENCE {
+      code CRATE-KIND.&code ({Crate-Kinds})
+   },
+   lid-label SEQUENCE {
+      code CRATE-KIND.&code ({Lid-Kinds})
+   },
+   crates SEQUENCE OF OCTET STRING (CONTAINING CRATE-KIND.&Contents ({Crate-Kinds}{@label.code})),
+   lids SEQUENCE OF BIT STRING (CONTAINING CRATE-KIND.&Contents ({Lid-Kinds}{@lid-label.code}))
+}
+
+END

@@ -1,0 +1,3 @@
+module	type	label	jer
+FruitAddedId	Added-Crate	apples	{"ripe":true,"code":1,"contents":42}
+FruitAddedId	Added-Crate	notes	{"ripe":true,"code":3,"contents":"Hill"}

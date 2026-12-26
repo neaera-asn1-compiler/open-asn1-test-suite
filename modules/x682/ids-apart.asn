@@ -1,0 +1,43 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- Two referenced components at different places that together select one object.
+-- Tests X.680 25.1; X.681 14.2; X.682 10.7, 10.8, 10.10, 10.19, 10.21.
+
+FruitIdsApart { joint-iso-itu-t example(999) asn1-test-suite(1) x682(682) ids-apart(30) }
+DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+MARKET-GRADE ::= CLASS {
+   &market INTEGER (0..3),
+   &grade INTEGER (0..7),
+   &Detail
+}
+
+Bruise-Count ::= INTEGER (0..15)
+Export-Note ::= VisibleString (SIZE (1..8))
+
+home-bruised MARKET-GRADE ::= { &market 0, &grade 1, &Detail Bruise-Count }
+home-noted MARKET-GRADE ::= { &market 0, &grade 2, &Detail Export-Note }
+export-noted MARKET-GRADE ::= { &market 1, &grade 1, &Detail Export-Note }
+
+Market-Grades MARKET-GRADE ::= { home-bruised | home-noted | export-noted }
+
+-- Each reference has a path of its own (10.7, 10.8).
+Labeled-Lot ::= SEQUENCE {
+   label SEQUENCE {
+      market MARKET-GRADE.&market ({Market-Grades})
+   },
+   grade MARKET-GRADE.&grade ({Market-Grades}),
+   detail MARKET-GRADE.&Detail ({Market-Grades}{@label.market, @grade})
+}
+
+-- One reference counts from the outermost sequence and the other from the innermost (10.10 a and b).
+Inner-Lot ::= SEQUENCE {
+   market MARKET-GRADE.&market ({Market-Grades}),
+   body SEQUENCE {
+      grade MARKET-GRADE.&grade ({Market-Grades}),
+      detail MARKET-GRADE.&Detail ({Market-Grades}{@market, @.grade})
+   }
+}
+
+END

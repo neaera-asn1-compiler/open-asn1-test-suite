@@ -1,0 +1,4 @@
+module	type	label	jer
+FruitTypesInPlace	Crate	sequence	{"code":1,"contents":{"ripe":true,"count":9}}
+FruitTypesInPlace	Crate	enumerated	{"code":2,"contents":"gold"}
+FruitTypesInPlace	Crate	list	{"code":3,"contents":[true,false]}

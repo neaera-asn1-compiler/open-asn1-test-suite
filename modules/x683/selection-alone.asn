@@ -1,0 +1,21 @@
+-- Copyright 2026 Neaera Consulting LLC
+-- SPDX-License-Identifier: Apache-2.0
+--
+-- Selection types of instances of a parameterized CHOICE, assigned by themselves.
+-- Tests X.680 30.1, 30.4, 31.2.7; X.683 9.2, 9.7.
+
+FruitSelectionAlone { joint-iso-itu-t example(999) asn1-test-suite(1) x683(683) selection-alone(304) }
+DEFINITIONS ::= BEGIN
+
+Keep-Or-Drop{Item} ::= CHOICE {
+   drop [0] NULL,
+   keep [1] Item
+}
+
+Apple-Count ::= INTEGER (0..63)
+
+-- [1] Apple-Count and [1] BOOLEAN (30.4).
+Kept-Count ::= keep < Keep-Or-Drop{Apple-Count}
+Kept-Ripe ::= keep < Keep-Or-Drop{BOOLEAN}
+
+END
